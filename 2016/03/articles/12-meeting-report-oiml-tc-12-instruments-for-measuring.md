@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2016-03-12
 issue: 2016/03
 seq: 12
 title: 'Meeting report: OIML TC 12 Instruments for measuring electrical quantities'
-authors: []
+authors:
+- Phillip Mitchell
 lang: en
 section: update
 kind: news
@@ -43,11 +44,15 @@ An OIML TC 12 meeting was held on 30–31 May in Dordrecht, Netherlands. There w
 
 The purpose of the meeting was to review the role and potential new projects of OIML TC 12. This was particularly important to address the existence of multiple standard-setting bodies in the field of electricity metering, and advances and changes to metering technology and applications.
 
-Multiple standard-setting bodies OIML TC 12 is responsible for “Instruments for measuring electrical quantities”. There is also an International Electrotechnical Commission (IEC) committee, IEC TC 13, which is responsible for “Electrical energy measurement and control”, with a working group (WG 11) responsible for “Electricity metering equipment”. Similarly, the American National Standards Institute (ANSI) produces standards covering electricity metering equipment (ANSI C 12 standards). Further, the European Commission has the Measuring Instrument Directive (MID) which provides the framework for measuring instrument standards in Europe. IEC standards provide a pathway for approval under the MID and OIML is an alternative pathway.
+## Multiple standard-setting bodies
+
+OIML TC 12 is responsible for “Instruments for measuring electrical quantities”. There is also an International Electrotechnical Commission (IEC) committee, IEC TC 13, which is responsible for “Electrical energy measurement and control”, with a working group (WG 11) responsible for “Electricity metering equipment”. Similarly, the American National Standards Institute (ANSI) produces standards covering electricity metering equipment (ANSI C 12 standards). Further, the European Commission has the Measuring Instrument Directive (MID) which provides the framework for measuring instrument standards in Europe. IEC standards provide a pathway for approval under the MID and OIML is an alternative pathway.
 
 Considering the existence and extensive adoption of IEC, ANSI and other standards in the market, the meeting discussed the role of OIML TC 12 and the future of OIML R 46. Joint committee projects with IEC and ANSI were also discussed, but this will not be pursued at this time due to incongruous project timelines.
 
-Adoption versus adaption The secretariat sought feedback from attendees on the use and adoption of OIML R 46 by Member States.
+## Adoption versus adaption
+
+The secretariat sought feedback from attendees on the use and adoption of OIML R 46 by Member States.
 
 There are no reports of mandatory adoption of OIML R 46, but Member States did report either partially adopting aspects of it, or are moving towards adopting it.
 
@@ -55,7 +60,7 @@ There was an interesting discussion regarding adoption and adaption. If a Member
 
 Scope, technology and interpretations The meeting discussed several issues with OIML R 46, which may be broadly categorised into scope, technology and interpretations.
 
-The issue of scope is related to technology and use of the meter. For instance, is OIML R 46 intended to cover TC/SC NEWS Meeting of OIML TC 12 Instruments for measuring electrical quantities 30–31 May 2016 Dordrecht, The Netherlands PHILLIP MITCHELL OIML TC 12 Secretariat Legal Metrology, National Measurement Institute Australia
+The issue of scope is related to technology and use of the meter. For instance, is OIML R 46 intended to cover OIML TC 12 Secretariat Legal Metrology, National Measurement Institute Australia
 
 ![](../figures/fig-p029-01.png)
 

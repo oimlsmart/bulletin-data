@@ -94,6 +94,10 @@ series_continuation: false
 
 **Catalysts for economic and social development 4–6 December 2001, Ouagadougou**
 
+WORKSHOP Metrology and testing systems - Catalysts for economic and social development 4–6 December 2001 Ouagadougou (Burkina Faso) ULRICH DIEKMANN, PTB PB
+
+![](../figures/fig-p044-01.png)
+
 ## Introduction
 
 This workshop was organized and funded by the Physikalisch-Technische Bundesanstalt (PTB) with organizational assistance from the West African Economic and Monetary Union (UEMOA) and support from the local office of the German Development Cooperation (GTZ). It took place at the headquarters of UEMOA in Ouagadougou, Burkina Faso and was part of the regional project “Encouragement of metrology and testing systems in West African Countries” financed by the German Federal Ministry for Economic Cooperation and Development (BMZ). This project aims to encourage metrology and testing activities so as to contribute to the removal of technical barriers to trade in recipient countries.
@@ -112,7 +116,9 @@ The workshop consisted of two parts: an information day followed by two planning
 
 - Information on international and regional developments, and therefore a need for regular exchange of information.
 
-Planning The second and third days permitted the development of strategies for the improvement of the situation in the metrology and testing sector. Again working groups were used to consider the following questions concerning individual countries and/or the region:
+## Planning
+
+The second and third days permitted the development of strategies for the improvement of the situation in the metrology and testing sector. Again working groups were used to consider the following questions concerning individual countries and/or the region:
 
 - What conditions/restrictions prevent the establishment of a metrology and testing system?
 
@@ -121,10 +127,6 @@ Planning The second and third days permitted the development of strategies for t
 - How should the target groups and political decision makers be informed and made aware of metrology and testing, and how should the information be made generally accessible?
 
 - What are the assistance/advice and training needs in the metrology and testing sector?
-
-WORKSHOP Metrology and testing systems - Catalysts for economic and social development 4–6 December 2001 Ouagadougou (Burkina Faso) ULRICH DIEKMANN, PTB PB
-
-![](../figures/fig-p044-01.png)
 
 Plenary discussion of the proposals made by the working groups identified possible actions to be considered in the short term, as well as specific local interests and a contact person for each country so that a network may be established.
 
@@ -158,6 +160,16 @@ PB
 
 ![](../figures/fig-p045-03.png)
 
+L’atelier a été divisé en deux parties: une journée d’information suivie de deux journées de planification. Analyse de la situation en cours La première journée a donné l’occasion d’un échange d’information sur la métrologie et les essais en Afrique de l’Ouest et a été consacrée à l’analyse de la situation en cours dans la région. Les pays ont travaillé par groupes de deux ou trois afin d’évaluer les points forts et les points faibles de leurs systèmes. Cette analyse a montré que si les systèmes de métrologie et d’essais qui existent dans la région sont à des niveaux considérablement différents, les pays rencontrent néanmoins un certain nombre de problèmes communs. Les principaux besoins qui sont ressortis de cette étude et des discussions ultérieures sont:
+
+- La formation (à la fois initiale et continue) du personnel;
+
+- L’équipement;
+
+- L’information sur les développements internationaux et régionaux et donc le besoin d’échanges réguliers d’information.
+
+Information:
+
 Planification La deuxième et la troisième journées ont permis le développement de stratégies visant à améliorer le secteur de la métrologie et des essais. À nouveau il a été fait appel à des groupes de travail pour examiner les questions suivantes dans l’optique des pays individuels et/ou de la région:
 
 - Quelles conditions/restrictions empêchent l’établissement d’un système de métrologie et d’essais?
@@ -181,16 +193,6 @@ Plan d’action Le plan d’action suivant a été accepté:
 - Un deuxième atelier sera organisé, pour se concentrer sur le perfectionnement des participants;
 
 - Ce deuxième atelier se tiendra en avril/mai 2002 en Côte d’Ivoire. K La manière dont les participants ont travaillé pendant l’atelier a montré un haut degré de respect mutuel et une atmosphère de coopération qui ont permis a chacun de s’exprimer ouvertement. Pour la plupart des présents, le style de travail participatif était quelque chose de nouveau qui a été trouvé très positif et efficace. Aussi bien le travail en groupe que les sessions plénières ont été conduits dans une atmosphère très décontractée qui a permis au groupe d’aboutir à des résultats concrets.
-
-L’atelier a été divisé en deux parties: une journée d’information suivie de deux journées de planification. Analyse de la situation en cours La première journée a donné l’occasion d’un échange d’information sur la métrologie et les essais en Afrique de l’Ouest et a été consacrée à l’analyse de la situation en cours dans la région. Les pays ont travaillé par groupes de deux ou trois afin d’évaluer les points forts et les points faibles de leurs systèmes. Cette analyse a montré que si les systèmes de métrologie et d’essais qui existent dans la région sont à des niveaux considérablement différents, les pays rencontrent néanmoins un certain nombre de problèmes communs. Les principaux besoins qui sont ressortis de cette étude et des discussions ultérieures sont:
-
-- La formation (à la fois initiale et continue) du personnel;
-
-- L’équipement;
-
-- L’information sur les développements internationaux et régionaux et donc le besoin d’échanges réguliers d’information.
-
-Information:
 
 Dr. Ulrich Diekmann, PTB Tel.: +49 531 592 8224 Fax: +49 531 592 8225 E-mail: ulrich.diekmann@ptb.de
 

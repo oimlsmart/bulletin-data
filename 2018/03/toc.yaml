@@ -122,7 +122,8 @@ articles:
   slug: oiml-systems-oiml-cs-basic-and-maa-certificates-registered
   title: 'OIML Systems: OIML-CS, Basic and MAA Certificates registered by the BIML,
     2018.03–2018.05'
-  authors: []
+  authors:
+  - The Oiml Certification System
   lang: en
   section: update
   kind: news
@@ -187,7 +188,8 @@ articles:
   pubid: OIML Bulletin 2018-03-14
   slug: in-remembrance-of-ferenc-petik
   title: In remembrance of Ferenc Petik
-  authors: []
+  authors:
+  - Attila Szilvássy – Former Biml Assistant Director
   lang: en
   section: update
   kind: news

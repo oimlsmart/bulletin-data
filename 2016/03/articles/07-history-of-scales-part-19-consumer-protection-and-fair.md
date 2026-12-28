@@ -92,20 +92,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: true
 ---
 
-e v o l u ti o n s Figure 3: Marking with the “e” symbol (example)
-
-![](../figures/fig-p018-01.png)
-
-e v o l u ti o n s However, the question is where are these weighbridges? Are they well positioned along container logistics supply chain routes? Are they sufficient in number? Will they necessitate multiple journeys as the vehicle itself will need taring off to reach an accurate VGM unless a piece of lifting equipment is positioned at the weighbridge to lift the container off the vehicle? Some also say that “estimates” of vehicle weights and variables such as fuel, etc. throw the whole requirement for greater accuracy into doubt.
-
-e v o l u ti o n s The OIML’s extensive network of Member States and Corresponding Members across the globe is now assisting manufacturers to obtain approval for their systems using established OIML standards and methodology and this will enable the industry to meet its obligations.
-
-the indication of the nominal quantity in defined measurement units as follows: in units of volume for liquid products, in mass units for solid products, and either in volume or mass units, depending on national/European provisions or commercial usage, for pasty goods;
-
-the indication of the nominal quantity in defined measurement units as follows: in units of volume for liquid products, in mass units for solid products, and either in volume or mass units, depending on national provisions or commercial usage, for pasty goods;
-
-the indication of the manufacturer, packer or retailer; the accuracy of the actual quantities (i.e. compliance with the average requirement and with the tolerable deficiency which depends on the nominal quantity);
-
 ## 1 Prepackages and bulk products
 
 Today, nearly all everyday goods are supplied both to private and to industrial end users in the form of prepackages. Most are foodstuffs, detergents, cosmetics or chemical and pharmaceutical products (see Fig. 1). In contrast, fresh produce (such as fruit, vegetables and potatoes, but also meat, fish and products made of these) is often portioned and weighed in front of the customer.
@@ -118,11 +104,9 @@ Concerning the text below, readers are invited to explore Parts 17 and 18 again,
 
 The fully automated industrial manufacturing of prepackages mainly relies on checkweighers which are usually placed at the end of the production line to monitor compliance with the legally required net quantity and record it traceably. Within the European Union, all checking facilities used for the packing of prepackages (i.e. also checkweighers) must have been granted type approval and must have been verified. The only exception is the United Kingdom, where checkweighers are not subject to verification.
 
-Compliance with the actual-quantity requirements can be checked by means of random sampling, which can, by its nature, only be representative of a relatively short e v o l u ti o n s Figure 5: Sampling plans for the non-destructive mean value testing according to OIML R 87 and 76/211/EEC (n sample size and k sample correction factor)
-
 ## 2 International publications
 
-Two OIML Recommendations and two Directives of the (former) European Economic Community (EEC) (later European Community (EC), and now European Union (EU)) contain essential requirements for prepackages: OIML R 79: Labeling requirements for prepackages, 2015 OIML R 87: Quantity of product in prepackages, 2004, 2008 (currently under revision) 76/211/EEC: Labelling of prepacked products (consolidated text), 2007 2007/45/EC: Rules on nominal quantities for prepacked products, 2007 HISTORY OF SCALES Part 19: Consumer protection and fair competition – rules for prepackages SIGURD REINHARD, Kiel, Germany BERND ZINKE, Kaiserslautern, Germany, WOLFGANG EULER, Hennef (Sieg), Germany Figure 1: Different types of prepackages of the same nominal quantity Figure 2: Automatic checkweighing machine in a fully automated industrial production line for prepackages (here: tinned fish)
+Two OIML Recommendations and two Directives of the (former) European Economic Community (EEC) (later European Community (EC), and now European Union (EU)) contain essential requirements for prepackages: OIML R 79: Labeling requirements for prepackages, 2015 OIML R 87: Quantity of product in prepackages, 2004, 2008 (currently under revision) 76/211/EEC: Labelling of prepacked products (consolidated text), 2007 2007/45/EC: Rules on nominal quantities for prepacked products, 2007 Part 19: Consumer protection and fair competition – rules for prepackages SIGURD REINHARD, Kiel, Germany BERND ZINKE, Kaiserslautern, Germany, WOLFGANG EULER, Hennef (Sieg), Germany Figure 1: Different types of prepackages of the same nominal quantity Figure 2: Automatic checkweighing machine in a fully automated industrial production line for prepackages (here: tinned fish)
 
 ![](../figures/fig-p017-01.png)
 
@@ -135,6 +119,14 @@ OIML Recommendations and EU Directives may be formulated slightly differently an
 ### 2.1 International Recommendations OIML R 79
 
 and OIML R 87 The main requirements apply to:
+
+the indication of the nominal quantity in defined measurement units as follows: in units of volume for liquid products, in mass units for solid products, and either in volume or mass units, depending on national/European provisions or commercial usage, for pasty goods;
+
+the indication of the nominal quantity in defined measurement units as follows: in units of volume for liquid products, in mass units for solid products, and either in volume or mass units, depending on national provisions or commercial usage, for pasty goods;
+
+the indication of the manufacturer, packer or retailer; the accuracy of the actual quantities (i.e. compliance with the average requirement and with the tolerable deficiency which depends on the nominal quantity);
+
+the accuracy of the actual quantities (i.e. compliance with the average requirement and with the maximum tolerable deficiency which depends on the nominal quantity);
 
 the prohibition of prepackages that may mislead the consumer about the quantity of contents that they contain; and the control processes to be used by the competent bodies:
 
@@ -154,8 +146,6 @@ the minimum type sizes to be complied with when indicating the actual quantity;
 
 the identification of the EU-based filling plant, the customer or the importer;
 
-the accuracy of the actual quantities (i.e. compliance with the average requirement and with the maximum tolerable deficiency which depends on the nominal quantity);
-
 test measurements to be carried out by the filling plant using legal measuring instruments, and recording of the measurement results;
 
 binding values for nominal quantities of prepackages containing wine, sparkling wine and spirits in the range of actual quantities from 100 ml to 2000 ml;
@@ -163,6 +153,10 @@ binding values for nominal quantities of prepackages containing wine, sparkling 
 the optional use of the European conformity mark “e”, with which the filling plant or the importer confirms that the prepackage concerned complies with the provisions of the Directive (see Fig. 3); and the control processes to be used by the competent bodies to monitor the actual quantities by random sampling.
 
 The Directives contain neither provisions with regard to the processes to be used to test products packed in a liquid medium and frozen or ice-glazed products, nor rules on how to account for tare weights or on how to determine density. They also lack a rule to prohibit prepackages that may mislead a consumer about the quantity of contents that they contain.
+
+e v o l u ti o n s Figure 3: Marking with the “e” symbol (example)
+
+![](../figures/fig-p018-01.png)
 
 ## 3 Accuracy requirements
 
@@ -173,6 +167,8 @@ The most important of these requirements is the average requirement. It specifie
 Average means the arithmetic average, which is the sum of all individual weight values or individual volume values divided by the number of prepackages taken into consideration. The average requirement refers to prepackages manufactured under the same conditions (same manufacturer, same filling material, same nominal quantity, same type of packaging).
 
 The average requirement aims, on the one hand, to protect consumers and, on the other hand, to prevent competitive advantage due to the systematic underfilling of prepackages. It cannot, however, rule out the possibility that an individual consumer will purchase prepackages that are underfilled at an unacceptable level when compared to their nominal quantity. For this reason, in addition to the average requirement, maximum tolerable deficiencies which depend on the nominal quantity must be complied with. A distinction is made between the statistical negative errors T (see Fig. 4) – which a maximum of 2.5 % of the prepackages belonging to one inspection lot may violate – and the absolute lowest negative errors 2 T.
+
+Average requirement: μ ≥ 500 g Tu1 requirement: Tu1 = 500 – 0.03 ⋅ 500 g = 485 g Tu2 requirement: Tu2 = 500 – 2 ⋅ 0.03 ⋅ 500 g = 470 g In this case, a maximum of 2.5 % of the prepackages (i.e. 150 prepackages) may have an actual quantity amounting to less than 485 g, but no prepackage may have an actual quantity smaller than 470 g.
 
 An inspection lot is a defined number of prepackages which were manufactured under uniform conditions.
 
@@ -188,13 +184,17 @@ The following formula applies:
 
 Tu2 = QN – 2 T Example: The inspection lot considered consists of 6 000 prepackages with the nominal quantity QN = 500 g. The following requirements are placed on the actual quantities:
 
-Average requirement: μ ≥ 500 g Tu1 requirement: Tu1 = 500 – 0.03 ⋅ 500 g = 485 g Tu2 requirement: Tu2 = 500 – 2 ⋅ 0.03 ⋅ 500 g = 470 g In this case, a maximum of 2.5 % of the prepackages (i.e. 150 prepackages) may have an actual quantity amounting to less than 485 g, but no prepackage may have an actual quantity smaller than 470 g.
-
 The actual quantities of prepackages are statistically distributed, whereby the majority (at least 80 %) of all filling processes can be described by means of a normal
+
+σmax = (QN – Tu1) / 1.96 If the actual standard deviation of the filling process σtats is larger than σmax, the prepackages must be overfilled to some extent, i.e. the average must be larger than the nominal quantity. The approximated target weight Qs is thus:
+
+Qs = Tu1 + 1.96 ⋅ σtats The factor 1.96 is taken from a table for the sum function of the normal distribution. If σtats is smaller than σmax, overfilling is not necessary.
 
 Manufacturing a prepackage consists in combining a product and the packing material in which it is prepacked, and sealing the prepackage. The manufacturing process cannot always be considered completed when these activities have been completed themselves. If the filling material and the package must first undergo subsequent processing to become “suitable for sale”, the manufacturing of the prepackage can only be considered completed once the subsequent processing has been completed. This is particularly true of cases where the actual quantity changes due to the subsequent processing.
 
 ## 4 Checking by competent authorities
+
+Compliance with the actual-quantity requirements can be checked by means of random sampling, which can, by its nature, only be representative of a relatively short e v o l u ti o n s Figure 5: Sampling plans for the non-destructive mean value testing according to OIML R 87 and 76/211/EEC (n sample size and k sample correction factor)
 
 period of production. Sample prepackages are chosen randomly (i.e. they all have the same probability to be included in the sample). The inspection lot usually consists of the prepackages produced in one hour; it is, however, limited to 10 000 pieces.
 
@@ -210,13 +210,9 @@ determining the density of the product (if necessary); determining the sample me
 
 The average requirement is complied with if x _ ≥ QN or if x _ &lt; QN, if x _ + k · s ≥ QN With the correction factor k (see Fig. 5), which is obtained from the decisive random variable of Student’s distribution (t-distribution) and from the sample size, and the standard deviation of the sample values, the confidence interval k · s is calculated for the mean value. This is intended to ensure that a possible violation of the average requirement is detected with 99.5 % certainty. The requirements placed on the compliance with the tolerable deficiencies are met if the number of prepackages of the random sample which may violate the tolerance limit Tu1 – as laid down in the test schedule
 
-The test schedule, which is part of 76/211/EEC, contains a particularity which can hardly still be considered topical. For the non-destructive testing of an distribution as a mathematical model. Such a distribution is clearly described by the mean value µ and the standard deviation σ as the measure for the scattering around the mean value. If the average requirement is only just compliant with (μ = QN), the maximum admissible standard deviation σmax (which allows a maximum of 2.5 % of all prepackages to exceed the Tu1 limit) can be calculated by approximation for each package size:
-
-σmax = (QN – Tu1) / 1.96 If the actual standard deviation of the filling process σtats is larger than σmax, the prepackages must be overfilled to some extent, i.e. the average must be larger than the nominal quantity. The approximated target weight Qs is thus:
-
-Qs = Tu1 + 1.96 ⋅ σtats The factor 1.96 is taken from a table for the sum function of the normal distribution. If σtats is smaller than σmax, overfilling is not necessary.
-
 - is not exceeded (see Fig. 6). In this case as well, it is guaranteed with an exceptionally high probability (of usually more than 95 %) that a potential objection is correct.
+
+The test schedule, which is part of 76/211/EEC, contains a particularity which can hardly still be considered topical. For the non-destructive testing of an distribution as a mathematical model. Such a distribution is clearly described by the mean value µ and the standard deviation σ as the measure for the scattering around the mean value. If the average requirement is only just compliant with (μ = QN), the maximum admissible standard deviation σmax (which allows a maximum of 2.5 % of all prepackages to exceed the Tu1 limit) can be calculated by approximation for each package size:
 
 inspection lot, the sample size for testing compliance with the average requirement may be considerably smaller than for testing compliance with the tolerable deficiencies (see Fig. 5). In addition, compliance with the tolerable deficiencies is assessed on the basis of a double-test plan which, most of the time, is too complex for practical application.
 
@@ -262,6 +258,8 @@ Whichever method is used the equipment has to be “certified” and “calibrat
 
 Method 1 necessarily implies weighing the whole packed container, but in almost all cases the container will be on the back of some kind of trailer or chassis. This suggests utilising a weighbridge. Certification and calibration of weighbridges is generally well established, there are many in use for trade today and accuracy levels across a range of weights are well established.
 
+e v o l u ti o n s However, the question is where are these weighbridges? Are they well positioned along container logistics supply chain routes? Are they sufficient in number? Will they necessitate multiple journeys as the vehicle itself will need taring off to reach an accurate VGM unless a piece of lifting equipment is positioned at the weighbridge to lift the container off the vehicle? Some also say that “estimates” of vehicle weights and variables such as fuel, etc. throw the whole requirement for greater accuracy into doubt.
+
 What about two TEUs on one chassis, what about road trains? No doubt weighbridges will be an effective solution for many but the industry needs a range of solutions. During recent ICHCA and other events we have seen a range of new technologies emerge that provide weighing opportunities at other points in the supply chain.
 
 It has long been recognised that weighing as the container is lifted onto the vessel at the quayside is far too late in the process; this was recognised in the SOLAS amendment wording which states “VGM shall be communicated in sufficient time to enable effective stow planning”. So if weighing is to take place at the port, and many argued this was the best place, as all containers must pass through there, then some kind of weighing capability on the receiving equipment, be that a top lift, RTG, RMG, etc. seems a sensible option.
@@ -279,6 +277,8 @@ Fig 3: Twistlock sensor technology allows weighing of at least two containers si
 Add to this the fact that nations were slow in issuing guidelines – the UK was the first to do so – many still have not, and it can be seen why there had been very little uptake. Manufacturers confirm there has been a recent surge in orders and this situation will continue for some time as industry adjusts.
 
 The issue of certification has been helped enormously by the involvement of the OIML. Sadly, the OIML was not consulted by IMO or any of the national governments or industry bodies in the build-up to the adoption of this legislation. It was only when Ian Dunmill attended ICHCA’s conference on the subject in September 2015 that the organisation became aware, formally, of the requirement and we have been engaged with each other since.
+
+e v o l u ti o n s The OIML’s extensive network of Member States and Corresponding Members across the globe is now assisting manufacturers to obtain approval for their systems using established OIML standards and methodology and this will enable the industry to meet its obligations.
 
 To conclude, many manufacturers are now providing solutions for the container logistics supply industry to help them meet their new requirement to obtain VGM.
 

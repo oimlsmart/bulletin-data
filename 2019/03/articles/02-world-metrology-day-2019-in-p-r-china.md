@@ -70,7 +70,7 @@ During the event, an exhibition of outstanding works of the National Science and
 
 Second Event: Metrology Exhibition The second event was the International Measurement and Testing Technology and Equipment Expo (referred to as CMTE China) which was held on 21 May 2019 in the Shanghai Convention & Exhibition Center of International Sourcing.
 
-During this major event Mr. Donnellan delivered a key speech which included topics on strengthening international mutual measurement cooperation and accelerating the realisation of unified standards and global communication. In addition, he met with experts from countries such as Cambodia, Thailand and China to discuss the status of international measurement cooperation and opportunities for future development. The International Metrology Exhibition, which lasted three days, covered a total area of nearly 8 000 m2. The scope of the exhibits covered metrological verification and calibration test technology and standard equipment, physical and chemical analysis instruments, reference materials, flow meters, pressure meters, temperature meters, medical analysis and instruments, electromagnetic compatibility and environmental testing, energy meters, water meters, gas WORLD METROLOGY DAY World Metrology Day 2019 in P.R. China GUO SU, Secondee, BIML Mr. Donnellan presented key areas of OIML work
+During this major event Mr. Donnellan delivered a key speech which included topics on strengthening international mutual measurement cooperation and accelerating the realisation of unified standards and global communication. In addition, he met with experts from countries such as Cambodia, Thailand and China to discuss the status of international measurement cooperation and opportunities for future development. The International Metrology Exhibition, which lasted three days, covered a total area of nearly 8 000 m2. The scope of the exhibits covered metrological verification and calibration test technology and standard equipment, physical and chemical analysis instruments, reference materials, flow meters, pressure meters, temperature meters, medical analysis and instruments, electromagnetic compatibility and environmental testing, energy meters, water meters, gas Mr. Donnellan presented key areas of OIML work
 
 ![](../figures/fig-p011-01.png)
 
@@ -80,7 +80,7 @@ The exhibition attracted hundreds of exhibitors from all over the world. There w
 
 The response was enthusiastic, with the total number of visitors exceeding 15 000. In addition, in order to enhance the promotion of the exhibition, the organisers also used a live webcast and video broadcast platform, which was viewed up to 60 000 times.
 
-Third Event:
+## Third Event:
 
 Ceremony of World Metrology Day in Shanghai Mr. Donnellan was also invited to give a report on OIML overview and legal metrology development. Well-known domestic experts from NIM China, the university and research institute, were also invited to deliver speeches on frontier technology such as time and frequency benchmark research and application, technology and application of cold and atomic clocks, and fibre optic time-frequency transmission. Details were given on the current status both on the domestic market and trends worldwide.
 

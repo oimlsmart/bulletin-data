@@ -2,7 +2,7 @@
 pubid: OIML Bulletin 2018-04-08
 issue: 2018/04
 seq: 4
-title: 2018 Renewal of the IEC/OIML and the ILAC/IAF/OIML MoUs
+title: 2018 Renewal of the IEC/OIML MoU
 authors:
 - do Inmetro Nos Estados
 lang: en
@@ -38,7 +38,7 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
-## 2018 Renewal of the IEC/OIML MoU
+##
 
 **On 10 October 2018 at the 53rd CIML Meeting, held in Hamburg, Germany, a renewed MoU was signed by Mr. Frans Vreeswijk (General Secretary and CEO of the IEC) and Dr. Roman Schwartz (CIML President).**
 

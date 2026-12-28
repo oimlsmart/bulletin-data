@@ -2,8 +2,7 @@
 pubid: OIML Bulletin 2002-04-08
 issue: 2002/04
 seq: 8
-title: CONFERENCE he First Middle East Metrology Conference and Exhibition Bahrain
-  6–8 May 2002
+title: CONFERENCE The First Middle East Metrology Conference and Exhibition
 authors:
 - Majeed al Gassab
 lang: en
@@ -62,6 +61,8 @@ source_pdf: oiml_bulletin_october_2002.pdf
 series_continuation: false
 ---
 
+The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - organized the First Middle East Metrology Conference and Exhibition from 6 to 8 May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain.
+
 This article summarizes the Panel Discusssions held on 8 May.
 
 The Panel Discussion took place on 8 May 2002 at the GICC, Gulf Hotel. The members of the panel included:
@@ -82,10 +83,6 @@ J Dr. Imai thanked the Ministry of Commerce and Industry and members of the Orga
 
 J Dr. Seiler emphasized that trade with partners around the world must employ systems that were in harmony with international trends, including certificates that were on a par with those used internationally; he praised the efforts made by Bahrain to be the first in initiating this move. He recommended that the region consider joining various international organizations in order to implement international recommendations, since it was easier to look towards neighboring countries to establish a system in a complimentary way. He again emphasized that it was of importance for the private sector to employ the services of local laboratories to both save money and use available resources, thus making Bahrain a focal point on the international scene.
 
-J Dr. Seiler made some recommendations for the development of metrology in Bahrain:
-
-J Dr. Seiler made some recommendations for the development of metrology in Bahrain:
-
 J On behalf of the British Weights and Measures Association (BWMA) Mr. Vivian Linacre thanked the Ministry of Commerce and Industry and the Conference Committee for the opportunity to attend the event. He went on to voice two concerns and one recommendation:
 
 ? He had observed that there was a lack of education among both the public and clients as to the potential of the science of metrology; he felt that many were unaware of the vast scope of this subject. It was an immense but necessary task to communicate more about this subject to the outside world in the future.
@@ -98,11 +95,9 @@ J Mr. Gerard Faber thanked the Committee and greatly appreciated the presentatio
 
 ? Focus the next Conference on Middle East priorities, but in relation to other countries.
 
-? Publicize the next Conference widely, and ensure that there is sufficient awareness as to its outcome and the recommendations it makes, especially CONFERENCE The First Middle East Metrology Conference and Exhibition Bahrain 6–8 May 2002 MAJEED AL GASSAB, Technical Committee Chairman
+? Publicize the next Conference widely, and ensure that there is sufficient awareness as to its outcome and the recommendations it makes, especially Bahrain 6–8 May 2002 MAJEED AL GASSAB, Technical Committee Chairman
 
 ![](../figures/fig-p034-01.png)
-
-of potential participants in Saudi Arabia working in metrology and its applications had received the information too late.
 
 ? Increase cooperation in the Middle East, and build up strong ties for the next Conference.
 
@@ -126,6 +121,8 @@ Delegate questions
 
 Some delegates pointed out that there was a lack of publicity and asked the organizers to ensure maximum publicity for the next Conference, since a large number
 
+of potential participants in Saudi Arabia working in metrology and its applications had received the information too late.
+
 ## 3 Regional Metrology Committee
 
 A delegate from the United Arab Emirates suggested that the Technical Committees in GCC countries might assist in the Conference budget by forming a Regional Metrology Committee to address the immediate metrological requirements and needs and also future Conferences.
@@ -146,29 +143,31 @@ To conclude, two recommendations for the future were voiced:
 
 J Dr. Vaucher congratulated the Ministry of Commerce and Industry for organizing this First Middle East Metrology Conference and Exhibition and for giving the participants an insight into the different fields and aspects of metrology. His views and suggestions as to the next steps to be taken were:
 
-The Ministry of Commerce & Industry - Directorate of Standards and Consumer Protection - organized the First Middle East Metrology Conference and Exhibition from 6 to 8 May 2002 at the Gulf International Convention Centre, Gulf Hotel, Bahrain.
-
 ? To focus on the setting up regionally of a Metrology Institute/Organization with the necessary infrastructure in which Bahrain would be an important partner and could take over the leadership in cooperation and coordination activities (since technical competence is built up by laboratory work, skills and experience).
 
 ? To begin by establishing the needs according to the existing or planned industrial production and available services, as well as according to the local ensuring that the latter are communicated to all government officials and to both the public and private sectors.
 
-? Set up a Metrology Committee under the chairmanship of the Ministry of Commerce and Industry with representatives from the private sector, other Ministries (e.g. Health, The Environment and the Armed Forces) and to set up the task to initiate, supervise and follow-up on the necessary activities. ? Carry out a “Needs assessment“ and a survey on existing metrology laboratories in the country.
-
-? Set up a Metrology Committee under the chairmanship of the Ministry of Commerce and Industry with representatives from the private sector, other Ministries (e.g. Health, The Environment and the Armed Forces) and to set up the task to initiate, supervise and follow-up on the necessary activities. ? Carry out a “Needs assessment“ and a survey on existing metrology laboratories in the country.
-
 ? To study the possibility of performing calibrations, testing and conformity assessment in order to serve the local needs faster and in a less expensive way than being dependent on geographically distant infrastructures, but also to consider carrying out these measurements for overseas customers and to participate in the “Testing business”.
 
 ? To study the possibility of performing calibrations, testing and conformity assessment in order to serve the local needs faster and in a less expensive way than being dependent on geographically distant infrastructures, but also to consider carrying out these measurements for overseas customers and to participate in the “Testing business”.
-
-? Draw up a master plan for the development of metrology.
-
-? Draw up a master plan for the development of metrology.
 
 ? To build up an accordingly decentralized but practical infrastructure calling on the advice and support of experts having the overview, technical experience and competence in the corresponding fields.
 
 ## Introduction
 
 ? To build up an accordingly decentralized but practical infrastructure calling on the advice and support of experts having the overview, technical experience and competence in the corresponding fields.
+
+J Dr. Seiler made some recommendations for the development of metrology in Bahrain:
+
+J Dr. Seiler made some recommendations for the development of metrology in Bahrain:
+
+? Set up a Metrology Committee under the chairmanship of the Ministry of Commerce and Industry with representatives from the private sector, other Ministries (e.g. Health, The Environment and the Armed Forces) and to set up the task to initiate, supervise and follow-up on the necessary activities. ? Carry out a “Needs assessment“ and a survey on existing metrology laboratories in the country.
+
+? Set up a Metrology Committee under the chairmanship of the Ministry of Commerce and Industry with representatives from the private sector, other Ministries (e.g. Health, The Environment and the Armed Forces) and to set up the task to initiate, supervise and follow-up on the necessary activities. ? Carry out a “Needs assessment“ and a survey on existing metrology laboratories in the country.
+
+? Draw up a master plan for the development of metrology.
+
+? Draw up a master plan for the development of metrology.
 
 ## Introduction
 
@@ -184,17 +183,13 @@ The Ministry of Commerce & Industry - Directorate of Standards and Consumer Prot
 
 ![](../figures/fig-p037-01.png)
 
-The Symposium was attended by some thousand participants, and 136 parallel sessions were organized on the following themes :
-
-a) Metrology b) TBT Agreement c) Conformity Assessment d) Accreditation The Legal Metrology Seminar The program of Legal Metrology shared a wide variety of information concerning three importants sub-themes:
+- Software applied to measuring;
 
 - Software applied to measuring;
 
 The Symposium was attended by some thousand participants, and 136 parallel sessions were organized on the following themes :
 
-a) Metrology b) TBT Agreement c) Conformity Assessment d) Accreditation The Legal Metrology Seminar The program of Legal Metrology shared a wide variety of information concerning three importants sub-themes:
-
-- Software applied to measuring;
+The Symposium was attended by some thousand participants, and 136 parallel sessions were organized on the following themes :
 
 - Ways of performing metrological control; and
 
@@ -206,16 +201,20 @@ The International Meeting on Metrology and Quality was organized by Inmetro and 
 
 - Measurement in custody transference and legal measurement of petroleum products.
 
-## Conclusion
-
-The meeting was an important forum for discussions on Metrology and Quality and represented a positive contribution to develop an integrated view on Metrology and Quality, fostering the cooperation between these two key issues in modern trade and industry. K INMETRO INMETRO International Meeting on Metrology and Quality ? Tools for Competitivity ?
-
 - Measurement in custody transference and legal measurement of petroleum products.
 
+The Symposium was opened by the Minister of Science and Technology and by the Head of Inmetro, Mr. Armando Mariante. The President of Brazil and the Minister of Development attended the official closing session. The President of Brazil delivered a very impressive speech on the role of Inmetro and the importance of Metrology and Quality for the sustained development of Brazil.
+
+The Symposium was opened by the Minister of Science and Technology and by the Head of Inmetro, Mr. Armando Mariante. The President of Brazil and the Minister of Development attended the official closing session. The President of Brazil delivered a very impressive speech on the role of Inmetro and the importance of Metrology and Quality for the sustained development of Brazil.
+
 ## Conclusion
 
 The meeting was an important forum for discussions on Metrology and Quality and represented a positive contribution to develop an integrated view on Metrology and Quality, fostering the cooperation between these two key issues in modern trade and industry. K INMETRO INMETRO International Meeting on Metrology and Quality ? Tools for Competitivity ?
 
-The Symposium was opened by the Minister of Science and Technology and by the Head of Inmetro, Mr. Armando Mariante. The President of Brazil and the Minister of Development attended the official closing session. The President of Brazil delivered a very impressive speech on the role of Inmetro and the importance of Metrology and Quality for the sustained development of Brazil.
+## Conclusion
 
-The Symposium was opened by the Minister of Science and Technology and by the Head of Inmetro, Mr. Armando Mariante. The President of Brazil and the Minister of Development attended the official closing session. The President of Brazil delivered a very impressive speech on the role of Inmetro and the importance of Metrology and Quality for the sustained development of Brazil.
+The meeting was an important forum for discussions on Metrology and Quality and represented a positive contribution to develop an integrated view on Metrology and Quality, fostering the cooperation between these two key issues in modern trade and industry. K INMETRO INMETRO International Meeting on Metrology and Quality ? Tools for Competitivity ?
+
+a) Metrology b) TBT Agreement c) Conformity Assessment d) Accreditation The Legal Metrology Seminar The program of Legal Metrology shared a wide variety of information concerning three importants sub-themes:
+
+a) Metrology b) TBT Agreement c) Conformity Assessment d) Accreditation The Legal Metrology Seminar The program of Legal Metrology shared a wide variety of information concerning three importants sub-themes:

@@ -69,7 +69,7 @@ For over 8 years, meetings, exchanges and decisions took place on how to find a 
 
 To guarantee the care and attention this complex issue warranted, much background information was collated and analysed to serve as basis for well-founded decisions for the revision of R 126.
 
-In R 126:2021 some more possibilities to customise the requirements on EBAs to national demands are given, and the optional clauses are arranged together to facilitate reading and handling. National authorities may now define optional disturbances as expected in specific environmental conditions as well as optional technical requirements.
+In the 2021 edition, the gas generation was reviewed and clarified, and new tests were added or completely revised. Additionally, more possibilities to customise the requirements on EBAs to cater for differing national demands are given, and the optional clauses are arranged together to facilitate reading and handling. The final draft was approved by the CIML in 2021 and the revision of R 126 was published in December 2021.
 
 ## 2 State of the art of evidential breath analysis
 
@@ -83,9 +83,11 @@ The legal limit for driving under influence varies greatly around the world, as 
 
 Depending on the geographic region, instruments shall withstand more or less severe environmental conditions such as rain, salt mist or dust.
 
+The question of how similar the test gases used have to be to human breath samples is treated quite differently. Some countries demand only so-called dry gases (ethanol in air) for all laboratory tests, some countries prescribe that test gases shall be as similar to breath as possible, i.e. to be saturated with water vapour and to contain 5 % CO2, and some countries use something in between these two approaches.
+
 To learn more about the different needs and demands in the various countries, two surveys were carried out within the members of OIML TC 17/SC 7/p3 for the revision of R 126.
 
-The first survey in 2013 asked basic questions such as legal limits, units used in jurisdiction and in metrology, MPE, re-verification periods, long-term stability, and test gas prerequisites. 14 countries participated in this survey and this enabled the Project Group to identify a number of issues which needed be OIML R 126 Revision of OIML R 126 Evidential Breath Analysers - Achievements and application REGINA KLUESS, Physikalisch-Technische Bundesanstalt (PTB), Braunschweig and Berlin, Germany LAETITIA DELETTE, Laboratoire National de Métrologie et d’Essais (LNE), France 19
+The first survey in 2013 asked basic questions such as legal limits, units used in jurisdiction and in metrology, MPE, re-verification periods, long-term stability, and test gas prerequisites. 14 countries participated in this survey and this enabled the Project Group to identify a number of issues which needed be Bundesanstalt (PTB), Braunschweig and Berlin, Germany LAETITIA DELETTE, Laboratoire National de Métrologie et d’Essais (LNE), France 19
 
 discussed in anticipation of the revision. The need for more background information regarding breath profiles and test gas generators became especially evident.
 
@@ -97,7 +99,9 @@ Analysing all this information, it became apparent that the classic approach of 
 
 ## 3 Review of R 126: Major changes
 
-in the 2021 edition The project to revise R 126 took over eight years. The long list of issues, as well as the sometimes divergent interests of the Project Group members, took their toll in terms of both time and workload. In addition to the annual meetings, various online consultations were held to discuss and decide specific topics; these consultations proved to be an effective tool. Since they were held independently of a meeting, the proposals for changes could be explained in written form with added background information if necessary, and the participating members could take their time to make wellfounded decisions. The most important changes implemented in this revision are explained in the following clauses.
+## in the 2021 edition
+
+The project to revise R 126 took over eight years. The long list of issues, as well as the sometimes divergent interests of the Project Group members, took their toll in terms of both time and workload. In addition to the annual meetings, various online consultations were held to discuss and decide specific topics; these consultations proved to be an effective tool. Since they were held independently of a meeting, the proposals for changes could be explained in written form with added background information if necessary, and the participating members could take their time to make wellfounded decisions. The most important changes implemented in this revision are explained in the following clauses.
 
 ### 3.1 Generation of test gases similar human breath
 
@@ -141,8 +145,6 @@ In the former versions of R 126, there was no specific test to test the effect o
 
 Condensation will have an adverse effect on the analytical result. Even when the mouthpiece is discarded and replaced with a new one for the following measurement, this obviously removes only the condensation created within the mouthpiece, but unfortunately this does not remove the condensation that might have formed within the sampling system.
 
-This does not mean that these prescribed concentrations are physiologically relevant. This may be correct for some of the listed substances, but for others clearly not.
-
 Portable EBAs often do not perform further cleaning steps such as purging, which carries the risk that any remaining condensation might then absorb alcohol out of the next breath sample.
 
 If this issue is not taken into account during the design and development of the instrument, this may lead to a reduction of up to 20 % of the indicated measurement result when operated at cold temperatures. For EBAs which incorporate a completely heated sampling system, this condensation issue was never a problem. However, with the recent development of more portable EBAs entering the evidential arena it was important that R 126 adopts a “condensation test” to ensure that all instruments meet the basic requirements. There was broad agreement within the Project Group to include a condensation test to ensure that any measurement of an EBA is not affected by condensed water, which might remain within the sampling system from previous measurements.
@@ -177,9 +179,9 @@ Since there was no 2/3 majority for a change in the list of substances, acetalde
 
 Intense discussions took place about the meaning and interpretation of the requirements and limits for the physiological influence quantities and the basic principle of the test procedures. Since the hitherto existing fixed limit for all interfering substances does not take into account the
 
-23 But this does not specify how well the volume has to be determined.
-
 ratio between the amount of interfering substance and the amount of ethanol also present in the sample, it was decided to switch to the concept of sensitivity instead. Sensitivity is defined as the “quotient of the change in an indication of a measuring system and the corresponding change in a value of a quantity being measured. Sensitivity of a measuring system can depend on the value of the quantity being measured. The change considered in a value of a quantity being measured must be large compared with the resolution.” [2] This means that for the tests, the anticipated change should be large compared to the resolution. This is the reason why relatively high concentrations of interfering substances are prescribed for the tests.
+
+This does not mean that these prescribed concentrations are physiologically relevant. This may be correct for some of the listed substances, but for others clearly not.
 
 So, the allowed influence for the interfering substance was changed from a fixed value to a sensitivity value, changing it therefore from a fixed to a dynamic value, aligned to the actual ethanol concentration.
 
@@ -187,9 +189,7 @@ So, the allowed influence for the interfering substance was changed from a fixed
 
 requirements Already in former editions of R 126 certain requirements were only optional, but due to the prescribed structure for OIML Recommendations, they were not all grouped together.
 
-In the 2021 edition, the gas generation was reviewed and clarified, and new tests were added or completely revised. Additionally, more possibilities to customise the requirements on EBAs to cater for differing national demands are given, and the optional clauses are arranged together to facilitate reading and handling. The final draft was approved by the CIML in 2021 and the revision of R 126 was published in December 2021.
-
-National authorities may define that the measurement cycle shall then be stopped automatically after the first measurement and may require the unique available result to be indicated.
+In R 126:2021 some more possibilities to customise the requirements on EBAs to national demands are given, and the optional clauses are arranged together to facilitate reading and handling. National authorities may now define optional disturbances as expected in specific environmental conditions as well as optional technical requirements.
 
 As optional disturbances, new environmental tests were added to simulate specific climatic conditions: sandy or dusty environmental conditions similar to the conditions in dusty warehouses, production of concrete and dusty outdoor regions;
 
@@ -211,7 +211,7 @@ This is a new clause to include the requirements for redundant breath samples an
 
 “Redundant breath samples” means that two or more gas samples will be taken and analysed for a standard measurement cycle, either consisting of repeated breath samples or a check with a test gas as part of the measurement cycle.
 
-- two independent measuring systems, or
+“Redundant measuring sensors” means that the EBA will be equipped with two independent measuring systems for alcohol and other parameters.
 
 These redundancy options can be applied independently or in combination, and they might fulfil various purposes, e.g. juridical demands as well as detection of residual alcohol in the upper respiratory tracts.
 
@@ -227,13 +227,13 @@ E.g. for the delivered volume, the nominal value is 2.0 L, with a variation of 0
 
 This means that a test is acceptable when it is performed with a volume between 1.7 L and 2.3 L.
 
+23 But this does not specify how well the volume has to be determined.
+
 Uncertainty: this describes how well an actual value is or has to be known or, in other words, the quality of the determination of the value.
 
 E.g. for an ethanol concentration of a nominal value of 0.400 mg/L, the given uncertainty limits of 1/3 MPE demands that you have to know for certain that the real gas concentration is between 0.393 mg/L and 0.407 mg/L.
 
 But this does not resolve the question of whether if it is acceptable to use a test gas with the required uncertainties but with an actual concentration that differs from the prescribed nominal value for that test.
-
-The question of how similar the test gases used have to be to human breath samples is treated quite differently. Some countries demand only so-called dry gases (ethanol in air) for all laboratory tests, some countries prescribe that test gases shall be as similar to breath as possible, i.e. to be saturated with water vapour and to contain 5 % CO2, and some countries use something in between these two approaches.
 
 For example, the question of whether it is allowed to use a test gas concentration of e.g. 0.395 mg/L (with U = ± 0.007 mg/L) when the test procedure prescribes 0.400 mg/L (with U = ± 0.007 mg/L).
 
@@ -295,33 +295,25 @@ We look forward to seeing the new edition of R 126 used in practice. Time will t
 
 The R 126 secretariat would like to take this opportunity to again thank all the participants in the Project Group who dedicated their knowledge and time to this revision. Without their contributions and dedication, we never would have been able to realise this project. - Table 1 Category A - crucial issues
 
-26 Clause Relevant text Necessary action by national authorities B R 126-1, 2 National authorities may require that EBAs be equipped with special features (mandating the inclusion of a printing device, prohibiting or requiring the displaying of some information in addition to the final measurement results, etc.) Specification of special features B R 126-1, 6.2 National authorities may require a masking function which indicates 0.00 mg/L for measured mass concentrations equal to or less than a given value Decision if a measurement result shall be indicated as “0.00” if the result is below a certain low value.
-
-- Category A: Crucial issues, a regulation on the national level is indispensable.
-
 ## 6 Tables of issues to be decided
 
 by national authorities In the following tables, the issues to be decided are classified into two categories:
 
-Table 2 – Category B – optional issues
-
-27 Clause Relevant text Necessary action by national authorities B R 126-1, 7.2.2 National regulations may
+- Category A: Crucial issues, a regulation on the national level is indispensable.
 
 - Category B: Optional issues, a regulation on the national level is required only if considered as relevant.
 
+Table 2 – Category B – optional issues
+
 Specification of
+
+26 Clause Relevant text Necessary action by national authorities B R 126-1, 2 National authorities may require that EBAs be equipped with special features (mandating the inclusion of a printing device, prohibiting or requiring the displaying of some information in addition to the final measurement results, etc.) Specification of special features B R 126-1, 6.2 National authorities may require a masking function which indicates 0.00 mg/L for measured mass concentrations equal to or less than a given value Decision if a measurement result shall be indicated as “0.00” if the result is below a certain low value.
 
 Specification of the limit value for masking B R 126-1, 6.6.1 National regulations may require that the MPE as specified in 6.6.1 shall also apply for verification after repair or for mandatory periodic verification.
 
 Only if the MPE of 6.6.2 shall not be applied:
 
-The EBA shall have sufficient permanency to store the data until it is no longer legally required, according to national regulations.
-
-General national regulations may contain strict limitations for the deletion of stored measurement data.
-
-If data is transmitted from the EBA (secure environment) to an external environment, national authorities shall decide on the risk level according to OIML D 31 [4] for the transmission and storage of data.
-
-- risk level according to OIML D 31
+B R 126-1, 8.1 The instruction manual shall be in the official language(s) of the country (or another accepted language according to national legislation).
 
 Specification which MPE shall be applied instead for verification after repair and periodic verification B R 126-1, 6.11.2 National regulations may require additional substances to be tested.
 
@@ -330,6 +322,20 @@ Specification of additional substances to be tested B R 126-1, 6.11.3 For EBAs t
 Specification if and which of the optional disturbances of 6.11.3 shall be required B R 126-1, 7.1.10.7, a) If a raised risk level (Level B) is required by national authorities, the source code shall be made available to the type evaluation authority.
 
 Decision if the software of the EBA needs to be examined on a raised risk level (level B) according to OIML D 31[4] B R 126-1, 7.2 EBA may be fitted with one or more of the following options:
+
+27 Clause Relevant text Necessary action by national authorities B R 126-1, 7.2.2 National regulations may
+
+R 126-1, 7.2.2.2, c) If the EBA is configured with multiple breath samples for a measurement cycle:
+
+B R 126-1, 7.2.2.1 National authorities may require
+
+The EBA shall have sufficient permanency to store the data until it is no longer legally required, according to national regulations.
+
+General national regulations may contain strict limitations for the deletion of stored measurement data.
+
+If data is transmitted from the EBA (secure environment) to an external environment, national authorities shall decide on the risk level according to OIML D 31 [4] for the transmission and storage of data.
+
+- risk level according to OIML D 31
 
 Decision, if and which of the options of the following subclauses are to be applied B R 126-1, 7.2.1.1 The EBA may be fitted with a printing device (internal or external) Specification:
 
@@ -351,41 +357,39 @@ Specifications, if and how the EBA shall provide retrievable measurement data re
 
 [4] for transmission and storage of data.
 
-Specifications of
-
 - define a measurement cycle with more than one breath sample, or
-
-- measurement cycle with more than one gas sample, or
-
-- measurement cycle with more than one breath sample.
 
 - demand redundant measuring sensors within an EBA.
 
-“Redundant measuring sensors” means that the EBA will be equipped with two independent measuring systems for alcohol and other parameters.
-
 - redundant measuring sensors within an EBA.
 
-B R 126-1, 7.2.2.1 National authorities may require
-
-- redundant measuring sensors within an EBA and their usage depending on the defined measurement cycle,
+- two independent measuring systems, or
 
 - two or more measurements for a standard measurement cycle, either consisting of repeated breath samples or a check with a test gas as part of the measurement cycle.
 
+National regulations shall define the limits for the allowed variation between the breath samples regarding concentration, volume and exhalation time.
+
+National regulations shall prescribe the number of breath samples to be measured and how the final result is determined out of the measurement result for each breath sample.
+
+National regulations shall prescribe which details of the multiple measurements shall be given on the printout.
+
+Specifications of
+
+- measurement cycle with more than one gas sample, or
+
+- redundant measuring sensors within an EBA and their usage depending on the defined measurement cycle,
+
 - use of certified test gas to check the proper operation of the EBA,
+
+- measurement cycle with more than one breath sample.
 
 Prescription of
 
 - limits for variation between repeated breath samples regarding volume and exhalation time,
 
-National regulations shall define the limits for the allowed variation between the breath samples regarding concentration, volume and exhalation time.
-
 - number of breath samples to be measured,
 
 - how to determine the final result for the complete measurement cycle,
-
-National regulations shall prescribe the number of breath samples to be measured and how the final result is determined out of the measurement result for each breath sample.
-
-National regulations shall prescribe which details of the multiple measurements shall be given on the printout.
 
 - which details of the multiple measurements shall be stored and/or printed.
 
@@ -393,51 +397,49 @@ Prescription of accepted language(s) for the instruction manual B R 126-1, 8.2 T
 
 If applicable:
 
-B R 126-1, 8.1 The instruction manual shall be in the official language(s) of the country (or another accepted language according to national legislation).
-
 Prescription of national regulations and standards for electrical safety.
 
 Prescription of a raised risk level B for the software validation.
 
-B R 126-2, 2.3.2 National regulations may require higher levels for the validation and examination steps.
-
 Specification of how to handle adjustments before the type evaluation process starts.
-
-B R 126-2, 2.5.1 If permitted by national authorities, before starting the process of type evaluation the EBA may be adjusted, if necessary, in order to minimise the initial intrinsic error.
 
 Specification of a different value for the minimum exhalation time than the given value.
 
-B R 126-2, 2.5.6.1 f) tmin shall be 3 s as defined in R 126-1, 6.10.2, or a value between 3 s and 5 s according to the manufacturer and to national regulations.
+28 Clause Relevant text Necessary action by national authorities B R 126-2, 2.5.6.2 and Annex B National authorities may choose one, two or all of the following solutions to detect and/or exclude alcohol in the upper respiratory tracts.
 
 Prescription of a certain solution for detection of alcohol in the upper respiratory tracts. For each solution, further details then need to be specified.
 
-28 Clause Relevant text Necessary action by national authorities B R 126-2, 2.5.6.2 and Annex B National authorities may choose one, two or all of the following solutions to detect and/or exclude alcohol in the upper respiratory tracts.
+B R 126-2, 2.3.2 National regulations may require higher levels for the validation and examination steps.
 
-(Note: The EBA has to have a function to detect this (see R 126.1, 7.1.8); this prescription may only limit the applied technique).
+B R 126-2, 2.5.1 If permitted by national authorities, before starting the process of type evaluation the EBA may be adjusted, if necessary, in order to minimise the initial intrinsic error.
 
-R 126-1, 7.2.2.2, c) If the EBA is configured with multiple breath samples for a measurement cycle:
-
-Prescription of formulas for the calculation of ethanol in the gaseous phase.
+B R 126-2, 2.5.6.1 f) tmin shall be 3 s as defined in R 126-1, 6.10.2, or a value between 3 s and 5 s according to the manufacturer and to national regulations.
 
 B R 126-2, Annex B, B.2.1 Two-measurement cycle - first method:
 
 B R 126-2, Annex A If required by national legislation, national authorities may be required to use other formulas such as Harger’s formula.
 
-Prescription of cycle.
-
-Definition of the final result to be displayed.
-
 B R 126-2, Annex B, B.3 Delay before measurement:
 
 B R 126-2, Annex B, B.2.3 National authorities shall specify how the final result of both measurements shall be obtained (e.g. lower result, mean of both results, or both results).
 
+National authorities may define that the measurement cycle shall then be stopped automatically after the first measurement and may require the unique available result to be indicated.
+
 National authorities may specify smaller differences than required here.
 
-Prescription of a delay before measurement.
+National regulations may demand a mandatory observation period before each measurement in the field.
 
 OIML D 11:2013 G OIML V 2-200:2012 I IEC 60529:1989+AMD1:1999+AMD2:2013 D OIML D 31:2019 G
 
-National regulations may demand a mandatory observation period before each measurement in the field.
+(Note: The EBA has to have a function to detect this (see R 126.1, 7.1.8); this prescription may only limit the applied technique).
+
+Prescription of formulas for the calculation of ethanol in the gaseous phase.
+
+Prescription of cycle.
+
+Definition of the final result to be displayed.
+
+Prescription of a delay before measurement.
 
 ## 7 References
 

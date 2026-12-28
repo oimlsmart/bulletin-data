@@ -64,8 +64,9 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2006-04-04
   slug: fundamental-constants-metrology-and-physics-s-a-kononogov
-  title: 'Fundamental constants: Metrology and physics - S.A. Kononogov'
-  authors: []
+  title: 'Fundamental constants: Metrology and physics'
+  authors:
+  - S.A. Kononogov
   lang: en
   section: technique
   kind: article
@@ -140,7 +141,8 @@ articles:
   pubid: OIML Bulletin 2006-04-08
   slug: reports-milestones-in-metrology
   title: 'Reports: Milestones in Metrology'
-  authors: []
+  authors:
+  - Pauline Huijzer
   lang: en
   section: null
   kind: article
@@ -158,7 +160,8 @@ articles:
   pubid: OIML Bulletin 2006-04-09
   slug: 56th-cecip-general-assembly
   title: 56th CECIP General Assembly
-  authors: []
+  authors:
+  - Pauline Huijzer
   lang: en
   section: null
   kind: article
@@ -176,7 +179,8 @@ articles:
   pubid: OIML Bulletin 2006-04-10
   slug: 22nd-welmec-committee-meeting
   title: 22nd WELMEC Committee Meeting
-  authors: []
+  authors:
+  - Pauline Huijzer
   lang: en
   section: null
   kind: article
@@ -286,7 +290,7 @@ articles:
 - seq: 16
   pubid: OIML Bulletin 2006-04-16
   slug: 2007-ncsl-international-workshop-amp-symposium
-  title: 2007 NCSL International Workshop &amp; Symposium
+  title: 2007 NCSL International Workshop & Symposium
   authors: []
   lang: en
   section: null

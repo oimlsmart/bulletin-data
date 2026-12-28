@@ -171,6 +171,16 @@ a flow sensor which measures the integrated flow rate values of the thermal flui
 
 a temperature generation apparatus capable of measuring temperatures before and after the heat meter; a calculator to measure the heat quantity values by receiving and processing signals generated at the flow sensor; and a test bench.
 
+## Acknowledgment
+
+## 3 Discussion and concluding remarks
+
+For a heat meter for which the effective calibration period has expired, the economic burden the user incurs related to replacement can be reduced by avoiding unnecessary disposal of the equipment. -
+
+This paper is the result of a study performed in collaboration with the Korean Agency for Technology and Standards (KATS).
+
+In addition, the operating program is configured as shown in Figure 7 to be readily recognized when the user operates the equipment or deciphers the data through an interactive HMI (human machine interface), to be able to control all the operating conditions of the equipment and check for flow rate, temperature, pressure, etc. produced upon inspection via the screen. The control part (see Figure 6), which manages data collection and analysis while controlling various measuring instruments, consists of a hardware configuration and a software operating program. The hardware part again consists of the main control unit, the part that controls the thermoelectric modules technology, and the part that converts the measuring instrument signals.
+
 The specifications for the portable inspection equipment for heat meters are given in Table 1.
 
 Table 1 Portable test equipment specifications Basic specifications Flow rate interval [0.5, 2.8] m3/h Temperature interval [5, 90] °C Nominal diameter (15, 20, 25) mm of heat meters Number of meters 4 Model size 85 × 55 × 70 W × H × D (cm) As a reference for the measurement of the flow sensor, an electromagnetic flow meter is used within the flow rate measurement interval of [0.5, 2.8] m3/h.
@@ -223,18 +233,8 @@ The software part is composed of a program to enable the integration of such com
 
 9 To contact the authors Young-Mun Kweon and Sung-Wook Kim Measuring Instrument Evaluation Center Metrology Industry Division Korea Testing Certification (KTC) 55 Gungnae-ro, Bundang-gu, Seonganam-si, Gyeonggi-do, Republic of Korea thippo@ktc.re.kr, swkim@ktc.re.kr
 
-## Acknowledgment
-
-## 3 Discussion and concluding remarks
-
 By utilizing this portable test equipment for heat meters, it is expected that the following problems experienced in laboratories can be solved:
 
 First, on-site civil complaints occurring between the administrator and the user are expected to be alleviated. This means that when arguments regarding heat meter bills occur, the inspection equipment is utilized; if inspection can be carried out through an on-site visit, then time and financial savings can be achieved and consumer complaints can be promptly resolved as a result.
 
 Secondly, when the managing agency utilizes the present equipment, independent performance inspection may be conducted for the heat meter when the effective calibration period arrives, enabling accurate predictions to be made regarding the replacement of the measuring instrument.
-
-For a heat meter for which the effective calibration period has expired, the economic burden the user incurs related to replacement can be reduced by avoiding unnecessary disposal of the equipment. -
-
-This paper is the result of a study performed in collaboration with the Korean Agency for Technology and Standards (KATS).
-
-In addition, the operating program is configured as shown in Figure 7 to be readily recognized when the user operates the equipment or deciphers the data through an interactive HMI (human machine interface), to be able to control all the operating conditions of the equipment and check for flow rate, temperature, pressure, etc. produced upon inspection via the screen. The control part (see Figure 6), which manages data collection and analysis while controlling various measuring instruments, consists of a hardware configuration and a software operating program. The hardware part again consists of the main control unit, the part that controls the thermoelectric modules technology, and the part that converts the measuring instrument signals.

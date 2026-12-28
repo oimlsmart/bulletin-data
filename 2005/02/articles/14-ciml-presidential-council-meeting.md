@@ -34,6 +34,6 @@ The meeting addressed several key issues:
 
 J Strategy and Action Plan J Financial issues J Implementation of the MAA J Liaisons and RLMOs.
 
-In addition, a detailed review of the progress of the ongoing TC/SC projects was conducted and actions to be taken were discussed. CIML Presidential Council Meeting Paris, France 8–9 March 2005
+In addition, a detailed review of the progress of the ongoing TC/SC projects was conducted and actions to be taken were discussed.
 
 ![](../figures/fig-p055-01.png)

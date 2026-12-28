@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-08
 issue: 2019/02
 seq: 5
 title: 25th APLMF Working Group and Forum meeting
-authors: []
+authors:
+- New Zealand
 lang: en
 section: update
 kind: news
@@ -41,7 +42,6 @@ series_continuation: false
 
 # 25th APLMF Working Group and Forum meeting
 
-Christchurch, New Zealand  
 7–9 November 2018  
 STEPHEN O’BRIEN, APLMF President
 

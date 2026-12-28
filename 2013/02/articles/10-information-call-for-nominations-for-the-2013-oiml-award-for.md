@@ -35,21 +35,25 @@ Although these resources cannot be provided by the OIML, the Organization suppor
 
 This Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
 
+Further information For more details, please contact:
+
+Ian Dunmill BIML Assistant Director ian.dunmill@oiml.org Past Awards 2012 - Loukoumanou Osséni (Benin) 2011 - José Antonio Dajes (Peru) and Juan Carlos Castillo (Bolivia) 2010 - Thai Legal Metrology Service 2009 - Mr. Osama Melhem (Jordan)
+
+![](../figures/fig-p033-01.png)
+
 How can candidates be proposed?
 
-Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
-
-Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2013.
-
-Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 48th CIML Meeting in October 2013.
-
 Selection criteria The criteria which will be used to assess the candidates’ contribution or achievement will include:
+
+Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
 
 its significance and importance;
 
 its novelty;
 
 its attractiveness and adaptability for other legal metrology services.
+
+Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2013.
 
 The OIML Award The Award will consist of:
 
@@ -59,8 +63,4 @@ a token of appreciation, such as an invitation to make a presentation of the Awa
 
 an engraved glass award trophy.
 
-Further information For more details, please contact:
-
-Ian Dunmill BIML Assistant Director ian.dunmill@oiml.org Past Awards 2012 - Loukoumanou Osséni (Benin) 2011 - José Antonio Dajes (Peru) and Juan Carlos Castillo (Bolivia) 2010 - Thai Legal Metrology Service 2009 - Mr. Osama Melhem (Jordan)
-
-![](../figures/fig-p033-01.png)
+Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 48th CIML Meeting in October 2013.

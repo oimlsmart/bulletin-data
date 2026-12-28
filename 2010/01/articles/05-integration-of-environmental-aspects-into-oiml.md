@@ -49,9 +49,7 @@ Metrological requirements;
 
 Technical requirements;
 
-Methods and equipment for testing and verifying conformity to requirements; and Test report format.
-
-ENVIRONMENTAL ISSUES Integration of environmental aspects into OIML Recommendations MORAYO AWOSOLA OIML TC 9/SC 2 Secretariat
+Methods and equipment for testing and verifying conformity to requirements; and Test report format. OIML TC 9/SC 2 Secretariat
 
 Test report. Most importantly, the tests may themselves involve consumption of energy and resources as well as emissions and waste of energy or the use of environmentally harmful substances. Consequently, specifying environmentally friendly OIML test specifications is one route to ensuring compliance with environmental policies, e.g. providing compliance with legislation.
 

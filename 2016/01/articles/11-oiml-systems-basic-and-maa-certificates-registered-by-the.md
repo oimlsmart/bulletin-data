@@ -77,25 +77,21 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-- Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
-
-OIML Systems Basic and MAA Certificates registered 2015.09–2015.11 Information: www.oiml.org section “OIML Systems”
+- Issuing Authority Institut fédéral de métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH” Information: www.oiml.org section “OIML Systems”
 
 ![](../figures/fig-p032-01.png)
 
 ![](../figures/fig-p032-02.png)
 
-32 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Taximeters Taximètres R 21 (2007)
+The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
 
-OIML TC 8/SC 1 Revisions of R 71, R 80 and R 85 June 2016 (exact dates to be advised) Göteborg, Sweden
+An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments (Edition 2011) which may be downloaded from the Publications page of the OIML web site. The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10 (Edition 2011) Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations.
+
+## OIML TC 8/SC 1
 
 The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
 
-The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
-
 increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing, assistance to Member States who do not have their own test facilities, possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
-
-An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments (Edition 2011) which may be downloaded from the Publications page of the OIML web site. The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10 (Edition 2011) Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations.
 
 The aim of the MAA is for the participants to accept and utilize MAA Evaluation Reports validated by an OIML MAA Certificate of Conformity. To this end, participants in the MAA are either Issuing Participants or Utilizing Participants.
 
@@ -105,6 +101,10 @@ Participants (Issuing and Utilizing) declare their participation by signing a De
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
 
+32 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Taximeters Taximètres R 21 (2007)
+
+Revisions of R 71, R 80 and R 85 June 2016 (exact dates to be advised) Göteborg, Sweden
+
 - Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R021/2007-FR2-2015.01 Rev. 1 Taximeter A.T.A. Type: Revolution Automatismes et Techniques Avancées SA, 30 impasse du Nid, ZA du Verdalai, FR-13790 Peynier, France R021/2007-FR2-2015.01 Rev. 2 Taximeter A.T.A. Type: Revolution Automatismes et Techniques Avancées SA, 30 impasse du Nid, ZA du Verdalai, FR-13790 Peynier, France INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water and hot water Compteurs d’eau pour le mesurage de l’eau potable froide et de l’eau chaude R 49 (2006)
 
 - Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2006-FR2-2014.03 Rev. 1 Water meter ITRON – Type: NEVOS/ICI Itron France, 9 rue Ampère, FR-71031 Macon, France
@@ -113,23 +113,9 @@ For each instrument category, certificates are numbered in the order of their is
 
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R076/2006-DK3-2015.06 Non-automatic weighing instrument - Type: LEXUS:
 
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R049/2013-NL1-2015.01 Ultrasonic water meter - Type: E-Series Badger Meter Europa GmbH, Nurtinger Strasse 76, DE-72639 Neuffen, Germany
-
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R051/2006-NL1-2013.03 Rev. 0 Automatic catchweighing instrument - Type: SSV series checkweigher (KWS5xxxBxxx) Anritsu Industrial Solutions Co., Ltd., 5-1-1 Onna, JP-243-0032 Atsugi, Kanagawa-Prefecture, Japan R051/2006-NL1-2015.01 Automatic catchweighing instrument - Type: AW-5600, AW-5600CPR, AW-5600CPR-IW, AW-5600CPR-IWC Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan R051/2006-NL1-2015.02 Automatic catchweighing instrument - Type: Ventocheck FLSmidth Ventomatic SpA, Via G. Marconi, I-24030 Valbrembo (BG), Italy
-
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R061/2004-NL1-2013.01 Rev. 1 Automatic gravimetric filling instrument - Type: ADW-O- . . . . (Omega series) Yamato Scale Co., Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
-
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2015.07 Rotary displacement gas meter - Type: TYL Tancy Instrument Group Co. Ltd., No. 3468 Tongfu Rd., Lingxi Town, Wenzhou City, Cangnan County, CN-235800 Zhejiang Province, P.R. China R137/2012-NL1-2015.08 Turbine gas meter - Type: TBQM Tancy Instrument Group Co. Ltd., No. 3468 Tongfu Rd., Lingxi Town, Wenzhou City, Cangnan County, CN-235800 Zhejiang Province, P.R. China R137/2012-NL1-2015.09 Ultrasonic gas meter - Type: 3414 / 3415 / 3416 / 3417 Senior Sonic Emerson Process Management, 11100 Brittmoore Park Drive, 77041 Houston, Texas, United States R137/2012-NL1-2015.10 Diaphragm gas meter - Type: G4, G2.5 and G1.6 Hangxhou Beta Gas Meter Co., Ltd., No. 181 Wuchang Avenue, Yuhang District, Hangzhou, P.R. China The OIML is pleased to welcome the new CIML Member for Tunisia: Mr. Lotfi Khedir Calendar of OIML meetings OIML TC 17/SC 7 Software Validation Working Group (R 126) 23–24 February 2016 – Berlin, Germany MAA CPRs meeting 22–23 March 2016 – Denmark (hosted by Delta) OIML TC 8/SC 3/p 4 Revision of R 117
-
 ## 30 May–1 June 2016 – The Netherlands
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2006-DE1-2015.03 Water meter - Electromagnetic flow meter for cold and hot water - Type: iPERL Sensus GmbH Ludwisgshafen, Industriestrasse 16, DE-67063 Ludwigshafen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters for cold potable water and hot water Compteurs d’eau potable froide et d’eau chaude R 49 (2013)
-
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2013-DE1-2015.04 Water meter - Type: QALSONIC FLOW 3 - Ultrasonic flow meter Schor & Parfenov Nurnberg GmbH, Hauptstrasse 27, DE-90547 Stein, Germany R049/2013-DE1-2015.05 Water meter - Type: AFLOWT BUF-Lite - Ultrasonic flow meter Schor & Parfenov Nurnberg GmbH, Hauptstrasse 27, DE-90547 Stein, Germany
-
-33 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006)
-
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2015.02 Automatic catchweigher, integrated into a hydraulic system of front-end loaders and other vehicles - Type: WK60 Pfreundt GmbH & Co. KG, Robert-Bosch-Str. 5, DE-46354 Südlohn, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R060/2000-DE1-2015.01 (MAA) Load Cell - Type: Z6R Hottinger Baldwin Messtechnik GmbH, Im Tiefen See 45, DE-64293 Darmstadt, Germany CATÉGORIE D’INSTRUMENT Automatic gravimetric filling instruments Doseuses pondérales à fonctionnement automatique R 61 (2004)
 
@@ -139,23 +125,27 @@ For each instrument category, certificates are numbered in the order of their is
 
 ![](../figures/fig-p036-01.png)
 
-- Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R051/2006-GB1-2009.03 Rev. 3 9000 Series Checkweigher / Weight or Weight-Price labeller Marel Ltd, Wyncolls Road, Severalls Industrial Park, Colchester CO4 9HW, United Kingdom R051/2006-GB1-2013.01 Rev. 2 L- Series 2180 Trimble Loadrite Auckland Ltd, 45 Patiki Road, Avondale, Auckland, New Zealand
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R049/2013-NL1-2015.01 Ultrasonic water meter - Type: E-Series Badger Meter Europa GmbH, Nurtinger Strasse 76, DE-72639 Neuffen, Germany
 
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2015.07 Rev. 1 (MAA) Single point load cell, with strain gauges - Type: 651HSxx, 651KSxx, 651TS, 651JS Anyload Transducer Co. Ltd., 6994 Greenwood Street, Unit 102, V5A 1X8 Burnaby, BC, Canada R060/2000-NL1-2015.11 (MAA) Compression load cell, with strain gauges, equipped with electronics - Type: DSC2 Vishay Transducers Celtron/Technologies Inc., Binguan Nan Dao Youyi Road, Hexi District, CN-300061 Tianjin, P.R. China R060/2000-NL1-2015.17 (MAA) Compression load cell, with strain gauges - Type: CZL425 Dongguan South China Sea Electronic Company Ltd., Dashen Industrial Estate, Mayong Town, Dongguan City, CN-523136 Guangdong, P.R. China R060/2000-NL1-2015.17 Rev. 1 (MAA) Compression load cell, with strain gauges - Type: CZL425 Dongguan South China Sea Electronic Company Ltd., Dashen Industrial Estate, Mayong Town, Dongguan City, CN-523136 Guangdong, P.R. China R060/2000-NL1-2015.18 (MAA) A tension or compression load cell, with strain gauges - Type: 620-X000 kg Vishay Precision or Tedea-Huntleigh, 8a Hazoran Street, New Industrial, IL-42506 Natanya, Israel R060/2000-NL1-2015.21 (MAA) Compression load cell, with strain gauges - Type: TS Kobas Elektronik Tarti Sistemleri, Fevzi Cakmak Mah., Ayyildiz Cad. No 16/F, Karatay, Konya, Turkey
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R061/2004-NL1-2013.01 Rev. 1 Automatic gravimetric filling instrument - Type: ADW-O- . . . . (Omega series) Yamato Scale Co., Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 
-- -
-
-![](../figures/fig-p034-01.png)
-
-34 R060/2000-NL1-2015.22 (MAA) Single point load cell, with strain gauges - Type: PS Shanghai Teraoka Electronic Co., Ltd., Tinglin Industry Developmental Zone, Jin Shan District, CN-201505 Shanghai, P.R. China R060/2000-NL1-2015.24 (MAA) Bending beam load cell, with strain gauges - Type: DEBB-220 or DEBB-300.
-
-Shekel Electronics Scales, Kibbutz Beit Keshet, IL-15247 M.P. Lower Galilee, Israel
-
-- Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R060/2000-GB1-2015.03 (MAA) FP-XXXKG (with XXX the capacity of the load cell in kg) Cardinal Scale Manufacturing Co., 203 East Daugherty Street, P.O. Box 151, 64870 Webb City, Missouri, United States
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R137/2012-NL1-2015.07 Rotary displacement gas meter - Type: TYL Tancy Instrument Group Co. Ltd., No. 3468 Tongfu Rd., Lingxi Town, Wenzhou City, Cangnan County, CN-235800 Zhejiang Province, P.R. China R137/2012-NL1-2015.08 Turbine gas meter - Type: TBQM Tancy Instrument Group Co. Ltd., No. 3468 Tongfu Rd., Lingxi Town, Wenzhou City, Cangnan County, CN-235800 Zhejiang Province, P.R. China R137/2012-NL1-2015.09 Ultrasonic gas meter - Type: 3414 / 3415 / 3416 / 3417 Senior Sonic Emerson Process Management, 11100 Brittmoore Park Drive, 77041 Houston, Texas, United States R137/2012-NL1-2015.10 Diaphragm gas meter - Type: G4, G2.5 and G1.6 Hangxhou Beta Gas Meter Co., Ltd., No. 181 Wuchang Avenue, Yuhang District, Hangzhou, P.R. China The OIML is pleased to welcome the new CIML Member for Tunisia: Mr. Lotfi Khedir Calendar of OIML meetings OIML TC 17/SC 7 Software Validation Working Group (R 126) 23–24 February 2016 – Berlin, Germany MAA CPRs meeting 22–23 March 2016 – Denmark (hosted by Delta) OIML TC 8/SC 3/p 4 Revision of R 117
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/1992-NL1-2010.16 Rev. 1 (MAA) Non-automatic weighing instrument - Type: FZ-I series A&D Instruments Ltd., 24 Blacklands Way, Abingdon Business Park, Abingdon OX14 1DY, United Kingdom
 
 - Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R076/2006-NL1-2015.26 (MAA) Non-automatic weighing instrument - Type: Resuscitaire Radiant Warmer (RW82, RW82-VHA), Resuscitaire Birthing Room Warmer (WBR82).
+
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R085/2008-NL1-2015.01 Automatic level gauge for measuring the level of liquid in storage tanks - Type: FMR540 Endress + Hauser GmbH + Co., KG, Haupstrasse 1, DE-79689 Maulburg, Germany R085/2008-NL1-2015.01 Automatic level gauge for measuring the level of liquid in storage tanks - Type: FMR540 Endress + Hauser GmbH + Co., KG, Haupstrasse 1, DE-79689 Maulburg, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000)
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2013-DE1-2015.04 Water meter - Type: QALSONIC FLOW 3 - Ultrasonic flow meter Schor & Parfenov Nurnberg GmbH, Hauptstrasse 27, DE-90547 Stein, Germany R049/2013-DE1-2015.05 Water meter - Type: AFLOWT BUF-Lite - Ultrasonic flow meter Schor & Parfenov Nurnberg GmbH, Hauptstrasse 27, DE-90547 Stein, Germany
+
+33 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006)
+
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R051/2006-NL1-2013.03 Rev. 0 Automatic catchweighing instrument - Type: SSV series checkweigher (KWS5xxxBxxx) Anritsu Industrial Solutions Co., Ltd., 5-1-1 Onna, JP-243-0032 Atsugi, Kanagawa-Prefecture, Japan R051/2006-NL1-2015.01 Automatic catchweighing instrument - Type: AW-5600, AW-5600CPR, AW-5600CPR-IW, AW-5600CPR-IWC Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-8580 Tokyo, Japan R051/2006-NL1-2015.02 Automatic catchweighing instrument - Type: Ventocheck FLSmidth Ventomatic SpA, Via G. Marconi, I-24030 Valbrembo (BG), Italy
+
+- Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R051/2006-GB1-2009.03 Rev. 3 9000 Series Checkweigher / Weight or Weight-Price labeller Marel Ltd, Wyncolls Road, Severalls Industrial Park, Colchester CO4 9HW, United Kingdom R051/2006-GB1-2013.01 Rev. 2 L- Series 2180 Trimble Loadrite Auckland Ltd, 45 Patiki Road, Avondale, Auckland, New Zealand
+
+- Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R060/2000-GB1-2015.03 (MAA) FP-XXXKG (with XXX the capacity of the load cell in kg) Cardinal Scale Manufacturing Co., 203 East Daugherty Street, P.O. Box 151, 64870 Webb City, Missouri, United States
 
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R076/1992-GB1-2015.02 Rev. 1 Type: CL7200 Series CAS Corporation, #262, Geurugogae-ro, Gwangjeok-myeon, Yangju-si, Gyenonggi-do, Korea (R.) INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Non-automatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (2006), R 76-2 (2007)
 
@@ -167,6 +157,16 @@ Drager Medical Systems Inc., 3135 Quarry Road, Telford, PA 18969 Pittsburgh, Uni
 
 36 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed storage tanks Jaugeurs automatiques pour les réservoirs de stockage fixes R 85 (2008)
 
-- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R085/2008-NL1-2015.01 Automatic level gauge for measuring the level of liquid in storage tanks - Type: FMR540 Endress + Hauser GmbH + Co., KG, Haupstrasse 1, DE-79689 Maulburg, Germany R085/2008-NL1-2015.01 Automatic level gauge for measuring the level of liquid in storage tanks - Type: FMR540 Endress + Hauser GmbH + Co., KG, Haupstrasse 1, DE-79689 Maulburg, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000)
-
 - Issuing Authority / Autorité de délivrance NMRO Certification Services (NMRO), United Kingdom R129/2000-GB1-2013.01 Rev. 2 Multidimensional measuring instrument designated QubeVu® for measuring square or rectangular boxes only Postea Inc, 2750 Prosperity Ave, Suite 450, VA-22031 Fairfax, Virginia, United States INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Gas meters Compteurs de gaz R 137 (2012)
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2015.02 Automatic catchweigher, integrated into a hydraulic system of front-end loaders and other vehicles - Type: WK60 Pfreundt GmbH & Co. KG, Robert-Bosch-Str. 5, DE-46354 Südlohn, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
+
+- Issuing Authority / Autorité de délivrance NMi Certin B.V., The Netherlands R060/2000-NL1-2015.07 Rev. 1 (MAA) Single point load cell, with strain gauges - Type: 651HSxx, 651KSxx, 651TS, 651JS Anyload Transducer Co. Ltd., 6994 Greenwood Street, Unit 102, V5A 1X8 Burnaby, BC, Canada R060/2000-NL1-2015.11 (MAA) Compression load cell, with strain gauges, equipped with electronics - Type: DSC2 Vishay Transducers Celtron/Technologies Inc., Binguan Nan Dao Youyi Road, Hexi District, CN-300061 Tianjin, P.R. China R060/2000-NL1-2015.17 (MAA) Compression load cell, with strain gauges - Type: CZL425 Dongguan South China Sea Electronic Company Ltd., Dashen Industrial Estate, Mayong Town, Dongguan City, CN-523136 Guangdong, P.R. China R060/2000-NL1-2015.17 Rev. 1 (MAA) Compression load cell, with strain gauges - Type: CZL425 Dongguan South China Sea Electronic Company Ltd., Dashen Industrial Estate, Mayong Town, Dongguan City, CN-523136 Guangdong, P.R. China R060/2000-NL1-2015.18 (MAA) A tension or compression load cell, with strain gauges - Type: 620-X000 kg Vishay Precision or Tedea-Huntleigh, 8a Hazoran Street, New Industrial, IL-42506 Natanya, Israel R060/2000-NL1-2015.21 (MAA) Compression load cell, with strain gauges - Type: TS Kobas Elektronik Tarti Sistemleri, Fevzi Cakmak Mah., Ayyildiz Cad. No 16/F, Karatay, Konya, Turkey
+
+- -
+
+![](../figures/fig-p034-01.png)
+
+34 R060/2000-NL1-2015.22 (MAA) Single point load cell, with strain gauges - Type: PS Shanghai Teraoka Electronic Co., Ltd., Tinglin Industry Developmental Zone, Jin Shan District, CN-201505 Shanghai, P.R. China R060/2000-NL1-2015.24 (MAA) Bending beam load cell, with strain gauges - Type: DEBB-220 or DEBB-300.
+
+Shekel Electronics Scales, Kibbutz Beit Keshet, IL-15247 M.P. Lower Galilee, Israel

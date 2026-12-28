@@ -48,15 +48,13 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-HEALTH Determining the measurement uncertainty of hospital and healthcare centre weighing systems A study survey in Ruvuma (Southern Region of Tanzania) HENRY GEOFFREY MAEDA Metrologist, Weights and Measures Tanzania 35
-
-## 1 Measurement traceability (VIM 2.41)
-
 In modern medical practices it is now a trend to transfer much of the diagnosis of disease and patient treatment monitoring from the clinician to medical devices. This study examines the measurement uncertainties of medical weighing devices presented to support physicians and healthcare personnel decisions concerning the diagnosis, monitoring, treatment and prescription of medical treatments with a degree of assurance. The study stresses the need for enhanced measurement traceability1, and highlights the specific role of the science of measurement in healthcare and strategic methods to improve the legal control framework for medical device regulations, taking into consideration the fact that measurement is a tool that underpins other areas of scientific research.
 
 In modern medical practices it is now a trend to transfer much of the diagnosis of disease and patient treatment monitoring from the clinician to medical devices [7]. A study conducted in the USA and the UK shows that technical complications represent the third largest category of adverse events, accounting for 13 % of adverse events [8].
+
+## Abstract 35
+
+## 1 Measurement traceability (VIM 2.41)
 
 property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty
 
@@ -67,8 +65,6 @@ property of a measurement result whereby the result can be related to a referenc
 The International Federation of Clinical Chemistry and Laboratory Medicine (IFCC) is a member of the Executive Committee of the Joint Committee for Traceability in Laboratory Medicine (JCTLM) together with the International Bureau of Weights and Measures (BIPM), the International Laboratory Accreditation Cooperation (ILAC) and the International Council for Standardization in Haematology (ICSH). The Federation is charged with producing and promoting educational materials to demonstrate the value of traceability in laboratory medicine as a means to reduce variability between methods in the interests of improved clinical outcomes and patient safety [1–5].
 
 The concept of measurement traceability and its benefit of improving the overall measurement process in clinical and laboratory medicines is explained in reference [6]. Generating analytical results that are comparable with and independent of the measurement system, time, and location is essential for the utility of laboratory information supplied in healthcare.
-
-A study conducted by Squara P., Imhoff M., and Cecconi M. [21] describes how erroneous measurements can jeopardize patient safety and expose critically ill patients to severe hazards. They concluded that a basic understanding of metrology is essential for the daily practice of medicine. In intensive care, clinical decisionmaking is often determined by measurements of physiological 2 and other variables to an extent unrivalled by most other medical specialties.
 
 According to the World Health Organization (WHO), the term medical device means:
 
@@ -152,13 +148,11 @@ Medical personnel must have confidence in the measurement result produced by any
 
 Studies have been conducted in medical metrology which led to further studies to highlight the fact that traceability of measurements is essential for medical diagnoses using medical devices. Below are some related studies conducted to describe the importance of metrology in the medical field.
 
-## 2 Physiological is the way in which a living organism or
-
-bodily part functions.
-
 ### 2.1 Related work
 
 The issue of the miscalculation of a body mass, incorrect reading, or incorrect indication of a measuring device have been reported in many countries. In the state of Pennsylvania, statistics show that the number of cases of error recorded by the Pennsylvania Patient Safety Authority is 480. Breakdowns described in the reports most frequently involved failures to obtain accurate patient body mass measurements [20].
+
+A study conducted by Squara P., Imhoff M., and Cecconi M. [21] describes how erroneous measurements can jeopardize patient safety and expose critically ill patients to severe hazards. They concluded that a basic understanding of metrology is essential for the daily practice of medicine. In intensive care, clinical decisionmaking is often determined by measurements of physiological 2 and other variables to an extent unrivalled by most other medical specialties.
 
 To identify the important factors of medical metrology, a study carried out by Shirmohammadi S, Barbe K, Grimaldi D, Rapuano S, and Grassini S. [22] explains the basis for medical diagnosis, prognosis, and evaluation and identifies metrology as a cornerstone of medical research and clinical practice; this implies clinical laboratory scientists must have confidence in the results indicated by their instruments or their measurement methods to make the correct decisions for their patients’ health.
 
@@ -167,6 +161,10 @@ A study was conducted by Badnjevi A., Gurbeta L., Boškovi D., and Džemi Z. [23
 The study by Karaböce B., Durmu H.O., and Çetin E. [19] demonstrates a lack of measurement traceability in the medical field compared to the military, industrial and trade fields. The study concluded that all measurement devices used in the medical field must be controlled periodically and all measurements must be standardized as a quality control regime.
 
 Reports published in the New York Times have considered the medical problems that can arise when
+
+## 2 Physiological is the way in which a living organism or
+
+bodily part functions.
 
 the patient’s mass is not correctly measured; this can have serious consequences for the patient including liver functions, kidney functions and multiple effects on the body’s metabolism [24].
 
@@ -185,8 +183,6 @@ The study conducted by Harris, Ellison, Holliday, & Nickson (1998) did show inac
 ## 3 Therapeutic is the branch of medicine concerned with the
 
 treatment of disease and the action of remedial agents.
-
-## 4 Working standards are working tools to a high degree of
 
 improving mass-for-height assessment and classification of nutritional status, and it also described the improvement of weighing systems as an equal tool for monitoring children’s progress towards nutritional recovery.
 
@@ -213,6 +209,8 @@ A questionnaire will be used to collect comments from individual users (physicia
 ### 3.2.3 Sampling methods and analysis software
 
 The study will use the R Statistical package for the analysis of data.
+
+## 4 Working standards are working tools to a high degree of
 
 accuracy which are used by the regulatory authority to verify any measuring device used in a commercial, industrial, medical, etc. situation.
 

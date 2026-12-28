@@ -122,7 +122,8 @@ articles:
   pubid: OIML Bulletin 2003-02-08
   slug: oiml-development-council
   title: OIML Development Council
-  authors: []
+  authors:
+  - Volume Xliv • Number
   lang: en
   section: null
   kind: article

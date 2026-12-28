@@ -16,9 +16,13 @@ articles:
 - seq: 1
   pubid: OIML Bulletin 2008-04-01
   slug: some-simple-considerations-about-the-test-uncertainty
-  title: Some simple considerations about the Test-Uncertainty Ratio (TUR) in legal
-    metrology Giuseppe Ardimento and Emilio Clemente
-  authors: []
+  title: UNCERTAINTY Some simple considerations about the Test-Uncertainty Ratio (TUR)
+    in legal metrology
+  authors:
+  - Giuseppe Ardimento
+  - Former Head of the Ufficio Metrico –
+  - Camera di Commercio Industria Artigianato
+  - e Agricoltura di Napoli
   lang: en
   section: technique
   kind: article
@@ -34,7 +38,9 @@ articles:
   pubid: OIML Bulletin 2008-04-02
   slug: suggestions-to-improve-iron-weights-of-oiml-r-47-and-r-52
   title: Suggestions to improve iron weights of OIML R 47 and R 52 N.K. Singhania
-  authors: []
+  authors:
+  - N.K. Singhania
+  - Shanker Wire Products Industries
   lang: en
   section: technique
   kind: article
@@ -81,8 +87,9 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2008-04-05
   slug: accreditation-formally-recognized-daniel-pierre-cofrac
-  title: Accreditation formally recognized - Daniel Pierre, COFRAC
-  authors: []
+  title: Accreditation formally recognized
+  authors:
+  - Daniel Pierre
   lang: en
   section: update
   kind: news
@@ -97,8 +104,9 @@ articles:
 - seq: 6
   pubid: OIML Bulletin 2008-04-06
   slug: oiml-tc-sc-secretariat-training-first-session-report
-  title: OIML TC/SC Secretariat Training (First Session) - Report - Régine Gaucher
-  authors: []
+  title: OIML TC/SC Secretariat Training (First Session) - Report
+  authors:
+  - Régine Gaucher
   lang: fr
   section: update
   kind: news
@@ -113,8 +121,9 @@ articles:
 - seq: 7
   pubid: OIML Bulletin 2008-04-07
   slug: meeting-of-oiml-tc-3-sc-5-report-regine-gaucher
-  title: Meeting of OIML TC 3/SC 5 - Report - Régine Gaucher
-  authors: []
+  title: Meeting of OIML TC 3/SC 5 - Report
+  authors:
+  - Régine Gaucher
   lang: fr
   section: update
   kind: news
@@ -129,8 +138,9 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2008-04-08
   slug: meeting-of-oiml-tc-17-sc-7-report-estelle-moens
-  title: Meeting of OIML TC 17/SC 7 - Report - Estelle Moëns
-  authors: []
+  title: Meeting of OIML TC 17/SC 7 - Report
+  authors:
+  - Estelle Moëns
   lang: fr
   section: update
   kind: news
@@ -145,8 +155,9 @@ articles:
 - seq: 9
   pubid: OIML Bulletin 2008-04-09
   slug: cecip-58th-general-assembly-report-michel-turpain
-  title: CECIP 58th General Assembly - Report - Michel Turpain
-  authors: []
+  title: CECIP 58th General Assembly - Report
+  authors:
+  - Michel Turpain
   lang: en
   section: update
   kind: news
@@ -161,8 +172,9 @@ articles:
 - seq: 10
   pubid: OIML Bulletin 2008-04-10
   slug: sadcmel-activities-report-brian-beard
-  title: SADCMEL activities - Report - Brian Beard
-  authors: []
+  title: SADCMEL activities - Report
+  authors:
+  - Brian Beard
   lang: en
   section: update
   kind: news
@@ -243,7 +255,9 @@ articles:
   slug: propositions-pour-l-amelioration-des-poids-en-fonte
   title: Propositions pour l'amélioration des poids en fonte définis dans l'OIML R
     47 et l'OIML R 52 N.K. Singhania
-  authors: []
+  authors:
+  - N.K. Singhania
+  - Shanker Wire Products Industries
   lang: fr
   section: technique
   kind: article
@@ -258,7 +272,7 @@ articles:
 - seq: 16
   pubid: OIML Bulletin 2008-04-16
   slug: systeme-de-certificats-oiml-certificats-enregistres-par-le
-  title: 'Système de Certificats OIML: Certificats enregistrés par le BIML, 2008.02–2008.07'
+  title: 'OIML Certificate System: Certificates registered 2008.02–2008.07'
   authors: []
   lang: fr
   section: informations
@@ -290,8 +304,9 @@ articles:
 - seq: 18
   pubid: OIML Bulletin 2008-04-18
   slug: l-accreditation-formellement-reconnue-daniel-pierre-cofrac
-  title: L'accréditation formellement reconnue – Daniel Pierre, COFRAC
-  authors: []
+  title: L'accréditation formellement reconnue
+  authors:
+  - Daniel Pierre
   lang: fr
   section: informations
   kind: news
@@ -306,9 +321,9 @@ articles:
 - seq: 19
   pubid: OIML Bulletin 2008-04-19
   slug: formation-des-secretariats-des-tc-sc-oiml-premiere-session
-  title: Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport –
-    Régine Gaucher
-  authors: []
+  title: Formation des Secrétariats des TC/SC OIML (Première Session) – Rapport
+  authors:
+  - Régine Gaucher
   lang: fr
   section: informations
   kind: news
@@ -323,8 +338,9 @@ articles:
 - seq: 20
   pubid: OIML Bulletin 2008-04-20
   slug: reunion-de-l-oiml-tc-3-sc-5-rapport-regine-gaucher
-  title: Réunion de l'OIML TC 3/SC 5 – Rapport – Régine Gaucher
-  authors: []
+  title: Réunion de l'OIML TC 3/SC 5 – Rapport
+  authors:
+  - Régine Gaucher
   lang: fr
   section: informations
   kind: news
@@ -339,8 +355,9 @@ articles:
 - seq: 21
   pubid: OIML Bulletin 2008-04-21
   slug: reunion-de-l-oiml-tc-17-sc-7-rapport-estelle-moens
-  title: Réunion de l'OIML TC 17/SC 7 – Rapport – Estelle Moëns
-  authors: []
+  title: Réunion de l'OIML TC 17/SC 7 – Rapport
+  authors:
+  - Estelle Moëns
   lang: fr
   section: informations
   kind: news
@@ -355,8 +372,9 @@ articles:
 - seq: 22
   pubid: OIML Bulletin 2008-04-22
   slug: activites-de-sadcmel-rapport-brian-beard
-  title: Activités de SADCMEL – Rapport – Brian Beard
-  authors: []
+  title: Activités de SADCMEL – Rapport
+  authors:
+  - Brian Beard
   lang: fr
   section: informations
   kind: news

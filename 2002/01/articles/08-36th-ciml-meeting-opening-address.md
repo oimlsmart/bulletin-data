@@ -111,23 +111,29 @@ series_continuation: false
 
 24 Moscow 2001 Ladies and Gentlemen, On behalf of the Government of the Russian Federation I am delighted to be able to personally welcome you to this CIML Meeting, which is taking place in Russia for the very first time.
 
-Last but not least, this CIML Meeting takes place at a crucial period in the life of the BIML - and therefore of the OIML as a whole: as you are of course aware, Mr. Magaña is taking over as Director of the BIML from Mr. Athané. On your behalf I have been carefully looking at the situation in order to be sure that this transition is happening in the best possible manner for the benefits of the OIML.
-
 We consider the fact that you have chosen our country to hold this year’s meeting of your distinguished organization - the International Organization of Legal Metrology - firstly as a sign of Russia’s role and achievements in contributing to the founding and development of the OIML, and secondly as the stimulus for future activity on the part of Russia in the field of legal metrology.
 
 Russian legal metrology has its origins in the tenth century. Today, Russia is on the way towards full integration in the world economy, is experiencing a transition to free market mechanisms and has the objective to join the WTO; we are paying particular attention to developing and strengthening international cooperation, including cooperation in the framework of international and regional organizations.
 
 Over the past few years OIML activities have resulted in the need for international legal metrology cooperation to become more and more efficient. This cooperation, which was and still is the key component for creating new legislation, affects economic development in a large number of countries all over the world. The development and implementation of harmonized documents for testing and verifying measuring instruments which are under governmental control and supervision is an extremely important element of the global system of economic cooperation.
 
-Taking into account the significant role of ensuring accurate measurement results for the realization of commercial and scientific relations, Russia is endeavoring to maintain metrological liaisons with as many countries in the world as possible since the consequences of legal metrology are of particular significance for such fields as trade, health, environmental protection and safety. I am also pleased to confirm that it is of course in the interest of our country to continue to develop and reinforce our efforts aimed at promoting and participating in all OIML activities. I would like to wish CIML Members and all the participants of the 36th CIML Meeting a very successful meeting, and we look forward to a longstanding fruitful cooperation in the future concerning OIML activities. K 36TH CIML MEETING Opening address by Mr. V. Hristenko Deputy Prime Minister of the Government of the Russian Federation (Speech delivered by Mr. Podufalov, Director, Department of Culture, Education and Science, Government of the Russian Federation)
+Taking into account the significant role of ensuring accurate measurement results for the realization of commercial and scientific relations, Russia is endeavoring to maintain metrological liaisons with as many countries in the world as possible since the consequences of legal metrology are of particular significance for such fields as trade, health, environmental protection and safety. I am also pleased to confirm that it is of course in the interest of our country to continue to develop and reinforce our efforts aimed at promoting and participating in all OIML activities. I would like to wish CIML Members and all the participants of the 36th CIML Meeting a very successful meeting, and we look forward to a longstanding fruitful cooperation in the future concerning OIML activities. K (Speech delivered by Mr. Podufalov, Director, Department of Culture, Education and Science, Government of the Russian Federation)
 
 ![](../figures/fig-p019-03.png)
 
 ![](../figures/fig-p019-04.png)
 
+## 36TH CIML MEETING Opening address by Mr. Voronin
+
+President of the Gosstandart of Russia
+
+![](../figures/fig-p020-02.png)
+
 25 Moscow 2001 Dear Participants in the 36th Meeting of the International Committee of Legal Metrology, Dear representatives of international, regional and national organizations, Ladies and Gentlemen, It is an honor for me to welcome you in the name of the State Committee for Standardization and Metrology of the Russian Federation to this CIML Meeting, which is being held for the first time in our country.
 
 Legal metrology in Russia has a long history, starting out with the Tsar monitoring weights and measures in the X century - in fact the Church had responsibility for carrying out this surveillance. This limited scope of legal metrology gradually gained ground thanks to Peter the Great’s reforms in the XVIII century and to the ukases of the Tsar in 1835 and 1842, up to the time of D. Mendeleev. From 1899 on, verification took on importance nationally through a network of verification chambers, one of which gave rise to the current VNIIMS which celebrated its hundredth anniversary last year. In 1938 a certain ideology was established in the URSS in the field of measurements (units, standards, tests, verification, surveillance). Essential conditions were instigated in order to adopt a systemic approach to this problem. A national metrology service was formed to ensure the uniformity of measurements in the country.
+
+The Gosstandart of Russia was entrusted with certain powers by the Government of the Russian Federation to represent Russia on the CIML. The Gosstandart much appreciates the activities of this international intergovernmental organization and regards cooperation between the OIML and Russian metrological institutions, other bodies, researchers and experts as being of high importance.
 
 The OIML, including the International Committee of Legal Metrology, has done a very creative job and this has caused both the Organization’s international standing and prestige to be elevated and also the efficiency of its activities to be increased.
 
@@ -143,10 +149,6 @@ These aspects, and many others, have allowed OIML activity to reach a remarkable
 
 As far as Russia is concerned, the Gosstandart of Russia metrological institutes, and first and foremost the All-Russian Scientific Research Institute of Metrological Service (VNIIMS), are participating in OIML activities.
 
-The Gosstandart of Russia was entrusted with certain powers by the Government of the Russian Federation to represent Russia on the CIML. The Gosstandart much appreciates the activities of this international intergovernmental organization and regards cooperation between the OIML and Russian metrological institutions, other bodies, researchers and experts as being of high importance.
-
-To conclude my brief speech may I wish all Members of the International Committee of Legal Metrology and all the participants in this distinguished OIML forum a fruitful outcome to their busy work schedule; may I also wish you health and success in your furthering of metrology and international cooperation! Thank you very much for your attention. K And as you also know, Russian researchers and experts have always played (and continue to play) an active role in the work of key OIML bodies as well as within the CIML and the BIML, including the roles of CIML Vice President and First Vice President. These specialists have participated in finding solutions to OIML policy problems and to the development and setting up of the long term policy. Despite communication difficulties between the managing and legislative bodies in the context of market relations, we have strived to maintain our level of participation in the management of OIML technical bodies at the same level (34 %). As a result, over 15 % of published international Documents and Recommendations include contributions from Russian authors.
-
 Nowadays we are seeing a growing tendency that the scope of legal metrology activities is broadening out at national level due to the emergence of new fields in which state regulation is very present (in analytical chemistry, electromagnetic compatibility, in the games market, etc.), as well as at international level given the process of globalization in trade, industry or information. All of this gives rise to the need for strict requirements as concerns the compatibility of metrological prescriptions, and leads to compatibility in the field of
 
 ![](../figures/fig-p021-03.png)
@@ -154,6 +156,8 @@ Nowadays we are seeing a growing tendency that the scope of legal metrology acti
 26 Moscow 2001 conformity evaluation. This is why we support the idea of creating a global measurement system that standardizes these measurements. Mutual confidence in the context of metrological activities is becoming increasingly important and is obtained thanks to accreditation, inter-laboratory comparisons, the creation of quality systems by way of participation in mutual recognition agreements, and more efficient working methods at regional level.
 
 These goals and perspectives are defined by the OIML for the XXI century. The Gosstandart of Russia, its researchers and experts - our colleagues - who are working in the field of industry, science and the economy will actively participate in OIML related matters with a view to resolving a number of legal metrology problems with the ultimate aim of providing solutions to topical questions concerning the economic and social development of the world community.
+
+To conclude my brief speech may I wish all Members of the International Committee of Legal Metrology and all the participants in this distinguished OIML forum a fruitful outcome to their busy work schedule; may I also wish you health and success in your furthering of metrology and international cooperation! Thank you very much for your attention. K And as you also know, Russian researchers and experts have always played (and continue to play) an active role in the work of key OIML bodies as well as within the CIML and the BIML, including the roles of CIML Vice President and First Vice President. These specialists have participated in finding solutions to OIML policy problems and to the development and setting up of the long term policy. Despite communication difficulties between the managing and legislative bodies in the context of market relations, we have strived to maintain our level of participation in the management of OIML technical bodies at the same level (34 %). As a result, over 15 % of published international Documents and Recommendations include contributions from Russian authors.
 
 This CIML Meeting starts in the wake of two other important meetings which many of you have attended:
 
@@ -164,6 +168,8 @@ It is now already nearly a year since our Eleventh Conference, and one of our ma
 ![](../figures/fig-p022-02.png)
 
 27 Moscow 2001 important areas, the Mutual Acceptance Arrangement and the international marking of prepacked products, and make sure that they are on the right track and will come to a successful conclusion in due course.
+
+Last but not least, this CIML Meeting takes place at a crucial period in the life of the BIML - and therefore of the OIML as a whole: as you are of course aware, Mr. Magaña is taking over as Director of the BIML from Mr. Athané. On your behalf I have been carefully looking at the situation in order to be sure that this transition is happening in the best possible manner for the benefits of the OIML.
 
 These are, my dear Colleagues, the most important topics that we will have to examine and/or decide upon during this meeting. For some of them I intend to say some introductory words on the occasion of this opening address. However, according to tradition, I would like to start with some words concerning our new Members.
 
@@ -196,7 +202,3 @@ So, at the end of my opening address, may I ask the BIML Director to proceed wit
 Thank you for your attention, and may I wish you a very successful meeting. K
 
 ![](../figures/fig-p023-03.png)
-
-36TH CIML MEETING Opening address by Mr. Voronin President of the Gosstandart of Russia
-
-![](../figures/fig-p020-02.png)

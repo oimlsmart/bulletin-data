@@ -32,17 +32,11 @@ series_continuation: false
 
 55 ANNOUNCING THE Sixth OIML Award for Excellent contributions from Developing Countries to legal metrology Background Many developing countries suffer from a lack of resources for the operation of a sound legal metrology system. Although these resources cannot be provided by the OIML, the Organization supports initiatives for the development of legal metrology. To highlight the importance of metrology activities in developing countries, and to provide an incentive for their improvement, in 2009 the OIML established an Award for “Excellent contributions from developing countries to legal metrology”.
 
-This Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
-
 How can candidates be proposed?
 
-Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
-
-Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2014.
-
-Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 49th CIML Meeting in October 2014.
-
 Selection criteria The criteria which will be used to assess the candidates’ contribution or achievement will include:
+
+Nominations may be made by any individuals or organizations concerned with legal metrology, including the individual or organization seeking the Award.
 
 its significance and importance;
 
@@ -50,11 +44,17 @@ its novelty;
 
 its attractiveness and adaptability for other legal metrology services.
 
+Nominations should be sent to Ian Dunmill at the BIML and must contain facts, documents and arguments explaining why the candidate deserves the Award. The closing date is 1 July 2014.
+
 The OIML Award The Award will consist of:
 
 a Certificate of Appreciation signed by the CIML President;
 
+This Award is intended to raise the awareness of, and create a more favorable environment for legal metrology and to promote the work of the OIML. The Award intends: “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
+
 a token of appreciation, such as an invitation to make a presentation of the Award-winning achievement at the next CIML Meeting or OIML Conference at the OIML’s expense;
+
+Selection procedure The BIML will prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the 49th CIML Meeting in October 2014.
 
 an engraved glass award trophy.
 

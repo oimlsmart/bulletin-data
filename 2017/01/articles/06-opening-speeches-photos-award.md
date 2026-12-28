@@ -12,13 +12,15 @@ source_pdf: oiml_bulletin_jan_2017.pdf
 series_continuation: false
 ---
 
-16 st r a s b o u r g 2 0 1 6 Strasbourg 2016 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries The Eighth OIML Award for Excellent Achievements in Legal Metrology in Developing Countries went to the Institute of Trade Standards Administration, Kenya The Guest Speaker was Mme Danièle Giuganti, Director of the Regional Directorate for Enterprise, Competition, Consumer Affairs, Labour and Employment of the Grand Est Region.
+The 51st CIML Meeting and the 15th International Conference on Legal Metrology were held in Strasbourg, France, during the week of 17–22 October 2016.
+
+Director of the Regional Directorate for Enterprise, Competition, Consumer Affairs, Labour and Employment of the Grand Est Region Mr. President of the International Committee of Legal Metrology, Vice-Presidents, Committee Members, Director of the International Bureau of Legal Metrology, Dear delegates, BIML translation
 
 Her Welcome Speech is reproduced in full and we also provide a BIML translation of her speech into English.
 
 CIML President Mr. Peter Mason gave reports to the CIML (reproduced on the following pages) and to the 15th Conference. The Resolutions of the Conference and CIML Meeting are available on the OIML website under the “Structure” section.
 
-The 51st CIML Meeting and the 15th International Conference on Legal Metrology were held in Strasbourg, France, during the week of 17–22 October 2016.
+16 st r a s b o u r g 2 0 1 6 Strasbourg 2016 OIML Award for Excellent Achievements in Legal Metrology in Developing Countries The Eighth OIML Award for Excellent Achievements in Legal Metrology in Developing Countries went to the Institute of Trade Standards Administration, Kenya The Guest Speaker was Mme Danièle Giuganti, Director of the Regional Directorate for Enterprise, Competition, Consumer Affairs, Labour and Employment of the Grand Est Region.
 
 st r a s b o u r g 2 0 1 6 General report by Mr. Peter Mason, CIML President, to the 51st CIML Meeting The past year has been quite a challenging one for our Organisation. The untimely passing of BIML Assistant Director Willem Kool has been greatly mourned by all who knew him; it has also left a significant gap in the Bureau and thus in the resources we have available to us to tackle the ambitious programme which was adopted in Arcachon. Nevertheless, dedicated efforts by the staff in the Bureau and the continued support we have received from many CIML Members and their colleagues means that we have made significant progress on a number of projects.
 
@@ -88,25 +90,23 @@ Finally, on a personal note, many of you will be aware that I and my family have
 
 I look forward to a very successful week of meetings and, together, to taking our Organisation into the future.
 
-Monsieur le Président, je vous remercie de m’avoir invitée à ouvrir vos travaux, j’en suis très honorée ; je vous souhaite une excellente 51ème réunion du CIML.
-
-présidente ici présente Mme van Spronssen, continuent à veiller à maintenir cette cohérence et apporter leur expertise technique à vos travaux.
-
-Lors du congrès de l’an passé ma collègue Madame Isabelle Notter avait souligné l’importance de votre organisation et je la rejoins dans cette conviction. Les réunions régulières du CIML et de la Conférence marquent les progrès de votre organisation dans la mise en place de Recommandations techniques harmonisées au niveau mondial et d’un système de certification des instruments de mesure mais aussi dans le soutien aux Etats qui mettent en place leur système de métrologie légale. Il suffit du reste de parcourir votre ordre du jour pour constater que votre mission n’est pas achevée et reste en pleine évolution.
-
 20 st r a s b o u r g 2 0 1 6 Mme Danièle Giuganti giving her welcome speech Discours de Mme Danièle Giuganti Directrice de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l’emploi de la région Grand Est Monsieur le Président du Comité International de Métrologie Légale, Messieurs les Vice-Présidents, Mesdames et Messieurs les Membres du Comité, Monsieur le Directeur du Bureau International de Métrologie Légale, Mesdames et Messieurs les délégués, Nous voici réunis à Strasbourg en France au cœur de l’Europe dans le cadre des réunions qui ponctuent la vie de votre organisation qui fut fondée en 1955 à Paris, tous les ans pour le Comité et tous les quatre ans pour la Conférence.
 
 Je suis honorée de vous accueillir à Strasbourg et d’ouvrir au nom du Ministre de l’économie et des finances, du Secrétaire d’Etat à l’industrie et du Préfet de la Région Grand Est, la 51ème Réunion du Comité International de Métrologie Légale qui sera suivie par la 15ème réunion de la Conférence Internationale de Métrologie Légale.
 
 En octobre 2015, le CIML s’était réuni en France à Arcachon. C’est assez inhabituel que vos réunions se déroulent deux années de suite dans le même Etat mais j’espère que cela vous donnera l’occasion de découvrir avec plaisir une autre Région française qui joue un rôle capital pour l’Union européenne puisque Strasbourg est le siège – comme vous le savez – de plusieurs institutions européennes.
 
+Vous vous trouvez dans une région qui a vu le jour le premier janvier de cette année dans le cadre d’une grande réorganisation territoriale de la France, la Région du Grand Est, qui fusionne les trois anciennes régions d’Alsace, de Champagne-Ardenne et de Lorraine. Elle est située au cœur de l’Europe et s’étend de la Région parisienne aux frontières de la Belgique, du Luxembourg, de l’Allemagne et de la Suisse.
+
+Elle couvre 57 800 km2, compte pas moins de 5,5 millions d’habitants dont plus de 30 % ont moins de 25 ans. C’est une Région avec un passé riche, très active au niveau industriel et qui se veut innovante et entreprenante ; voyez les locaux qui vous accueillent. La qualité de ses infrastructures scientifiques et de recherche a été récemment mise en lumière avec l’attribution du Prix Nobel de Chimie, qui vient de récompenser les travaux de trois scientifiques dont le strasbourgeois Jean-Pierre Sauvage, conjointement avec le britannique James Fraser Stoddart et le néerlandais Bernard L. Feringa pour leurs travaux sur la conception et la synthèse de machines moléculaires. Si la métrologie « légale » dans le domaine des nanoobjets n’est pas encore au programme de vos travaux cette année, en revanche la métrologie dans le domaine des nanotechnologies est un sujet phare de recherche depuis déjà quelques années.
+
+Lors du congrès de l’an passé ma collègue Madame Isabelle Notter avait souligné l’importance de votre organisation et je la rejoins dans cette conviction. Les réunions régulières du CIML et de la Conférence marquent les progrès de votre organisation dans la mise en place de Recommandations techniques harmonisées au niveau mondial et d’un système de certification des instruments de mesure mais aussi dans le soutien aux Etats qui mettent en place leur système de métrologie légale. Il suffit du reste de parcourir votre ordre du jour pour constater que votre mission n’est pas achevée et reste en pleine évolution.
+
 Les Etats se réfèrent en effet aux Recommandations de l’OIML pour établir leurs réglementations qui se doivent d’être compatibles dans le cadre de la mondialisation des échanges. Grâce aux efforts conjoints des responsables des services de métrologie de l’Union européenne, ces Recommandations de l’OIML ont servi de base à la rédaction des Directives européennes dès le milieu des années 70. Elles tiennent une place prépondérante car elles sont désormais reconnues comme documents normatifs servant de base à l’élaboration de nouvelles Directives.
 
 La France, les autres Etats de l’Union européenne et WELMEC, l’organisation régionale de coopération européenne en métrologie légale, dont je salue la
 
-Vous vous trouvez dans une région qui a vu le jour le premier janvier de cette année dans le cadre d’une grande réorganisation territoriale de la France, la Région du Grand Est, qui fusionne les trois anciennes régions d’Alsace, de Champagne-Ardenne et de Lorraine. Elle est située au cœur de l’Europe et s’étend de la Région parisienne aux frontières de la Belgique, du Luxembourg, de l’Allemagne et de la Suisse.
-
-Elle couvre 57 800 km2, compte pas moins de 5,5 millions d’habitants dont plus de 30 % ont moins de 25 ans. C’est une Région avec un passé riche, très active au niveau industriel et qui se veut innovante et entreprenante ; voyez les locaux qui vous accueillent. La qualité de ses infrastructures scientifiques et de recherche a été récemment mise en lumière avec l’attribution du Prix Nobel de Chimie, qui vient de récompenser les travaux de trois scientifiques dont le strasbourgeois Jean-Pierre Sauvage, conjointement avec le britannique James Fraser Stoddart et le néerlandais Bernard L. Feringa pour leurs travaux sur la conception et la synthèse de machines moléculaires. Si la métrologie « légale » dans le domaine des nanoobjets n’est pas encore au programme de vos travaux cette année, en revanche la métrologie dans le domaine des nanotechnologies est un sujet phare de recherche depuis déjà quelques années.
+présidente ici présente Mme van Spronssen, continuent à veiller à maintenir cette cohérence et apporter leur expertise technique à vos travaux.
 
 Votre organisation sert également de point de rencontre régulier entre les différentes organisations régionales de métrologie légale qui peuvent ainsi partager leurs expériences au cours de tables rondes. Votre organisation soutient activement les Etats qui mettent en place leur système de métrologie légale. Les séminaires qui se sont tenus en Chine puis en France en 2015 ont permis des échanges nombreux et fructueux dans ce domaine. Ainsi, deux Centres Pilotes de Formation ont été lancés en Chine au début de cette année et vos discussions permettront de faire progresser d’autres idées avec succès.
 
@@ -128,33 +128,35 @@ Un petit clin d’œil pour terminer, vous étiez l’an passé près de Bordeau
 
 Je vous souhaite un agréable séjour et avant tout des travaux fructueux. Je suis certaine que vous saurez rester attentifs à ce que les évolutions des exigences métrologiques servent à protéger les consommateurs et à garantir des échanges commerciaux loyaux tout en prenant en compte les besoins des industriels et les autres aspects sociétaux dans le cadre de la mondialisation des échanges, ainsi que les besoins des pays avec systèmes de métrologie émergents.
 
-Address by Mrs Danièle Giuganti Director of the Regional Directorate for Enterprise, Competition, Consumer Affairs, Labour and Employment of the Grand Est Region Mr. President of the International Committee of Legal Metrology, Vice-Presidents, Committee Members, Director of the International Bureau of Legal Metrology, Dear delegates, BIML translation
+Monsieur le Président, je vous remercie de m’avoir invitée à ouvrir vos travaux, j’en suis très honorée ; je vous souhaite une excellente 51ème réunion du CIML.
 
-At last year’s meeting, my colleague Mrs Isabelle Notter underscored the importance of your organisation and I share her belief.
+## Address by Mrs Danièle Giuganti
 
 22 st r a s b o u r g 2 0 1 6 Here we are, gathered in Strasbourg, France in the heart of Europe for meetings that are a part of your organisation which was founded in 1955 in Paris – the meetings are held every year for the Committee and every four years for the Conference.
 
 I am honoured to welcome you to Strasbourg and, on behalf of the Minister for the Economy and Finance, the Secretary of State for Industry and the Prefect of the Grand Est Region, to open the 51st Meeting of the International Committee of Legal Metrology which will be followed by the 15th meeting of the International Conference on Legal Metrology.
 
-Regular meetings of the CIML and the Conference mark the progress made by your organisation in implementing harmonised technical Recommendations worldwide and a certification system for measuring instruments, and also in assisting States that are establishing their own legal metrology system. One only needs to go through your agenda to note that your task is not yet complete and is evolving.
-
 In October 2015, the CIML met in Arcachon, France.
 
 It is quite unusual for your meetings to be held for two years running in the same State, but I hope that this will offer you the opportunity to enjoy discovering another French Region that plays a key role in the European Union since Strasbourg – as you are aware – is the headquarters of several European institutions.
 
-States refer to OIML Recommendations when developing regulations that must be compatible within the context of globalisation of trade. Thanks to the joint efforts of the heads of European Union metrology services, OIML Recommendations were used as a basis for the drafting of European Directives beginning in the mid 70s. They play a key role because they are now recognised as normative documents used as a basis for the preparation of new Directives.
-
 You are in a region that came into being on the first of January this year following a major territorial reorganisation of France in which the three former regions of Alsace, Champagne-Ardenne and Lorraine were merged into what is now the Grand Est region. It is located at the heart of Europe and stretches from the Paris region to the borders with Belgium, Luxembourg, Germany and Switzerland.
 
-France, other European Union countries and WELMEC – the regional organisation of European cooperation in legal metrology – the president, Mrs van Spronssen, of which is in our midst and whom I would like to greet, continue to work to maintain this coherence and offer their technical expertise during our deliberations.
-
 It covers an area of 57 800 km2 and has a population of no less than 5.5 million inhabitants, more than 30 % of whom are aged under 25. The region has a rich past, is industrially very active and sees itself as innovative and enterprising; just look at the building in which we are today. The quality of the scientific and research facilities was recently highlighted with the award of the Nobel Prize in Chemistry that has just recognised the work of three scientists, including the Strasbourg native Jean-Pierre Sauvage, jointly with the British national James Fraser Stoddart and the Dutchman Bernard L.
+
+Feringa for their work on the design and synthesis of molecular machines. While “legal” metrology in the area of nano-objects does not yet feature on the programme of your deliberations this year, metrology in the field of nano technology has been a key research topic over the past few years.
+
+At last year’s meeting, my colleague Mrs Isabelle Notter underscored the importance of your organisation and I share her belief.
+
+Regular meetings of the CIML and the Conference mark the progress made by your organisation in implementing harmonised technical Recommendations worldwide and a certification system for measuring instruments, and also in assisting States that are establishing their own legal metrology system. One only needs to go through your agenda to note that your task is not yet complete and is evolving.
+
+States refer to OIML Recommendations when developing regulations that must be compatible within the context of globalisation of trade. Thanks to the joint efforts of the heads of European Union metrology services, OIML Recommendations were used as a basis for the drafting of European Directives beginning in the mid 70s. They play a key role because they are now recognised as normative documents used as a basis for the preparation of new Directives.
+
+France, other European Union countries and WELMEC – the regional organisation of European cooperation in legal metrology – the president, Mrs van Spronssen, of which is in our midst and whom I would like to greet, continue to work to maintain this coherence and offer their technical expertise during our deliberations.
 
 Your organisation is also a regular meeting point for various regional legal metrology organisations that are thus given the opportunity to share their experience during round tables.
 
 Your organisation actively assists States that are establishing their legal metrology system. The seminars held in China, then France in 2015 provided the opportunity for many fruitful discussions in this area. In that regard, two Pilot Training Centres were launched in China early this year and your discussions will successfully advance other ideas.
-
-Feringa for their work on the design and synthesis of molecular machines. While “legal” metrology in the area of nano-objects does not yet feature on the programme of your deliberations this year, metrology in the field of nano technology has been a key research topic over the past few years.
 
 Allow me to now briefly recall the organisation of legal metrology in France.
 

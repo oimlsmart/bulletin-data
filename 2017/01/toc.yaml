@@ -64,9 +64,10 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2017-01-04
   slug: an-overview-of-legal-metrology-activities-in-brazil
-  title: An overview of legal metrology activities in Brazil - Rodrigues Filho B.A.
-    and Soratto A.N
-  authors: []
+  title: An overview of legal metrology activities in Brazil
+  authors:
+  - Rodrigues Filho B.A
+  - Soratto A.N
   lang: en
   section: null
   kind: article
@@ -245,8 +246,7 @@ articles:
 - seq: 14
   pubid: OIML Bulletin 2017-01-14
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2016.09–2016.12
-    44'
+  title: OIML SYSTEMS Basic and MAA Certificates registered 2016.09–2016.12
   authors: []
   lang: en
   section: update

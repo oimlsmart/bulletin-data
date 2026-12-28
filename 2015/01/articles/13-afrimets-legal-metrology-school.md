@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2015-01-13
 issue: 2015/01
 seq: 13
 title: AFRIMETS Legal Metrology School
-authors: []
+authors:
+- Sonila Likskendaj
+- Ian Dunmill
 lang: en
 section: update
 kind: news
@@ -118,6 +120,12 @@ source_pdf: oiml_bulletin_jan_2015.pdf
 series_continuation: false
 ---
 
+55 Participants attending the AFRIMETS Legal Metrology School Hammamet, Tunisia 8–17 October 2014
+
+![](../figures/fig-p056-01.png)
+
+![](../figures/fig-p056-02.png)
+
 ## 1 Introduction
 
 Building on the first AFRIMETS Metrology School held in Nairobi in 2012, which aimed to create and strengthen technical competence in metrology in Africa, the second Metrology School, focussing on Legal Metrology, was held in Hammamet, Tunisia from 8 to 17 October 2014.
@@ -148,7 +156,7 @@ using these structures to improve measurement capabilities and harmonize adminis
 
 Currently 44 countries are members of AFRIMETS.
 
-Metrology activities have been structured into six subregions of the continent to ensure the success of regional development. (See map on page 50.) UNIDO and AFRIMETS In 2009 UNIDO, Norwegian Agency for Development Cooperation (Norad) and AFRIMETS partnered to implement a project to strengthen the capacity of AFRIMETS so that it could contribute to lowering the TRAINING AFRIMETS Legal Metrology School Hammamet, Tunisia 8–17 October 2014 SONILA LIKSKENDAJ, UNIDO IAN DUNMILL, BIML
+Metrology activities have been structured into six subregions of the continent to ensure the success of regional development. (See map on page 50.) UNIDO and AFRIMETS In 2009 UNIDO, Norwegian Agency for Development Cooperation (Norad) and AFRIMETS partnered to implement a project to strengthen the capacity of AFRIMETS so that it could contribute to lowering the
 
 export rejection rates of African products caused by the non-equivalence of African and international metrology. The project (2009-2011) successfully completed its outputs, and contributed to bring AFRIMETS as the leading continental quality infrastructure organization in Africa. A key output of this project was the elaboration of a Strategic Roadmap 2012-2016, which provided a snapshot of the scientific, industrial and legal metrology in Africa. This initiative allowed the identification and analysis of the existence gaps in the measurements standards and legal metrology, including a number of recommendations proposed for the development of a continental and sustainable metrology infrastructure.
 
@@ -299,9 +307,3 @@ They are prepared to become agents of change in crucial areas, by supporting the
 ![](../figures/fig-p055-03.png)
 
 ![](../figures/fig-p055-04.png)
-
-55 Participants attending the AFRIMETS Legal Metrology School Hammamet, Tunisia 8–17 October 2014
-
-![](../figures/fig-p056-01.png)
-
-![](../figures/fig-p056-02.png)

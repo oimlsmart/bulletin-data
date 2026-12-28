@@ -45,6 +45,26 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
+This event was an unlikely gathering of several worlds which coexist without necessarily speaking to or understanding each other: people from industry, sales managers, experts and researchers.
+
+This was like “mixing oil and vinegar” with a small dose of French improvisation – and yet it works!
+
+The CIM has once again confirmed its appeal and leading position in the field of measurement:
+
+813 participants and exhibitors took part in the Congress, 42 different countries were represented, and 30 % of participants came from abroad, mainly from Europe but also from North and South America, Africa, the Middle East and Asia, 60 companies were exhibitors in the Metrology Village at the heart of the event, the technical level was excellent or satisfactory for 92 % of participants, the possibilities for application are excellent or satisfactory for 72 % of participants.
+
+Almost 180 lectures were presented on regular or new topics:
+
+great success for Uncertainties, Mechanical Challenges and 3D Trends sessions, “Metrology 4.0” session with the interventions of American, English and German national laboratories took place in a full room, many emerging topics on Water quality and Energy, finally, always a lot of interest in the round tables, especially Outsourcing of Metrology and Risk Management.
+
+The CIM was concluded by the prestigious intervention of Prof. Claude Cohen Tannoudji, 1997 Nobel Prize in Physics, highlighting today’s necessary fundamental research which will generate new technologies in 10 or 20 years.
+
+The Congress also confirmed that it appeals to all audiences in the field of measurement:
+
+57 % of participants were industrial users of measurements in all types of sectors: analysis and metrology laboratories, equipment manufacturers, etc.,
+
+![](../figures/fig-p039-01.png)
+
 38 30 % were representatives of major national and international organizations: the national laboratories of the large European countries, ministries, accreditation bodies, international organizations, etc., 10 % were academics or researchers, 3 % come from other backgrounds: hospitals, training organizations, consultants, the press, etc.
 
 The Collège Français de Métrologie, the event organiser, wishes to extend its warm thanks to everyone who attended and all the partners of the Congress:
@@ -62,26 +82,6 @@ At the end of this round table there was no straight answer, but there were exch
 Press information:
 
 + 33 (0)4.67.06.20.36 info@cfmetrologie.com www.metrologie2015.com The International Metrology Congress (CIM) has shown the decisive contribution metrology makes in industrial processes. It has also allowed practical solutions for today and tomorrow’s technologies to be discovered.
-
-This event was an unlikely gathering of several worlds which coexist without necessarily speaking to or understanding each other: people from industry, sales managers, experts and researchers.
-
-This was like “mixing oil and vinegar” with a small dose of French improvisation – and yet it works!
-
-The CIM has once again confirmed its appeal and leading position in the field of measurement:
-
-813 participants and exhibitors took part in the Congress, 42 different countries were represented, and 30 % of participants came from abroad, mainly from Europe but also from North and South America, Africa, the Middle East and Asia, 60 companies were exhibitors in the Metrology Village at the heart of the event, the technical level was excellent or satisfactory for 92 % of participants, the possibilities for application are excellent or satisfactory for 72 % of participants.
-
-Almost 180 lectures were presented on regular or new topics:
-
-great success for Uncertainties, Mechanical Challenges and 3D Trends sessions, “Metrology 4.0” session with the interventions of American, English and German national laboratories took place in a full room, many emerging topics on Water quality and Energy, finally, always a lot of interest in the round tables, especially Outsourcing of Metrology and Risk Management.
-
-The CIM was concluded by the prestigious intervention of Prof. Claude Cohen Tannoudji, 1997 Nobel Prize in Physics, highlighting today’s necessary fundamental research which will generate new technologies in 10 or 20 years.
-
-The Congress also confirmed that it appeals to all audiences in the field of measurement:
-
-57 % of participants were industrial users of measurements in all types of sectors: analysis and metrology laboratories, equipment manufacturers, etc., CIM 2015 in Paris … A success!
-
-![](../figures/fig-p039-01.png)
 
 39 Le Congrès International de Métrologie (CIM) montre l’apport décisionnel de la métrologie dans les processus industriels. Il permet également de découvrir des solutions pratiques pour aujourd’hui et les technologies de demain.
 

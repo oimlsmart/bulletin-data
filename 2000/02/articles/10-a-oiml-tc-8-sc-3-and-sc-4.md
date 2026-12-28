@@ -80,6 +80,8 @@ A OIML TC 8/SC 3 and SC 4 A OIML TC 6 Afin d’en faciliter la lecture, le texte
 
 ![](../figures/fig-p041-01.png)
 
+The OIML Presidential Council met at the BIML on 21 and 22 February 2000 Le Conseil de la Présidence de l’OIML s’est réuni au BIML les 21 et 22 février 2000 Left to right:
+
 accompanied by a letter from the CIML President underlining the fundamental aspects of this role.
 
 Promotion of legal metrology Certain Council Members were asked to reflect on this matter and begin drawing up one (or more) documents on the economic and social role of legal metrology, its interaction with other branches of metrology, standardization, etc. External liaisons Cooperation between the OIML and various international and regional organizations was discussed and measures destined to improve the situation whenever appropriate were put forward. Special note was paid to:
@@ -116,8 +118,6 @@ Accord sur l’acceptation des évaluations de types Sam Chappell a donné des i
 
 Produits préemballés L’activité du TC 6 a été évoquée, en particulier dans ses études en vue de l’établissement d’une marque internationale garantissant le contenu des emballages. Rôle des Membres du CIML Le troisième projet de révision du Guide à ce sujet a été jugé acceptable et le BIML a été chargé de diffuser largement le texte définitif. Son envoi aux Membres du CIML sera accompagné d’une lettre du Président du CIML soulignant les aspects fondamentaux de ce rôle. Promotion de la métrologie légale Certains Membres du Conseil ont été chargés de réfléchir à ce sujet et de mettre en route l’élaboration d’un ou plusieurs documents sur le rôle économique et social de la métrologie légale, les interactions avec d’autres aspects de la métrologie, la normalisation, etc.
 
-The OIML Presidential Council met at the BIML on 21 and 22 February 2000 Le Conseil de la Présidence de l’OIML s’est réuni au BIML les 21 et 22 février 2000 Left to right:
-
 Gauche à droite:
 
 John Birch Jean-François Magana Sam Chappell Manfred Kochsiek Gerard Faber Bernard Athané Ghaïet-El-Mouna Annabi Seton Bennett Lev Issaev
@@ -138,9 +138,15 @@ Les questions de formations ont fait l’objet d’informations en particulier d
 
 À l’issue de cet examen, le BIML a été chargé de mettre définitivement au point le Plan d’Actions 1999–2002 et de le distribuer aux États Membres de l’OIML, ainsi qu’aux Membres Correspondants et institutions en liaison, pour acceptation par la Onzième Conférence.
 
+## 4 Attirer l’attention des autorités responsables des
+
+États Membres de l’OIML et des régions sur ce travail afin que les exigences en soient reprises dans le réexamen et l’harmonisation des lois et règlements applicables;
+
 Seton Bennett a ensuite fait le point sur les préparatifs pour cette Onzième Conférence. L’organisation d’une table ronde ayant été vivement souhaitée par le CIML, plusieurs sujets ont été envisagés. Celui proposé par M. Bennett sur la reconnaissance mutuelle a été finalement retenu car présentant un intérêt considérable pour plusieurs activités OIML, et propre à susciter la participation d’autres institutions internationales et régionales. À cet effet, il a été décidé que la table ronde aurait lieu le mercredi 11 octobre, c’est-à-dire en plein milieu de la Onzième Conférence, et que les visites techniques prévues pour ce jour-là seraient reportées au vendredi 13.
 
 En conclusion, et après avoir examiné divers autres sujets, M. Faber a convié les Membres du Conseil à une brève réunion qui se tiendra à Londres le dimanche 8 octobre juste avant la Onzième Conférence et la 35ème réunion du CIML. K A OIML TC 8/SC 5/WG 2 Water meters The BIML hosted the meeting of OIML TC 8/SC 5/WG 2 from 8 to 10 February 2000 in Paris. The meeting was attended by 17 delegates representing 7 P-members of TC 8/SC 5, one liaison organization (ISO) and Mr.
+
+Szilvássy (BIML).
 
 Szilvássy (BIML).
 
@@ -152,13 +158,21 @@ The WG 2 intends to present an advanced working draft to OIML TC 8/SC 5 which wi
 
 Mr. J. Williamson, NEL Flow Centre, East Kilbride, UK Tel.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 5/WG 2 Compteurs d’eau Le BIML a accueilli la réunion de OIML TC 8/SC 5/ WG 2 du 8 au 10 février 2000 à Paris. Étaient présents 17 délégués représentant 7 membres-P du TC 8/SC 5, une organisation en liaison (ISO) et M.
 
-Szilvássy (BIML).
-
 Le Président du Groupe de travail M. J.
 
 Williamson a fait un rapport sur les résultats de la réunion du WG 2 tenue au NIST (Gaithersburg, USA) en novembre 1999 et le WG a discuté en détail du projet de travail sur les Procédures d’essai pour R 49 Compteurs d’eau produit après cette réunion.
 
 Il fut décidé que la prochaine réunion de OIML TC 8/SC 5/WG 2 se tiendrait du 3 au 5 mai 2000 à
+
+Le WG 2 prévoit de présenter un projet de travail avancé au TC 8/SC 5 de l’OIML qui tiendra sa prochaine réunion en novembre 2000 (date et lieu à confirmer) en vue de produire un premier projet de Comité (CD) d’ici la fin de l’année. K Pour de plus amples informations, contacter:
+
+M. J. Williamson, NEL Flow Centre, East Kilbride, UK Tél.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 3 Dynamic volume measurement (liquids other than water) A OIML TC 8/SC 4 Dynamic mass measurement (liquids other than water) The BIML hosted the meetings of TC 8/SC 3, TC 8/SC 3 + SC 4 and TC 8/SC 4 from 14 to 17 February in Paris at the Maison de la Chimie.
+
+Meeting 3: Joint meeting of OIML TC 8/SC 3 + SC 4
+
+Participants: 27 delegates representing 14 P-members, liaison organization (CECOD), Mr. Dunmill and Mr. Szilvássy (BIML) Meeting 1: Revision of OIML R 118 Testing procedures and test report format for pattern evaluation of fuel dispensers for motor vehicles Chairman: Dr. D. Mencke, PTB (Germany) Dr. Mencke first gave an overview of the status of the Measuring Instrument Directive (MID) of the EU, which will cover certain measuring instruments including volume and mass flow meters. OIML R 117 will be the basis for the Normative Documents on volume and mass flow meters.
+
+He then gave a summary of the development of R 118; since it did not cover certification of modules of fuel dispensers for motor vehicles, in 1998 a working group was formed by the Secretariat to expand coverage. The draft was developed over six meetings and was circulated in May 1999 for comments, which were reviewed and responses developed by the WG.
 
 During the meeting, discussions centered on these comments and the responses to them. The results of discussions will be used as a basis for the finalization of a CD on the revision of R 118 by April 2000. This draft Recommendation on Test procedures and test report format for fuel dispensers for motor vehicles will then be sent to the P- and O-members of TC 8/SC 3 and to the CIML for parallel vote and comment. The goal is to obtain CIML approval in October 2000.
 
@@ -177,16 +191,6 @@ Discussion regarding the revision of R 117 centered around the EMC tests and env
 It was also agreed that a letter should be sent to all P- and O-members of TC 8/SC 3 requesting comments for the revision of R 117 and stating that members are welcome to participate in WG 2.
 
 The question to establish a Working Group on test procedures for meters without a pulse was discussed. Since this was not only a problem for SC 3 and 4 but also for SC 5 and SC 7, it was agreed that the Secretariat of TC 8 should be asked to form a WG to solve the problem of how to simulate the measuring signals and how to perform the test of a meter without pulses. It was also agreed that manufacturers should be involved. Copenhague pour continuer le développement des procédures d’essai et du format du rapport d’essai pour OIML R 49.
-
-Le WG 2 prévoit de présenter un projet de travail avancé au TC 8/SC 5 de l’OIML qui tiendra sa prochaine réunion en novembre 2000 (date et lieu à confirmer) en vue de produire un premier projet de Comité (CD) d’ici la fin de l’année. K Pour de plus amples informations, contacter:
-
-M. J. Williamson, NEL Flow Centre, East Kilbride, UK Tél.: +44 1355 272 089 Fax: +44 1355 272 536 e-mail: jwilliamsn@nel.uk A OIML TC 8/SC 3 Dynamic volume measurement (liquids other than water) A OIML TC 8/SC 4 Dynamic mass measurement (liquids other than water) The BIML hosted the meetings of TC 8/SC 3, TC 8/SC 3 + SC 4 and TC 8/SC 4 from 14 to 17 February in Paris at the Maison de la Chimie.
-
-Participants: 27 delegates representing 14 P-members, liaison organization (CECOD), Mr. Dunmill and Mr. Szilvássy (BIML) Meeting 1: Revision of OIML R 118 Testing procedures and test report format for pattern evaluation of fuel dispensers for motor vehicles Chairman: Dr. D. Mencke, PTB (Germany) Dr. Mencke first gave an overview of the status of the Measuring Instrument Directive (MID) of the EU, which will cover certain measuring instruments including volume and mass flow meters. OIML R 117 will be the basis for the Normative Documents on volume and mass flow meters.
-
-He then gave a summary of the development of R 118; since it did not cover certification of modules of fuel dispensers for motor vehicles, in 1998 a working group was formed by the Secretariat to expand coverage. The draft was developed over six meetings and was circulated in May 1999 for comments, which were reviewed and responses developed by the WG.
-
-Meeting 3: Joint meeting of OIML TC 8/SC 3 + SC 4
 
 - Combination of OIML R 105 Direct mass flow measuring systems for quantities of liquids (1993) and R 117 Measuring systems for liquids other than water (1995) Chairperson: Debbie McGann Ripley, NIST (USA) The purpose of this meeting was to discuss the merger of OIML R 105 Direct mass flow measuring systems for quantities of liquids (for which the USA is the Secretariat) with OIML R 117 Measuring systems for liquids other than water (Germany).
 
@@ -340,25 +344,11 @@ The participants in the meeting expressed a special appreciation to the BIML for
 
 Le premier projet de comité (CD) de révision de OIML R 87 Contenu net des préemballages a été examiné dans sa totalité. Des modifications spécifiques et substantielles au projet ont été proposées, discutées et acceptées pour les principales clauses et annexes. En particulier, le Secrétariat a accepté d’ajouter une annexe sur le poids égoutté.
 
-Le Système de Marquage International de la Quantité (IQ) proposé en Annexe C et destiné à faciliter le commerce international a été discuté en détail. La question de savoir si le système serait décrit dans R 87 ou ferait l’objet d’un document séparé (similaire à ce qui existe pour le Système de Certificats OIML), a été examinée. Il a été admis que l’Annexe actuelle devrait être maintenue étant donné qu’elle décrit les principes du système mais qu’un document séparé beaucoup plus détaillé était nécessaire. Le Secrétariat a accepté de revoir l’Annexe C afin d’en expliquer les bénéfices pour les parties concernées et de simplifier son application par les
-
-participants, y compris les organismes de réglementation et les sociétés de préemballage, qu’elles soient de taille petite, moyenne ou grande.
-
-Conclusions de la réunion:
-
-1 Examiner les commentaires sur le 1er CD, présentés en réunion ou envoyés au Secrétariat par courrier avant le 1er avril;
-
 ## 2 Préparer un 2ème CD de révision de R 87 pour
-
-examen et commentaires avant le 1er juin;
 
 ## 3 S’efforcer de terminer la révision de OIML R 87 en
 
 temps pour son approbation par le CIML à sa réunion d’octobre 2001;
-
-## 4 Attirer l’attention des autorités responsables des
-
-États Membres de l’OIML et des régions sur ce travail afin que les exigences en soient reprises dans le réexamen et l’harmonisation des lois et règlements applicables;
 
 ## 5 Recommander que la reconnaissance mutuelle du
 
@@ -371,3 +361,13 @@ connaissance de toutes les organisations concernées, en particulier le Comité 
 Les participants à la réunion ont exprimé leur appréciation toute particulière au BIML qui avait pris en charge l’organisation de la réunion à Paris puis M. Birch a remercié Sam Chappell pour ce travail essentiel eu égard à l’importance des produits préemballés dans le commerce international. K OIML TC 6 met at the Maison de la Chimie on 24 and 25 February 2000 OIML TC 6 s’est réuni à la Maison de la Chimie les 24 et 25 février 2000
 
 ![](../figures/fig-p050-03.png)
+
+Le Système de Marquage International de la Quantité (IQ) proposé en Annexe C et destiné à faciliter le commerce international a été discuté en détail. La question de savoir si le système serait décrit dans R 87 ou ferait l’objet d’un document séparé (similaire à ce qui existe pour le Système de Certificats OIML), a été examinée. Il a été admis que l’Annexe actuelle devrait être maintenue étant donné qu’elle décrit les principes du système mais qu’un document séparé beaucoup plus détaillé était nécessaire. Le Secrétariat a accepté de revoir l’Annexe C afin d’en expliquer les bénéfices pour les parties concernées et de simplifier son application par les
+
+participants, y compris les organismes de réglementation et les sociétés de préemballage, qu’elles soient de taille petite, moyenne ou grande.
+
+Conclusions de la réunion:
+
+1 Examiner les commentaires sur le 1er CD, présentés en réunion ou envoyés au Secrétariat par courrier avant le 1er avril;
+
+examen et commentaires avant le 1er juin;

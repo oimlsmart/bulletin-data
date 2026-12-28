@@ -199,8 +199,6 @@ Keywords: LNG, calibration, flow, flowmeter, custody transfer, measurement, unce
 
 Liquefied natural gas (LNG) custody transfer measurements at large terminals have been based on ship tank level gauging for more than 50 years. Flow meter application has mainly been limited to process control in spite of the promise of simplified operations, potentially smaller uncertainties and better control over the measurements for buyers. The reason for this has been the lack of LNG flow calibration standards as well as written standards. In the framework of the EMRP1 “Metrology for LNG” project, Van Swinden Laboratory (VSL) has developed a primary LNG mass flow standard. This standard is so far the only one in the world except for a liquid nitrogen flow standard at the National Institute of Standards and Technology (NIST). The VSL standard is based on weighing and holds a Calibration and Measurement Capability (CMC) of 0.12 % to 0.15 %. This paper discusses the measurement principle, results of the uncertainty validation with LNG and the differences between water and LNG calibration results of four Coriolis mass flow meters. Most of the calibrated meters do not comply with their respective accuracy claims. Recommendations for further improvement of the measurement uncertainty will also be discussed.
 
-flow meters
-
 ## 1 European Metrology Research Programme, www.emrponline.eu
 
 ## 1 Introduction
@@ -219,7 +217,7 @@ In this paper, we present the results of validation of the primary standard with
 
 The purpose of the primary cryogenic mass flow calibration standard is to realize the unit of LNG mass flow. It is not designed for regular calibrations of flow meters but for the periodic recalibration of working standards or master meters. Those standard flow meters can then be used to calibrate other flow meters in a flow calibration loop using the master meter method.
 
-A schematic picture of the measurement setup of the primary LNG flow standard is displayed in Figure 2. It consists of a 1 m3 storage tank, a cryogenic pump, the flow meter under test and a 0.5 m3 weighing (receiving) tank placed on a mass balance. The principle of operation is as follows: the pump generates a flow of cryogenic liquid that goes through the meter under test LNG Results of the evaluation and preliminary validation of a primary LNG mass flow standard MIJNDERT VAN DER BEEK, PETER LUCAS, OSWIN KERKHOF VSL Dutch Metrology Institute Delft, The Netherlands 20
+A schematic picture of the measurement setup of the primary LNG flow standard is displayed in Figure 2. It consists of a 1 m3 storage tank, a cryogenic pump, the flow meter under test and a 0.5 m3 weighing (receiving) tank placed on a mass balance. The principle of operation is as follows: the pump generates a flow of cryogenic liquid that goes through the meter under test Delft, The Netherlands 20
 
 21 (MuT) and is collected in the weighing tank. In order to obtain stable conditions at the position of the MuT (temperature, pressure), the flow is initially circulated through the MuT while bypassing the weighing tank.
 
@@ -236,6 +234,8 @@ The cryogenic liquid is kept at subcooled conditions to prevent two-phase flows.
 ![](../figures/fig-p022-03.png)
 
 ![](../figures/fig-p022-04.png)
+
+flow meters
 
 ### 2.2 Critical elements
 
@@ -280,8 +280,6 @@ Several 2 inch mass flow meters were calibrated using different media in the per
 ## 1 Justervesenet, National Metrology Institute of Norway
 
 Figure 4 Balance calibration curves and uncertainty bars The main objective of the test program is to evaluate the primary standard and to assess the transfer of a standard factory calibration with water at ambient conditions to operation at cryogenic conditions [2]. For confidentiality reasons, all meters are coded.
-
-The primary standard for LNG mass flow calibrations shows reasonable uncertainties. However, when the standard is used for delivering traceability to facilities operating at higher flow rates (see next section) the following improvements can be considered to ensure CMCs below 0.1 % for the primary standard. This is required to keep enough margins to end up at CMCs smaller than 0.15 % at higher flow rates. The following improvements are currently under discussion:
 
 Although the calibrations were performed at various laboratories with different calibration procedures the following approach has typically been followed. The flow meter zero was set for the current testing conditions (ambient or cryogenic). This was achieved by closing the two valves upstream and downstream of the flow meter for a short time to avoid any liquid boiling. No further change was made to its value during subsequent tests. At cryogenic conditions, the zero value was monitored and recorded before and after each test in order to monitor its shift from the stored value. Note
 
@@ -353,7 +351,11 @@ Figure 9 Results of LNG calibration of meter C Figure 10 Pass criterion of meter
 
 ![](../figures/fig-p028-02.png)
 
+## 4 Future plans
+
 ### 4.1 Primary standard
+
+The primary standard for LNG mass flow calibrations shows reasonable uncertainties. However, when the standard is used for delivering traceability to facilities operating at higher flow rates (see next section) the following improvements can be considered to ensure CMCs below 0.1 % for the primary standard. This is required to keep enough margins to end up at CMCs smaller than 0.15 % at higher flow rates. The following improvements are currently under discussion:
 
 use of a smaller and more flexible LNG connection tube to the weighing tank in order to reduce parasitic forces;
 
@@ -364,8 +366,6 @@ a more accurate model for the correction of the inclination effect;
 increase of the switching valve closing and opening speeds and better synchronization between the valves to reduce timing uncertainty;
 
 mounting a monitoring Coriolis mass flow meter (CMFM) for enabling Youden plots and to
-
-## 4 Future plans
 
 Figure 11 Results of LNG calibration of flow meter D
 

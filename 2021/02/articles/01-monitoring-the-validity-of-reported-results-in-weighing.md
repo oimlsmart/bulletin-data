@@ -45,19 +45,7 @@ This article presents the second part of the author’s work related to section 
 
 The first part, published in the Journal of Physics: Conference Series, Volume 1065/2018, mainly presented the use of intermediate checks in the calibration/ verification of weights and mass comparators. In the present article, the approaches regarding intermediate checks performed in the field of NAWI (non-automatic weighing instruments) are completed with two additional applications in the pharmaceutical/medical field.
 
-the use of an intermediate check for a NAWI in accordance with [3]; and an intermediate check for a NAWI using control, alert and action limits.
-
-In the field of NAWI, the performance of the participating laboratories is calculated according to statistical methods used in quantitative proficiency testing and is based on the Z-score, which is calculated for every test (accuracy, repeatability, eccentricity and tare) [10], for each load provided in the PT protocol using the following formula:
-
-Where:
-
-field of NAWI
-
 Also in this article, other possibilities mentioned in 7.7.1 of ISO/IEC 17025:2017 are analyzed, for monitoring the validity of the results it produces, either by internal or external means, such as:
-
-Also in this article, other possibilities mentioned in section 7.7.1 of ISO/IEC 17025 are analyzed (see Figure 1), for monitoring the validity of results performed inside/outside the laboratory, such as:
-
-A laboratory shall have a procedure for monitoring the validity of the results it produces, either by internal
 
 replicating verification/calibration tests using the same or different methods;
 
@@ -71,35 +59,37 @@ This article can be of use for those who carry out their activity either in a le
 
 In section 7.7.1 of ISO/IEC 17025, it is stipulated that a laboratory shall have a procedure for monitoring the validity of the results it produces, either by internal or by external means. Thus, the requirements for monitoring carried out within the laboratory are separated from those involving a comparison with other laboratories (participation in proficiency testing or/and participation in inter-laboratory comparisons other than proficiency testing).
 
+A laboratory shall have a procedure for monitoring the validity of the results it produces, either by internal
+
 Considering that in the new version of the ISO/IEC standard, monitoring the validity of results is a subject that is not clearly explained in terms of a procedure, it is up to each laboratory to carry out these operations according to defined procedures and schedules as well establishing the acceptance criterion.
 
 The laboratory shall plan its activities to ensure the validity of its test results. In Figure 1 we can see the various steps that need to be considered in the stages of monitoring the validity of the reported results.
 
 While the first part of the author’s work [2] mainly presented the use of intermediate checks in the calibration of weights and mass comparators, in the present article the approaches regarding intermediate checks performed in the field of NAWI are completed with two other additional applications in the pharmaceutical/medical field:
 
-Fig.2: Intermediate check of a NAWI using control, alert and action limits
+the use of an intermediate check for a NAWI in accordance with [3]; and an intermediate check for a NAWI using control, alert and action limits.
 
-![](../figures/fig-p008-01.png)
+Also in this article, other possibilities mentioned in section 7.7.1 of ISO/IEC 17025 are analyzed (see Figure 1), for monitoring the validity of results performed inside/outside the laboratory, such as:
+
+replicate verification/calibration tests using the same or different methods;
 
 ## 2 Intermediate checks performed in the
 
+field of NAWI
+
 ### 2.1 General aspects
 
-Intermediate checking is the process of verifying the calibration status of a measuring instrument between calibrations. This is done in order to verify whether there is any drift in the indication of the instrument over a period of time. For this reason, the place where a WEIGHING Monitoring the validity of reported results in weighing operations according to ISO/IEC 17025:2017 DR. ENG. ADRIANA VÂLCU Formerly, National Institute of Metrology Dr. Eng., Romanian Accreditation AssociationNational Accreditation Body Bucharest, Romania 5
-
-For this reason, moving the instrument after calibration should be avoided, unless immunity to these effects of a particular instrument, or type of instrument has been clearly demonstrated. Where this has not been demonstrated, the calibration certificate should not be accepted as evidence of traceability [4].
+Intermediate checking is the process of verifying the calibration status of a measuring instrument between calibrations. This is done in order to verify whether there is any drift in the indication of the instrument over a period of time. For this reason, the place where a DR. ENG. ADRIANA VÂLCU Formerly, National Institute of Metrology Dr. Eng., Romanian Accreditation AssociationNational Accreditation Body Bucharest, Romania 5
 
 Fig.1: Ishikawa diagram showing ways of monitoring the validity of measurements results
 
 ![](../figures/fig-p007-01.png)
 
-7 According to [3], the “tolerance” is intentionally tight to reveal possible drift or calibration errors.
-
-In the present case, 0.01 mg represents 0.1 % of the material weighed (10 mg). If 1 mg is weighed, the tolerance is 0.001 mg (see [3]).
-
 weighing instrument (WI) is installed is especially important for the subsequent utilizations, because it is not recommended to perform intermediate checks in different locations.
 
 Generally, a balance is used on the site at which the calibration was performed. If an instrument is moved to another location after the calibration, possible effects due to the difference in local gravity acceleration, variations in environmental conditions, and mechanical and thermal conditions during transportation are likely to alter the performance of the instrument and may invalidate the calibration [4].
+
+For this reason, moving the instrument after calibration should be avoided, unless immunity to these effects of a particular instrument, or type of instrument has been clearly demonstrated. Where this has not been demonstrated, the calibration certificate should not be accepted as evidence of traceability [4].
 
 When an intermediate check is performed in the field of NAWI, the following necessary preliminary operations should be considered:
 
@@ -115,6 +105,10 @@ it should be verified whether the indication of the WI at no-load is zero and, i
 
 the check-weight should be picked up with tweezers/ forks for weights below 2 kg or using gloves for bigger weights and carefully placed on the balance pan.
 
+Fig.2: Intermediate check of a NAWI using control, alert and action limits
+
+![](../figures/fig-p008-01.png)
+
 ### 2.2 Intermediate check for a NAWI in accordance
 
 with the USP document “1251 Weighing on Analytical Balance”, Chapter 35 According to [3], the test consists in weighing a fixed check-weight on a daily basis over an extended period of time.
@@ -126,6 +120,10 @@ The accuracy of the weight is not important. The check-weight may be any object 
 A check-weight is carefully placed in the center of the balance pan a number of times and the indications of the weighing instrument are recorded. The mean value of the readings is calculated. The variation in the observed weight should not exceed ± 0.2 mg.
 
 Example: a weight having a nominal value equal to 50 g is placed many times on the pan and the indications of the balance are recorded. If the mean value of the readings is 50.0014 g, the “tolerance” would be from 50.0012 g to 50.0016 g.
+
+7 According to [3], the “tolerance” is intentionally tight to reveal possible drift or calibration errors.
+
+In the present case, 0.01 mg represents 0.1 % of the material weighed (10 mg). If 1 mg is weighed, the tolerance is 0.001 mg (see [3]).
 
 ### 2.2.2 Microbalances
 
@@ -139,6 +137,8 @@ Action limits (having a process tolerance role) and alert limits are specified b
 
 ## 3 Replicate verification/ calibration tests
 
+using the same or different methods The validity of the results can also be ensured by replicate verifications/calibrations performed by the same person using different methods, or the same/different procedure performed by different users. The acceptance criterion is either the normalized error, En (for calibrations), or the Z-score (for verifications). In the formula for En, E represents the difference between the errors obtained during the initial and replicate calibrations, whereas U1 and U2 are their associated uncertainties.
+
 In the formula for z, xi – X represents the difference between the errors obtained during the initial and replicate verification and s ^ is the standard deviation calculated using the maximum permissible error (MPE/3).
 
 ## 4 Correlation of results for different
@@ -147,6 +147,8 @@ characteristics of an item This method for monitoring the validity of results is
 
 ### 4.1 Comparing the calculated mass differences
 
+(using mass errors of the weights) against observed mass differences (obtained on the balance) In the calibration of class E1 weights, mass determinations are carried out by subdivision (to link standards having different nominal values with a reference standard).
+
 By the method of least squares adjustment, the mass departures and their standard deviations are calculated. With a reference standard of 1 kg, the weights having nominal values of 500 g, 200 g, 100 g, and 100* g are calibrated using a 1 kg mass comparator.
 
 An example containing the results obtained in the first decade of calibration, using the subdivision method, is given in Table 1.
@@ -154,8 +156,6 @@ An example containing the results obtained in the first decade of calibration, u
 Table 1: Results obtained in the first decade of calibration of E1 weights If the mass indications taken over a certain period of time (for example one month) are below the control limits, the balance functions correctly. When the indications of the balance |I| are between the control and alert limits, we can say that the balance gives a “warning signal” and finally, when the readings are between the alert and action limits, an action signal is generated to remedy the situation. It is likely that the balance’s characteristics have changed significantly since it underwent its last full calibration. Thus, the recalibration interval should be reduced.
 
 Starting from the data presented in Table 1, we can check the correlation of the results in the calibration of E1 weights using the normalized error, En, according to Table 2. In column 2 of Table 2, there are comparisons between the weights (only some of the weighing equations were chosen). The calculated mass differences (using mass errors of the weights from Table 1) are given in column 3.
-
-(using mass errors of the weights) against observed mass differences (obtained on the balance) In the calibration of class E1 weights, mass determinations are carried out by subdivision (to link standards having different nominal values with a reference standard).
 
 Column 4 of Table 2 contains the observed mass difference (obtained on the balance), whereas the 5th column represents the difference between the 4th and 3rd columns.
 
@@ -203,6 +203,10 @@ of legal metrology In the field of legal mass metrology, PT/ILC are organized fo
 
 For the verification of weights, the measurement instructions concern the determination of the conventional mass and the measurement uncertainty, obtained in accordance with [9].
 
+In the field of NAWI, the performance of the participating laboratories is calculated according to statistical methods used in quantitative proficiency testing and is based on the Z-score, which is calculated for every test (accuracy, repeatability, eccentricity and tare) [10], for each load provided in the PT protocol using the following formula:
+
+Where:
+
 xi represents the results (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s ^ is the standard deviation for the proficiency assessment. According to section 9.4.2 from [11], the performance evaluation of the participating laboratories is based on the following criteria:
 
 10 |z| ≤ 2 is the performance considered as being “acceptable” and does not generate any signal. Result: “correct”;
@@ -228,10 +232,6 @@ The results are analyzed using En (normalized errors) values. The result is cons
 ## 6 Conclusions
 
 This article represents the second part of the author’s work [2] in relation to section 7.7 of ISO/IEC 17025:2017.
-
-replicate verification/calibration tests using the same or different methods;
-
-using the same or different methods The validity of the results can also be ensured by replicate verifications/calibrations performed by the same person using different methods, or the same/different procedure performed by different users. The acceptance criterion is either the normalized error, En (for calibrations), or the Z-score (for verifications). In the formula for En, E represents the difference between the errors obtained during the initial and replicate calibrations, whereas U1 and U2 are their associated uncertainties.
 
 ## References
 

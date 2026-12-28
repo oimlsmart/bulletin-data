@@ -95,7 +95,7 @@ Welcome to the web site of special interest to Developing Countries: http://work
 
 We anticipate a more vivid exchange of communication on subjects of high interest. The success of course will depend on your contributions and on your readiness to use the information available for your legal metrology activities.
 
-Eberhard Seiler Chairman, OIML Permanent Working Group on Developing Countries (PWGDC) New web site of special interest to Developing Countries
+Eberhard Seiler Chairman, OIML Permanent Working Group on Developing Countries (PWGDC)
 
 ![](../figures/fig-p043-01.png)
 

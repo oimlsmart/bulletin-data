@@ -13,7 +13,7 @@ source_pdf: oiml_bulletin_apr_2006.pdf
 series_continuation: false
 ---
 
-- Requirements applicable to the Accreditation Body. K LIAISON NEWS ILAC ARC Meeting 20–21 February 2006 Tel Aviv, Israel RÉGINE GAUCHER MAA Project Leader, BIML
+- Requirements applicable to the Accreditation Body. K Tel Aviv, Israel RÉGINE GAUCHER MAA Project Leader, BIML
 
 ILAC MRA and ILAC ARC In order to facilitate the acceptance of tests and measurements performed by accredited laboratories, in 2002 the International Laboratory Accreditation Cooperation (ILAC) draw up a Mutual Recognition Arrangement (MRA), the aim of which is to have test and/or calibration certificates issued by an accredited laboratory accepted internationally.
 

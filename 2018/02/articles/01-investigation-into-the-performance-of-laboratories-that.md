@@ -64,9 +64,7 @@ weighing test using a load of 2 kg eccentrically placed; weighing tests for tare
 
 a) tare at 2 kg: 0, 0.5 g, 500 g, 1 kg, 2 kg and 4 kg;
 
-- tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
-
-b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. VERIFICATION IN ROMANIA Investigation into the performance of laboratories that carry out verifications in legal mass metrology ADRIANA VÂLCU Regional Directorate of Legal Metrology, Bucharest FăNEL IACOBESCU Romanian Bureau of Legal Metrology, Bucharest ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
+b) tare at 4 kg: 0, 0.5 g, 500 g, 1 kg, 1.5 kg and 2 kg. The maximum permissible errors (MPEs) of NAWI for increasing and decreasing loads (expressed in verification scale intervals “e”) are given in Table 1 [1]. ROBERTA TODOR Regional Directorate of Legal Metrology, Bucharest STERICă BAICU National Institute of Metrology, Bucharest 5 The content of the paper was presented at the 18th International Metrology Congress which took place in Paris in September 2017
 
 ### 2.3 Participating laboratories
 
@@ -88,6 +86,8 @@ for the weighing test in Table 3, laboratory No. 5 has 2 outliers (at 0.5 g and 
 
 for the weighing test using a tare:
 
+- tare at 2 kg: laboratory No. 5 has a straggler for 0.5 g net load;
+
 - tare at 4 kg: laboratory No. 5 has a straggler at 0.5 g net load and an outlier at 500 g net load.
 
 Table 4 Results obtained by each laboratory during the weighing tests for net loads Table 4a Tare at 2 kg Table 4b Tare at 4 kg Table 5 Results obtained by the participants for the eccentricity test Table 6 Results obtained by the participants for the repeatability test
@@ -102,21 +102,19 @@ Table 3 presents the results obtained by each participating laboratory for the w
 
 Tables 4a and 4b present the results obtained by each laboratory for the weighing tests for net loads using a tare of 2 kg and 4 kg respectively. Table 5 shows the results obtained by each participant for the eccentricity test and Table 6 shows the results for the repeatability test.
 
-9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
+## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in quantitative proficiency testing and was based on the “z” score.
-
-## 4 Calculation of the performance criteria
 
 The performance of the participating laboratories was calculated according to the statistical methods used in the quantitative proficiency testing and was based on the “z” score which was calculated for every test (accuracy, repeatability, eccentricity and tare) and for each load provided in the PT protocol using the following formula:
 
 Where:
 
+xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
+
 Depending on the tests performed on the balance, the calculation for X and were carried out as follows: a) for accuracy and tare tests, where 2 measurements were performed for each load, the basic method for determining the repeatability and reproducibility of a standard measurement method according to [2] was used. In this case, the standard deviation for the proficiency assessment, spt , was calculated according to [3], as follows:
 
 where:
-
-xi represents the result (or the average of the results) reported by a participant for the measurement, X is the assigned value, and s^ is the standard deviation for the proficiency assessment.
 
 sR and sr represent the reproducibility and repeatability standard deviations, m is the number of replicate measurements each participant is to perform in a round of the proficiency testing scheme. The assigned value for this case was based on the results reported by all the participants and consisted in their average.
 
@@ -125,8 +123,6 @@ b) for the eccentricity and repeatability tests, the standard deviation for the 
 The factor “3.0” represents an action limit for an evaluation with a “z” score and the MPEs of the balance are shown in Table 1.
 
 The assigned value X for case b) was calculated from the average of the RL/PL values obtained for each test (eccentricity and repeatability).
-
-Table 7 “z” score obtained by the participants for the accuracy test
 
 ## 5 Performance evaluation of participating
 
@@ -150,6 +146,10 @@ Table 9 presents the “z” score obtained by the participants for the eccentri
 
 Table 10 presents the “z” score obtained by the participants for the repeatability test, for 3000 g and 6000 g loads.
 
+Table 7 “z” score obtained by the participants for the accuracy test
+
+9 Table 8a “z” score obtained by the participants for the tare test, T = 2 kg Table 8b “z” score obtained by the participants for the tare test, T=4 kg Table 9 “z” score obtained by the participants for the eccentricity test Table 10 “z” score obtained by the participants for the repeatability test
+
 ### 5.2 Results for the “z” score in graphical form
 
 Figures 1 to 5 present the results for the “z” score, in graphical form, obtained by the participants for all the tests performed.
@@ -163,8 +163,6 @@ Laboratory No. 5 obtained 4 results with “2 &lt;| z | &lt;3” at the loads of
 Laboratory No. 8 obtained one result with “2 &lt;| z | &lt;3” at the load of 6 kg.
 
 From Table 8a, where the “z” score values for the accuracy test using a tare of 2 kg are presented, it can be seen that laboratory No. 5 has a “z” score greater than “2” at 0.5 g load. From Table 8b where the “z” score values for a tare of 4 kg are presented, it can be seen that lab No. 5 has a “z” score greater than “2” at 0.5 g and 500 g loads.
-
-for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 From Tables 9 and 10 where the values obtained by the participant laboratories for the “z” score for the eccentricity and repeatability tests are presented, it can be seen that all the results are correct because |z| ≤ 2.
 
@@ -187,6 +185,8 @@ for the accuracy test, two laboratories obtained results with questionable perfo
 laboratory No. 5 at 0.5 g. 500 g, 1 kg and 2 kg loads; laboratory No. 8 at 6 kg load.
 
 for the accuracy test using a tare of 2 kg, laboratory No.5 obtained a questionable performance result at 0.5 g load.
+
+for the accuracy test using a tare of 4 kg, laboratory No. 5 obtained results with questionable performance at 0.5 g and 500 g loads.
 
 Those participants whose results led to a “questionable” performance, which generated a “warning signal”, should analyze the reasons in order to remedy and correct them.
 

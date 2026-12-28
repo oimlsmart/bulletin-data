@@ -74,14 +74,6 @@ source_pdf: oiml_bulletin_july_2016.pdf
 series_continuation: true
 ---
 
-electricity meters,
-
-ELECTRICITY METERS Portable test equipment for residential utility meters Part 3: Wireless portable test equipment with load generator for electricity meters YOUNG-KAG BAN, Kepid Amstech, Republic of Korea YOUNG-MUN KWEON AND YOUNG DAE KIM, Metrology Industry Division, Korea Testing Certification (KTC), Republic of Korea 5 Figure 2 Components of the portable test equipment (error tester and load generator included) Figure 1 Components of the portable test equipment (error tester)
-
-![](../figures/fig-p006-01.png)
-
-![](../figures/fig-p006-02.png)
-
 - a current transformer (CT) to measure electrical current with clamps,
 
 - a sensor that comprises a potential transformer (PT) to measure voltage with voltage cables,
@@ -90,9 +82,15 @@ ELECTRICITY METERS Portable test equipment for residential utility meters Part 3
 
 - a display to show the test results.
 
-The specifications of the portable test equipment for electricity meters are given in Tables 1 and 2. The measurement capacity of the error tester ranges from 80 V to 300 V for voltage and from 50 mA to 120 A for current, which is suitable for a single-phase electricity meter. Precise measurement of DC influence with an accuracy of Class 0.2 is possible.
+electricity meters, 5 Figure 2 Components of the portable test equipment (error tester and load generator included) Figure 1 Components of the portable test equipment (error tester)
 
-The error tester, equipped with a switching power supply (SMPS), is immune to external noise and power surges in compliance with the IEC’s standards.
+![](../figures/fig-p006-01.png)
+
+![](../figures/fig-p006-02.png)
+
+The load generator of the testing equipment allows electricity meters to be removed from their installed areas and provides a power source and a load, thus making it possible to test and verify meters.
+
+The specifications of the portable test equipment for electricity meters are given in Tables 1 and 2. The measurement capacity of the error tester ranges from 80 V to 300 V for voltage and from 50 mA to 120 A for current, which is suitable for a single-phase electricity meter. Precise measurement of DC influence with an accuracy of Class 0.2 is possible.
 
 With a load generator, a tester can set the load as desired for on-site tests with a maximum capacity of 100 VA. The error tester and its components for portable electricity meters are shown in Figure 3.
 
@@ -106,9 +104,9 @@ Table 1 Specifications for the error tester Table 2 Specifications for the load 
 
 ![](../figures/fig-p007-01.png)
 
-The load generator of the testing equipment allows electricity meters to be removed from their installed areas and provides a power source and a load, thus making it possible to test and verify meters.
-
 The measuring unit includes a calculator and a sensor (pulse detector, PT, and CT). Users can check incoming data in the display transmitted from the measuring unit via Bluetooth.
+
+The error tester, equipped with a switching power supply (SMPS), is immune to external noise and power surges in compliance with the IEC’s standards.
 
 Table 3 shows the accuracy test results of a single electricity meter conforming to the test standards, which satisfies an accuracy of Class 0.2 or higher.
 

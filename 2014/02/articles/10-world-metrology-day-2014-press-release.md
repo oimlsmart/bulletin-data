@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2014-02-10
 issue: 2014/02
 seq: 10
-title: World Metrology Day 2014 - Press Release
-authors: []
+title: World Metrology Day 2014
+authors:
+- Press Release
 lang: en
 section: update
 kind: news
@@ -63,7 +64,11 @@ series_continuation: false
 
 54 Measurements and the 2014 global energy challenge Metrology World Metrology Day
 
-## 20 May www.worldmetrologyday.org
+![](../figures/fig-p055-01.png)
+
+![](../figures/fig-p055-02.png)
+
+![](../figures/fig-p055-03.png)
 
 Measurements and the global energy challenge Release:
 
@@ -73,10 +78,4 @@ May 20 is World Metrology Day, commemorating the anniversary of the signing of t
 
 Many measuring instruments are controlled by law or are subject to regulatory control, for example the scales used to weigh goods in a shop, instruments to measure environmental pollution, or meters used to bill energy. The International Organization of Legal Metrology (OIML) develops international Recommendations, the aim of which is to align and harmonize requirements for these types of instruments worldwide. World Metrology Day recognizes and celebrates the contribution of all the people that work in intergovernmental and national organizations throughout the year on behalf of all. Further information, including a message from the Directors, posters, and a list of events, is available at www.worldmetrologyday.org Contact: wmd@worldmetrologyday.org
 
-T Press release WORLD METROLOGY DAY 2014
-
-![](../figures/fig-p055-01.png)
-
-![](../figures/fig-p055-02.png)
-
-![](../figures/fig-p055-03.png)
+## 20 May www.worldmetrologyday.org

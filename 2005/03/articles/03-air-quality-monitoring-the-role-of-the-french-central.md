@@ -82,6 +82,8 @@ series_continuation: false
 
 In France, four institutions support the national air quality monitoring system:
 
+- The Ministry of the Environment which is responsible for drawing up the regulations and monitoring policy;
+
 - ADEME (Government Agency for Environment and Energy Management) which is mandated to coordinate the technical aspects of the monitoring system;
 
 - AASQA (Air Quality Monitoring Associations) which is a network of non profit-making associations approved by the Government and which establish monitoring measurements either at local, departmental or regional level; and
@@ -118,7 +120,7 @@ The role of the LCSQA structure is to:
 
 - Develop and harmonize the methods and the tools used in the local or regional laboratories; and
 
-- Take part in national and international standardization. AIR QUALITY MONITORING The role of the French Central Laboratory GILLES HERVOUËT Laboratoire National de Métrologie et d’Essais, Chef de la Division Métrologie Chimique Paris, France
+- Take part in national and international standardization. Paris, France
 
 ## 5 Traceability of measurements
 
@@ -132,8 +134,6 @@ One of the main roles of the LNE in the LCSQA structure is to ensure the good qu
 
 - To perform uncertainty analysis calculations.
 
-The national traceability chain is applied within the French territory and the distribution of the seven regional laboratories is represented in Fig. 2.
-
 ## 6 Description of the LCSQA national
 
 traceability chain Figure 1 shows the French calibration chain structure for measurements. Each metrological level is linked to an official body, which recognizes the quality of the calibrations and measurements.
@@ -145,6 +145,8 @@ Poids et Mesures): international comparisons by the Comité Consultatif pour la 
 At level 2, for the AASQA regional laboratories, the French accreditation body (COFRAC) delivers ISO 17025 accreditation for the calibrations. To date, the majority of the seven “level 2” laboratories are accredited by COFRAC.
 
 At level 3, for the measurement stations, the French Ministry of Ecology does not impose any accreditation but some AASQA stations nevertheless choose to be accredited.
+
+The national traceability chain is applied within the French territory and the distribution of the seven regional laboratories is represented in Fig. 2.
 
 The national calibration chain is a highly important tool to perform the data quality objectives fixed by European Directive 1999/30/EC. The whole of France is covered, and additional coverage for overseas departments is in progress for four pollutants: sulphur dioxide (SO2), nitrogen oxides (NO/NOX), carbon monoxide (CO) and ozone (O3). For benzene (C6H6), there is a direct transfer standard between Level 1 and Level 2 and calibration operations take place every three months. Figure 3 describes the metrological connection between the three levels of the traceability chain.
 
@@ -172,8 +174,6 @@ Figure 4 shows a schematic diagram of the national and regional levels implement
 
 At national level At national level, the two national organizations (Ministry of the Environment and the Agency for Environment and Energy Management) are the major actors in the monitoring of the air quality: the Ministry of the Environment is responsible for drawing up regulations and operating the air quality monitoring network, and the Agency for Environment and Energy Management is involved in the technical coordination of the research programs and studies.
 
-- The Ministry of the Environment which is responsible for drawing up the regulations and monitoring policy;
-
 The ADEME plays a role in harmonizing the metrology of measurement devices, the chain of data acquisition (acquisition stations, control language, central processors and the Air Quality Database host unit), and in data processing.
 
 - Mercury (Hg) At local level The 38 certified monitoring organizations consist of four types of partners: national government, the territorial communities, the emitters (carriers, industrial establishments, etc.) and the AASQA organizations.
@@ -193,8 +193,6 @@ The second daughter Directive (2000/69/EC) relating to limit values for benzene 
 The third daughter Directive relating to ozone (2002/3/EC) was adopted on 12 February 2002 and sets long-term objectives equivalent to the World Health Organization’s guideline values and target values for ozone in ambient air to be attained where possible by 2010.
 
 The fourth and final daughter Directive (2004/107/EC) relating to arsenic, cadmium, mercury, nickel and polycyclic aromatic hydrocarbons in ambient air was adopted on December 2004.
-
-- 4 pollutants (SO2, NO2, O3, particles);
 
 The French Air Act and implementation decrees The adoption of a new French Air Act on 30 December 1996 and its implementation decrees gave a new impulse to the assessment and management of air quality in France, setting the preventive, monitoring, reduction or suppression of atmospheric pollution objectives and the goals for preserving air quality. As an example, the “Monitoring” part indicated that monitoring equipment must be installed:
 
@@ -238,6 +236,10 @@ Nevertheless, some specific pollutants can be monitored in the regional areas co
 
 - Pesticides
 
+## 11 Various instruments
+
+Nationally used devices for monitoring the ambient air quality are equipped with tools complementary to the measurements of traditional parameters (SO2, NO/NOX, CO, O3, etc.). In particular, the national air quality network is equipped with:
+
 - Passive samplers (more than 1000 sites investigated in 2001)
 
 - Mobile labs: 1 unit per region
@@ -253,6 +255,8 @@ As is the case for all aggregate indicators of the same kind, the ATMO index is 
 - In urban and suburban sites;
 
 - Daily;
+
+- 4 pollutants (SO2, NO2, O3, particles);
 
 - 2 urban sites per pollutant;
 
@@ -279,7 +283,3 @@ Moreover, it will have to pay attention to new subjects of concern:
 - Maintaining a high level of confidence in all measurements: classical and new pollutants. The LCSQA has now reached a level of maturity which enables the operational structure to acquire a real identity with the national systems for monitoring the quality of ambient air. Its technical bases are now solid and reliable. Nevertheless, the LCSQA has to deploy its competences in a national context where financial resources are limited.
 
 Today, important work is being carried out to give to the LCSQA a new national and international dimension. K
-
-## 11 Various instruments
-
-Nationally used devices for monitoring the ambient air quality are equipped with tools complementary to the measurements of traditional parameters (SO2, NO/NOX, CO, O3, etc.). In particular, the national air quality network is equipped with:

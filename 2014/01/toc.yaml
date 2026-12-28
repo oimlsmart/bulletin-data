@@ -31,9 +31,10 @@ articles:
 - seq: 2
   pubid: OIML Bulletin 2014-01-02
   slug: conformity-assessment-using-monte-carlo-methods-jos-g-m
-  title: Conformity assessment using Monte Carlo methods - Jos G.M. van der Grinten
-    and Alex M. van der Spek
-  authors: []
+  title: Conformity assessment using Monte Carlo methods
+  authors:
+  - Jos G.M. van der Grinten
+  - Alex M. van der Spek
   lang: en
   section: null
   kind: article
@@ -139,8 +140,7 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2014-01-08
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2013.09-2013.11
-    Report: 16th International Congress of Metrology'
+  title: OIML Systems Basic and MAA Certificates registered 2013.09–2013.11
   authors: []
   lang: en
   section: update
@@ -160,7 +160,10 @@ articles:
   slug: announcement-9th-international-symposium-metrology-2014-june
   title: 'Announcement: 9th International Symposium: Metrology 2014 (June 2014, Cuba)
     Report: 48th CIML Meeting'
-  authors: []
+  authors:
+  - The National Bureau of Standards
+  - the Ministry of Science
+  - the Environment
   lang: en
   section: update
   kind: news

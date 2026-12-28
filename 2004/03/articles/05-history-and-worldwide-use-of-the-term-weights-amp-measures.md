@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2004-03-05
 issue: 2004/03
 seq: 5
-title: History and worldwide use of the term “Weights &amp; Measures”
-authors: []
+title: History and worldwide use of the term “Weights & Measures”
+authors:
+- Detlev Mencke
 lang: en
 section: evolutions
 kind: article
@@ -61,9 +62,17 @@ In Germany there was for a long time great confusion as to the units used. For e
 
 Based on the knowledge that the term “weights and measures” is used in many countries, and based on the fact that the author of this article made contact with many persons worldwide, it was his idea eight years ago to find out and compile a list of terms used in languages other than German, English and French. The result of the collection will be discussed later.
 
-TERMINOLOGY History and worldwide use of the term “Weights and Measures”
+## The result
 
-DR. DETLEV MENCKE
+Kara Sea – Eastern Foot of the Urals – Mugodzhar Hills – Emba River – Northern Shore of the Caspian Sea
+
+- Kuma River – Kumo-Manych Depression – Manych River – Sea of Azov – Kerch Strait – Black Sea – Bosporus – Sea of Marmara – Dardanelles – Sporades (easterly of Lesbos to Rhodes) – Mediterranean (southerly of Crete and Malta) – Strait of Gibraltar – Atlantic Ocean.
+
+So the Caucasus region, Cyprus and Greenland are not parts of Europe. It is said that the people in the Caucasus region use about 60 different languages and dialects.
+
+On the basis of several publications concerning languages (for instance [3] and [4]) a list of 65 living European Languages was compiled. In this case, Latin is a living language, because it is the official language of the Vatican. The regions which relate to these languages (for instance those with the Gagauz, Yurak and Zyryan), will be explained later (see table below).
+
+Germanic Romance Slav Finno-Ugric Danish Catalan Belorussian Cheremis Dutch-Flemish French Bulgarian Estonian English Friulian Croatian Finnish Faeroese Galician Czech Hungarian Frisian Gascon Kashubian Karelian High German Italian Macedonian Lappish/Saamic Icelandic Latin Polish Mordvin Luxemburgian Occitan Russian Udmurt Norwegian Portuguese Serbian Zyryan Swedish Provençal Slovak Yiddish Romanian Slovene Romansh Sorbian Sardinian Ukrainian Spanish Celtic Turkish Baltic Other Languages Breton Bashkir Latvian Albanian Irish Gaelic Chuvash Lithuanian Basque Scottish Gaelic Gagauz Greek Welsh Kazakh Maltese Tatar Romany Turkish Yurak
 
 Sources The author was a member of several committees, subcommittees and working groups of the OIML, ISO and CEN. In addition he participated in some OIML seminars outside of Europe. On each occasion during the last eight years when he met colleagues from other countries (members of authorities and members of industry) he asked them to add to his list of languages.
 
@@ -78,20 +87,6 @@ For the time being, the collection of the term “weights and measures” in dif
 41 languages and dialects from members of authorities 30 languages and dialects from members of industry 4 languages with the help of television 3 languages from the Hanover Fair 78 collected (known) languages and dialects 9 unknown languages 87 listed languages and dialects Geographical sequence The languages and dialects are numbered from 01 to 87. Numbers 01 to 59 and 61 to 75 belong to the European languages and dialects category. Number 60 is used for Kirgiz, the language in Kirghizstan, which is located outside of Europe, but close to Kazakhstan. The latter belongs partly to Europe and partly to Asia (see the above-mentioned borderline). Numbers 76 to 87 belong to the collected non-European languages category.
 
 The location of the region inside which people with a special language or dialect live is shown on the Map of Europe. Starting with number 01 for Germany (the author’s homeland), the sequence follows a zigzag line European languages The biggest problem at the outset of this project was to reduce the great number of languages (more than 6000 languages and numerous dialects are used worldwide) to a reasonable number. The result of this restriction was the reduction to only those languages which are spoken in Europe (with some additional interesting languages such as Chinese and Japanese). The next problem was the definition of the Area of Europe. As mentioned in “The New Encyclopædia Britannica” [3], the following borderline was used:
-
-Kara Sea – Eastern Foot of the Urals – Mugodzhar Hills – Emba River – Northern Shore of the Caspian Sea
-
-- Kuma River – Kumo-Manych Depression – Manych River – Sea of Azov – Kerch Strait – Black Sea – Bosporus – Sea of Marmara – Dardanelles – Sporades (easterly of Lesbos to Rhodes) – Mediterranean (southerly of Crete and Malta) – Strait of Gibraltar – Atlantic Ocean.
-
-So the Caucasus region, Cyprus and Greenland are not parts of Europe. It is said that the people in the Caucasus region use about 60 different languages and dialects.
-
-On the basis of several publications concerning languages (for instance [3] and [4]) a list of 65 living European Languages was compiled. In this case, Latin is a living language, because it is the official language of the Vatican. The regions which relate to these languages (for instance those with the Gagauz, Yurak and Zyryan), will be explained later (see table below).
-
-Germanic Romance Slav Finno-Ugric Danish Catalan Belorussian Cheremis Dutch-Flemish French Bulgarian Estonian English Friulian Croatian Finnish Faeroese Galician Czech Hungarian Frisian Gascon Kashubian Karelian High German Italian Macedonian Lappish/Saamic Icelandic Latin Polish Mordvin Luxemburgian Occitan Russian Udmurt Norwegian Portuguese Serbian Zyryan Swedish Provençal Slovak Yiddish Romanian Slovene Romansh Sorbian Sardinian Ukrainian Spanish Celtic Turkish Baltic Other Languages Breton Bashkir Latvian Albanian Irish Gaelic Chuvash Lithuanian Basque Scottish Gaelic Gagauz Greek Welsh Kazakh Maltese Tatar Romany Turkish Yurak
-
-Column 1 Sequence number Column 2 English name of the language or dialect Column 3 Explanation (see table below) Column 4 Linguistic Group or Family (see table below) Column 5 Term “weights and measures” in that language or dialect Please refer to the following page for further details. counter-clockwise from West to South and from East to North. The map does not show how many people in that region speak the language or dialect.
-
-The result The tables on the following pages show the term “weights and measures” in many languages and dialects. The table columns have the following meanings:
 
 ## 01 High German — Berlin
 
@@ -169,6 +164,10 @@ The result The tables on the following pages show the term “weights and measur
 
 ## 38 Bulgarian — Sofia
 
+Code numbers for languages
+
+The tables on the following pages show the term “weights and measures” in many languages and dialects. The table columns have the following meanings:
+
 ## 39 Macedonian — Skopje
 
 ## 40 Albanian — Tirana
@@ -245,7 +244,7 @@ The result The tables on the following pages show the term “weights and measur
 
 ## 76 Eskimo/Innuit — –
 
-Code numbers for languages
+Column 1 Sequence number Column 2 English name of the language or dialect Column 3 Explanation (see table below) Column 4 Linguistic Group or Family (see table below) Column 5 Term “weights and measures” in that language or dialect Please refer to the following page for further details. counter-clockwise from West to South and from East to North. The map does not show how many people in that region speak the language or dialect.
 
 Abbr. Column 3 – Explanation
 
@@ -267,13 +266,13 @@ in Switzerland
 
 Russian Federation
 
+Russian Federation
+
+Russian Federation
+
 ## 8 Language of the Komi in the
 
-Russian Federation
-
 ## 9 Language of the Nerzs in the
-
-Russian Federation
 
 ## 10 Mandarin-Chinese
 

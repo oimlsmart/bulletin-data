@@ -2,9 +2,13 @@
 pubid: OIML Bulletin 2011-04-03
 issue: 2011/04
 seq: 3
-title: Areas of leather measured for the first time according to OIML R 136 - Rudolf
-  Mascherek, Ingo Lohse, Frank Püschel, Michael Krystek, and Jürgen Hirsch
-authors: []
+title: Areas of leather measured for the first time according to OIML R 136
+authors:
+- Rudolf Mascherek
+- Ingo Lohse
+- Frank Püschel
+- Michael Krystek
+- Jürgen Hirsch
 lang: en
 section: technique
 kind: article
@@ -69,19 +73,15 @@ OIML R 136 [1] describes in detail the technical requirements for area measuring
 
 ## Introduction
 
-Detailed procedure The Society for the Promotion of Applied Computer Science (Gesellschaft für angewandte Informatik (GFaI)) has presented to the Physikalisch-Technische Bundesanstalt (PTB) an area measuring machine for leather which aims to meet these high requirements.
+## Detailed procedure
+
+The Society for the Promotion of Applied Computer Science (Gesellschaft für angewandte Informatik (GFaI)) has presented to the Physikalisch-Technische Bundesanstalt (PTB) an area measuring machine for leather which aims to meet these high requirements.
 
 The machine of the type LQScan 1809 (see Fig. 1) allows areas of up to 162 dm² and material thicknesses of up to 5 mm to be measured, the leather type being of no importance for fully automated measurements.
 
-The type LQScan 1809 leather measuring machine presented is scaleable, i.e. it is possible to use multiples of the system width (450 mm in this case). The model tested at the PTB contains two basic modules, allowing leather to be measured up to a width of 900 mm. The length of the area to be determined amounts to a maximum of 1800 mm. The leather measuring machine is based on a system composed of a transmitted light unit and cameras having a resolution of 1280 × 1024 pixels. With the transmitted light procedure, the contour of the leather is determined without contact, and the area is determined from the measurement values by means of special evaluation software (see Fig. 2). Up to 16 cameras detect the contour points of the leathers in the respective observation area. This technique allows leather types of any color with a translucence below 10 % in the spectrum of visible light to be measured. LEATHER MEASUREMENT Areas of leather measured for the first time according to OIML R 136 RUDOLF MASCHEREK, INGO LOHSE, FRANK PÜSCHEL, MICHAEL KRYSTEK, AND JÜRGEN HIRSCH, PTB, Germany 13 Fig. 1 Design of the area measuring machine, type LQScan 1809 Cameras Speed measurement Laserscanner Laserscanner Control Frequency Converter Printer Touchscreen Transmitted Light Conveyor PC
+The type LQScan 1809 leather measuring machine presented is scaleable, i.e. it is possible to use multiples of the system width (450 mm in this case). The model tested at the PTB contains two basic modules, allowing leather to be measured up to a width of 900 mm. The length of the area to be determined amounts to a maximum of 1800 mm. The leather measuring machine is based on a system composed of a transmitted light unit and cameras having a resolution of 1280 × 1024 pixels. With the transmitted light procedure, the contour of the leather is determined without contact, and the area is determined from the measurement values by means of special evaluation software (see Fig. 2). Up to 16 cameras detect the contour points of the leathers in the respective observation area. This technique allows leather types of any color with a translucence below 10 % in the spectrum of visible light to be measured. PTB, Germany 13 Fig. 1 Design of the area measuring machine, type LQScan 1809 Cameras Speed measurement Laserscanner Laserscanner Control Frequency Converter Printer Touchscreen Transmitted Light Conveyor PC
 
 ![](../figures/fig-p014-01.png)
-
-## Conclusions
-
-The type LQScan 1809 area measuring machine meets the specified technical requirements. The test procedures selected and this technical measurement principle allow both soft and hard leather to be measured in such a way that the differentiation of the Fig. 6 Deviation from the nominal value in the case of three representative test objects
-
-![](../figures/fig-p017-01.png)
 
 14 Fig. 2 Schematic view of the measurement principle Fig. 3 Photo of the test object used “leather07”
 
@@ -96,8 +96,6 @@ Fig. 4 x-y coordinates of the reference leather area “leather07”
 To test a machine for measuring the areas of leather within the scope of R 136, high demands had to be made on the quality of the reference areas to determine them exactly by means of independent procedures. To meet these challenges, some processes in the field of metrology and software application had to be newly developed.
 
 To determine as exact reference values as possible, in the first step the x-y coordinates (see Fig. 4) on the circumferences of the leather areas which clearly differ in their type, color, size and thickness, were measured (see also Fig. 3). The measurements were carried out under laboratory conditions (approx. 20 °C, 40 % relative air humidity) on a coordinate measuring machine (CMM) with optical probing. To approximately Fig. 5 Algorithm implemented in C programming language
-
-leather types made in OIML R 136-1 does not exert any influence on the result and that the error limit of ± 1 % required according to R 136 is clearly understepped. Another metrological property is the thickness measurement of the leather areas, which R 136 does not cover. In addition, the high-resolution optics and the special evaluation software allow defects to be detected and localized - an important auxiliary means for quality assurance and the optimal cut-out of exclusive materials. Discussions and, possibly, additional tests on the basis of these additional properties, are needed by industrial companies.
 
 reach the measurement uncertainties which are typical of CMMs in the micrometer or submicrometer range also for material measures of leather, parts of the CMM as well as the measuring strategy were adapted especially to the requirements.
 
@@ -118,6 +116,14 @@ The call of the C routine in the main program is done by polyarea(n, x, y, &area
 The first measurements of the 12 leather areas (see also Fig. 3) were carried out at a room temperature of 20 °C and a relative air humidity of 35 %. According to R 136, measurements must, however, be carried out at temperatures and humidities which deviate by far from the so-called standard conditions (20 °C and 50 % relative air humidity). This requirement made it necessary to check both the reference leather areas and the leather measuring machine in climatically adjustable environments. To meet this requirement, measurements were carried out in a suitable and sufficiently A system consisting of a camera, a laser curtain and a thickness measuring unit determines the thickness of the object to be measured.
 
 A visualization of the measurement results for three different sized leather areas is to be used as an example of the evaluation of the OIML Recommendation (see Fig. 6): The chronological representation of the measurements performed shows a direct dependence of the area change on the total leather area. As expected, the large leather areas 07 and 10 showed the largest changes at the extreme conditions of temperature and relative humidity. The largest deviations were detected in the first third (measurements 0 to 120, temperature range 5 °C to 40 °C) and in the third third (measurements 195 to 285, temperature 40 °C and relative humidity 80 %). This influence also applies to leather area 05, where the area changes are, however, hardly measurable due to the small area.
+
+## Conclusions
+
+The type LQScan 1809 area measuring machine meets the specified technical requirements. The test procedures selected and this technical measurement principle allow both soft and hard leather to be measured in such a way that the differentiation of the Fig. 6 Deviation from the nominal value in the case of three representative test objects
+
+![](../figures/fig-p017-01.png)
+
+leather types made in OIML R 136-1 does not exert any influence on the result and that the error limit of ± 1 % required according to R 136 is clearly understepped. Another metrological property is the thickness measurement of the leather areas, which R 136 does not cover. In addition, the high-resolution optics and the special evaluation software allow defects to be detected and localized - an important auxiliary means for quality assurance and the optimal cut-out of exclusive materials. Discussions and, possibly, additional tests on the basis of these additional properties, are needed by industrial companies.
 
 ## Acknowledgement
 

@@ -68,9 +68,15 @@ Eleventh Conference without modification.
 
 ### 1.9 The Conference took note of a report presented by the President of the International
 
-Committee of Legal Metrology describing the activities of the Organization for the period 2001–2004.
+The Conference took note of a report concerning the activities of OIML Technical Committees and Subcommittees and requested the CIML to continue to monitor the situation and to find solutions in order to ensure a better distribution of technical responsibilities amongst OIML Member States.
 
-DECISIONS & RESOLUTIONS Twelfth International Legal Metrology Conference Berlin, Germany 26–29 October 2004
+The Conference took note of a report describing progress made with this activity since the establishment of the System in general and since the 11th Conference in particular, including the results of recent inquiries carried out among OIML Members and manufacturers.
+
+The Conference took note of a report concerning the results of various inquiries carried out by the BIML in order to ascertain the views of manufacturers and CIML Members concerning advisable developments of the System.
+
+The Conference took note of a report concerning the Development Council meeting held on 25 October and expressed its appreciation to the Chairperson for the work accomplished. The Conference noted in particular the report concerning the Forum: Metrology – Trade Facilitator held on 25 October 2004 and expressed its appreciation to the German Authorities for having organized this event.
+
+Committee of Legal Metrology describing the activities of the Organization for the period 2001–2004.
 
 ![](../figures/fig-p044-01.png)
 
@@ -138,41 +144,11 @@ The Conference invited the CIML President and BIML Director to work actively tow
 
 As a conclusion, the Conference requested the CIML to duly consider all the comments and proposals put forward during the Conference and to take appropriate measures in order to implement those that are considered as being most appropriate to improve OIML activities.
 
-- R 75-1 Heat meters. Part 1: General requirements (Edition 2002)
-
-- R 75-2 Heat meters. Part 2: Type approval tests (Edition 2002)
-
-- R 133 Liquid-in-glass thermometers (Edition 2002) Recommendations approved in 2002:
-
-- R 84 Platinum, copper, and nickel resistance thermometers (for industrial and commercial use) (Edition 2003)
-
-- R 134-1 Automatic instruments for weighing road vehicles in motion. Total vehicle weighing (Edition 2003) Recommendations approved in 2003:
-
-- R 48 Tungsten ribbon lamps for the calibration of radiation thermometers (Edition 2004)
-
-- R 49-1 Water meters intended for the metering of cold potable water. Part 1: Metrological and technical requirements (Edition 2003)
-
-- R 49-2 Water meters intended for the metering of cold potable water. Part 2: Test methods (Edition 2004)
-
-- R 52 Hexagonal weights - Metrological and technical requirements (Edition 2004)
-
-- R 61-1 Automatic gravimetric filling instruments. Part 1: Metrological and technical requirements - Tests (Edition 2004)
-
-- R 87 Quantity of product in prepackages (Edition 2004)
-
-- R 135 Spectrophotometers for medical laboratories (Edition 2004) Recommendation approved in 2004 by CIML postal approval:
-
-- R 111-1 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Part 1:
-
-Metrological and technical requirements (Edition 2004)
-
 ## 5 Work of OIML Technical Committees
 
 and Subcommittees
 
 ### 5.1 Work undertaken - State of progress
-
-The Conference took note of a report concerning the activities of OIML Technical Committees and Subcommittees and requested the CIML to continue to monitor the situation and to find solutions in order to ensure a better distribution of technical responsibilities amongst OIML Member States.
 
 ### 5.2 Implementation of Recommendations by
 
@@ -192,6 +168,34 @@ Recommendations approved in 2001:
 
 - R 16-2 Non-invasive automated sphygmomanometers (Edition 2002)
 
+- R 75-1 Heat meters. Part 1: General requirements (Edition 2002)
+
+- R 75-2 Heat meters. Part 2: Type approval tests (Edition 2002)
+
+- R 133 Liquid-in-glass thermometers (Edition 2002) Recommendations approved in 2002:
+
+- R 84 Platinum, copper, and nickel resistance thermometers (for industrial and commercial use) (Edition 2003)
+
+- R 134-1 Automatic instruments for weighing road vehicles in motion. Total vehicle weighing (Edition 2003) Recommendations approved in 2003:
+
+- R 48 Tungsten ribbon lamps for the calibration of radiation thermometers (Edition 2004)
+
+- R 49-1 Water meters intended for the metering of cold potable water. Part 1: Metrological and technical requirements (Edition 2003)
+
+- R 49-2 Water meters intended for the metering of cold potable water. Part 2: Test methods (Edition 2004)
+
+- R 52 Hexagonal weights - Metrological and technical requirements (Edition 2004)
+
+Metrological and technical requirements (Edition 2004)
+
+- R 61-1 Automatic gravimetric filling instruments. Part 1: Metrological and technical requirements - Tests (Edition 2004)
+
+- R 87 Quantity of product in prepackages (Edition 2004)
+
+- R 135 Spectrophotometers for medical laboratories (Edition 2004) Recommendation approved in 2004 by CIML postal approval:
+
+- R 111-1 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Part 1:
+
 ### 5.4 Draft Recommendations directly presented for
 
 sanctioning by the Conference The Conference sanctioned one new Recommendation Instruments for measuring the area of leathers (R 136).
@@ -204,8 +208,6 @@ Instruments
 
 ### 6.1 Report on the situation of the System
 
-The Conference took note of a report describing progress made with this activity since the establishment of the System in general and since the 11th Conference in particular, including the results of recent inquiries carried out among OIML Members and manufacturers.
-
 ### 6.2 Mutual Acceptance Arrangement (MAA)
 
 The Conference expressed its appreciation to the CIML for the setting up of the Mutual Acceptance Arrangement, and took note that this System will be implemented in 2005.
@@ -214,15 +216,11 @@ The Conference took note of proposals concerning the operation of the MAA and of
 
 ### 6.3 Other developments
 
-The Conference took note of a report concerning the results of various inquiries carried out by the BIML in order to ascertain the views of manufacturers and CIML Members concerning advisable developments of the System.
-
 The Conference confirmed the urgency of addressing the problem of conformity to type of measuring instruments.
 
 ## 7 Developing Countries
 
 ### 7.1 Report on activities for the period 2001–2004
-
-The Conference took note of a report concerning the Development Council meeting held on 25 October and expressed its appreciation to the Chairperson for the work accomplished. The Conference noted in particular the report concerning the Forum: Metrology – Trade Facilitator held on 25 October 2004 and expressed its appreciation to the German Authorities for having organized this event.
 
 ### 7.2 Guidelines for future activity
 
@@ -238,19 +236,45 @@ The Conference also decided to cease the activities of the current Development C
 
 budget from 2000 to 2003 and the estimates for 2004 The International Conference of Legal Metrology, HAVING EXAMINED the report on the management of the budget for the years 2000, 2001, 2002 and 2003;
 
+The International Conference of Legal Metrology, HAVING EXAMINED the report on the management of the budget for the years 2000, 2001, 2002 and 2003;
+
+NOTING that the budget was managed in conformity with the expenses necessary for carrying out the work of the Bureau and that the accuracy of the report has been certified by annual audits;
+
+NOTING that the respective functions assigned by the Convention to the President of the International Committee of Legal Metrology and to the Director of the International Bureau of Legal Metrology have been fulfilled;
+
+GIVES ITS DEFINITIVE DISCHARGE to the President of the Committee and to the Director of the Bureau for their management of the budget during the years mentioned above.
+
+### 8.2 Decisions related to the debts of certain
+
+countries The Conference adopted the following Resolution:
+
+The Conference adopted the following Resolution:
+
+NOTING that a large part of the holdings on December 31, 2003 consisted of debts owed by Member States;
+
+URGENTLY REQUESTS that those Member States that are in arrears with their contributions pay their debts as soon as possible; HAVING NOTED a report by the Director of the Bureau on the situation of certain Member States in arrears with their contributions, MAKES the following decisions:
+
+* D.P.R of Korea is permitted to remain a full Member of the OIML providing that:
+
+- its current contributions are paid, and
+
+- its arrears are progressively reimbursed over 10 years.
+
+- its arrears are progressively reimbursed over 10 years.
+
+The International Committee of Legal Metrology is requested to annually examine the situation of this country and take appropriate action in the event that these conditions are not met.
+
+* The International Committee of Legal Metrology is requested to annually examine the situation of any other Member State which might become more than three years late in the payment of its contributions and to report back about this at the Thirteenth Conference.
+
+The International Committee of Legal Metrology is requested to annually examine the situation of this Member State and take appropriate action in the event that these conditions are not met.
+
 * The outstanding contribution of Spain related to the year 1992 is considered to have been paid by this country.
 
 * Zambia will be permitted to become an OIML Corresponding Member providing that:
 
 - its current Corresponding Member fees are paid, and
 
-- its arrears are progressively reimbursed over 10 years.
-
 The conditions for the readmission of Zambia as a full Member State will be reconsidered when its arrears amount to less than 3 years’ contributions.
-
-The International Committee of Legal Metrology is requested to annually examine the situation of this country and take appropriate action in the event that these conditions are not met.
-
-* The International Committee of Legal Metrology is requested to annually examine the situation of any other Member State which might become more than three years late in the payment of its contributions and to report back about this at the Thirteenth Conference.
 
 ### 8.3 Revision of the OIML Financial Regulations
 
@@ -264,49 +288,23 @@ The Conference noted that the OIML Retirement scheme will be balanced for the pe
 
 The Conference noted that additional studies are necessary for assessing the rights of the Staff and the commitments of the Organization concerning the Retirement scheme and for examining how these commitments must be recorded in the Organization’s accounts.
 
-NOTING that the budget was managed in conformity with the expenses necessary for carrying out the work of the Bureau and that the accuracy of the report has been certified by annual audits;
-
-NOTING that the respective functions assigned by the Convention to the President of the International Committee of Legal Metrology and to the Director of the International Bureau of Legal Metrology have been fulfilled;
-
-GIVES ITS DEFINITIVE DISCHARGE to the President of the Committee and to the Director of the Bureau for their management of the budget during the years mentioned above.
-
-### 8.2 Decisions related to the debts of certain
-
-countries The Conference adopted the following Resolution:
-
-The International Conference of Legal Metrology, HAVING EXAMINED the report on the management of the budget for the years 2000, 2001, 2002 and 2003;
-
-NOTING that a large part of the holdings on December 31, 2003 consisted of debts owed by Member States;
-
-URGENTLY REQUESTS that those Member States that are in arrears with their contributions pay their debts as soon as possible; HAVING NOTED a report by the Director of the Bureau on the situation of certain Member States in arrears with their contributions, MAKES the following decisions:
-
-* D.P.R of Korea is permitted to remain a full Member of the OIML providing that:
-
-- its current contributions are paid, and
-
-- its arrears are progressively reimbursed over 10 years.
-
-The International Committee of Legal Metrology is requested to annually examine the situation of this Member State and take appropriate action in the event that these conditions are not met.
-
 The Conference instructed the CIML to undertake these studies and to report and make proposals to the Thirteenth Conference.
 
 ### 8.5 Budget for the financial period 2005–2008
 
 The Conference accepted (with one abstention) to consider the budgetary proposals as a whole and not in separate components.
 
-The Conference adopted the following Resolution:
-
 The International Conference of Legal Metrology, ACCEPTING the budgetary proposals of the Director of the International Bureau of Legal Metrology for the financial period beginning January 1, 2005 and ending December 31, 2008;
 
 APPROVES the fee structure and the budget for the Organization’s expenses annexed to these Decisions and Resolutions;
 
-INSTRUCTS the International Committee of Legal Metrology:
+INSTRUCTS the International Committee of Legal Metrology to annually review the situation of those Member States that benefit from a lower contributory class and requests the Committee to reallocate those Member States concerned to their normal contributory class as soon as their economic situation permits it.
 
 - to annually review the MAA fee structure approved above, and
 
 - to amend it as necessary in order to ensure a fair implementation of the MAA, without compromising the balance of implementation costs and income. INSTRUCTS the International Committee of Legal Metrology to take the necessary measures (such as calling for voluntary additional contributions or amending certain elements of the budget - with the exception of the Member State base contributory share and the Corresponding Member lump sum subscription fee) in the event that the inflation rate in France differs in a significant manner from the value used for determining the budget (i.e. 2 %) or in the event that other factors render a revision of the accepted budget appropriate;
 
-INSTRUCTS the International Committee of Legal Metrology to annually review the situation of those Member States that benefit from a lower contributory class and requests the Committee to reallocate those Member States concerned to their normal contributory class as soon as their economic situation permits it.
+INSTRUCTS the International Committee of Legal Metrology:
 
 ### 8.6 Status of OIML Publications
 

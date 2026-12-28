@@ -90,9 +90,9 @@ A project study DANIELA VAZ and ISABEL CASTANHEIRA, IPQ, Monte de Caparica, Port
 
 Refractometers are instruments which measure the refractive index of grape must before fermentation, using the phenomenon of light refraction or of total internal reflection of light. These instruments may also be used to measure the refractive index of sugar solutions and, possibly, of concentrated must. A means of predicting the alcoholic strength of the wine made from the must is thus available.
 
-However, to improve the accuracy of measurement results, the relationship between uncertainty budgets and maximum permissible errors (mpe’s) should be evaluated.
+Refractometers may ensure an appropriate level of credibility of measurement results on the condition that they are subject to legal metrological control. This can be achieved by complying with the requirements of OIML R 124 Refractometers for the measurement of the sugar content of grape must [1].
 
-- to improve the quality systems applied to national measurement standards; and
+However, to improve the accuracy of measurement results, the relationship between uncertainty budgets and maximum permissible errors (mpe’s) should be evaluated.
 
 This paper contributes to improving the understanding of uncertainty components when metrological control of refractometers is applied, and presents the methods used to prepare and certify the reference solutions employed as working standards. Evidence is also given of the traceability chain and of the links to national measurement standards.
 
@@ -116,21 +116,25 @@ Community legislation was put into force by a tabulation of the values of the re
 
 In the wine industry the sugar content of grape is determined by measuring the refractive index of the solution and referring the result to a standard curve. It is based on the principle of Abee refractometers where the adjustment was in agreement with ICUMSA and the relation between the concentration of sucrose in sucrose-water solutions and the refractive index n was established at a wavelength of 589 nm at a temperature of 20 °C.
 
-Refractometers may ensure an appropriate level of credibility of measurement results on the condition that they are subject to legal metrological control. This can be achieved by complying with the requirements of OIML R 124 Refractometers for the measurement of the sugar content of grape must [1].
+As a consequence, the refractometry method of measurement has resulted in the widespread use of the units of mass fraction, i.e. sugar (sucrose) content and % vol., i.e. ethanol content. Invariably, these units are used in routine industrial measurements.
+
+## Metrological control
+
+Refractometry has been designated as the reference method to measure the sugar content of grape must in Portugal. A survey of refractometer use for grape must REFRACTOMETRY - R 124 Uncertainty budgets and mpes in refractometry:
 
 was introduced in 1992. Since then all measuring systems used in the trade of grape for the wine industry must fulfil the performance requirements laid down by law; as a consequence, reliability of measurements is ensured. Therefore such instruments are traceable to national primary measurement standards. The refractometers used for this purpose must obtain pattern approval at IPQ and must pass initial and subsequent verifications (carried out by verification bodies). Refractometers located at wine cellars are checked once a year before the grapes are picked, the objective being to maintain the errors of the instruments as close as possible to the initial range. Within the framework of the Portuguese Metrological System, IPQ is also responsible for maintaining, disseminating and guaranteeing international traceability to SI units. For this purpose IPQ prepares national standards, from which secondary standards are derived and certified, which are disseminated for calibration in industry and government laboratories. The performance of this framework is assessed annually. Commercial laboratories which are accredited under the National Measurement System and which use nationally traceable reference solutions for instruments are subject to regular accuracy checks using nationally traceable reference standards. Traceability is assured by means of standard solutions which are produced gravimetrically from pure reagents and then disseminated. Sucrose is the indicated sugar, although hydrolyse of polysaccharides to hexose sugars (fructose and glucose) is very fast. Their disadvantage is that it is impossible to store these solutions, even for a few hours. As a consequence the sucrosewater solutions can be used neither as transfer standards, nor as reference solutions for checking the performance of the measuring system.
 
-As a consequence, the refractometry method of measurement has resulted in the widespread use of the units of mass fraction, i.e. sugar (sucrose) content and % vol., i.e. ethanol content. Invariably, these units are used in routine industrial measurements.
-
-Metrological control Refractometry has been designated as the reference method to measure the sugar content of grape must in Portugal. A survey of refractometer use for grape must REFRACTOMETRY - R 124 Uncertainty budgets and mpes in refractometry:
-
 Recently, legal metrology has addressed these needs through OIML Recommendation R 124. The OIML suggests the use of glucose solutions as transfer standards; these solutions are stabilized by adding allyl isothiocyanate and tartaric acid. The mass fraction of the glucose solution is determined using a standard refractometer calibrated at 20 °C with solutions of chemically pure saccharose prepared gravimetrically. In the case of glucose solutions, the values of temperature corrections are read from tables of saccharose, multiplied by 1.3. The standard uncertainty should not exceed 0.06 %.
 
-Preparation and certification of reference materials Due to the absence of international measurement standards, the solutions are prepared gravimetrically using sucrose from ultra pure water of 18 MΩ resistance. The weighing is performed on a calibrated balance; these calibrations are carried out regularly in accordance with the protocol validated by the mass department, ensuring traceability to the national mass standards. The temperature is monitored by thermometers calibrated by the Portuguese Primary Temperature Laboratory. The volumetric equipment used is calibrated by the National Metrology Laboratory and is used to express the uncertainty in the reference materials, either in mass fraction or in volumetric concentration units.
+## Preparation and certification of reference materials
+
+Due to the absence of international measurement standards, the solutions are prepared gravimetrically using sucrose from ultra pure water of 18 MΩ resistance. The weighing is performed on a calibrated balance; these calibrations are carried out regularly in accordance with the protocol validated by the mass department, ensuring traceability to the national mass standards. The temperature is monitored by thermometers calibrated by the Portuguese Primary Temperature Laboratory. The volumetric equipment used is calibrated by the National Metrology Laboratory and is used to express the uncertainty in the reference materials, either in mass fraction or in volumetric concentration units.
 
 The preparation of the solution is performed in steady ambient conditions under normal atmospheric pressure and at a temperature close to 20 °C. In order to avoid temperature corrections, all the reagents and glassware are placed inside the room some time beforehand so that they attain ambient laboratory conditions. The humidity conditions are set at 50 % ± 10 % in order to prevent systematic errors during the weighing. For humidity values higher than 60 %, some sugar hydration can occur. The concentration of glucose can be expressed as: The uncertainty evaluation of a typical solution is shown in Tables 1 through 4 (see page 10).
 
-Calibration of the measuring system The glucose solutions are used as transfer standards. The same facilities are used to prepare glucose and sucrose-water solutions. The refractive index of the glucose-water solution is determined in a measuring system calibrated by means of a sucrose-water solution. As calibration is defined as a set of operations that establish, under specified conditions, the relationship between values of quantities indicated by a measuring instrument and values represented by a material measure or a reference material, this is the key step in obtaining metrological control in order to assure traceable links [5]. The calibration model chosen can then be inverted to be used to convert response data from the solutions(s) to be certified into the same units as the standards used for calibration [6]. For the application as described, rigorous statistical control is vital, and therefore indirect determination is not recommended. A typical calibration curve is shown in Fig. 1. Based on these data, which are inverted prior to fitting, a quadratic equation was chosen as a calibration function whose coefficients are b2 = 7.41 × 10-6, b1 = 1.369 × 10-3 and 1 000 × mC6H12O6 × PC6H12O6 Vf × MC6H12O6 CC6H12O6 =
+## Calibration of the measuring system
+
+The glucose solutions are used as transfer standards. The same facilities are used to prepare glucose and sucrose-water solutions. The refractive index of the glucose-water solution is determined in a measuring system calibrated by means of a sucrose-water solution. As calibration is defined as a set of operations that establish, under specified conditions, the relationship between values of quantities indicated by a measuring instrument and values represented by a material measure or a reference material, this is the key step in obtaining metrological control in order to assure traceable links [5]. The calibration model chosen can then be inverted to be used to convert response data from the solutions(s) to be certified into the same units as the standards used for calibration [6]. For the application as described, rigorous statistical control is vital, and therefore indirect determination is not recommended. A typical calibration curve is shown in Fig. 1. Based on these data, which are inverted prior to fitting, a quadratic equation was chosen as a calibration function whose coefficients are b2 = 7.41 × 10-6, b1 = 1.369 × 10-3 and 1 000 × mC6H12O6 × PC6H12O6 Vf × MC6H12O6 CC6H12O6 =
 
 Variable Estimate Uncertainty Distribution Standard Sensitivity Contribution Xi xi uncertainty u(xi ) coefficient ci ui (y) Repeatability 460.001 3.00 × 10-4 Normal 3.00 × 10-4 1 3.00 × 10-4 Resolution 0 1.00 × 10-4 Rectangular 5.77 × 10-5 1 5.77 × 10-5 m 460.001 3.11 × 10-4 Variable Estimate Uncertainty Distribution Standard Sensitivity Contribution Xi xi uncertainty u(xi ) coefficient ci ui (y) C 72.0642 0.0008 Rectangular 4.62 × 10-4 6 2.77 × 10-3 H 12.096 0.00007 Rectangular 4.04 × 10-5 12 4.85 × 10-4 O 95.9964 0.0003 Rectangular 1.73 × 10-4 6 1.04 × 10-3 C6H12O6 180.1566 3.00 × 10-3 Variable Estimate Uncertainty Distribution Standard Sensitivity Contribution Xi xi uncertainty u(xi ) coefficient ci ui (y) Specification 2 000 ml 0.6 Triangular 0.24 1 0.24 Repeatability 0 0.0062 Normal 0.0062 1 0.0062 Temperature 0 0.00525 Rectangular 0.0030 1 0.0030 Volume 2 000 ml 0.24 Variable Estimate Uncertainty Distribution Standard Sensitivity Contribution Xi xi uncertainty u(xi ) coefficient ci ui (y) P 0.999 0.001 Rectangular 5.77 × 10-4 1.28 7.37 × 10-4 m 460.001 3.11 × 10-4 Normal 3.11 × 10-4 2.77 10-3 8.62 × 10-4 V2 000 0.24 Normal 0.24 – 6.38 10-4 1.56 × 10-4 M 180.1566 3.00 × 10-3 Normal 3.00 × 10-4 – 7.08 10-3 2.12 × 10-2 C 1.275 × 10-3 0.021 × 10-3 Table 1 Calculation of combined standard uncertainty of m Table 2 Calculation of combined standard uncertainty of M Table 3 Calculation of combined standard uncertainty of Vf Table 4 Calculation of combined standard uncertainty of Cstock Fig. 1 Typical calibration curve 0 10 20 30 40 50 60 70 80 1.48 1.46 1.44 1.42 1.40 1.38 1.36 1.34 1.32 Refractive index Concentration (% by wt)
 
@@ -170,8 +174,6 @@ The nature of wine and its commercial significance indicates the importance of r
 
 In Portugal, regulations implemented for refractometers have led to better guarantees in trade. All the factors involved can be well tested using a glucose solution as the reference. Glucose solutions prepared according to the method indicated by OIML R 124 ensure the availability of accurate, repeatable and reproducible analytical procedures. The solutions allow the correct implementation of national regulations. International comparability of the results and their traceability according to the GUM concept provide a tool for harmonization of test results, support to laboratory accreditation, and last but not least, allow compliance limits to be set up with uncertainty contribution.
 
-- national regulations.
-
 ## References
 
 [1] OIML R 124 Refractometers for the measurement of the sugar content of grape must, 1997
@@ -209,34 +211,6 @@ The first drafts of a European measuring instruments directive date back to 1991
 e v o l u ti o n s
 
 Annex Chap- Kind of measuring instrument Declaration of conformity numbering ter according to module MI-001 Water meters B + F / B + D / H1 MI-002 Gas meters B + F / B + D / H1 MI-003 Active electrical energy meters and measurement transformers B + F / B + D / H1 MI-004 Heat meters (meters and sub-assemblies) B + F / B + D / H1 MI-005 Measuring systems for the continuous and dynamic measurement of quantities of liquids other than water
-
-- for mechanical or electromechanical systems B + F / B + E / B + D / G / H1
-
-- for electronic systems or systems containing software B + F / B + D / G / H1 MI-006 I Automatic weighing instruments (specific requirements for all) II Automatic catchweighers
-
-- for mechanical or electromechanical instruments F1 / E1 / D1 / B + F / B + E / B + D / G / H
-
-- for electronic instruments containing software B + F / B + D / G / H1 III Automatic gravimetric filling instruments
-
-- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
-
-- for electronic instruments containing software B + F / B + D / G/ H 1 IV Discontinuous totalizers
-
-- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
-
-- for electronic instruments or instruments containing software B + F / B + D / G / H1 V Continuous totalizers
-
-- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
-
-- for electronic instruments or instruments containing software B + F / B + D / G / H1 VI Automatic rail weighbridges
-
-- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
-
-- for electronic instruments or instruments containing software B + F / B + D / G / H1 MI-007 Taximeters B + F / B + D / H1 MI-008 Material measures I Material measures of length A1 / D1 / E1 / F1 / B + E / B + D / G / H II Capacity serving measures A1 / D1 / E1 / F1 / B + E / B + D / H MI-009 Dimensional measuring instruments I Requirements com mon to all dimensional measuring instruments F1 / E1 / D1 / B + E / B + D / G / H
-
-- for mechanical or electromechanical instruments B + F / B + D / G / H1
-
-e v o l u ti o n s
 
 ## 2 Objectives in terms of economic policy
 
@@ -312,13 +286,13 @@ Module description Declaration of conformity based on A Internal production cont
 
 the basic and measuring instrument-specific requirements and were subjected to conformity assessment. If, however, they find out that the requirements have not been met in a systematic manner (and not only occasionally), the Commission must immediately be informed of the measures taken; grounds must be given for the decision. The decision may be that the instruments are withdrawn from the market, and that the further placing on the market or putting into use is prohibited or limited.
 
-## 4 Structure of the MID
-
-It was originally the Commission’s intention to present a directive for measuring instruments which (as for other regulated products) primarily harmonizes the procedure for market access, leaving the technical specifications largely to the standardization bodies or to the OIML. Only at a relatively late date could hearings before the Commission show that for the use of measuring instruments not only the objective of free access to the market but also some other goals are to be taken into account. These - particularly consumer protection - had been largely neglected by previous draft directives. This protection goal manifests itself, among other things, in far-reaching safety of the measuring instruments from manipulation and as long a period of use as possible. 1 The MID takes account of consumer protection insofar as the Annexes relevant to metrology contain regulations which are to ensure that the measuring instruments are capable of complying with the maximum permissible errors over as long a period of use as possible. The e v o l u ti o n s
-
 The Commission hears those concerned and then establishes whether the measures taken were justified, but it also ensures that the member states are informed about the course and the results of the project.
 
 If a member state establishes that the CE mark and the additional metrological mark have unlawfully been affixed to a measuring instrument, it will bind the manufacturer or his agent having residence in the Community to remedy this situation. This has to take place under specified conditions which have been fixed by the member state in question. If no corrections are made, the member state will take all measures it considers fit. How these targets can practically be achieved has to be clarified in further discussions.
+
+## 4 Structure of the MID
+
+It was originally the Commission’s intention to present a directive for measuring instruments which (as for other regulated products) primarily harmonizes the procedure for market access, leaving the technical specifications largely to the standardization bodies or to the OIML. Only at a relatively late date could hearings before the Commission show that for the use of measuring instruments not only the objective of free access to the market but also some other goals are to be taken into account. These - particularly consumer protection - had been largely neglected by previous draft directives. This protection goal manifests itself, among other things, in far-reaching safety of the measuring instruments from manipulation and as long a period of use as possible. 1 The MID takes account of consumer protection insofar as the Annexes relevant to metrology contain regulations which are to ensure that the measuring instruments are capable of complying with the maximum permissible errors over as long a period of use as possible. The e v o l u ti o n s
 
 ## 1 Correctness of operation within the legally defined maximum
 
@@ -336,11 +310,11 @@ The Conformity Assessment Annexes describe the eight modules of the relevant Dir
 
 The rather general formulations not only call for interpretation but in view of the potential heterogeneity of the notified bodies in Europe, might rather have the opposite effect.
 
+The last part of the MID contains the InstrumentSpecific Annexes. These not only list the respective kinds of measuring instruments but also assign to them those modules which the manufacturer can select for conformity assessment (cf. Table 2). In the case of material measures of length or automatic weighing instruments, for example, the selection can comprise up to eight modules. For capacity serving measures the MID allows the manufacturer to choose among seven modules. In practice however, this great number will be reduced to the procedure which from the administrative point of view is most simple and least expensive for the manufacturer.
+
 ## 5 MID proposals for “automatic
 
 weighing instruments”
-
-The last part of the MID contains the InstrumentSpecific Annexes. These not only list the respective kinds of measuring instruments but also assign to them those modules which the manufacturer can select for conformity assessment (cf. Table 2). In the case of material measures of length or automatic weighing instruments, for example, the selection can comprise up to eight modules. For capacity serving measures the MID allows the manufacturer to choose among seven modules. In practice however, this great number will be reduced to the procedure which from the administrative point of view is most simple and least expensive for the manufacturer.
 
 With the Directive 90/384/EEC for non-automatic weighing instruments [7], the Commission accounted for the first kind of measuring instruments harmonized in accordance with the new approach. For manufacturers of weighing instruments it implied that under certain boundary conditions they can themselves carry out “initial verification”. It is, however, bindingly prescribed that a notified body must first perform a type evaluation.
 
@@ -351,6 +325,34 @@ Chapter II Automatic catchweighers Chapter III Automatic gravimetric filling ins
 Module H1 (H) For all kinds of measuring instruments the Commission grants the manufacturer the option to decide - besides other modules - in favor of module H1. This is also valid for automatic weighing instruments. For the mechanical or electromechanical design of automatic catchweighers, module H and for other kinds of weighing instruments, modules H1 can be selected.
 
 This illustrates the Commission’s “program” for economic policy, i.e. to comply as far as possible with the manufacturer’s wishes as regards the liberalization of the “approval market”.
+
+- for mechanical or electromechanical systems B + F / B + E / B + D / G / H1
+
+- for mechanical or electromechanical instruments F1 / E1 / D1 / B + F / B + E / B + D / G / H
+
+- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
+
+- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
+
+- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
+
+- for mechanical or electromechanical instruments B + F / B + E / B + D / G / H1
+
+- for mechanical or electromechanical instruments B + F / B + D / G / H1
+
+e v o l u ti o n s
+
+- for electronic systems or systems containing software B + F / B + D / G / H1 MI-006 I Automatic weighing instruments (specific requirements for all) II Automatic catchweighers
+
+- for electronic instruments containing software B + F / B + D / G / H1 III Automatic gravimetric filling instruments
+
+- for electronic instruments containing software B + F / B + D / G/ H 1 IV Discontinuous totalizers
+
+- for electronic instruments or instruments containing software B + F / B + D / G / H1 V Continuous totalizers
+
+- for electronic instruments or instruments containing software B + F / B + D / G / H1 VI Automatic rail weighbridges
+
+- for electronic instruments or instruments containing software B + F / B + D / G / H1 MI-007 Taximeters B + F / B + D / H1 MI-008 Material measures I Material measures of length A1 / D1 / E1 / F1 / B + E / B + D / G / H II Capacity serving measures A1 / D1 / E1 / F1 / B + E / B + D / H MI-009 Dimensional measuring instruments I Requirements com mon to all dimensional measuring instruments F1 / E1 / D1 / B + E / B + D / G / H
 
 - for electronic instruments or instruments containing software II Length measuring instruments Modules as Chapter I III Area measuring instruments Modules as Chapter I IV Multidimensional measuring instruments Modules as Chapter I MI-010 Evidential breath analyzers B + F / G / H1 MI-011 Exhaust gas analyzers B + F / B + D / H1 e v o l u ti o n s Table 2 Choice of modules for specific kinds of measuring instruments
 
@@ -369,6 +371,8 @@ The harmonization takes place horizontally for individual kinds of measuring ins
 - 90/384/EEC e v o l u ti o n s
 
 - MID for Automatic Weighing Instruments; and
+
+- national regulations.
 
 Up to now, except for a committee draft OIML Recommendation, internationally harmonized standards for in-motion road vehicle weighing instruments are not available. Neither does the MID deal with them, so these measuring systems will continue to be governed by national regulations. This could also apply to the kinds of measuring instruments which are not directly covered by the EC Directives. Among these would be, for example, combined measuring instruments for the determination of the postage of packages for which multidimensional measuring instruments are combined with weighing instruments.
 
@@ -392,15 +396,17 @@ and for the state For some years, owing to the implementation of the Directive f
 
 [3] Directive of the European Parliament and the Council of June 22, 1998, on an information procedure in the field of standards and technical regulations - 98/34/EC
 
+[4] Resolution of the Council of July 22, 1993, on the technical harmonization guidelines for the modules to be used for the different phases of the conformity assessment procedure and the rules for the application and use of the EC conformity mark - 93/465/EEC About the author Hartmut Apel (born 1942), economist, pursued his studies of political economics at the Göttingen and Köln Universities. After long years spent in South America for an international organization of the United Nations and at the Federal Ministry for Economic Cooperation and Development in Bonn, he has been employed since 1975 with the Verification Department of the Physikalisch-Technische Bundesanstalt (PTB). Since 1995, he has been Head of the Legal Metrology Section.
+
+![](../figures/fig-p020-01.png)
+
 [5] Directive “A global concept for certification and testing” (F. No. C 267 of October 19, 1989, p. 3)
 
 [6] Kochsiek, M., Roesner, P., Schulz, W.: Harmonisierung des gesetzlichen Messwesens in Europa, PTBMitteilungen, vol. 1/93, p. 73 foll.
 
 [7] Directive for Non-automatic Weighing Instruments
 
-[4] Resolution of the Council of July 22, 1993, on the technical harmonization guidelines for the modules to be used for the different phases of the conformity assessment procedure and the rules for the application and use of the EC conformity mark - 93/465/EEC About the author Hartmut Apel (born 1942), economist, pursued his studies of political economics at the Göttingen and Köln Universities. After long years spent in South America for an international organization of the United Nations and at the Federal Ministry for Economic Cooperation and Development in Bonn, he has been employed since 1975 with the Verification Department of the Physikalisch-Technische Bundesanstalt (PTB). Since 1995, he has been Head of the Legal Metrology Section.
-
-![](../figures/fig-p020-01.png)
+## Conformity assessment
 
 21 Secretariat: — United States of America + BIML Chairman: — Sam Chappell Participation: ... Thirty-six delegates representing fifteen OIML Member States, one Corresponding Member, the OIML Development Council, one liaison organization and the BIML (see below) P-members: — Austria, Belgium, Brazil, P.R. of China, Finland, France, Germany, Japan, Netherlands, Poland, Russia, Sweden, Switzerland, United Kingdom, USA O-members: — Yugoslavia OIML Corresponding Member: ... Albania Liaison institution: — CECIP OIML Development Council: — Tunisia Discussion topics reported on:
 
@@ -409,14 +415,6 @@ and for the state For some years, owing to the implementation of the Directive f
 ## 2 Sixth Draft OIML document Mutual Acceptance
 
 Agreement on OIML Pattern Evaluation (MAA)
-
-## 3 Reports on ongoing projects
-
-## 3 Reports on ongoing projects
-
-## 4 Resolutions of the meeting
-
-## 4 Resolutions of the meeting
 
 Objective: To discuss the sixth draft OIML document Mutual Acceptance Agreement on OIML Pattern Evaluation and to review the state of progress of the work of OIML TC 3/SC 5 Conformity Assessment
 
@@ -450,6 +448,10 @@ on the MAA The sixth draft OIML document Mutual Acceptance Agreement on OIML Pat
 
 Additional points of clarification were agreed upon including clarifying that the supporting role of the BIML should be administrative and not technical and that the participants themselves or the CIML must resolve disputes. As with the OIML Certificate System, under the agreement English or French (or both) would be the language utilized in correspondence and test reports. Generally, the costs associated with establishing mutual confidence shall be borne by the participant receiving a benefit. The Secretariat will incorporate these and other changes in a 7th draft OIML document “MAA” that will be distributed to participating members for review and vote.
 
+## 3 Reports on ongoing projects
+
+## 3 Reports on ongoing projects
+
 Finally, brief reports were provided about other projects being developed within OIML TC 3/SC 5:
 
 - S. Chappell reported on the status of the task group, having representatives of France, Germany and the USA, on the Expression of measurement uncertainty as applied to legal metrology activities. A draft OIML document on this subject is planned for distribution to collaborating members for review and comment by September 2000. A meeting of the task group was to be held at the BIML on June 30.
@@ -460,15 +462,17 @@ Finally, brief reports were provided about other projects being developed within
 
 4 The Secretariat will draft “check lists” for self assessing the competence of issuing authorities and testing laboratories of potential participants in a Declaration of Mutual Confidence of an MAA according to and compatible with ISO/IEC Guide 65 and ISO/IEC 17025, respectively by November 30, 2000.
 
+## 4 Resolutions of the meeting
+
+## 4 Resolutions of the meeting
+
 ## 5 Comments will be accepted by the Secretariat up to
+
+August 31, 2000 on the application (interpretation) documents on accreditation and peer review for assessing the competence of potential participants in a Declaration of Mutual Confidence. In consideration of the comments received and the discussions at the meeting, the primary authors will prepare first committee drafts on the subjects for distribution by the Secretariat to collaborators for comment in November 2000.
 
 ## 1 The Secretariat will prepare minutes of the meeting
 
 and distribute them to collaborators within a month. Any additional comments on the 6th draft OIML document Mutual Acceptance Arrangement on OIML Type Evaluation (MAA) should be submitted in writing by August 31, 2000.
-
-August 31, 2000 on the application (interpretation) documents on accreditation and peer review for assessing the competence of potential participants in a Declaration of Mutual Confidence. In consideration of the comments received and the discussions at the meeting, the primary authors will prepare first committee drafts on the subjects for distribution by the Secretariat to collaborators for comment in November 2000.
-
-On the subject of the Measuring Instruments Directive, Daniel Hanekuyk told the Committee that the adopted text of the MID may appear in the Official Journal of the European Communities in August. Mr.
 
 ## 2 The Secretariat will request suggestions and input
 
@@ -480,7 +484,9 @@ the year to discuss the requirements and procedures for establishing and impleme
 
 3 The Secretariat will prepare a 7th draft OIML document on the MAA according to the comments presented at the meeting and those received in writing by August 31, 2000 and then distribute the draft MAA by mid October 2000 to collaborating members of OIML TC 3/SC 5 for comment and vote.
 
-OIML TC 9/SC 2 WG MEETING Automatic catchweighing instruments: Revision R 51 Teddington, 7–9 June 2000 KEN HANSELL, NWML (TC 9/SC 2 SECRETARIAT) Attendance: 15 delegates representing Belgium, People’s Republic of China, Denmark, France, Germany, Netherlands, Sweden, United Kingdom, BIML and CECIP Chairman: Martin Birdseye, NWML (International Director) Main discussion points:
+Automatic catchweighing instruments: Revision R 51 Teddington, 7–9 June 2000 KEN HANSELL, NWML (TC 9/SC 2 SECRETARIAT) Attendance: 15 delegates representing Belgium, People’s Republic of China, Denmark, France, Germany, Netherlands, Sweden, United Kingdom, BIML and CECIP Chairman: Martin Birdseye, NWML (International Director) Main discussion points:
+
+## OIML TC 9/SC 2 WG MEETING
 
 - the practicality and need for a zero-setting test;
 
@@ -502,17 +508,19 @@ Opening the meeting, Ian Dunmill (BIML) gave an update on the progress made by t
 
 There was also an understanding on the issues of static weighing and associated testing, and rounding error. The debate on the latter focused on the practical question of how to allow for rounding error on instruments without the facility to display to a high resolution in test mode. This issue was clearly understood, although there was no clear agreement. The secretariat was assigned the task of investigating various proposals, producing a 1 CD revision and reporting back to the working group.
 
+- zero setting tests are ineffective on these instruments and should be replaced by a functionality test;
+
 24 WELMEC Working Groups WG 2 Weighing instruments (Secretariat: United Kingdom) WG 4 Application of EN45000 standards in legal metrology (Secretariat: Norway) WG 5 Metrological supervision (Joint secretariat: Sweden and United Kingdom) WG 6 Prepackages (Secretariat: Netherlands) WG 7 Software (Secretariat: Germany) WG 8 The Measuring Instruments Directive (Secretariat: France) WG 10 Measuring systems for liquids other than water (Secretariat: Netherlands) The 16th WELMEC Committee meeting was held on 8–9 June 2000 in Moss near Oslo, Norway. In welcoming delegates to the meeting, the Chairman, Dr. Seton Bennett (NWML, UK) announced that this was the 10th anniversary of the signing of the WELMEC Memorandum of Understanding. Over the ten years WELMEC has produced 15 Guides, established EMeTAS*, created a web site (www.welmec.org) and realized mutual cooperation through the WELMEC Type Approval Agreement.
 
 Committee Members were pleased to see the meeting attended by Bernard Athané (BIML) and Daniel Hanekuyk (CEC). A new feature of the Committee meetings was to include presentations from two countries on their legal metrology infrastructure: Knut Lindløv (Justervesenet, Norway) and JeanFrançois Magana (Sous-direction de la Métrologie, France) gave interesting and informative presentations. Dr. Bennett informed the Committee that Corinne Lagauterie (France) would represent WELMEC on the EA Working Group which is preparing a guidance document on the calibration of non-automatic weighing instruments.
 
 Participants were informed that WELMEC’s workload was increasing, therefore costs were rising accordingly. Having considered several options to avoid increasing Members’ and Associate Members’ contributions to a much higher rate, it was decided to contain costs by having only one Committee meeting per annum, but with the flexibility to hold ad hoc meetings as the need arose.
 
-- zero setting tests are ineffective on these instruments and should be replaced by a functionality test;
-
-* European Metrological Type Approvals Service WELMEC celebrates ten years at its 16th Committee Meeting Moss (Norway) 8–9 June 2000 LIZ PITT, WELMEC Secretariat
+On the subject of the Measuring Instruments Directive, Daniel Hanekuyk told the Committee that the adopted text of the MID may appear in the Official Journal of the European Communities in August. Mr.
 
 Athané spoke about the draft Normative Document that he had previously circulated to WELMEC Members: he said that the draft MID included provision for compliance with OIML Normative Documents (based on OIML Recommendations), which was one way in which manufacturers could satisfy the essential requirements of the MID. In this way the OIML could offer the European metrological community useful internationally agreed Normative Documents. Following discussions with the Commission, Mr. Athané had produced a format for them; the choice of which numbering system to adopt required a final decision, but Mr. Athané envisaged three options:
+
+* European Metrological Type Approvals Service WELMEC celebrates ten years at its 16th Committee Meeting Moss (Norway) 8–9 June 2000 LIZ PITT, WELMEC Secretariat
 
 - to use successive numbering;
 
@@ -523,8 +531,6 @@ Athané spoke about the draft Normative Document that he had previously circulat
 Mr. Athané sought comments from the Commission and from WELMEC on the format of the documents.
 
 Reports from WELMEC Working Groups were given. A revised WELMEC 2 Guide (Common Application of Directive 90/384/EEC) now only requires minor amendments by WG 2 before being made available on the WELMEC web site. WG 4 hoped to meet later in the year to look at EN standards for the assessment of Notified Bodies. There was some discussion over the terms of reference for the recently re-organized WG 5 so that in reference to metrological supervision it is understood that the WG will look at
-
-15 ACCEPTS the invitation from Ireland to hold the 17th WELMEC Committee meeting in May 2001. The WELMEC Committee, meeting in Moss on 8–9 June 2000: enforcement and market surveillance especially. The new WELMEC 8.3 Guide on the implementation of Directive 76/211/EEC produced by WG 6, was approved by the Committee and has been published on the WELMEC web site. Further work for WG 7 would include software guidelines on electricity meters and gas meters. Once the proposal for the MID has been published, WG 8 would suggest meeting to discuss the technical annexes. This would include involvement of the federations of European manufacturers. The new WG 10 had met to discuss various topics including data transfer of measured quantities, type approval of families of meters, provisions for fuel dispensers, testing procedures for air separators, and performance tests on digital working and electronic sealing.
 
 Mr. Athané praised the cooperation between WELMEC and the OIML, which had continued to expand, and which was now operating very satisfactorily. This relationship was a good example of successful cooperation between a regional legal metrology organization and the OIML.
 
@@ -555,6 +561,10 @@ The 17th WELMEC Committee meeting will be held in the Republic of Ireland in Apr
 13 APPROVES the re-election of Seton Bennett as Chairman and Wilfried Schulz as vice-Chairman;
 
 ## 14 THANKS Justervesenet for organising the 16th WELMEC Committee meeting;
+
+15 ACCEPTS the invitation from Ireland to hold the 17th WELMEC Committee meeting in May 2001. The WELMEC Committee, meeting in Moss on 8–9 June 2000: enforcement and market surveillance especially. The new WELMEC 8.3 Guide on the implementation of Directive 76/211/EEC produced by WG 6, was approved by the Committee and has been published on the WELMEC web site. Further work for WG 7 would include software guidelines on electricity meters and gas meters. Once the proposal for the MID has been published, WG 8 would suggest meeting to discuss the technical annexes. This would include involvement of the federations of European manufacturers. The new WG 10 had met to discuss various topics including data transfer of measured quantities, type approval of families of meters, provisions for fuel dispensers, testing procedures for air separators, and performance tests on digital working and electronic sealing.
+
+COOMET 10th Committee Meeting Almaty (Kazakhstan) 25–26 May 2000 BIML
 
 The 10th COOMET Committee meeting was held on 25–26 May in Almaty (Republic of Kazakhstan) under the chairmanship of COOMET President Dr. V. Belotserkovsky.
 
@@ -594,17 +604,13 @@ Representatives of Belarus, Cuba, Germany, Kazakhstan, Kyrghyz Republic, Moldova
 
 Now their role of harmonizing the activities of contact persons and coordinators in COOMET projects is increasing in line with the problems encountered in realizing the MRA on national measurement standards. Unfortunately there are two subject fields (“Acoustics and vibration” and “Flow measurement”) which do not have Rapporteurs. In order to promote cooperation in these fields, it is necessary to nominate the organizers;
 
-COOMET 10th Committee Meeting Almaty (Kazakhstan) 25–26 May 2000 BIML
-
 - an important condition to render COOMET activities effective is the use of modern information technology and communication facilities such as the Internet. It is necessary not only to introduce the COOMET analytical information system on the Internet but also to create and use databases on measurement standards, measuring capabilities, pattern approval of measuring instruments, and various other documents;
-
-- To introduce the COOMET analytical information system on the Internet.
 
 - in the majority of regional organizations much attention is paid to the problem of training metrology experts, including the preparation of young metrologists and the organization of training periods for leading scientists and experts, etc. In the framework of COOMET this is one of the major problems to be solved. Although some international metrology personnel training centers have already been already designated (e.g. the PTB, the German Metrology Academy (DAM) and the Slovak Metrology Institute (SMU) in Bratislava) the functions of such centers could also be carried out by other organizations, for example the Academy for Standardization, Metrology and Certification and VNIIMS of the Gosstandart of Russia; and
 
 - last but not least the problem of financing the COOMET Secretariat should be solved, based on the experience of other RMO’s.
 
-Main resolutions
+## Main resolutions
 
 - In order to increase the effectiveness of the application of measurement standards, COOMET member organizations should take measures:
 
@@ -612,9 +618,13 @@ Main resolutions
 
 - to enhance participation in the realization of the Mutual Recognition Arrangement of national measurement standards and of calibration and measurement certificates issued by national metrology institutes and to participate in international comparisons at various levels including “key comparisons” carried out under the aegis of BIPM Consultative Committees;
 
+- to improve the quality systems applied to national measurement standards; and
+
 - to participate in international projects on the creation of measurement standards.
 
 - In order to render cooperation in the field of legal metrology more active, the recommendations of the Working group on Legal Metrology should be accepted (for more information see the July 2000
+
+- To introduce the COOMET analytical information system on the Internet.
 
 - The COOMET President is to ensure that the COOMET web site comes into operation by October 2000.
 
@@ -634,7 +644,9 @@ Delegates attending the 10th COOMET meeting
 
 28 Background At the First Triennial Review of the Agreement on Technical Barriers to Trade in 1997, the TBT Committee held discussions on technical assistance and special and differential treatment. It was noted that some members, particularly developing countries, encountered difficulties in the implementation and operation of the Agreement, and it was decided that technical assistance should be provided, for example in the preparation of technical regulations, the establishment of national standardising bodies, regulatory bodies, or conformity assessment bodies. The Committee therefore decided to hold this Workshop in order to promote information exchange and to facilitate discussion on technical assistance in the lead up to the Second Triennial Review, to be conducted before the end of 2000.
 
-The Workshop The two day Workshop provided a valuable opportunity for exchange of information and ideas on the problems faced by developing countries in respect to the implementation and operation of the TBT Agreement. The discussion was practical and solution-oriented. The discussions on each of the four themes:
+## The Workshop
+
+The two day Workshop provided a valuable opportunity for exchange of information and ideas on the problems faced by developing countries in respect to the implementation and operation of the TBT Agreement. The discussion was practical and solution-oriented. The discussions on each of the four themes:
 
 - Implementation;
 
@@ -644,29 +656,41 @@ The Workshop The two day Workshop provided a valuable opportunity for exchange o
 
 - Capacity building highlighted the real world challenges that developing countries face in both pursuing their rights and meeting their obligations under the Agreement. One clear theme arising from the discussion was “identifying specific strategies and solutions to address common challenges”. All countries have specific technical assistance needs and requirements. It was noted that there was no one single model bureaucratic or administrative structure that all countries should follow. A number of speakers highlighted the importance of ensuring that solutions were targeted at the specific priorities and needs identified by individual, or groups of developing countries that would allow them to effectively implement as well as benefit from the Agreement. This calls for an assessment at the national level - an assessment which some speakers pointed out might need to be assisted by guidance from outside - including through bilateral cooperation or cooperation at the regional or international level. However, it was emphasised that any solutions must be carefully tailored to take into account the specific situation of each country. The discussions also highlighted a range of common challenges faced by developing and least developed countries in the four subject areas discussed.
 
-Implementation of the TBT Agreement In regard to implementation, effective coordination at the national level (among all relevant agencies and departments) and achieving increased awareness of TBT requirements were emphasised.
+## Implementation of the TBT Agreement
+
+In regard to implementation, effective coordination at the national level (among all relevant agencies and departments) and achieving increased awareness of TBT requirements were emphasised.
 
 The importance of securing political commitment to support the contribution that could be made at the technical level was underlined in this regard. The value of training opportunities, including internships, “in house” experts (“twinning” arrangements), as well as arrangements involving personnel from other developing countries who had faced similar challenges in the past (South-South Cooperation) was highlighted. In addition, it was suggested that involvement of all interested parties, including the private sector, was important to further understand the benefits of the TBT Agreement and to support implementation by national authorities. It was noted that minimising the use of mandatory technical regulations and utilising international standards, rather than preparing separate national standards, could reduce the regulatory burden and open up market access opportunities.
 
-It was suggested that there should be further reflection at the national level and in the context of the ongoing discussions of the TBT Committee on the report of the Workshop. In the light of the Workshop, regional and international bodies should also reflect further on the contribution that they could make in the area of TBT-related technical assistance.
+## International standardisation
 
-30 Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, a tenu sa 50ème Assemblée Générale à Lindau sur les bords du Lac de Constance, à l’invitation de la Fédération Allemande, AWA, Arbeitsgemeinschaft Waagen.
-
-Pour ce grand événement qui réunit les industriels du pesage, nous avions invité une délégation d’une dizaine de constructeurs de pesage chinois membres de la China Weighing Instrument Association, donnant un caractère mondial à notre assemblée en s’ajoutant aux quatorze Fédérations Européennes (avec l’adhésion de l’Ukraine) représentant les pays suivants:
-
-International standardisation International standardisation was recognised as an area in which developing country participation is still WTO TBT WORKSHOP Technical assistance and special and differential treatment in the context of the TBT Agreement Geneva (Switzerland) 19–20 July 2000 JOHN ADANK, CHAIRMAN (NEW ZEALAND)
+International standardisation was recognised as an area in which developing country participation is still WTO TBT WORKSHOP Technical assistance and special and differential treatment in the context of the TBT Agreement Geneva (Switzerland) 19–20 July 2000 JOHN ADANK, CHAIRMAN (NEW ZEALAND)
 
 limited and constrained as a result of technical capacity, the location of Secretariats and meetings as well as other constraints in the areas of financial and human resources which impeded participation in meetings. This was an area for ongoing attention within international and regional bodies. Regional cooperation was recognised as a useful way to influence the international standardisation process. The useful role that Internet and video-conferencing could play in facilitating the negotiations and discussions within international standardising bodies was underlined by a number of speakers, as well as the importance of working to secure greater participation among developing country participants to act as Chairs or secretariats in various technical committees. Prioritising key areas of interest in participating in international standardising bodies was seen as essential. Securing effective translation arrangements for international standards was also seen as an area in which progress needs to be made.
 
-Conformity assessment The discussions on conformity assessment highlighted the importance of effective capacity building and technical assistance through enhanced regional and international cooperation, as well as the use of relevant international Guides and Recommendations. A coordinated strategy at the national level to identify relevant infrastructural requirements and needs was important, given the limited human and financial resources, as well as training opportunities in developing countries. It was recognised that technical assistance in this area was an evolving process, given the need to nurture skills and institutional development over a long time-frame.
+The discussions on conformity assessment highlighted the importance of effective capacity building and technical assistance through enhanced regional and international cooperation, as well as the use of relevant international Guides and Recommendations. A coordinated strategy at the national level to identify relevant infrastructural requirements and needs was important, given the limited human and financial resources, as well as training opportunities in developing countries. It was recognised that technical assistance in this area was an evolving process, given the need to nurture skills and institutional development over a long time-frame.
 
-Capacity building In regard to capacity building more generally, the need for more effective human resource development as well as for information and knowledge dissemination was highlighted. The importance of supporting the capacity building process through effective coordination at the national level was also emphasised - lack of effective national coordination could seriously impede the capacity building process. A number of speakers emphasised the need to sensitise industry about the importance of standards, quality and metrology. Needs assessment and identification were seen as an essential first step in devising effective strategies and solutions. Regional seminars, involving participation from countries with similar needs, as well as relevant international and regional agencies were considered useful ways of exchanging experience and identifying solutions.
+## Capacity building
+
+In regard to capacity building more generally, the need for more effective human resource development as well as for information and knowledge dissemination was highlighted. The importance of supporting the capacity building process through effective coordination at the national level was also emphasised - lack of effective national coordination could seriously impede the capacity building process. A number of speakers emphasised the need to sensitise industry about the importance of standards, quality and metrology. Needs assessment and identification were seen as an essential first step in devising effective strategies and solutions. Regional seminars, involving participation from countries with similar needs, as well as relevant international and regional agencies were considered useful ways of exchanging experience and identifying solutions.
 
 ## Conclusions
 
 The important role that information technology and the Internet could play in assisting national bodies, both in the domestic sphere as well as in the context of regional and international cooperation, was emphasised throughout the two days of discussions. A number of developing county participants drew attention to their need for basic computer resources in this regard. Finally, the need to look for ways to achieve more effective coordination of technical assistance activities was very much highlighted, with a specific proposal made to establish a centralised mechanism relating to coordination of TBT-related technical assistance activities. It was considered useful to keep this idea under review, taking account of the initiatives under way to collect data on technical assistance in various bodies, as well as the relationship that such a proposal might have in regard to the Integrated Framework.
 
 The European Community, Japan, the Netherlands, Norway and the United Kingdom were thanked for their generous contribution in funding the participation of speakers from developing countries and participants from least developed countries.
+
+It was suggested that there should be further reflection at the national level and in the context of the ongoing discussions of the TBT Committee on the report of the Workshop. In the light of the Workshop, regional and international bodies should also reflect further on the contribution that they could make in the area of TBT-related technical assistance.
+
+## 50ème Assemblée Générale Lindau (Allemagne) 1–2 juin 2000
+
+MICHEL TURPAIN, Secrétaire Permanent
+
+![](../figures/fig-p030-01.png)
+
+30 Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, a tenu sa 50ème Assemblée Générale à Lindau sur les bords du Lac de Constance, à l’invitation de la Fédération Allemande, AWA, Arbeitsgemeinschaft Waagen.
+
+Pour ce grand événement qui réunit les industriels du pesage, nous avions invité une délégation d’une dizaine de constructeurs de pesage chinois membres de la China Weighing Instrument Association, donnant un caractère mondial à notre assemblée en s’ajoutant aux quatorze Fédérations Européennes (avec l’adhésion de l’Ukraine) représentant les pays suivants:
 
 Allemagne, Belgique, Espagne, Finlande, France, Hongrie, Italie, Pays-Bas, Pologne, République Slovaque, République Tchèque, Royaume-Uni, Suisse, Ukraine Que de chemin parcouru depuis le 29 mai 1959, date de création du CECIP avec cinq Fédérations:
 
@@ -700,21 +724,21 @@ des documents du WELMEC, European Cooperation in Legal Metrology, en particulier
 
 - le Bureau qui assure la gestion quotidienne du Comité et son développement en prenant contact avec les Fédérations de constructeurs d’instruments de pesage à travers le monde, amenant de nouveaux membres au CECIP, comme l’Ukraine, en apportant notre expérience aux jeunes Fédérations des pays qui frappent à la porte de l’Union Européenne, en créant des liens avec les Fédérations de Chine, des États-Unis d’Amérique ou du Japon;
 
+- l’admission d’une nouvelle Fédération, celle de l’Ukraine, UkrVaga, Association of Ukraine Manufacturers of Weighing Machines;
+
 - l’élection d’un nouveau Bureau:
 
 Dr. Klaus Wurster Président (Allemagne) Mme Caroline Obrecht Vice-Présidente (Suisse) Mr. Tim Cooper Vice-Président (Royaume-Uni) Mr. Fabio Martignoni Vice-Président (Italie) Mr. Michel Turpain Secrétaire Permanent (France)
 
 - l’invitation de la République Slovaque pour recevoir la 51ème Assemblée Générale à Bratislava, le 25 mai 2001.
 
-50ème Assemblée Générale Lindau (Allemagne) 1–2 juin 2000 MICHEL TURPAIN, Secrétaire Permanent
-
-![](../figures/fig-p030-01.png)
-
 31 Nos amis allemands avaient parfaitement organisé cette superbe Assemblée Générale dans le cadre merveilleux de Lindau, qui se termina pour les 140 participants, par une croisière sur le Lac de Constance à bord d’un superbe bateau à aubes, le Hohentwiel.
 
 Nous voguions à la découverte de Friedrichshafen et de son musée Zeppelin, de Meersburg et de son château, des fleurs de l’Ile de Mainau avec en permanence un cadre de montagnes et de collines couvertes de vignobles sous un soleil radieux. Un dîner de gala à bord du bateau acheva cette fabuleuse croisière qui marquera l’histoire du CECIP. - CECIP, the European Committee of Weighing Instrument Manufacturers, held its 50th General Assembly in Lindau on the banks of Lake Constance, at the invitation of the German Federation AWA, Arbeitsgemeinschaft Waagen. A delegation of some ten Chinese manufacturers, all members of the China Weighing Instrument Association, was invited to this important event which brings together representatives of the weighing industry, thus giving a truly world-wide nature to the Assembly which was attended, in addition to the Chinese representatives, by fourteen European Federations (including Ukraine) from the following countries:
 
-50th General Assembly Lindau (Germany) 1–2 June 2000 MICHEL TURPAIN, Permanent Secretary
+## 50th General Assembly Lindau (Germany) 1–2 June 2000
+
+MICHEL TURPAIN, Permanent Secretary
 
 Belgium, Czech Republic, Finland, France, Germany, Hungary, Italy, Spain, Netherlands, Poland, Slovak Republic, Switzerland, Ukraine, United Kingdom.
 
@@ -752,8 +776,6 @@ of WELMEC (European Cooperation in Legal Metrology) documents, especially harmon
 
 - the admission of a new Federation, that of Ukraine, UkrVaga, Association of Ukraine Manufacturers of Weighing Machines;
 
-- l’admission d’une nouvelle Fédération, celle de l’Ukraine, UkrVaga, Association of Ukraine Manufacturers of Weighing Machines;
-
 - the election of a new Bureau:
 
 Dr. Klaus Wurster President (Germany) Mrs. Caroline Obrecht Vice-President (Switzerland) Mr. Tim Cooper Vice-President (UK) Mr. Fabio Martignoni Vice-President (Italy) Mr. Michel Turpain Permanent Secretary (France)
@@ -761,6 +783,10 @@ Dr. Klaus Wurster President (Germany) Mrs. Caroline Obrecht Vice-President (Swit
 - the invitation of the Slovak Republic to host the 51st General Assembly in Bratislava, on 25 May 2001.
 
 CECIP’s German friends made a perfect job of organizing this General Assembly in the marvelous surroundings of Lindau, which culminated in the 140 participants taking a river cruise on Lake Constance on board a superb paddle boat, the Hohentwiel. Delegates on board were rewarded with fine views of Friedrichshafen and its Zeppelin Museum, Meersburg and its castle and the flowers on Mainau Island; for the whole trip the surrounding mountains and hillside vineyards were bathed in sunshine and this fabulous cruise, which will go down in CECIP’s history, concluded with a gala dinner on board. - Allemagne 1 350 M. DEM 690 + 0.4 % 729 M. DEM 367 M. DEM Germany + 8.6 % + 1.7 % Belgique Belgium Espagne 21 919 M. ESP 132 + 9.1 % 4 730 M. ESP 6 039 M. ESP Spain + 14.7 % + 10.2 % Finlande 145 M. FIM 24 + 3.5 % 23.4 M. FIM 59.8 M. FIM Finland – 23.5 % – 25.4 % France 1 215 M. FRF 185 + 2.5 % 469 M. FRF 760 M. FRF France + 2.8 % + 5.1 % Hongrie Hungary Italie 164 583 M. ITL 85 + 2.6 % 37 624 M. ITL 37 423 M. ITL Italy + 3.7 % + 0.4 % Pays Bas Netherlands Pologne Poland Rép. Slovaque Slovak Republic Rép. Tchèque 343 M. CZK 9.5 – 0.8 % 29 M. CZK 152 M. CZK Czech Republic + 11.5 % + 53.2 % Royaume-Uni 128 M. GBP 206 + 6.6 % 94.33 M. GBP 77.72 M. GBP United Kingdom + 5.3 % – 6.9 % Suisse 218.8 M. CHF 65.5 M. CHF Switzerland + 11.2 % + 7.2 % Statistiques, Industrie du Pesage (1999) Weighing Industry Statistics (1999) Pays Country Production HT Monnaie locale Ex VAT local currency HT Euro Ex VAT Euro Variation /1998 Export Variation/1998 Import Variation/1998
+
+## A JOINT ISO/OIML PUBLICATION Instruments for the measurement of vehicle exhaust emissions
+
+BERNARD ATHANÉ, BIML Director Article originally published in the ISO Bulletin, Volume 31, August 2000. Reproduced by kind permission of ISO.
 
 The first joint ISO International Standard/OIML International Recommendation will soon be published as ISO 3930/OIML R99, to replace the former and separate publications of both Organizations.
 
@@ -775,8 +801,6 @@ Discussions then started within the relevant technical bodies: ISO/TC 22/SC 5 an
 ISO/TC 22/SC 5 work developed in close cooperation with experts representing OIML TC 16/SC 1. With the exception of certain comments from an ISO Member (also an OIML Member) which were impossible to accept by both Organizations, all the comments offered by ISO experts were found to be acceptable by OIML experts because they served to improve and clarify the OIML Recommendation. The introduction of clauses specific to ISO Standards as well as the adaptation of the text to ISO’s typical layout was also easy, since in fact the OIML Directives for Technical Work and the general presentation of OIML Recommendations are directly inspired by the corresponding ISO Directives.
 
 After approval at ISO/TC 22/SC 5 level, it appeared necessary to proceed with a postal consultation of all ISO Members. In parallel, OIML Members were informed of the changes introduced at the request of ISO. The joint ISO 3930/OIML R99 is expected to be available shortly in English and in French. It has been agreed that it would be printed by ISO, and that the OIML would purchase the required number of copies. In parallel, the text will be posted on ISO’s and the OIML’s web sites for downloading by authorized bodies. Matters of copyright and harmonization of the sale price have been agreed by the ISO Central Secretariat and the BIML.
-
-A JOINT ISO/OIML PUBLICATION Instruments for the measurement of vehicle exhaust emissions BERNARD ATHANÉ, BIML Director Article originally published in the ISO Bulletin, Volume 31, August 2000. Reproduced by kind permission of ISO.
 
 The joint publication will contain metrological performance requirements applicable to instruments for measuring vehicle exhaust emissions as well as test procedures. Since it may be of interest for manufacturers of such instruments to apply for OIML certificates of conformity, a standardized test report format is being developed within OIML TC 16/SC 1. ISO/TC 22/SC 5 will be invited to participate in this work and will have to decide whether this test report format may be endorsed by ISO, in which case it will be issued as a joint ISO/OIML Annex to ISO 3930/OIML R99.
 

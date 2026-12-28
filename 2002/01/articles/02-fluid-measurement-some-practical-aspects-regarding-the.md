@@ -164,8 +164,6 @@ a) It is difficult (and sometimes impossible) to devise experiments to calibrate
 
 b) When the final result desired by the user is the volume of fluid in standard conditions, this result is an output of the whole system, obtained by correcting the measurement output of the primary transducer. Sometimes, the system cannot be checked as a whole.
 
-- the whole system;
-
 c) When the final result is the fluid mass, the correction is no longer necessary but the uncertainty in the density of the fluid can have an important impact on the general uncertainty of the system. In such a way, the metrological control of the devices that measure the density or composition of the gases becomes an important issue.
 
 d) When the final result is the fluid energy, the same problem must be solved related to the calorific value of the fluids.
@@ -177,8 +175,6 @@ For example, an orifice device for measuring the amounts of natural gas can be t
 - ISO 5167 [2] for converting flow to pressure difference;
 
 - AGA 8 [6] for converting the flow (volume) of gas from working conditions to standard conditions.
-
-FLUID MEASUREMENT Some practical aspects regarding the traceability of systems measuring large quantities of fluids ION FLORIAN CRETU Head of Measuring Systems Laboratory, National Institute of Metrology, Bucharest, Romania
 
 These facts lead to the necessity for the user to perform a precise, even though indirect, estimate of the uncertainty.
 
@@ -214,7 +210,9 @@ Uncertainty As presented above, when it is impossible from a practical point of 
 
 As both the cost of the system and the quality of its main function are determined by its uncertainty, estimating this parameter becomes extremely important, leading to the need to establish a standard form for the estimation method and associate the result with a confidence level. All the regulations issued by national or international institutions deal with the problem of estimating the uncertainty, but in order to correctly apply the recommendations a thorough classification and interpretation is needed. These regulations can deal with the uncertainty of:
 
-Usually, flow computers can correct for the influence of the flowrate, but not for that of temperature. As a consequence, the temperature will considerably influence the uncertainty of the system. As a correction method, a MF for a temperature interval is sometimes associated, leading to the need to adapt the calibration frequency, and hence to an increase in the measurement cost. Consequently, there are strong connections between the dynamic ratio, variations in environmental conditions and the cost of the measurement, leading to the need for metrological assurance.
+- the whole system;
+
+- a part of a system (for example, the volume correction sub-system);
 
 - a device belonging to the system (for example, the volume meter).
 
@@ -290,23 +288,17 @@ Finally, at a third level of analysis performed by auditing the activity in the 
 
 ![](../figures/fig-p009-03.png)
 
-This paper has attempted to anticipate several specific aspects of this evolution, as they have emerged from the practical experience of the author. K Fig. 6 A calibration scheme using a master meter Fig. 7 Diagram presenting the evolution of the MF of a spiral gear meter as a function of temperature
-
-![](../figures/fig-p010-01.png)
-
-![](../figures/fig-p010-02.png)
-
 it was found that an error existed in calibrating the chromatograph of one station.
 
 Such tests are devised as a function of the configuration of the system and, in most cases, are performed automatically. The users are only informed of the results and, sometimes, of the possible correction methods [8], [9].
 
 ## 3 Dynamic ratio
 
-Of course, there are solutions using two or three differential pressure transducers with single primary transducers, but here the reliability is slightly less. It useful to mention that the maximum value of the dynamic ratio very much depends on the conditions secured for the secondary elements. In most cases the secondary and tertiary devices are placed in a temperature-controlled environment.
-
 The dynamic ratio is defined as the ratio between the maximum and the minimum flowrates, provided that the uncertainty of the system is lower than a pre-defined limit:
 
 Qmax r = DDD Qmin For systems measuring volumes of natural gas, the maximum value of this ratio is recommended to be 10, and sometimes 15. For an orifice device using a single differential pressure transducer (frequently, the second transducer exists but is used to increase the reliability of the system), functioning at a constant pressure, the maximum value of this ratio is usually 3, with an uncertainty of around 1 %. The most frequently used solution for performing measurements with large dynamic ratios is the splitting of the gas flowrate and the use of multiple, parallel measuring systems.
+
+Of course, there are solutions using two or three differential pressure transducers with single primary transducers, but here the reliability is slightly less. It useful to mention that the maximum value of the dynamic ratio very much depends on the conditions secured for the secondary elements. In most cases the secondary and tertiary devices are placed in a temperature-controlled environment.
 
 In cases where the environmental influence on the primary transducer is significant, it is difficult to correct the result of the measurement for such influences.
 
@@ -314,9 +306,15 @@ Figure 6 presents a schematic for calibrating a volume meter for oil products in
 
 Figure 7 presents the variation curves of the MF, as a function of temperature and flowrate. As can be seen from this figure, the temperature influence is 0.1 %/10 °C, while the flowrate influence is about 0.2 %/r = 2.
 
+Usually, flow computers can correct for the influence of the flowrate, but not for that of temperature. As a consequence, the temperature will considerably influence the uncertainty of the system. As a correction method, a MF for a temperature interval is sometimes associated, leading to the need to adapt the calibration frequency, and hence to an increase in the measurement cost. Consequently, there are strong connections between the dynamic ratio, variations in environmental conditions and the cost of the measurement, leading to the need for metrological assurance.
+
 When dealing with large systems, from the practical point of view (tests, pattern approvals, parameter estimations, analysis and diagnosis) there are situations in which obtaining measurement results with controlled uncertainty requires techniques specific only to these particular systems. The development of the means of extracting information is extending the currently accepted notion of a system. The use of models in order to analyze metrological resources is already a common and essential practice.
 
-- a part of a system (for example, the volume correction sub-system);
+This paper has attempted to anticipate several specific aspects of this evolution, as they have emerged from the practical experience of the author. K Fig. 6 A calibration scheme using a master meter Fig. 7 Diagram presenting the evolution of the MF of a spiral gear meter as a function of temperature
+
+![](../figures/fig-p010-01.png)
+
+![](../figures/fig-p010-02.png)
 
 ## Bibliography
 

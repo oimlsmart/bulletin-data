@@ -56,9 +56,7 @@ In view of these structural changes, the purpose of the meeting was to discuss t
 
 The meeting was opened by Prof. Dr. E. Göbel, PTB President. In his speech Dr. A. Tacke, Undersecretary of the BMWi, set out the basic principles of legal metrology and its importance for consumer protection and fair competition. Another fourteen speakers spoke about “Metrology and politics”, “Metrology and international standardization”, “Metrology and international development”, and expressed their points of view as regards the new legal bases and the challenges of verification technology. Attila Szilvássy, BIML Assistant Director, reported on “International developments in legal metrology and the OIML”.
 
-The meeting was attended by 230 persons, filling the meeting room to capacity. Over 50 participants were from outside Germany and came from 26 different countries. All the presentations were given in German, even by the six speakers invited from abroad, amongst whom a guest from China. For the members of the “Legal Metrology” working group within the framework of the regional organization “European-Asian Cooperation of National Metrological Institutions” (COOMET) who had come to Berlin, the presentations were simultaneously translated into Russian. All the presentations given will be compiled into separate conference proceedings. K EUROPE International meeting on “New challenges to legal metrology in Europe”
-
-Berlin, 7–8 November 2001 HARTMUT APEL, PTB, Brauschweig, Germany
+The meeting was attended by 230 persons, filling the meeting room to capacity. Over 50 participants were from outside Germany and came from 26 different countries. All the presentations were given in German, even by the six speakers invited from abroad, amongst whom a guest from China. For the members of the “Legal Metrology” working group within the framework of the regional organization “European-Asian Cooperation of National Metrological Institutions” (COOMET) who had come to Berlin, the presentations were simultaneously translated into Russian. All the presentations given will be compiled into separate conference proceedings. K
 
 ![](../figures/fig-p059-01.png)
 

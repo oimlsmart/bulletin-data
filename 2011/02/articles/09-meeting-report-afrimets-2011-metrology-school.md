@@ -38,8 +38,6 @@ source_pdf: oiml_bulletin_apr_2011.pdf
 series_continuation: false
 ---
 
-RLMO NEWS The 2011 AFRIMETS Metrology School 7–16 February 2011 Nairobi, Kenya SARA PRINS, NMISA IAN DUNMILL, BIML
-
 ![](../figures/fig-p038-01.png)
 
 The first of its kind, the 2011 AFRIMETS Metrology School aimed to give young metrologists from Africa an introduction to the components that make up a sound measurement system for a country, and to give them hands-on experience in a number of technical fields. It was designed to introduce standards, quality, accreditation and metrology in a balanced way over ten days. The School was therefore an opportunity to equip a younger generation of metrologists with the knowledge necessary to build the African metrology infrastructure to an internationally accepted level. The School was officially opened with welcome messages from the Norwegian Ambassador to Kenya – Per Ludvig Magnus, UNIDO’s Director of the Capacity Building Branch – Lalith Goonatilake, UNIDO’s representative in Nairobi – Ola Alterå, Managing Director of the Kenyan Bureau of Standards – Joseph Koskey and AFRIMETS Chairperson – Wynand Louw. A keynote speech by the Kenyan Assistant Minister of Industrialisation – Ndiritu Mureithi, completed the opening ceremony.
@@ -60,9 +58,13 @@ In addition to the lectures and laboratory exercises, participants also visited 
 
 During the visits, the participants were given the task of assessing the implementation of quality, standards and metrology, and their effect on the success of these industries. Over the course of the week following the visits, participants then worked hard in groups to produce reports on their experiences. On the final day of the School, the groups presented their findings to all the participants, presenters and invited industry representatives and replied to questions. The school brought together around 80 metrologists from 34 African countries, and there were 7 participants from Asian and American countries, which enabled some networking and inter-regional knowledge exchange. Some of the participants came from countries where no metrology infrastructure currently exists, and the aim of the School in these cases was to raise awareness. The 2011 Metrology School was part of a project for the institutional strengthening of the Intra-Africa Metrology System (AFRIMETS) and was funded by the Norwegian Agency for Development Cooperation (NORAD) and the United Nations Industrial Development Organization (UNIDO). A more detailed article on the School will follow in a future OIML Bulletin.
 
+## RLMO NEWS Report on the 25th SADCMEL meeting
+
 BRIAN BEARD, SADCMEL Secretariat
 
 ![](../figures/fig-p041-01.png)
+
+BRIAN BEARD, SADCMEL Secretariat
 
 ## 1 General
 
@@ -96,9 +98,9 @@ d) Prohibiting the words “when packed” and “approximately” in relation w
 
 Certain members requested harmonized requirements for tyre pressure gauges for motor vehicles. A work group prepared draft requirements using OIML R 23 as a starting point. At the meeting discussions concerned the problem of OIML R 23 being outdated and not covering electronic gauges as well as a second Recommendation, that is referenced for metrological characteristics, having been withdrawn some time ago. As insufficient expertise is available locally it was agreed to stop the project until OIML R 23 has been revised and can probably be adopted as is.
 
-4 2011 Annual meeting – 23 March 2011 The following is a summary of important agenda items for the annual SADCMEL meeting.
+## 4 2011 Annual meeting – 23 March 2011
 
-RLMO NEWS Report on the 25th SADCMEL meeting BRIAN BEARD, SADCMEL Secretariat
+The following is a summary of important agenda items for the annual SADCMEL meeting.
 
 ### 4.1 SADCMEL Annual Report
 

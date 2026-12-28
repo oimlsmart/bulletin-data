@@ -31,12 +31,6 @@ series_continuation: false
 
 30 seminar 2020
 
-## Introduction
-
-Impact of globalization Following the demise of communism about fifteen years ago, the process of globalization characterized by Legal metrology in 2020 – Role of Governments in Africa’s developing countries JACKAI DERRICK MOSIMA Department of Prices and Metrology, Cameroon
-
-![](../figures/fig-p030-01.png)
-
 In Africa, as in every other society, weights and measures are ranked among the necessities of life. They feature among the earliest tools invented because rudimentary measurements were needed for tasks such as the construction of dwellings of an appropriate size and shape, fashioning cloth, or bartering food or raw materials. As contacts with the international community developed during the colonial era, the international exchange of raw materials, goods, and communication led societies to evolve, and weights and measures became increasingly complex. It therefore became necessary for Africans and their trade partners to use measurement systems in which both parties had confidence. This led to the adoption of European and Asian measurement systems which were comparatively more accurate, consistent, and coherent. Retrospective overview of governments’ role At independence some forty years ago, these systems were inherited by the new national governments for the following reasons:
 
 J The meager resources of the new countries were preferably allocated to areas such as the civil service, building of roads, schools, and health centers; J There were no viable indigenous private economic or civil sectors;
@@ -69,6 +63,14 @@ J Unsustainable development;
 
 J Unemployment; and J Social instability which in most cases leads to social unrest.
 
+## Introduction
+
+## Impact of globalization
+
+Following the demise of communism about fifteen years ago, the process of globalization characterized by
+
+![](../figures/fig-p030-01.png)
+
 seminar 2020 the expansion of cross-border flows of ideas and information, goods and services, technology and capital, has advanced rapidly and broadly in Africa.
 
 Most African developing countries have realized that in order to facilitate their progressive integration into the world economy, they have to:
@@ -91,8 +93,6 @@ J Remove restrictions on investment;
 
 J Observe the rule of law; and J Set up measurement systems with a coherent structure which ensure that measurements can be made in a constant, accurate, transparent, and internationally accepted manner. As far as metrology is concerned, legal metrology is no longer considered as just “weights and measures”, but rather as a science which is indispensable in fields such as health and safety, resource and environmental control, and other domains where accurate measurements also serve as a basis for important government decisions.
 
-- environmental control and pollution such as automobile exhaust gases,
-
 With the advent of globalization, small and medium sized enterprises which help in:
 
 J Job creation;
@@ -103,7 +103,9 @@ J Difficulties in adopting innovative technologies; and J Problems of access to 
 
 Consequently, it has been realized that metrologyrelated technical barriers to trade such as differing standards, technical regulations, and conformity assessment requirements must be compatible with international practice in order to facilitate trade, which is an important mechanism for the economic development of the African countries in question.
 
-Government’s new role Fifteen years ago, the economies of the developing countries of Africa were state-run, government-controlled, and experienced little or no growth. Today, most of these same economies are opened (or opening) and liberalizing. Governments are privatizing the parastatals and their economies are growing. The governments have realized that in the present globalization context, sustainable prosperity ultimately depends upon creating an environment for:
+## Government’s new role
+
+Fifteen years ago, the economies of the developing countries of Africa were state-run, government-controlled, and experienced little or no growth. Today, most of these same economies are opened (or opening) and liberalizing. Governments are privatizing the parastatals and their economies are growing. The governments have realized that in the present globalization context, sustainable prosperity ultimately depends upon creating an environment for:
 
 J Domestic capital formation;
 
@@ -122,6 +124,8 @@ J units of measurement, J methods of measurement, J measuring instruments and me
 - services and utility metering such as water, electricity, telecommunications, and taximetering,
 
 - resource control such as oil and fishing quotas,
+
+- environmental control and pollution such as automobile exhaust gases,
 
 - health care such as temperature and blood pressure measurements,
 

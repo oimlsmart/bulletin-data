@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2004-03-11
 issue: 2004/03
 seq: 11
 title: 'COOMET: Legal Metrology Working Group'
-authors: []
+authors:
+- Brian Beard
 lang: en
 section: update
 kind: news
@@ -30,15 +31,15 @@ series_continuation: false
 
 Over the past year, the Southern African Development Community Cooperation in Legal Metrology (SADCMEL) has held two general meetings, a meeting of TC1 (which deals with the sale of goods) and a seminar on tolerances for the sale of goods. This report briefly covers these events.
 
-14th SADCMEL Meeting The 14th SADCMEL meeting was held in Lilongwe, Malawi on 24 November 2003. It was attended by 23 delegates from 12 member countries. The following is a summary of main agenda items.
+## 14th SADCMEL Meeting
+
+The 14th SADCMEL meeting was held in Lilongwe, Malawi on 24 November 2003. It was attended by 23 delegates from 12 member countries. The following is a summary of main agenda items.
 
 Stuart Carstens, the South African CIML Member, gave feedback on the 2003 CIML Meeting, OIML Development Council meeting and the APLMF meeting in Kyoto that he attended as an observer.
 
 Country reports revealed that several member countries are in the process of upgrading or implementing new legislation.
 
 Reports on activities were received from TC1 (Sale of goods), TC2 (Instruments) and TC4 (Training). Under an agenda item in the TC2 segment amendments to maximum permissible errors (MPEs) in the SADCMEL requirements for non self indicating counter scales were discussed and agreement reached. The MPEs are now aligned with requirements in OIML R 76-1 for scales with the largest permissible verification scale intervals. It was agreed to review the objectives of SADCMEL and update them as necessary. Several proposals were discussed and it was decided to circulate a new set of objectives for comment and later adoption.
-
-Reports on activities were received from TC1, TC2 and TC4 and general matters were discussed. TC2 was requested to evaluate available OIML Recommendations on simple measures used in trade, including liquor measuring devices, and if not suitable for adoption, to prepare a draft SADCMEL document covering these instruments. The question of software evaluation was raised as a concern because approval authorities in the Region are approving more and more instruments with sophisticated software but lack the means to check it. Members were advised to consult and accept evaluations conducted in pursuance of OIML or other international approval certificates for these instruments. If there was any doubt they should contact the approving authority for advice. Mr. Magaña informed members that this matter was being addressed by the OIML and eventually there could be several documents dealing with software and its evaluation. Mr. Francis Karani of Zimbabwe was elected as SADCMEL chairperson for a two year term of office.
 
 OIML participation in the Joint Committee for Developing Countries in Metrology, Accreditation and Standards (JCDCMAS) was discussed and members were requested to complete a questionnaire giving country details for forwarding to the BIML. Seminar on tolerances for the sale of goods One of the objectives of SADCMEL is to harmonize the requirements of technical regulations within the Region and bring them in line with the most common international requirements. A harmonized document covering requirements for labeling of goods was adopted in 2003 and the next step was to prepare a draft document on tolerances for the sale of goods based on the latest version of OIML R 87 “Quantity of product in prepackages”.
 
@@ -58,7 +59,7 @@ The outcome of this session was that SADCMEL members received a thorough backgro
 
 J Clarity of definitions;
 
-J Application of tolerances to desiccating commodities for which a list of applicable products was drawn up; RLMO MEETING SADCMEL Update BRIAN BEARD Technical Advisor: Legal Metrology South African Bureau of Standards
+J Application of tolerances to desiccating commodities for which a list of applicable products was drawn up; Technical Advisor: Legal Metrology South African Bureau of Standards
 
 J Application of requirements for products required to be marked with their drained mass and the addition of mixtures of edible oil and water to the list of liquid mediums to which drained mass requirements apply;
 
@@ -66,7 +67,9 @@ J General test methods; and J Equipment used for inspecting frozen products.
 
 At the end of the seminar agreement was reached on the SADCMEL document and there were no outstanding issues requiring further investigation. It was agreed that the document should be discussed with all role players (industry and consumers) to obtain comment and input on the practical application of requirements. Feedback was to be discussed at the SADCMEL TC1 meeting in April 2004.
 
-SADCMEL TC1 meeting, April 2004 This meeting was held at the time of the annual SADC SQAM (Standards, Quality Assurance, Accreditation and Metrology) meetings in Port Louis, Mauritius on 19 April 2004. It was attended by 17 delegates from 11 member countries and Mr. J-F. Magaña of the BIML.
+## SADCMEL TC1 meeting, April 2004
+
+This meeting was held at the time of the annual SADC SQAM (Standards, Quality Assurance, Accreditation and Metrology) meetings in Port Louis, Mauritius on 19 April 2004. It was attended by 17 delegates from 11 member countries and Mr. J-F. Magaña of the BIML.
 
 The main agenda item was the discussion of feedback from industry and other role players on the draft SADCMEL document dealing with tolerances for the sale of goods. Issues resulting in amendment (in some cases to OIML R 87 wording) included:
 
@@ -80,7 +83,9 @@ J Provision for special maximum permissible errors for fresh fruit and vegetable
 
 At the end of the meeting it was agreed that the amendments would be discussed with role players and any feedback discussed at the 16th SADCMEL meeting in November 2004.
 
-15th SADCMEL meeting The 15th SADCMEL meeting took place on 22 April 2004 in Port Louis, Mauritius. It was attended by 34 delegates including invited guests from the PTB, the BIML and the metrology authority of The Reunion. Below is a summary of key agenda items.
+## 15th SADCMEL meeting
+
+The 15th SADCMEL meeting took place on 22 April 2004 in Port Louis, Mauritius. It was attended by 34 delegates including invited guests from the PTB, the BIML and the metrology authority of The Reunion. Below is a summary of key agenda items.
 
 Members were invited to highlight aspects from country reports and several countries mentioned expansion or restructuring programs. This is an indication that legal metrology is receiving higher levels of governmental recognition and support. Jean-Francois Magaña, BIML Director, presented an overview of important OIML activities. These included: J Progress with the Mutual Acceptance Arrangement (MAA), which will ensure confidence in type evaluation test reports issued by participating members. Rules for participation, proof of competence, Declarations of Mutual Confidence, Committee on Participation Review and fees were all discussed;
 
@@ -97,6 +102,8 @@ Dr. K Stoll-Malke of the PTB gave an overview of PTB support for SADCMEL and the
 The Regional Coordinator reported on progress with a broader funding initiative being negotiated by the SADC Secretariat with the EU for capacity building in the Standards, Quality Assurance, Accreditation and J New tolerance for solids sold by cubic measure e.g. compost;
 
 Metrology arena. This should also be in place within the coming year and will assist in broadening the scope of legal metrology in most member countries.
+
+Reports on activities were received from TC1, TC2 and TC4 and general matters were discussed. TC2 was requested to evaluate available OIML Recommendations on simple measures used in trade, including liquor measuring devices, and if not suitable for adoption, to prepare a draft SADCMEL document covering these instruments. The question of software evaluation was raised as a concern because approval authorities in the Region are approving more and more instruments with sophisticated software but lack the means to check it. Members were advised to consult and accept evaluations conducted in pursuance of OIML or other international approval certificates for these instruments. If there was any doubt they should contact the approving authority for advice. Mr. Magaña informed members that this matter was being addressed by the OIML and eventually there could be several documents dealing with software and its evaluation. Mr. Francis Karani of Zimbabwe was elected as SADCMEL chairperson for a two year term of office.
 
 The TC chairpersons were confirmed for the next two years. They are Brian Beard of South Africa for TC1, Kimon Zulu of Zambia for TC2 and TC3 (Rules and Procedure) and Peter Molefe of Botswana for TC4.
 

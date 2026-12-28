@@ -35,6 +35,8 @@ The effects of economic globalization are also omnipresent in metrology, and the
 
 Cooperation between the various international metrology organizations is essential in building up such a Global System. And to achieve this objective, they have established tools in the form of Mutual Recognition Arrangements, which serve especially to reinforce the international coherence of measurements.
 
+At international level, metrology is subjected to the effects of globalization, as is any economy. Metrology must therefore respond to the questions raised by:
+
 ## Introduction
 
 developing the international trade of goods and raw materials, reducing production and transport costs and rendering food safety requirements more stringent;
@@ -51,7 +53,9 @@ Considering these international needs, some form of “heavy-duty” metrologica
 
 To this end, metrology is being structured internationally to arrive at a Global Metrology System to support the national systems.
 
-The Global Metrology System Traceability requirements may be used to give a concrete example of the stakes of a Global Metrology System.
+## The Global Metrology System
+
+Traceability requirements may be used to give a concrete example of the stakes of a Global Metrology System.
 
 So long as the international equivalency of national measurement standards is not established, measurement consistency is demonstrated through traceability only to the national measurement standards of the relevant country.
 
@@ -59,9 +63,7 @@ Nowadays, the relevant requirement is traceability to the International System o
 
 As long as the standards and regulations in a country require traceability to national measurement standards, any certification issued in another country and/or any measurement results traceable to the national measurement standards of another country cannot be taken into account to demonstrate the conformity of a product to national measurement standards and/or regulations.
 
-The product conformity shall therefore be assessed again by each national testing laboratory. Of course, taking into account the equivalency of national measurement standards and the reference to the SI does not automatically lead to testing and measurement results being accepted. Nevertheless, this is an essential condition. Two Intergovernmental Organizations, set up by two international treaties, work in close cooperation to structure metrology at international level: the Metre Development of mutual recognitions within the OIML June 2007, Lille (France) RÉGINE GAUCHER JEAN-FRANÇOIS MAGAÑA BIML
-
-At international level, metrology is subjected to the effects of globalization, as is any economy. Metrology must therefore respond to the questions raised by:
+The product conformity shall therefore be assessed again by each national testing laboratory. Of course, taking into account the equivalency of national measurement standards and the reference to the SI does not automatically lead to testing and measurement results being accepted. Nevertheless, this is an essential condition. Two Intergovernmental Organizations, set up by two international treaties, work in close cooperation to structure metrology at international level: the Metre BIML
 
 Convention and the International Organization of Legal Metrology.
 
@@ -95,7 +97,9 @@ the ILAC Mutual Recognition Arrangement which sets up (in particular) the equiva
 
 the OIML Mutual Acceptance Arrangement (OIML MAA) which sets up the recognition of type evaluation test results of measuring instruments performed by appropriate national authorities which are evaluated on the basis of OIML ad-hoc procedures.
 
-The OIML Certificate System of Conformity and the OIML Mutual Acceptance Arrangement (MAA) The OIML Certificate System was set up in 1991 and today covers 41 categories of measuring instruments. It is described in OIML Basic Publication B 3 [1].
+## The OIML Certificate System of Conformity and the OIML Mutual Acceptance
+
+Arrangement (MAA) The OIML Certificate System was set up in 1991 and today covers 41 categories of measuring instruments. It is described in OIML Basic Publication B 3 [1].
 
 The System allows OIML Issuing Authorities to deliver OIML Certificates of Conformity for the relevant types of measuring instrument, families, or subassemblies of measuring instruments. Such Certificates are issued on the basis of an evaluation of the measuring instrument. This evaluation is performed according to metrological and technical requirements defined in the relevant OIML Recommendations.
 
@@ -139,7 +143,9 @@ A third DoMC has been launched for the recognition of type approval tests for Wa
 
 Consequently, the OIML MAA contributes to the Global Metrology System together with the other arrangements cited above (CIPM MRA and ILAC MRA) and the IAF (International Accreditation Forum) Multilateral Recognition Arrangement which is related in particular to the equivalency of accreditations of product certification bodies.
 
-Conclusion and perspectives There is still some way to go before we arrive at a truly Global Metrology System. Concerning legal metrology, the framework for the mutual acceptance of test and evaluation results is now defined and in place.
+## Conclusion and perspectives
+
+There is still some way to go before we arrive at a truly Global Metrology System. Concerning legal metrology, the framework for the mutual acceptance of test and evaluation results is now defined and in place.
 
 Nevertheless, it is necessary that we find ways to further increase participation which means that the number of participating countries should increase and that the scope of the MAA should be extended to cover additional categories of measuring instruments – we are well on the second part defines the testing procedures for the type approval of the relevant category of measuring instruments; and the third part defines the Evaluation Report format. Such a structure leads to harmonization of the practices of those testing laboratories that are responsible for type approval testing of measuring instruments.
 

@@ -30,9 +30,7 @@ source_pdf: oiml_bulletin_apr_2004.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-MOISTURE AND UNCERTAINTY Uncertainty evaluation of the Romanian reference standard for cereals moisture GEORGE-VICTOR IONESCU MIRELLA BUZOIANU National Institute of Metrology, Romania ION M. POPESCU University “Politehnica” of Bucharest, Romania
+## Abstract University “Politehnica” of Bucharest, Romania
 
 Trade and industry is interested in information on dry substance content. Moisture meters used for this purpose need to be verified against proper standards. This paper describes the experience of the National Institute of Metrology of Romania (INM) in the development and use of the reference standard for moisture-based cereals and in the drying method described in OIML Recommendation R 59. An example of how the measurement uncertainty was evaluated using this Recommendation is described and the influence of the main metrological characteristics and sources of uncertainties are presented.
 
@@ -82,6 +80,8 @@ The main metrological characteristics of the INM secondary standard installation
 
 ## 3 Measurement uncertainty evaluation
 
+The evaluation of measurement uncertainty is accomplished in the INM according to the GUM [4], adopted in Romania as a national standard [5]. The main steps in measurement uncertainty evaluation include:
+
 - definition of the measurand;
 
 - estimation of the equation describing the measurement procedure;
@@ -95,10 +95,6 @@ The main metrological characteristics of the INM secondary standard installation
 - calculation of the value of the measurand (using the equation model);
 
 - calculation of the combined standard uncertainty of the result;
-
-The combined standard uncertainty of A1, taking into consideration equation (4), is:
-
-(6)
 
 - calculation of the expanded uncertainty (with a selected k);
 
@@ -126,13 +122,15 @@ Due to the measurement process, 5 correction factors were observed and added to 
 
 f 1 is a correction factor due to the time selected for weighing samples of cereals;
 
-f 5 is a correction factor due to the time selected for drying the samples.
-
-Equation (2) is rather difficult to use as such to combine uncertainties. Therefore, it may be written as the difference between two terms A1 and A2:
+f 2 is a correction factor due to the mass of the initial samples depending on the moisture content;
 
 f 3 is a correction factor due to the sample granulation after grinding;
 
 f 4 is a correction factor due to the drying temperature of the samples;
+
+f 5 is a correction factor due to the time selected for drying the samples.
+
+Equation (2) is rather difficult to use as such to combine uncertainties. Therefore, it may be written as the difference between two terms A1 and A2:
 
 (3) where:
 
@@ -143,8 +141,6 @@ f 4 is a correction factor due to the drying temperature of the samples;
 Evaluation of input estimates xi During in-house experiments, various values of periods of time between weighing samples may lead to different final results of moisture content. Therefore, a correction factor for the time, f 1, was considered. For the considered experiment, a real time of 50 s was taken into account.
 
 The mass of the initial samples may influence the final moisture content result because specific loading of weighing boxes is different. A correction factor for the mass of the initial samples depending on the moisture content, f 2, was considered. For the experiment, a mass of 5.0002 g was taken into account.
-
-f 2 is a correction factor due to the mass of the initial samples depending on the moisture content;
 
 Depending on the grinding mill used in the measurement process, several granulations are obtained within the range of ∅ (0.2 to 2) mm. Note that R 59 recommends a maximum ∅ of 2 mm to cover the bottom of the weighing box. Due to the real granulation range, a correction factor due to sample granulation after grinding, f 3, was considered.
 
@@ -158,6 +154,10 @@ m1 = 5.0002 g m2 = 0.3994 g A1 = ⋅ 1 = 12.52 A2 = 1
 
 ### 3.2 Evaluation of standard uncertainties
 
+The combined standard uncertainty of A1, taking into consideration equation (4), is:
+
+(6)
+
 This contribution was considered twice, once for tare and once for weighing of the sample.
 
 The repeatability of mass measurements was determined experimentally and described as being a standard deviation equal to 0.09 mg.
@@ -168,10 +168,6 @@ mg The uncertainty of these correction factors was evaluated as being of type B.
 
 A range of 0.008 % of moisture content determined on parallel samples exposed to air at 15 s, 30 s, 40 s, and 50 s was obtained. Therefore, u(f1) = 0.008 % was taken for measurement uncertainty evaluation.
 
-A range of 0.01 % for moisture content determined on grinding samples at 0.2 mm, 1.0 mm, 1.5 mm and 2.0 mm was obtained. Therefore, considering a rectangular distribution of the results, the uncertainty u(f3) = 0.006 % was taken as being the measurement uncertainty evaluation.
-
-The uncertainty u(f5) owing to the influence of the drying time variation for a rectangular distribution is u(f5) = 0.005 %.
-
 The uncertainty u(f2) due to the influence of the variation of the mass of the initial samples depending on the content of moisture for a rectangular distribution, was considered to be equal to u(f2) = 0.005 %. OIML R 59 prescribes a mass of the initial samples of (5.0 ± 0.5) g.
 
 For this correction factor, tests at the maximum and medium recommended masses of the sample were performed and the final result was reported at medium mass.
@@ -180,7 +176,11 @@ The results obtained indicated that the mass of the samples should be around the
 
 To determine the influence of the granulation of the samples, tests were performed during the grinding with different granulations.
 
+A range of 0.01 % for moisture content determined on grinding samples at 0.2 mm, 1.0 mm, 1.5 mm and 2.0 mm was obtained. Therefore, considering a rectangular distribution of the results, the uncertainty u(f3) = 0.006 % was taken as being the measurement uncertainty evaluation.
+
 Several tests were performed to highlight the influence of the drying temperature variation between the recommended limits. In-house studies showed that the uncertainty u(f4) due to the influence of the drying temperature variation of the samples for a rectangular distribution is u(f4) = 0.005 %.
+
+The uncertainty u(f5) owing to the influence of the drying time variation for a rectangular distribution is u(f5) = 0.005 %.
 
 For this correction factor, tests were performed to establish the influence of the drying time variation to a constant mass. The results indicated that the drying time greatly depends on the type of grain and is correlated with its particle size. Based on previous work, this uncertainty was evaluated.
 
@@ -190,13 +190,19 @@ Accordingly, Considering the evaluated uncertainties for the correction factors:
 
 To summarize the results of the evaluation of measurement uncertainty, an uncertainty budget is presented in Table 1 (see opposite).
 
-The evaluation of measurement uncertainty is accomplished in the INM according to the GUM [4], adopted in Romania as a national standard [5]. The main steps in measurement uncertainty evaluation include:
-
 ### 3.3 Evaluation of expanded uncertainty
 
 The following relation was used to determine the expanded uncertainty U = kuc(υ) (7) where the coverage factor k = 2 for a confidence level of P ≅ 95 %.
 
 Replacing the value of the combined standard uncertainty shown in Table 1, we obtain U(υ) = 0.32 %. The uncertainty of the mass measurement, um, was evaluated considering the repeatability of the balance component (evaluated as type A standard uncertainty) and the balance linearity indicated on the calibration certificate (evaluated as type B standard uncertainty). The linearity of the balance as indicated on the calibration certificate was ± 0.1 mg. Thus, considering a rectangular distribution of results, the linearity of the balance contribution was estimated as:
+
+## 4 Conclusions
+
+This paper presented some aspects of moisture content measurement using a reference standard installation developed in the INM.
+
+An expanded uncertainty of U(υ) = 0.32 % (k = 2), at a confidence level of ≈ 95 % was evaluated using the method developed in the INM. Thus, moisture meters of Class I and Class II accuracy may be verified assuring a ratio of 3 between the mpe of the instrument and the uncertainty of the reference standard installation used to evaluate the performance of the apparatus subject to verification.
+
+To integrate the standard installation developed in the INM in the international circuit of the standard for humidity of cereals in order to confirm the standard equivalence and the estimated values of uncertainty, participation in comparisons relevant to CMC in the field of cereals moisture measurement is needed. K Component Source Standard Variance considered of uncertainty Value uncertainty u2(xi ), % u(xi ), % υ Moisture of the cereal samples 11.52 0.16 0.0257 A1 According to equation (4) 12.52 0.16 0.0257 A2 According to equation (5) 1 0.01 0.0001 Table 1 The uncertainty budget uc(υ) = 0.16 %
 
 ## References
 
@@ -213,11 +219,3 @@ Replacing the value of the combined standard uncertainty shown in Table 1, we ob
 [6] NML 9-08-96, Umidimetre pentru graunte de cereale si seminte oleaginoase
 
 [7] G. V. Ionescu: Umidimetru electronic de laborator pentru grâu, tip UEG-1 L, 5th National Symposium of Metrology, Bucharest, 1994
-
-## 4 Conclusions
-
-This paper presented some aspects of moisture content measurement using a reference standard installation developed in the INM.
-
-An expanded uncertainty of U(υ) = 0.32 % (k = 2), at a confidence level of ≈ 95 % was evaluated using the method developed in the INM. Thus, moisture meters of Class I and Class II accuracy may be verified assuring a ratio of 3 between the mpe of the instrument and the uncertainty of the reference standard installation used to evaluate the performance of the apparatus subject to verification.
-
-To integrate the standard installation developed in the INM in the international circuit of the standard for humidity of cereals in order to confirm the standard equivalence and the estimated values of uncertainty, participation in comparisons relevant to CMC in the field of cereals moisture measurement is needed. K Component Source Standard Variance considered of uncertainty Value uncertainty u2(xi ), % u(xi ), % υ Moisture of the cereal samples 11.52 0.16 0.0257 A1 According to equation (4) 12.52 0.16 0.0257 A2 According to equation (5) 1 0.01 0.0001 Table 1 The uncertainty budget uc(υ) = 0.16 %

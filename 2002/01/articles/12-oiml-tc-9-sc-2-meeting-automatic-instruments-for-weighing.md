@@ -40,7 +40,15 @@ Opening the discussion on Part B, Martin Birdseye outlined the approach that sho
 
 ## 3 Summary of decisions
 
+Below is a brief summary of the main decisions that were reached during the meeting.
+
+### 3.1 Scope and application
+
+J Part B should be developed as a stand-alone Recommendation, incorporating both total vehicle weight and axle load.
+
 J The Recommendation will be applicable to instruments where the operating speed range (Max and Min speeds) is specified by the manufacturer and marked on the instrument.
+
+J The Recommendation will be applicable to trade and enforcement applications.
 
 J The instrument must be installed in a “controlled weighing area” to ensure that the accuracy requirements can be durably met. Instruments will not be OIML TC 9/SC 2 Meeting Automatic instruments for weighing road vehicles in motion
 
@@ -53,8 +61,6 @@ Static verification with weights will only be applied when the instrument incorp
 ### 3.3 Determination of “accepted reference value”
 
 for axle loads The only traceable quantity is the (reference) total vehicle weight which must be obtained on a full draught static weighbridge. The “accepted reference value” for the axle loads will be the mean axle loads determined during the dynamic weighing tests with vehicles. The error for axle load will be specified in terms of the maximum permissible deviation of an axle load from its respective mean axle load value.
-
-A relationship between the accuracy classes for total vehicle weight and the accuracy classes for axle load will be specified.
 
 However, for enforcement applications, an additional test will be incorporated using a two-axle rigid vehicle which will be weighed statically to obtain static reference axle load values. During dynamic testing, the difference between the dynamic axle load and the static reference axle load must be within a specified maximum permissible error. This test will be included to provide the best possible evidence (confidence) that the instrument can correctly measure axle loads.
 
@@ -76,6 +82,8 @@ i) For dynamic tests utilising the two-axle rigid reference vehicle, a maximum p
 
 ii) For dynamic tests utilising all other types of reference vehicles, the maximum permissible deviation of the axle load from its respective mean axle load will be specified.
 
+A relationship between the accuracy classes for total vehicle weight and the accuracy classes for axle load will be specified.
+
 ### 3.6 Statistical techniques
 
 The Recommendation will not incorporate statistical techniques in the method for calculating or specifying errors.
@@ -87,11 +95,3 @@ The number and type of vehicles and the number of test runs required for type ap
 ## 4 Next steps
 
 Excellent progress was made during the meeting on solving the metrological and practical difficulties associated with the axle load that had previously led to the splitting of the Recommendation. Due to the level of consensus that was reached at the meeting, it is envisaged that significant progress can now be made on the development of the Recommendation. The Secretariat intends to prepare a first Committee Draft Recommendation by the end of December 2001 for circulation to the SC. K permitted to be installed directly into or onto a normal road surface.
-
-Below is a brief summary of the main decisions that were reached during the meeting.
-
-### 3.1 Scope and application
-
-J Part B should be developed as a stand-alone Recommendation, incorporating both total vehicle weight and axle load.
-
-J The Recommendation will be applicable to trade and enforcement applications.

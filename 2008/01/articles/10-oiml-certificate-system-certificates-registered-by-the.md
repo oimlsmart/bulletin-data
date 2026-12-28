@@ -29,39 +29,39 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-www.oiml.org INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000)
-
 Certificates registered 2007.08–2007.10 Up to date information (including B 3): www.oiml.org Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands R60/2000-NL1-02.02 Type 0765 (Class C) Mettler-Toledo Inc., 150 Accurate Way, Inman, SC 29349, USA
 
 ![](../figures/fig-p037-01.png)
 
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations. Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications by manufacturers wishing to have their instrument types certified. The rules and conditions for the application, issuing and use of OIML Certificates are included in the 2003 edition of OIML B 3 OIML Certificate System for Measuring Instruments.
 
-OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
-
-Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
-
 This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
+
+OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
 For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
-OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
-
 Pour chaque catégorie d’instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Year of issue Année de délivrance The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
+OIML Recommendation applicable within the System / Year of publication Recommandation OIML applicable dans le cadre du Système / Année d'édition Certified type(s) Type(s) certifié(s) Applicant Demandeur The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority’s serial number in that Member State.
+
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l’Autorité de Délivrance dans cet État Membre.
 
-Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
+## Certificats enregistrés 2007.08–2007.10
 
-Certificats enregistrés 2007.08–2007.10 Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
+Informations à jour (y compris le B 3): www.oiml.org OIML Certificate System:
+
+Le Système de Certificats OIML pour les Instruments de Mesure a été introduit en 1991 afin de faciliter les procédures administratives et d’abaisser les coûts liés au commerce international des instruments de mesure soumis aux exigences légales.
 
 Le Système permet à un constructeur d’obtenir un certificat OIML et un rapport d’essai indiquant qu’un type d’instrument satisfait aux exigences des Recommandations OIML applicables.
 
 Les certificats sont délivrés par les États Membres de l’OIML, qui ont établi une ou plusieurs autorités de délivrance responsables du traitement des demandes présentées par des constructeurs souhaitant voir certifier leurs types d’instruments.
+
+Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication B 3 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de type pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. Système de Certificats OIML:
 
 Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2003-DE1-2006.01 Rev. 1 Water meter intended for the metering of cold potable water
 
@@ -94,3 +94,5 @@ DS-650...
 Tingling Industry Developmental Zone, Jin Shan Country, 201505 Shanghai, P.R. China R076/1992-NL1-2007.34 Non-automatic weighing instrument - Type: T51xx Ohaus Corporation, 19A Chapin Road, Pine Brook, NJ 07058 New Jersey, United States Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2007.06 Non-automatic electromechanical weighing instrument with or without lever system - Type: 301x Soehnle-Waagen GmbH + Co., Wilhelm-Soehnle-Straße 2, D-71540 Murrhardt, Germany R076/1992-DE1-2007.07 Non-automatic electromechanical weighing instrument with or without lever works Schenk Process GmbH, Landwehrstraße 55, D-64293 Darmstadt, Germany R076/1992-DE1-2007.08 Nonautomatic electromechanical weighing instrument - Type: BC II...
 
 ERTE Endustriyel Elektronik Sanayi ve Ticaret Limited Sirketi, Sakarya Cad. 142/A, 35330 Balcova, Turkey Issuing Authority / Autorité de délivrance Swedish National Testing and Research Institute AB, Sweden R076/1992-SE1-2007.02 Graduated, self indicating, electronic, multi-interval non-automatic weighing instrument - Type SR2000a Ishida Co. Ltd., 44 Sanno-cho, Shogoin, Sakyo-ku, 606-8392 Kyoto-city, Japan
+
+www.oiml.org INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Multi-dimensional measuring instruments Instruments de mesure multidimensionnels R 129 (2000)

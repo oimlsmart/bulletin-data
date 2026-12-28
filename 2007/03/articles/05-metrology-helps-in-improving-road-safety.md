@@ -40,19 +40,27 @@ series_continuation: false
 
 INTERVIEW by Valérie Dobigny, “Contrôles-Essais-Mesures” Journal, 04/2007:
 
-Metrology helps in improving road safety According to the World Health Organization and the World Bank, every year in the world road accidents lead to some 1.2 million deaths and 50 million injuries. The challenge facing metrologists is to contribute to improving road safety, and a Round Table on Metrology and Road Safety, presided by Jean-François Magaña, BIML Director, opened up the International Metrology Congress in Lille (France) this June.
+Jean-François Magana, BIML Director Round Table, Congrès International de Métrologie — Lille, France — 06/2007 Valérie Dobigny: What is the present role of metrology in road safety?
 
-La métrologie fait avancer la fiabilité au volant Selon l’Organisation Mondiale de la Santé et la Banque Mondiale, les accidents de la route occasionnent 1,2 millions de tués et 50 millions de blessés dans le monde chaque année. Le défi de la métrologie est d’augmenter la sécurité sur les routes, et une Table Ronde sur La Sécurité Routière et la Métrologie a fait l’ouverture du Congrès International de Métrologie, animé par Jean-François Magaña, Directeur du BIML, en juin dernier.
+## Metrology helps in improving road safety
+
+According to the World Health Organization and the World Bank, every year in the world road accidents lead to some 1.2 million deaths and 50 million injuries. The challenge facing metrologists is to contribute to improving road safety, and a Round Table on Metrology and Road Safety, presided by Jean-François Magaña, BIML Director, opened up the International Metrology Congress in Lille (France) this June.
+
+## La métrologie fait avancer la fiabilité au volant
+
+Selon l’Organisation Mondiale de la Santé et la Banque Mondiale, les accidents de la route occasionnent 1,2 millions de tués et 50 millions de blessés dans le monde chaque année. Le défi de la métrologie est d’augmenter la sécurité sur les routes, et une Table Ronde sur La Sécurité Routière et la Métrologie a fait l’ouverture du Congrès International de Métrologie, animé par Jean-François Magaña, Directeur du BIML, en juin dernier.
 
 ![](../figures/fig-p022-01.png)
 
-La métrologie contribue à la sécurité routière dans nos véhicules, sur les routes ou les ouvrages d’art, dans les contrôles des forces de l’ordre, et même dans l’utilisation des satellites GPS.
+Jean-François Magaña: Metrology plays an essential role in road safety. To the public, this role can either be visible (for example radars) or invisible, but nevertheless important – for example, antilock braking systems or trajectory control both involve sophisticated measurements and rely on metrology to ensure their accuracy.
 
 Metrology contributes to the safety of vehicles, it plays a role in civil engineering during road design, it plays a role in police checks, and can even be found in the technology used in navigational satellite equipment. A vehicle is a complex but coherent system including a number of sensors and signal processing devices which allow the onboard computer to manage the operation and performance of the vehicle, and also the antipollution, safety and preventive maintenance features. A defective ABS sensor or an incorrectly processed ABS signal represent risks for safety. The same applies to pressure sensors for tyres or for the braking circuits. Valérie Dobigny: Quelle est la place actuelle de la métrologie dans la sécurité routière ?
 
-Une voiture est un système extrêmement complexe de capteurs et de traitement de signaux grâce auxquels l’ordinateur de bord gère le fonctionnement et les performances du véhicule, mais aussi l’anti-pollution, la sécurité et la maintenance préventive. Un capteur d’ABS défaillant ou un signal d’ABS mal traité est un risque pour la sécurité. De même qu’un capteur de pression de pneus ou de circuit de freins.
+Jean-François Magaña: La métrologie a une place essentielle pour la sécurité routière. Pour le public, elle peut être très visible (les radars) ou invisible, mais elle est très importante (systèmes antiblocage ou contrôle de trajectoire).
 
-Ce qui est important, c’est qu’un dialogue s’instaure entre les développeurs industriels et les métrologues, aussi bien chercheurs que praticiens. Les développeurs Measurements are also used in the design and evaluation of vehicles. This includes for example the measurement of headlight luminance, braking efficiency, shock absorber testing, etc.
+La métrologie contribue à la sécurité routière dans nos véhicules, sur les routes ou les ouvrages d’art, dans les contrôles des forces de l’ordre, et même dans l’utilisation des satellites GPS.
+
+Une voiture est un système extrêmement complexe de capteurs et de traitement de signaux grâce auxquels l’ordinateur de bord gère le fonctionnement et les performances du véhicule, mais aussi l’anti-pollution, la sécurité et la maintenance préventive. Un capteur d’ABS défaillant ou un signal d’ABS mal traité est un risque pour la sécurité. De même qu’un capteur de pression de pneus ou de circuit de freins.
 
 The development of safer road infrastructures also calls for measurements. Tyre road-holding on different surface coatings is an important element for road safety, as are the detection and indication of rain, fog, snow, or road accidents.
 
@@ -63,6 +71,8 @@ Checks carried out by enforcement officers on the behavior and alcohol intake of
 Lastly, when an accident unfortunately does occur, the airbags are activated by a deceleration sensor and the satellite navigation system may be programmed to alert the rescue services.
 
 Valérie Dobigny: How can metrology reduce the number and gravity of accidents?
+
+Jean-François Magaña: Metrology provides tools to ensure that the technologies used are indeed reliable. It ensures that the measurements used to control a system are representative, reproducible, reliable and accurate enough. Without metrology one cannot fully rely on the safety devices present.
 
 Therefore, it is not metrology itself which reduces the number of accidents and their gravity, but the contribution metrology makes to the reliability and efficiency of these technologies.
 
@@ -78,31 +88,21 @@ Les systèmes d’aide à la conduite nécessitent des systèmes de mesure avanc
 
 Enfin lorsque malheureusement un accident intervient, c’est le capteur de décélération qui déclenche l’airbag et ce peut être le navigateur GPS qui alerte les secours. Valérie Dobigny: Comment la métrologie peut-elle agir pour réduire le nombre d’accidents et leur gravité?
 
+Jean-François Magaña: La métrologie fournit les moyens pour que les technologies utilisées soient fiables. Elle garantit que les mesures servant à commander ou à contrôler un système soient représentatives, reproductibles, sûres et suffisamment exactes. Sans métrologie on ne peut totalement se fier aux dispositifs de sécurité mis en place.
+
 Ce n’est donc pas la métrologie elle-même qui réduit le nombre d’accidents et leur gravité, mais les technologies auxquelles elle apporte fiabilité et efficacité.
 
 Le développement de la métrologie permet aux concepteurs un accès à des paramètres auparavant inaccessibles. Lorsque la télémétrie laser n’existait pas, il n’était pas envisageable pour les véhicules de mesurer la distance et la vitesse de celui qui les précède, et que des dispositifs automatiques détectent un danger de collision et déclenchent un freinage d’urgence.
 
 L’ensemble des progrès de la mesure et de la métrologie ouvre des possibilités nouvelles aux concepteurs pour imaginer de nouveaux dispositifs de sécurité. Le GPS a été conçu pour des besoins militaires. Aujourd’hui il sauve des vies en mer, en montagne ou au bord de la route.
 
+Ce qui est important, c’est qu’un dialogue s’instaure entre les développeurs industriels et les métrologues, aussi bien chercheurs que praticiens. Les développeurs Measurements are also used in the design and evaluation of vehicles. This includes for example the measurement of headlight luminance, braking efficiency, shock absorber testing, etc.
+
 Some years ago I participated in a discussion related to the measurement of the distance between vehicles. The risks of a distance unsuited to speed are well known: the accident in the Mont Blanc tunnel in France dramatically illustrated this. The first questions I raised were: “Do you want to measure the gap in seconds or in metres?”, “Do you want to establish a relationship between the distance, the size and the speed of the vehicles?” and “Do you want to measure the distance between the fronts of the two vehicles or between the back and front of the respective vehicles?”. These questions - which seem obvious - have grave consequences on the phenomena that are intended to be measured, on the most appropriate techniques, on the interpretation of measurement results and on the resulting actions.
 
 Valérie Dobigny: What are the needs of the key players in the field of road safety as regards metrology?
 
-Jean-François Magana, BIML Director Round Table, Congrès International de Métrologie — Lille, France — 06/2007 Valérie Dobigny: What is the present role of metrology in road safety?
-
-Jean-François Magaña: Metrology plays an essential role in road safety. To the public, this role can either be visible (for example radars) or invisible, but nevertheless important – for example, antilock braking systems or trajectory control both involve sophisticated measurements and rely on metrology to ensure their accuracy.
-
-Jean-François Magaña: La métrologie a une place essentielle pour la sécurité routière. Pour le public, elle peut être très visible (les radars) ou invisible, mais elle est très importante (systèmes antiblocage ou contrôle de trajectoire).
-
-Jean-François Magaña: La métrologie fournit les moyens pour que les technologies utilisées soient fiables. Elle garantit que les mesures servant à commander ou à contrôler un système soient représentatives, reproductibles, sûres et suffisamment exactes. Sans métrologie on ne peut totalement se fier aux dispositifs de sécurité mis en place.
-
-Jean-François Magaña: Metrology provides tools to ensure that the technologies used are indeed reliable. It ensures that the measurements used to control a system are representative, reproducible, reliable and accurate enough. Without metrology one cannot fully rely on the safety devices present.
-
 Jean-François Magaña: Metrologists form part of a scientific and technical community serving science, technology and society as a whole. What these different players lack is knowledge of the stakes of metrology, what metrology can provide, how and where to find advice related to measurements, how to express their needs, and where to find solutions to their problems. A simple informal discussion with a metrologist may, at no cost, offer a valuable perspective to those involved in road safety.
-
-Jean-François Magaña: La sécurité routière est un sujet majeur au niveau mondial. La prise de conscience de cet enjeu augmentera sans cesse dans les années à venir. Les spécialistes de la sécurité routière nous diront lors de la table ronde du 18 juin quels sont les axes de développement de la sécurité routière.
-
-Jean-François Magaña: Road safety is a major issue at the global level, and awareness of what is at stake will continue to increase in the coming years. During the Round Table, road safety specialists will be telling us what the main themes will be for the development of road safety in the foreseeable future.
 
 It is therefore necessary for metrologists to make their field of expertise and the services they can provide better known. Metrologists are often consulted too late, when a system is at the industrialization stage. At this point, the metrologist can only help to stabilize the production process of a system whose design may not fully answer the initial needs.
 
@@ -119,6 +119,8 @@ Il faut donc que les métrologues fassent mieux connaître leur spécialité et 
 What the metrology world most needs is knowledge of the needs, questions and challenges to meet. Many skills exist among metrologists: if the needs are better matched to the skills, solutions can more easily be found.
 
 Valérie Dobigny: How will these practices develop in the coming years?
+
+Jean-François Magaña: Road safety is a major issue at the global level, and awareness of what is at stake will continue to increase in the coming years. During the Round Table, road safety specialists will be telling us what the main themes will be for the development of road safety in the foreseeable future.
 
 The technologies needed to actively ensure vehicle safety already exist. They will develop and will become more widely available, from bottom-of-the-range vehicles through to top-of-the-range ones. Metrology is no longer a limiting factor in this domain.
 
@@ -138,6 +140,8 @@ Reproduced with kind permission of the Editors.
 
 Ce dont les acteurs de la métrologie ont surtout besoin, c’est la connaissance des besoins, un dialogue, des questions et des défis à relever. Les compétences existent chez les métrologues. Si les besoins se rapprochent des compétences, les solutions seront facilement trouvées. Valérie Dobigny: Quelle sera l’évolution de cette pratique dans les prochaines années ?
 
+Jean-François Magaña: La sécurité routière est un sujet majeur au niveau mondial. La prise de conscience de cet enjeu augmentera sans cesse dans les années à venir. Les spécialistes de la sécurité routière nous diront lors de la table ronde du 18 juin quels sont les axes de développement de la sécurité routière.
+
 Les technologies de sécurité active des véhicules existent. Elles se démocratiseront et seront appliquées aussi bien sur les véhicules de bas de gamme que sur les véhicules de haut de gamme. La métrologie n’est déjà plus un facteur limitant dans ce domaine.
 
 La tendance actuelle est de rendre les routes intelligentes, de développer les interfaces hommevéhicule et l’assistance à la conduite. Le facteur humain est certainement le principal facteur de risque en matière de sécurité routière.
@@ -150,6 +154,10 @@ Cet entretien a été publié dans le Journal “Contôles-Essais-Mesures” en 
 
 Reproduction autorisée, avec nos remerciements.
 
+## PREPACKAGES The benefits of a dual legislative system for prepackages
+
+JEROEN ROMMERTS, NMi, The Netherlands
+
 This document, which is intended as a discussion document for anyone interested in prepackaging legislation, considers the minimum principle as an addition to the average principle in prepackages as implemented in OIML R 87 in Europe and in most other countries.
 
 It sets out ideas of how the minimum principle could be added to prepackaging legislation, alongside the average principle.
@@ -160,27 +168,29 @@ If implemented, it could create a legal system with more choice for packers; it 
 
 ### 1.1 Summary
 
-- no prepackages may contain less product than the T2-error.
-
-PREPACKAGES The benefits of a dual legislative system for prepackages JEROEN ROMMERTS, NMi, The Netherlands
+European e-marking legislation [1] allows for and OIML R 87 [2] recommends the average principle for prepackages, whereby the average quantity may not be less than the nominal quantity indicated on the label, only a small number of prepackages may contain less product than the T1-error and no prepackages may contain less product than the T2-error. However, it is almost impossible to enforce the average principle during market surveillance as the required number of prepackages is usually not available.
 
 For this reason, in Europe enforcement relies on judgment and on various forms of recognition of the packer’s filling procedures by governments. OIML TC 6 is developing a similar system in its proposal for the IQ mark system.
+
+Small packers and packers who pack cheap product do not benefit from the average principle. In practice they often use the minimum principle, whereby the actual quantity of product in all prepackages is at least equal to the nominal quantity indicated on the label. For packers who use the minimum principle, a judgment of their filling procedures by the authorities is a waste of time and leads to higher costs for the packer as well as for the authorities.
 
 Enforcement of prepackages filled according to the minimum principle can take place through market surveillance. Therefore there is no need for recognition of filling procedures.
 
 It should be possible to distinguish prepackages filled according to the minimum principle from those filled according to the average principle. The best solution is through a mark identifying the average filled prepackages (in Europe: the ‘e’-mark) while minimum principle prepackages do not bear a mark. The second best solution is to identify prepackages filled according to the minimum principle by using words such as ‘min’ or ‘minimum’ preceding the nominal quantity.
 
-average principle The specifications for the quantity of product in prepackages are as laid down in current EU legislation and in OIML R 87:
+Small packers and packers with cheap product who choose to apply the minimum principle do not need cumbersome and recognized quantity control systems and their prepackages are checked easy through market surveillance. Market surveillance authorities may instruct the packer not to put non-conforming prepackages on the market in the future. Larger packers and packers with more expensive products, who choose to invest in more stringent and recognized quantity control systems, can apply the average principle. Enforcement relies mainly on recognition of procedures instead of on market surveillance.
 
 ### 1.2 Definitions
+
+average principle The specifications for the quantity of product in prepackages are as laid down in current EU legislation and in OIML R 87:
 
 - the average quantity must not be less than the nominal quantity that is indicated on the label;
 
 - a small number of prepackages may contain less product than the T1-error; and
 
-e-mark Small ‘e’ printed on the packing material to indicate that the prepackage complies with the current European e-marking legislation.
+- no prepackages may contain less product than the T2-error.
 
-European e-marking legislation [1] allows for and OIML R 87 [2] recommends the average principle for prepackages, whereby the average quantity may not be less than the nominal quantity indicated on the label, only a small number of prepackages may contain less product than the T1-error and no prepackages may contain less product than the T2-error. However, it is almost impossible to enforce the average principle during market surveillance as the required number of prepackages is usually not available.
+e-mark Small ‘e’ printed on the packing material to indicate that the prepackage complies with the current European e-marking legislation.
 
 market surveillance For the purpose of this document ‘market surveillance’ is referred to as shop checks.
 
@@ -191,8 +201,6 @@ packer Person who measures and fills product in prepackages. importer Person est
 Currently, European legislation allows for three ways (explained in 3.1, 3.2 and 3.3 below) to bring e-marked prepackages to the market. All three ways are laid down in Annex I of 75/106/EEC and 76/211/EEC. Some Member States allow other ways, according to national legislation; others have harmonized their national legislation with European legislation without an e-mark. To check whether prepackages of average filled prepackages in a batch meet the requirements, a reference test is used (see 76/211/EEC Annex I.5, which is more or less equal to OIML R 87, clause 4). For a nondestructive check, a batch should contain at least 100 prepackages. This number is usually not available during shop-checks. Therefore, it is almost impossible to enforce a system of average filled prepackages through shop-checks. For this reason, European enforcement (i.e. the combination of recognized procedures and the reference test) is transferred from the shops to the premises of the packer.
 
 Shop-checks are important because they can spot imported prepackages that the authorities were unaware Note: Text in italics is copied from legislation.
-
-receiving Member State. One exception is when consumers are not protected properly. The Dutch interpretation of mutual recognition is currently under debate and the question is being posed “are consumers protected when average filled prepackages without an emark from outside The Netherlands are placed on the Dutch market?” If not, then the mutual recognition principle does not apply and these prepackages could be prevented from being placed on the Dutch market.
 
 of and help to identify packers and importers unknown to the authorities.
 
@@ -240,7 +248,7 @@ Minimum principle According to Dutch legislation, in The Netherlands the quantit
 
 This minimum principle rule also applied to prepackages originating from other countries (both within and outside the EU) until the system of mutual recognition was implemented in Europe. Mutual recognition means that EU Member States must accept product that is legally on the market in another Member State, even if it does not comply with legislation in the
 
-## 1 Inspector in charge of quality statistical tests within the
+receiving Member State. One exception is when consumers are not protected properly. The Dutch interpretation of mutual recognition is currently under debate and the question is being posed “are consumers protected when average filled prepackages without an emark from outside The Netherlands are placed on the Dutch market?” If not, then the mutual recognition principle does not apply and these prepackages could be prevented from being placed on the Dutch market.
 
 Compared to the reference test it is relatively easy to check whether or not prepackages filled according to the minimum principle comply. Contrary to the average principle system, a legal system based on the minimum principle can be enforced through shop-checks.
 
@@ -252,10 +260,6 @@ with the average principle
 
 Packers that apply the minimum principle may do so without permission from the authorities. Small packers and packers packing cheap product will probably choose this option.
 
-Small packers and packers who pack cheap product do not benefit from the average principle. In practice they often use the minimum principle, whereby the actual quantity of product in all prepackages is at least equal to the nominal quantity indicated on the label. For packers who use the minimum principle, a judgment of their filling procedures by the authorities is a waste of time and leads to higher costs for the packer as well as for the authorities.
-
-Small packers and packers with cheap product who choose to apply the minimum principle do not need cumbersome and recognized quantity control systems and their prepackages are checked easy through market surveillance. Market surveillance authorities may instruct the packer not to put non-conforming prepackages on the market in the future. Larger packers and packers with more expensive products, who choose to invest in more stringent and recognized quantity control systems, can apply the average principle. Enforcement relies mainly on recognition of procedures instead of on market surveillance.
-
 Packers that want to apply the average principle do so because they want to fill less product. In order to do that, their filling procedures have to be better developed. These are larger packers, who already implemented quality systems and packers of expensive product, who benefit more.
 
 ### 3.2 Enforcement
@@ -266,19 +270,19 @@ Authorities can enforce prepackages packed according to the minimum principle th
 
 More details about the practical application of this test as well as the statistical background are currently under development by Dr. Alain Duran1.
 
+## 1 Inspector in charge of quality statistical tests within the
+
 Direction Générale de la Concurrence, de la Consommation et de la Répression des Fraudes (Ministère de l’Économie, des Finances et de l’Industrie (alain.duran@dgccrf.finances.gouv.fr)
-
-- by providing evidence that he is able to assume his Prepackages that fail the check have to be removed from the market. Authorities may investigate at the packers’ premises to ascertain whether the rejection is caused by a structural problem. In this case, market surveillance authorities may instruct the packer to prevent the placing on the market of non-compliant prepackages in the future. Packers can be forced to apply the average principle in future.
-
-The placing on the market of batches that fail the reference test can be prevented.
-
-The permission to pack according to the average principle can be withdrawn, forcing the packer to use the minimum principle.
 
 The existence of prepackages packed according to the minimum principle brings enforcement authorities to the shops. Because of that, they will have a better knowledge of the market. They will find fraudulent packers and imported product.
 
 ### 3.2.2 Average principle
 
 Authorities cannot enforce average filled prepackages during shop-checks, because the required batch size is usually not available. Enforcement is transferred to the reference test and recognition of the filling procedures of the packer.
+
+The placing on the market of batches that fail the reference test can be prevented.
+
+The permission to pack according to the average principle can be withdrawn, forcing the packer to use the minimum principle.
 
 ### 3.3 Packers can choose
 
@@ -320,13 +324,7 @@ For average filled prepackages the importer can assume responsibility in two way
 
 - by checking the batches by himself and according to procedures recognized by the authorities, or
 
-## References
-
-[1] 75/106/EEC (on the approximation of the laws of the Member States relating to the making-up by volume of certain prepackaged liquids) and 76/211/EEC (on the approximation of the laws of the Member States relating to the making-up by weight or by volume of certain prepackaged products)
-
-[2] OIML R 87: Quantity of product in prepackages, Edition 2004 (E), OIML
-
-[3] Warenwetbesluit Etikettering van Levensmiddelen, Articles 11.1 and 11.3 and Hoeveelheidsaanduidingenbesluit, Article 28 responsibility. The acceptable evidence needs to be developed and could, among others, consist of the OIML Certificate of Conformity (from the IQ mark proposal).
+- by providing evidence that he is able to assume his Prepackages that fail the check have to be removed from the market. Authorities may investigate at the packers’ premises to ascertain whether the rejection is caused by a structural problem. In this case, market surveillance authorities may instruct the packer to prevent the placing on the market of non-compliant prepackages in the future. Packers can be forced to apply the average principle in future.
 
 ### 3.6 Consumer protection and fair competition
 
@@ -335,6 +333,14 @@ To facilitate fair competition, the consumer needs to be accurately informed abo
 Similar to the sale of product that is not prepacked, the relation between the actual (measured) quantity and the claimed (labelled) quantity may never become part of the competition. It is the responsibility of authorities to ensure that this is never the case.
 
 With a dual legislative system for prepackages as described in this paper, the author concludes that the packer has more options to choose from, the consumer is better informed and fair competition is better facilitated.
+
+## References
+
+[1] 75/106/EEC (on the approximation of the laws of the Member States relating to the making-up by volume of certain prepackaged liquids) and 76/211/EEC (on the approximation of the laws of the Member States relating to the making-up by weight or by volume of certain prepackaged products)
+
+[2] OIML R 87: Quantity of product in prepackages, Edition 2004 (E), OIML
+
+[3] Warenwetbesluit Etikettering van Levensmiddelen, Articles 11.1 and 11.3 and Hoeveelheidsaanduidingenbesluit, Article 28 responsibility. The acceptable evidence needs to be developed and could, among others, consist of the OIML Certificate of Conformity (from the IQ mark proposal).
 
 About the Author Mr. Jeroen Rommerts
 

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2015-03-09
 issue: 2015/03
 seq: 9
 title: 'Announcement: 17th International Metrology Congress'
-authors: []
+authors:
+- Paris with the Enova Show
 lang: en
 section: update
 kind: news
@@ -37,11 +38,7 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-38 Measure, analyze and innovate:
-
-an ongoing challenge!
-
-International Congress of Metrology (CIM 2015) 21–24 September 2015 Paris (France) with the ENOVA Show The CIM is to be the meeting point for technical exchanges between all the actors of measurement: industrial users of equipment, technical experts, public and private laboratories, manufacturers and service providers. This congress is unique in Europe. It explores developments in measurement techniques, as well as R&D advances and their implication for industry. It demonstrates how, on a daily basis, measurements improve industrial processes and risk management.
+The CIM is to be the meeting point for technical exchanges between all the actors of measurement: industrial users of equipment, technical experts, public and private laboratories, manufacturers and service providers. This congress is unique in Europe. It explores developments in measurement techniques, as well as R&D advances and their implication for industry. It demonstrates how, on a daily basis, measurements improve industrial processes and risk management.
 
 The major topics of the Congress are presented in six industrial round-tables:
 
@@ -67,7 +64,7 @@ The main partner of the CIM 2015 is A+ Métrologie. The other sponsors are CETIA
 
 The Metrology Village.
 
-Highlights of CIM 2015
+## Highlights of CIM 2015
 
 - Daily animation in the Metrology Village: an open space which brings together visitors to the show, exhibitors concerned by the issues under discussion at the Congress, and all CIM participants.
 

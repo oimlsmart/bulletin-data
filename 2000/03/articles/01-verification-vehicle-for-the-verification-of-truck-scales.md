@@ -214,6 +214,8 @@ In principle it is imaginable that platform weighing machines may be tested with
 
 This article concerns a Rhineland-Palatinate Verification Authority vehicle that has been in service for some years (see article in the OIML Bulletin No. 114, March 1989) and which was completely modified about two years ago; meanwhile much experience has been gathered with this new verification vehicle. A normal truck can be used for the construction of a verification vehicle, but with the following special features incorporated:
 
+A verification vehicle costs about 680 000 DM to purchase; annual income is about 290 000 DM less operating costs but including maintenance costs. This means that the vehicle costs are depreciated after approximately 8 years. The verification vehicle (including the driver) is selffinancing - financial support is only necessary from the government for the initial capital - therefore outright purchasing is highly recommended.
+
 - Small distance between axles, so that high loads can be moved even onto small weighbridges;
 
 - High-powered engine, so that the vehicle can be driven on public roads without slowing down other traffic (despite its heavy weight);
@@ -232,21 +234,25 @@ and
 
 - Removable top cover for easy unloading of the weights.
 
-For the verification vehicle in question (Fig. 1) all these aspects have been taken into account and therefore: VERIFICATION Vehicle for the verification of truck scales WOLFHARD GÖGGE and DETLEF SCHEIDT, Verification Authority of Rhineland-Palatinate, Bad Kreuznach, Germany Fig. 1 Verification vehicle. On the tractor: 25 rolling weights (500 kg each); on the trailer: 15 t block weights, forklift and passenger car
+For the verification vehicle in question (Fig. 1) all these aspects have been taken into account and therefore: Fig. 1 Verification vehicle. On the tractor: 25 rolling weights (500 kg each); on the trailer: 15 t block weights, forklift and passenger car
 
 ![](../figures/fig-p001-01.png)
+
+The verification vehicle is also occasionally used for testing truck scales during the 3-year period. This is a chance to study the metrological behavior of road vehicle weighers during this period until the next subsequent verification is due. Private companies own similar vehicles for testing truck scales and it is up to the owner of the truck scale whether he uses a privately operated vehicle or if he prefers the Verification Office one, but the periodical reverification itself is always carried out by an inspector of the Verification Authority. K Fig. 9 Car driving up Fig. 10 Car in its final position on the trailer (beneath the car, winch for pulling up the forklift) Wolfhard Gögge Detlef Scheidt
+
+![](../figures/fig-p004-01.png)
+
+![](../figures/fig-p004-02.png)
+
+![](../figures/fig-p004-03.png)
+
+![](../figures/fig-p004-04.png)
 
 - The distance between axles is 4.55 m. Additional hydraulic supports are mounted behind the front wheels to lift up the front axle (Fig. 2);
 
 - Engine power is 368 kW (500 bhp); and
 
 - Maximum crane load (depending on the working radius) is between 1.6 t and 0.5 t for 3.6 m up to 8 m (Fig. 3).
-
-In order to be able to perform the testing procedure as prescribed, the necessary rolling weights have to be manipulated on the bridge without the use of any mechanical device after they have been unloaded using the crane. However, it transpired that there are not enough auxiliary personnel able to move the heavy weights and that the latter involve a high accident risk when they start rolling unintentionally (in Germany two people were killed by rolling weights).
-
-The former truck scales verification equipment was equipped with rolling weights only. To counter the aforementioned problems, the trailer has been modified to cater for the safe handling of rolling weights. However, the tractor itself is still equipped with rolling weights just in case this facility is required under special circumstances. The trailer was custom-designed so that it can also be used for the verification of small weighbridges; for this purpose supports are mounted on the trailer directly behind the front axle so that the trailer fits on a weighbridge of 4.10 m in length. The trailer has a total weight of 30 t, of which 15 t are standard block weights of 200 kg, 500 kg and 1 000 kg (Fig. 4). Because of the supports on the tractor and trailer it is possible to verify weighbridges even with very short platforms, i.e. a total load of 55 t (Fig. 5) on a weighbridge of length 8.80 m and a load of 44 t on a weighbridge of length 5 m.
-
-Using block weights reduces the risk of accidents, but on the other hand the disadvantage is that they cannot be moved manually so this is done by a forklift with a loading capacity of 3 t. The forklift is used for loading and unloading the trailer (Fig. 6) as well as for positioning and removing weights on particular spots of the weighbridge according to the verification officer’s instructions (Fig. 7). The forklift is stored along with the trailer and is operated by the driver of the verification vehicle - there6 OIML BULLETIN V OLUME XLI • N UMBER 3 • J ULY 2000 technique Fig. 2 Additional hydraulic support for lifting up the front axle Fig. 4 Trailer: block weights beneath the passenger car and to the right and left of the forklift, which is standing on the loading area Fig. 3 Unloading two rolling weights using a remote-controlled crane The crane is operated by remote control, and the truck is equipped with supports which can be hydraulically drawn out when the crane is operating; the handling platform is equipped with an awning.
 
 The loading area of the truck serves for the transport of weights of 12.5 t in the form of 500 kg cylindrical weights. The empty weight of the truck is also 12.5 t, therefore the maximum weight is 25 t.
 
@@ -255,6 +261,12 @@ The loading area of the truck serves for the transport of weights of 12.5 t in t
 ![](../figures/fig-p002-02.png)
 
 ![](../figures/fig-p002-03.png)
+
+In order to be able to perform the testing procedure as prescribed, the necessary rolling weights have to be manipulated on the bridge without the use of any mechanical device after they have been unloaded using the crane. However, it transpired that there are not enough auxiliary personnel able to move the heavy weights and that the latter involve a high accident risk when they start rolling unintentionally (in Germany two people were killed by rolling weights).
+
+The former truck scales verification equipment was equipped with rolling weights only. To counter the aforementioned problems, the trailer has been modified to cater for the safe handling of rolling weights. However, the tractor itself is still equipped with rolling weights just in case this facility is required under special circumstances. The trailer was custom-designed so that it can also be used for the verification of small weighbridges; for this purpose supports are mounted on the trailer directly behind the front axle so that the trailer fits on a weighbridge of 4.10 m in length. The trailer has a total weight of 30 t, of which 15 t are standard block weights of 200 kg, 500 kg and 1 000 kg (Fig. 4). Because of the supports on the tractor and trailer it is possible to verify weighbridges even with very short platforms, i.e. a total load of 55 t (Fig. 5) on a weighbridge of length 8.80 m and a load of 44 t on a weighbridge of length 5 m.
+
+Using block weights reduces the risk of accidents, but on the other hand the disadvantage is that they cannot be moved manually so this is done by a forklift with a loading capacity of 3 t. The forklift is used for loading and unloading the trailer (Fig. 6) as well as for positioning and removing weights on particular spots of the weighbridge according to the verification officer’s instructions (Fig. 7). The forklift is stored along with the trailer and is operated by the driver of the verification vehicle - there6 OIML BULLETIN V OLUME XLI • N UMBER 3 • J ULY 2000 technique Fig. 2 Additional hydraulic support for lifting up the front axle Fig. 4 Trailer: block weights beneath the passenger car and to the right and left of the forklift, which is standing on the loading area Fig. 3 Unloading two rolling weights using a remote-controlled crane The crane is operated by remote control, and the truck is equipped with supports which can be hydraulically drawn out when the crane is operating; the handling platform is equipped with an awning.
 
 fore external auxiliary personnel for moving the weights are no longer necessary.
 
@@ -281,15 +293,3 @@ The running costs for the verification vehicle are 1 180 DM per day. If this is 
 to transport the weights. He must also use his own personnel to move and place them, and must later return them to the Verification Office.
 
 The Rhineland-Palatinate Authority verification vehicle is fully booked throughout the year, except when repairs and maintenance work have to be carried out. The percentage of annual utilization is actually greater than 100 % since weighbridges are not only verified on weekdays but also on some weekends (on 23 Saturdays and Sundays in 1998). Weekend operation can be necessary because some companies cannot put their weighing instruments out of operation for a long time for maintenance and verification (on average 1.5 days) during the week. Therefore, they prefer to pay an extra charge for the weekend service.
-
-A verification vehicle costs about 680 000 DM to purchase; annual income is about 290 000 DM less operating costs but including maintenance costs. This means that the vehicle costs are depreciated after approximately 8 years. The verification vehicle (including the driver) is selffinancing - financial support is only necessary from the government for the initial capital - therefore outright purchasing is highly recommended.
-
-The verification vehicle is also occasionally used for testing truck scales during the 3-year period. This is a chance to study the metrological behavior of road vehicle weighers during this period until the next subsequent verification is due. Private companies own similar vehicles for testing truck scales and it is up to the owner of the truck scale whether he uses a privately operated vehicle or if he prefers the Verification Office one, but the periodical reverification itself is always carried out by an inspector of the Verification Authority. K Fig. 9 Car driving up Fig. 10 Car in its final position on the trailer (beneath the car, winch for pulling up the forklift) Wolfhard Gögge Detlef Scheidt
-
-![](../figures/fig-p004-01.png)
-
-![](../figures/fig-p004-02.png)
-
-![](../figures/fig-p004-03.png)
-
-![](../figures/fig-p004-04.png)

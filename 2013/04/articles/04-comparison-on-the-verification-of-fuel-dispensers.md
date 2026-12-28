@@ -148,11 +148,7 @@ source_pdf: oiml_bulletin_oct_2013.pdf
 series_continuation: false
 ---
 
-[8] “Evaluation of measurement data - Guide to the expression of uncertainty in measurement” JCGM 100:2008 (GUM 1995 with minor corrections)
-
-## Abstract
-
-FUEL DISPENSERS Comparison on the verification of fuel dispensers E. BATISTA, A. ALMEIDA, N. ALMEIDA, C. REIS AND E. FILIPE Instituto Português da Qualidade (IPQ) Caparica, Portugal 19
+## Abstract Caparica, Portugal 19
 
 In order to check the concordance of results and procedures in the verification of fuel dispensers by the verification bodies designated by the Portuguese Institute for Quality (IPQ, the National Body for Legal Metrology) a national comparison between these entities was performed for the first time.
 
@@ -184,9 +180,9 @@ The comparison was piloted by IPQ which prepared the protocol, including all the
 
 The fuel dispenser (see Figure 1) used in the comparison was supplied by a national company and had the characteristics listed in Table 1.
 
-The experimental procedure was included in the protocol sent to the participants. The main parts are briefly described below.
-
 ## 2 Experimental procedure
+
+The experimental procedure was included in the protocol sent to the participants. The main parts are briefly described below.
 
 *Table 1 Fuel dispenser characteristics*
 
@@ -370,6 +366,8 @@ Concerning the evaluation of the measurement uncertainty, we can verify that, fo
 [6] ISO 4787:2010 - Laboratory glassware - Volumetric glassware - Methods for use and testing of capacity
 
 [7] DIRECTIVE 2004/22/EC of the European Parliament and of the Council, of 31 March 2004, on measuring instruments
+
+[8] “Evaluation of measurement data - Guide to the expression of uncertainty in measurement” JCGM 100:2008 (GUM 1995 with minor corrections)
 
 ## Acknowledgments
 

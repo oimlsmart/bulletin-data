@@ -91,17 +91,19 @@ Due to the effects of air buoyancy and other effects such as convection, drift a
 
 $$m_{ref} = m_{cTL} + \delta m_B + \delta_m \dots \tag{2}$$
 
+For the test load $L_T$, the mean error of indication $E$ is calculated as follows:
+
+$$E = \bar{I} - m_{ref} \tag{3}$$
+
 $\delta m_\mathrm{B}$ is the air buoyancy correction for the test load used for calibration, and $\delta m$ represents further corrections that it may be necessary to apply under special conditions.
+
+$\delta m_B$ is the air buoyancy correction for the test fill (refers to the net value of the test fill), and $\delta m$ are further corrections that it may be necessary to apply under special conditions.
 
 Tests are performed to determine the errors of indications, repeatability of indications, and the effect of eccentric application of a load on the indication.
 
 #### 2.1.1 Test for errors and repeatability of indication
 
 The test consists of repeatedly passing the same load over the middle of the load receptor, under identical conditions of handling the load and the instrument, and under constant test conditions. The purpose of this test is to appraise the accuracy and repeatability of the instrument at least at the points of usual application of the instrument. Each test point is characterized by its own repeatability.
-
-For the test load $L_T$, the mean error of indication $E$ is calculated as follows:
-
-$$E = \bar{I} - m_{ref} \tag{3}$$
 
 where $\bar{I}$ is the mean of several indications. Section 3 provides further information on how $m_{ref}$ can be obtained.
 
@@ -152,8 +154,6 @@ $$m_{ref,i} = m_{cB,i} - m_{cT,i} + \delta m_{B,F} + \delta m\ldots \qquad (11)$
 ![](../figures/fig-p008-01.png)
 
 **Fig. 2** Automatic gravimetric filling instrument
-
-$\delta m_B$ is the air buoyancy correction for the test fill (refers to the net value of the test fill), and $\delta m$ are further corrections that it may be necessary to apply under special conditions.
 
 ### 2.2.1 Test for preset value error and repeatability
 

@@ -44,13 +44,11 @@ Past experience reveals that Notified Bodies partially follow different philosop
 
 As the name implies, automatic weighing instruments normally function without an operator being present to supervise the weighing process. Moreover, weighing processes often run so fast that a visual inspection of the weight displayed is hardly feasible. From this the following problems result:
 
-measurement result
-
 The zero of the weighing instrument (weight display of the unloaded instrument) may drift due to warmup effects of the electronics. Since no operator is present to correct zero errors, zero drifts fully affect the measurement result.
 
 The zero of the weighing instrument may drift due to the influence of varying ambient temperatures. In this case the error also directly affects the weighing result. In the case of a NAWI, the influence of the zero error on the measurement result may not exceed 0.25 scale intervals (d) after zero-setting or after a tare operation (OIML R 76 [2]). The scale interval is defined as the difference between two consecutive digitally indicated values. Especially when filling small amounts of mass, using automatic gravimetric filling machines (AGFI), the deviation of 0.25 d may have such a significant influence on the actual fill in comparison to the preset fill that verification and in-service error limits may be exceeded. Thus OIML R 61 [3] dealing with AGFIs fixes absolute lower limits of fills depending on different scale intervals and accuracy classes.
 
-Transient disturbances resulting from electromagnetic impacts that would be recognized by the operator of a NAWI will not be detected with AWIs. In the case of AGFIs, e.g. temporary changes in the VERIFICATION Using test results of nonautomatic weighing instruments (NAWI) for automatic weighing instruments (AWI) KARSTEN SCHULZ, PTB
+Transient disturbances resulting from electromagnetic impacts that would be recognized by the operator of a NAWI will not be detected with AWIs. In the case of AGFIs, e.g. temporary changes in the
 
 displayed measuring value fully affect the fill because such a rise in the displayed result would be interpreted by the AGFI as reaching the preset value. As a consequence, filling would be aborted before the preset fill has been filled into the package.
 
@@ -61,6 +59,8 @@ Due to their large dimensions as well as their very broad spectrum of variants (
 Considering these basic conditions is essential for determining the quantitative impact of zero drifts and influence due to disturbances.
 
 ## 2 Quantitative influence on the
+
+measurement result
 
 ### 2.1 ACW
 
@@ -78,21 +78,21 @@ Initially, there will be a short explanation why zero drifts have a relatively s
 
 Comparing the error limits of OIML R 76-1 (3.5.1) with those of OIML R 61 (2.5) when testing on influence factors:
 
-pi : Factor reducing the error limit when using the modular approach (testing the indicator as a module); pi is always smaller than 1.
+OIML R 61, 2.5 says:
 
 mpd(influence factors) = 0.25 ⋅ mpdis (in service) Testing the indicator as a module, pi shall be taken into account: e.g. pi = 0.5 (see section 1, last paragraph). Furthermore, the reference accuracy class Ref(x) must be included. This is the accuracy class based on tests in the laboratory contrasted by X(x) which is designated by the MID as the operational accuracy class. The operational accuracy class results from the specific properties of each individual weighing instrument, the ambient conditions and the material to be filled. The factor (x) of the operational accuracy class shall by no means be smaller than the factor (x) of the reference accuracy class. All the following calculations replace X(x) by Ref(x) because they are based on laboratory tests.
 
+pi : Factor reducing the error limit when using the modular approach (testing the indicator as a module); pi is always smaller than 1.
+
 The following diagram shows the error limits according to OIML R 61 (continuous lines) and OIML R 76 (dashed lines) on basis of the following example: d = 1 g, pi = 0.5 and Ref(X) = 1 Figure 1: Error limits as per OIML R 61 (continuous line) compared to the error limits as per OIML R 76 (dashed line) The following example of filling of 2 000 g may serve as an example of how much higher the error limits of R 61 are in comparison to those of R 76.
-
-Error limits as per OIML R 76 at a load corresponding to 2 000 e, that is 2 000 g as well: mpe = 1 e ⋅ pi = 1 e ⋅ 0.5 = 0.5 g Figure 1 shows that the difference between the error limits of OIML R 76 and those of OIML R 61 becomes larger with increasing load. Thus, it is sufficient to consider only small loads (fills) or, more precisely, the smallest fill (Minfill). Therefore, Minfill should be determined on basis of the following considerations before checking whether variations of the span due to changes of the ambient temperature have an impact.
-
-OIML R 61, 2.5 says:
 
 Error limit according to OIML R 61:
 
 mpd = Fill ⋅ mpdis ⋅ 0.25 (2.5 of R 61) ⋅ Ref(x) ⋅ pi mpd = 2 000 g ⋅ 1.5 % ⋅ 0.25 ⋅ 1 ⋅ 0.5 mpd = 3.75 g
 
 ![](../figures/fig-p008-01.png)
+
+Error limits as per OIML R 76 at a load corresponding to 2 000 e, that is 2 000 g as well: mpe = 1 e ⋅ pi = 1 e ⋅ 0.5 = 0.5 g Figure 1 shows that the difference between the error limits of OIML R 76 and those of OIML R 61 becomes larger with increasing load. Thus, it is sufficient to consider only small loads (fills) or, more precisely, the smallest fill (Minfill). Therefore, Minfill should be determined on basis of the following considerations before checking whether variations of the span due to changes of the ambient temperature have an impact.
 
 With AGFIs, zero drifts may have a very variable influence because error limits paralleling those of OIML R 87 for prepackages depend on the intended fill quantity and on the accuracy class. For that reason, the example of these weighing instruments is to show the assessment of a potential quantitative influence based on the test results obtained.
 
@@ -103,6 +103,12 @@ The significant criteria for determining the permissible error under influence f
 Influence of zero drifts The zero drifts due to the warm-up of the weighing instrument (after power on) and due to variations in the ambient temperature may result in theoretically determined Minfills that are significantly higher than those of Table 2.
 
 The requirements of OIML R 61 lead to the following value of Minfill due to zero drift as a consequence of warm-up of the weighing instrument:
+
+Minfill ≥ (E0 – E0 init) / (0.25 ⋅ mpdis ⋅ pi ⋅ Ref(X)) while:
+
+E0 : Deviation from zero after termination of warm-up.
+
+E0 init : Deviation from zero at start of warm-up.
 
 0.25 : Factor multiplying the in-service error limit to obtain the error limit for testing on influence factors, as per OIML R 61, 2.5.
 
@@ -128,17 +134,11 @@ Example 1: Influence of warm-up of zero from A.5.2:
 
 E0 – E0 init ≤ 0.25 ⋅ mpdis ⋅ Minfill ⋅ pi ⋅ Ref(X) ⇔ Minfill ≥ (E0 – E0 init ) / (0.25 ⋅ mpdin service ⋅ pi ⋅ Ref(X)) mpdis → from Table 1 (of 2.2.2) 0.25 → from 2.5 Ref(X) → to be chosen by the manufacturer Remark: If (E0 – E0 init ) &lt; 0 then the absolute value of (E0 – E0 init ) has to be used.
 
-Minfill ≥ (E0 – E0 init) / (0.25 ⋅ mpdis ⋅ pi ⋅ Ref(X)) while:
+From the OIML R 76-2 record form, the maximum zero drift due to warm up has to be taken and then Minfill can be calculated by iteration.
 
-E0 : Deviation from zero after termination of warm-up.
-
-E0 init : Deviation from zero at start of warm-up.
-
-Δzmax ≤ 0.25 ⋅ mpdin service ⋅ Minfill ⋅ pi ⋅ Ref(X) ⇔ Minfill ≥Δzmax / (0.25 ⋅ mpdin service ⋅ pi ⋅ Ref(X)) mpdis → from Table 1 (of 2.2.2) 0.25 → from 2.5 mpdis : In-service error limit from OIML R 61, 2.2.
+From the OIML R 76-2 record form, the maximum zero drift has to be taken and then Minfill can be calculated on basis of OIML R 61 by iteration.
 
 Calculation example: e = d = 1 g, Ref(X) = 1, pi = 0.5, zero drift due to warm-up: 3 e, mpdis = 9 % (assumption that Minfill ≤ 50 g) Minfill ≥ (E0 – E0 init ) / (0.25 ⋅ mpdis ⋅ pi ⋅ Ref(X)) ⇔ Minfill ≥ 3 g / (0.25 ⋅ 9 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 266.6 g &gt; 200 g: Assumption wrong!
-
-Calculation example: e = d = 1 g, Ref(X) = 1, change of weight displayed due to disturbances: 0.8 d, mpdis = 9 % (assumption that Minfill ≤ 50 g) Minfill ≥ md disturbance / (0.25 ⋅ mpdin service ⋅ Ref(X)) Minfill ≥ 0.8 g ⋅ 0.25 / (0.25 ⋅ 9 % ⋅ 1) ⇔Minfill ≥ 0.2 g / (0.25 ⋅ 9 % ⋅ 1) ⇔Minfill ≥ 8.9 g The maximum zero drift, depending on the temperature variation according to OIML R 76, is 1 e per 5 K (°C). The assumption made is that the maximum temperature drift is not more than 5 K / h (this figure is taken from A.3.3 of OIML R 61, see also OIML R 76, A.4.1.2 ) The maximum time interval between two zero settings assumed to be chosen by the manufacturer is 2 hours. Thus, the maximum zero drift to be considered is the theoretical drift within two hours, that is, twice the maximum value taken from the OIML R 76-2 record form.
 
 New assumption: Minfill is between &gt; 200 g and ≤ 300 g. mpdis = 9 g. For a new calculation that figure has to be stated in relation to the highest fill of this range, i.e. 300 g. The maximum percentage deviation would then be:
 
@@ -150,13 +150,11 @@ Next iteration step, assumption: Minfill is between &gt; 500 g and ≤ 1 000 g. 
 
 Minfill ≥ 3 g / (0.25 ⋅ 1.5 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 1 600 g ≤ 10 000 g Because the error limit of fills between &gt; 1 000 g and ≤ 10 000 g amounts to 1.5 % as well, the iteration stops here. Example 2: Influence of temperature dependence of zero From A.6.2.2:
 
-From the OIML R 76-2 record form, the maximum zero drift due to warm up has to be taken and then Minfill can be calculated by iteration.
-
-From the OIML R 76-2 record form, the maximum zero drift has to be taken and then Minfill can be calculated on basis of OIML R 61 by iteration.
-
-Calculation example: d = 1 g, Ref(X) = 1, pi = 0.5, zero drift 1 d / 5 K, mpdis = 9 % (assumption: Minfill ≤ 50 g) From A.6.2.2:
+Δzmax ≤ 0.25 ⋅ mpdin service ⋅ Minfill ⋅ pi ⋅ Ref(X) ⇔ Minfill ≥Δzmax / (0.25 ⋅ mpdin service ⋅ pi ⋅ Ref(X)) mpdis → from Table 1 (of 2.2.2) 0.25 → from 2.5 mpdis : In-service error limit from OIML R 61, 2.2.
 
 Δzmax ≤ 0.25 ⋅ mpdin service ⋅ Minfill ⋅ pi ⋅ Ref(X) ⇔ Minfill ≥Δzmax / (0.25 ⋅ mpdin service ⋅ pi ⋅ Ref(X)) Assuming that the instrument is not set to zero before 2 h have elapsed:
+
+Calculation example: d = 1 g, Ref(X) = 1, pi = 0.5, zero drift 1 d / 5 K, mpdis = 9 % (assumption: Minfill ≤ 50 g) From A.6.2.2:
 
 Minfill ≥ (2 h ⋅ 1 e / h) / (0.25 ⋅ 9 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ (2 h ⋅ 1 g / h) / (0.25 ⋅ 9 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 2 g / (0.25 ⋅ 9 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 177.78 g &gt; 50 g (First assumption with regard to Minfill was wrong) Next iteration step: Minfill ≤ 200 g and mpdis = 4.5 % (obviously leading to twice the value calculated before) Minfill ≥ 2 g / (0.25 ⋅ 4.5 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 355.56 g &gt; 200 g (assumption with regard to Minfill was wrong) Next iteration step: Minfill ≤ 500 g and mpdis = 3 % Minfill ≥ 2 g / (0.25 ⋅ 3 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 533.33 g &gt; 500 g (assumption with regard to Minfill was wrong again) Next iteration step: Minfill ≤ 1 000 g and mpdin service = 1.5 % (obviously leading to twice the value calculated before) Minfill ≥ 2 g / (0.25 ⋅ 1.5 % ⋅ 0.5 ⋅ 1) ⇔ Minfill ≥ 1 066.67 g (more than 1 000 g, however for fills between 1 000 g and 10 000 g a deviation of 1.5 % is acceptable, thus, 1 067 g is the final permissible Minfill) Solving the problem by means of shorter zero-setting intervals In many cases a zero-setting interval of 2 h may not be adequate, especially if caking and adhesive material is filled. Some notified bodies even require an interval of not more than 15 minutes. The following example shows what happens to Minfill in case the maximum time interval between two zero-settings is reduced to, for example, 15 minutes.
 
@@ -174,6 +172,10 @@ Minfill ≥ mddisturbance / (0.25 ⋅ mpdis ⋅ Ref(X)) while:
 
 mddisturbance : Maximum deviation (transient or constant) observed under disturbances The factor pi is not included because the influence of disturbances is always tested using a complete weighing instrument instead of a module.
 
+Calculation example: e = d = 1 g, Ref(X) = 1, change of weight displayed due to disturbances: 0.8 d, mpdis = 9 % (assumption that Minfill ≤ 50 g) Minfill ≥ md disturbance / (0.25 ⋅ mpdin service ⋅ Ref(X)) Minfill ≥ 0.8 g ⋅ 0.25 / (0.25 ⋅ 9 % ⋅ 1) ⇔Minfill ≥ 0.2 g / (0.25 ⋅ 9 % ⋅ 1) ⇔Minfill ≥ 8.9 g The maximum zero drift, depending on the temperature variation according to OIML R 76, is 1 e per 5 K (°C). The assumption made is that the maximum temperature drift is not more than 5 K / h (this figure is taken from A.3.3 of OIML R 61, see also OIML R 76, A.4.1.2 ) The maximum time interval between two zero settings assumed to be chosen by the manufacturer is 2 hours. Thus, the maximum zero drift to be considered is the theoretical drift within two hours, that is, twice the maximum value taken from the OIML R 76-2 record form.
+
+With an increasing signal level, the relative effect of e.g. zero drift decreases because from a technical point of view it is a change in the offset voltage of the electronics. As mentioned above, in turn this theoretically permits the calculation of smaller Minfills. Appropriately programmed Excel sheets to perform the necessary calculations are available at the PTB.
+
 After evaluation of the test results, the Minfills of an AGFI at a signal level of 1 μV/d were determined (see Table 3a).
 
 Increasing the signal level to 1.5 μV/d leads to the Minfills given in Table 3b.
@@ -189,8 +191,6 @@ WELMEC Guide 2.8 dealing with the problems mentioned above; it was published on 
 ## 4 Future prospects
 
 AGFIs, especially, require an extended calculation time (recursive procedures) due to the special error regime to determine the potential minimum fills (Minfills). The results are normally determined on the basis of the smallest signal per d of the indicator of the weighing instrument.
-
-With an increasing signal level, the relative effect of e.g. zero drift decreases because from a technical point of view it is a change in the offset voltage of the electronics. As mentioned above, in turn this theoretically permits the calculation of smaller Minfills. Appropriately programmed Excel sheets to perform the necessary calculations are available at the PTB.
 
 The Minfills within the type examination certificates, obtained on the basis of the calculations mentioned above, can also be determined for higher signal levels. When the appropriate calculation tool is available this task is significantly facilitated, and it is planned to upload such a tool onto the web site of either the PTB or WELMEC. In addition, the type approval/examination certificates are to be supplemented by explanatory information. So under more favorable technical Normally, the results are determined based on the smallest signal level per scale interval of the indicator. With an increasing signal level, the relative effect of e.g. zero drifts decreases because, from the technical point of view, they are drifts of the offset voltage of the electronics. The offset voltage ΔUoff remains constant while the signal voltage per d increases so that ΔUoff causes a smaller change of the indication in d. This, in turn, theoretically permits calculation of smaller Minfills. Partly, the resulting differences are significant. This is illustrated by the example of tables of Minfills (see Tables 3a and 3b).
 

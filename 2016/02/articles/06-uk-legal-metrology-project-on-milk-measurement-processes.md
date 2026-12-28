@@ -69,9 +69,7 @@ Following concerns raised by dairy farmers, the UK’s legal metrology authoriti
 
 The investigation, which was a joint initiative involving both the then National Measurement and Regulation Office (NMRO) and Local Authority Trading Standards Departments, found no evidence of inaccuracies in milk measurements; however, it did conclude that the methods used varied considerably and could not be easily checked, leading to a lack of transparency in the process and giving rise to doubt and uncertainty. As a result of follow-up work involving both farmers and the dairy industry, a new industry code of practice for milk measurement from farm to dairy is set to be introduced which should improve confidence in the milk measurement process.
 
-Dairy farming is an important agricultural sector for the UK and in particular for many rural communities. It is the single largest agricultural sector in the UK, accounting for around 17 % of agricultural production by value. For dairy farmers, the measurement of the milk they sell has become increasingly important as the margins on milk production have narrowed as a result of falling prices and oversupply in global markets.
-
-MILK MEASUREMENT UK legal metrology project on milk measurement processes from farm to dairy CHRISTINE MUNTEANU, NMRO, UK Tanker meter measuring systems for milk (1/4) Tanker meter measuring systems for milk (2/4)
+Dairy farming is an important agricultural sector for the UK and in particular for many rural communities. It is the single largest agricultural sector in the UK, accounting for around 17 % of agricultural production by value. For dairy farmers, the measurement of the milk they sell has become increasingly important as the margins on milk production have narrowed as a result of falling prices and oversupply in global markets. Tanker meter measuring systems for milk (1/4) Tanker meter measuring systems for milk (2/4)
 
 ![](../figures/fig-p033-01.png)
 

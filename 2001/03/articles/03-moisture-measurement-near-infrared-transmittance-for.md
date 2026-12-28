@@ -124,9 +124,13 @@ In accordance with the procedure applied, hygrometers are classified into measur
 
 Measurements whereby the moisture content is determined by drying the grain and subsequently determining the loss of mass are generally too expensive and time-consuming for trade in cereals: results are obtained more rapidly by devices which determine the moisture content by measuring a physical quantity.
 
-Near infrared transmission spectral analyzer In April 1998, a device which works on a new measuring principle was approved in Germany for the measurement of the moisture content of wheat, rye, barley and triticale in the range from 10 % to 20 % (See Fig. 1). Further approvals have been granted in the USA (FGIS), Canada (CGC), Argentina (I.A.S.C.A.U), Denmark (Plant Directory) and South Africa (Wheat Board).
+## Near infrared transmission spectral analyzer
 
-Description of the measurement principle The functional principle of an N.I.T. (Near Infrared Transmission) device is depicted in Fig. 2:
+In April 1998, a device which works on a new measuring principle was approved in Germany for the measurement of the moisture content of wheat, rye, barley and triticale in the range from 10 % to 20 % (See Fig. 1). Further approvals have been granted in the USA (FGIS), Canada (CGC), Argentina (I.A.S.C.A.U), Denmark (Plant Directory) and South Africa (Wheat Board).
+
+## Description of the measurement principle
+
+The functional principle of an N.I.T. (Near Infrared Transmission) device is depicted in Fig. 2:
 
 - Light from a halogen lamp is directed onto a monochromatic mirror.
 
@@ -158,7 +162,9 @@ The advantages of the N.I.T. procedure over the other methods of measurement are
 
 During a single measurement process the device carries out ten individual measurements. The sample quantity (which varies between 300 g and 500 g) is fed to the device without having been bruised (see Fig. 4). The measuring cycle then takes approximately 40 seconds, following which the measurement result is indicated on the digital display. In addition, the standard deviation of the ten individual measurements can be retrieved, which allows conclusions to be drawn concerning sample homogeneity.
 
-The NITNET network The analyzers can be used most efficiently when they are interconnected by a network. At present, four N.I.T. networks exist in Germany:
+## The NITNET network
+
+The analyzers can be used most efficiently when they are interconnected by a network. At present, four N.I.T. networks exist in Germany:
 
 - Doemens Calibrierdienst (DOEMENS-NITNET) near Munich;
 
@@ -170,7 +176,9 @@ The NITNET network The analyzers can be used most efficiently when they are inte
 
 Approximately 180 N.I.T. analyzers are interconnected within these four networks which are independent of each other. They are connected as satellites to their network operator in a star pattern via a modem and transcription to, or modification of, the calibrations on the individual devices is possible only via this modem from the central processing unit of the network operator. This prevents manipulation of the calibrations by the measuring instrument user.
 
-Verification In contrast to the laboratory reference procedure and the electrical hygrometers, the N.I.T. devices determine only the water fraction which is molecularly bound in the grain and not the water possibly adherent to the Fig. 2 Functional principle of an N.I.T.
+## Verification
+
+In contrast to the laboratory reference procedure and the electrical hygrometers, the N.I.T. devices determine only the water fraction which is molecularly bound in the grain and not the water possibly adherent to the Fig. 2 Functional principle of an N.I.T.
 
 ![](../figures/fig-p014-01.png)
 
@@ -186,7 +194,9 @@ dish. It was, therefore, necessary to open up new paths for the verification of 
 
 The first verification of grain analyzers in Germany took place in Rhineland-Palatinate in July 1998. To date, about 80 devices have been verified in RhinelandPalatinate and if subsequent verifications are included the total result is 125 verifications.
 
-Verification test The verification technological test comprises:
+## Verification test
+
+The verification technological test comprises:
 
 (i) Functional test with granulate Three measurements are carried out in succession with a granulate specially produced for this purpose. The indication must lie in the interval 100 ± 0.5. If this condition is not complied with, testing of the device is stopped.
 
@@ -196,18 +206,18 @@ sample material. The moisture content of one of the samples must be between 11 %
 
 Each sample must be measured three times by the submaster and three times by the device tested. The mean values of the measurement results obtained by the submaster and the device tested must not deviate by more than ± 0.2 %.
 
-Summary and conclusions The new N.I.T. devices offer the possibility to determine the important quality characteristics of grain and oleaginous foods quickly and without the risk of operator errors. Devices operated in a network furnish results with very small deviations not only for moisture measurements, but also for other parameters such as protein.
+A problem encountered upon verification, in particular on hot days in rooms without airconditioning, is that samples with higher moisture values may dry out during measurement. Practical applications have shown that the moisture value may change by 0.1 % during a test cycle involving a submaster and the device tested. When several devices are verified it is, therefore, necessary to recheck the moisture value on the master after each measurement comprising three individual measurements. The time and effort required for this procedure are such that only four to six devices can be verified each day. Solutions are therefore being sought which will allow the annual subsequent verification to be carried out in future together with the network operator in the form of an intercomparison.
+
+It is difficult to furnish reliable figures about measurement stability due to the fact that all the devices which were verified were subsequently also calibrated for various grains - this was carried out just prior to the subsequent verification. Furthermore the devices will be maintained and if necessary repaired. Therefore, the measurement error during verification cannot be compared to the measurement error of moisture determination after the device has been in operation for one year. However, the reproducibility with a deviation of ± 1 digit (0.1 %) measurement results is very good. Fig. 1 The Foss Infratec 1229 Grain Analyzer
+
+![](../figures/fig-p013-01.png)
+
+## Summary and conclusions
+
+The new N.I.T. devices offer the possibility to determine the important quality characteristics of grain and oleaginous foods quickly and without the risk of operator errors. Devices operated in a network furnish results with very small deviations not only for moisture measurements, but also for other parameters such as protein.
 
 Practical application will still have to show to what extent the correctness is guaranteed, in particular in the case of grain whose biological characteristics deviate from those serving as a standard, where measurement stability is higher compared to hygrometers which measure electrical resistance or capacity.
-
-A problem encountered upon verification, in particular on hot days in rooms without airconditioning, is that samples with higher moisture values may dry out during measurement. Practical applications have shown that the moisture value may change by 0.1 % during a test cycle involving a submaster and the device tested. When several devices are verified it is, therefore, necessary to recheck the moisture value on the master after each measurement comprising three individual measurements. The time and effort required for this procedure are such that only four to six devices can be verified each day. Solutions are therefore being sought which will allow the annual subsequent verification to be carried out in future together with the network operator in the form of an intercomparison.
 
 Furthermore it has been shown that N.I.T. network instruments considerably improve relations between producers and traders, since producers are certified and every trader who is connected to the network can supply and certify a certain product quality. K KILIAN CONRADI, Verification Board of Rhineland-Palatinate, Germany
 
 ![](../figures/fig-p016-01.png)
-
-It is difficult to furnish reliable figures about measurement stability due to the fact that all the devices which were verified were subsequently also calibrated for various grains - this was carried out just prior to the subsequent verification. Furthermore the devices will be maintained and if necessary repaired. Therefore, the measurement error during verification cannot be compared to the measurement error of moisture determination after the device has been in operation for one year. However, the reproducibility with a deviation of ± 1 digit (0.1 %) measurement results is very good.
-
-MOISTURE MEASUREMENT Near infrared transmittance for measuring the moisture content of grains KILIAN CONRADI, Verification Board of Rhineland-Palatinate, Germany Fig. 1 The Foss Infratec 1229 Grain Analyzer
-
-![](../figures/fig-p013-01.png)

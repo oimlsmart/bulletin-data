@@ -111,8 +111,6 @@ The following information about the transfer standards was given in advance to t
 
 nominal masses, densities and their uncertainties and magnetic proprieties. Also, instructions were given concerning how to handle, store and transport the weights. For each laboratory the measurement time was two weeks, and the participants were asked to send their results to the LP within two weeks after the completion of the measurements.
 
-The participants were requested to specify the uncertainty budget in sufficient detail.
-
 In line with customary intercomparison practice, the laboratories were assigned numeric codes (1…15).
 
 No detailed calibration instructions were given to the laboratories.
@@ -129,13 +127,13 @@ It was the participants’ tasks to determine the mass of the standards with an 
 
 - method used for calibration;
 
-- specifications of the measuring instruments used (weighing instruments, barometers, hygrometers, thermometers); and MEASUREMENT CAPABILITY Interlaboratory comparison of seven standard weights in several Romanian laboratories ADRIANA VÂLCU, GEORGE FLORIAN POPA, STERICAˇ BAICU National Institute of Metrology, Bucharest, Romania
+- specifications of the measuring instruments used (weighing instruments, barometers, hygrometers, thermometers); and
 
 Table 1 Deviation from nominal mass (E) and expanded uncertainty (U) for the corresponding values A tool often used in analyzing the results from interlaboratory comparisons is the normalized error En which takes into account both the result and its uncertainty. The normalized error En is given as: where:
 
-En = normalized error;
-
 - ambient atmospheric conditions at the time of each measurement.
+
+The participants were requested to specify the uncertainty budget in sufficient detail.
 
 ## 5 Results
 
@@ -144,6 +142,8 @@ A full calibration report with all the relevant data and uncertainty estimates b
 All data are reported on the sample as received. The results are presented exactly as sent in by the participants.
 
 Each laboratory reported the measured mass value assigned to each of the seven artifacts, together with an expanded uncertainty for each weight. For all laboratories, the coverage factor was 2.
+
+En = normalized error;
 
 xlab = result of measurement carried out by a participating laboratory; xref = comparison reference value of the LP;
 
@@ -161,19 +161,13 @@ Graphs 1 to 7 present the differences between participants’ results and the re
 
 - Six participating laboratories (3, 6, 10, 11, 13 and 15) obtained comparable results with that of the LP for all the weights;
 
-(12) differed from the results of the LP;
+- For the 10 kg weight, five participating laboratories (2, 7, 8, 12 and 14) differed significantly from the results of the LP;
 
 - For the 1 kg weight, one participating laboratory (7) differed from the result of the LP;
-
-- For the 100 mg weight, one participating laboratory
 
 - For the 500 g weight, one participating laboratory (7) differed from the result of the LP;
 
 - For the 200 g weight, three participating laboratories (5, 7 and 12) differed from the results of the LP;
-
-- For the 10 kg weight, five participating laboratories (2, 7, 8, 12 and 14) differed significantly from the results of the LP;
-
-- For the 100 g weight, five participating laboratories (4, 5, 7, 12, and 14) differed from the results of the LP;
 
 Graph 1 Graph 2 Graph 3 Graph 6 Graph 5 Graph 4
 
@@ -193,7 +187,13 @@ Graph 7
 
 ![](../figures/fig-p010-01.png)
 
+- For the 100 g weight, five participating laboratories (4, 5, 7, 12, and 14) differed from the results of the LP;
+
 - For the 20 g weight, three participating laboratories (9, 12, and 14) differed from the results of the LP;
+
+- For the 100 mg weight, one participating laboratory
+
+(12) differed from the results of the LP;
 
 - LP asked participants to review their results for confirmation. Five participating laboratories replied, one making a small change to its calculations;
 
@@ -227,9 +227,9 @@ After analyzing the results, the following corrective measures are proposed:
 
 - Further qualification of the personnel in calibrating and estimating uncertainty is necessary.
 
-[1] BRML: PML-5-03 “Comparaˇri Interlaboratoare”, 2002
-
 ## References
+
+[1] BRML: PML-5-03 “Comparaˇri Interlaboratoare”, 2002
 
 [2] Adriana Vâlcu, George Popa, Stericaˇ Baicu:
 

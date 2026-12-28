@@ -62,6 +62,8 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
+FOCUS Thailand:
+
 Progress in legal metrology MANFRED KOCHSIEK CIML Vice-President Physikalisch-Technische Bundesanstalt (PTB) Braunschweig, Germany Picture 1 Picture 2 Picture 3
 
 ![](../figures/fig-p020-01.png)
@@ -70,9 +72,9 @@ Progress in legal metrology MANFRED KOCHSIEK CIML Vice-President Physikalisch-Te
 
 ![](../figures/fig-p020-03.png)
 
-CIML Vice-President Manfred Kochsiek was invited to the opening ceremony of the Eastern Verification Center (Chonburi), since Germany has been promoting the development of legal metrology in Thailand for ten years (129 months of expert training with consultation and installations).
-
 Thailand, an OIML Corresponding Member, is an emerging economy in South East Asia with 62 million inhabitants, and benefits from a large agricultural area measuring 2000 km North–South by 800 km East–West; its GNP in 2004 was approximately 2000 USD per capita. A further increase in GNP of about 40 % is expected within the next five years.
+
+CIML Vice-President Manfred Kochsiek was invited to the opening ceremony of the Eastern Verification Center (Chonburi), since Germany has been promoting the development of legal metrology in Thailand for ten years (129 months of expert training with consultation and installations).
 
 In Thailand, responsibility for legal metrology falls under the Department of Internal Trade. There are five verification centers: Bangkok, Chiang Mai, Khon Kaen, Chonburi and Surat Thani. Of these five, four are fully equipped and can now successfully fulfill their tasks, e.g. verification of scales, gas pumps, LPG, medical measuring units, humidity meters, pre-package control, etc. In total there are 160 trained verification officers with technical or scientific qualifications who are supported by a further 160 assistants.
 
@@ -85,8 +87,6 @@ In 2003 and 2004 the CBWM organized ASEAN seminars concerning questions of harmo
 Approximately 100 experts from industry and from various authorities in Thailand are now being trained per year; for example one recent training session in December 2004 concerned prepackage control.
 
 Manfred Kochsiek’s visit ended with visits within the country, including a scale manufacturer and the National Metrology Institute (NIMT).
-
-FOCUS Thailand:
 
 - In OIML R 76, nowadays mainly only electronic nonautomatic weighing instruments are dealt with;
 

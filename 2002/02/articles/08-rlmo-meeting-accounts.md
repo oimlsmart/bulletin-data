@@ -29,13 +29,17 @@ source_pdf: oiml_bulletin_april_2002.pdf
 series_continuation: false
 ---
 
+RLMO MEETING ACCOUNTS
+
 **8th APLMF Meeting, Meeting of the Regional Groups 12–16 November 2001, Auckland (New Zealand), AYAKO TANIGUCHI**
 
-- High-capacity weighing;
+- 8th APLMF Meeting
 
 - Meeting of the Regional Groups 12–16 November 2001 Auckland (New Zealand) AYAKO TANIGUCHI, APLMF Secretariat
 
-Eighth Meeting of the Asia-Pacific Legal Metrology Forum (APLMF) November 13 to 15, 2001 The Eighth Asia-Pacific Legal Metrology Forum (APLMF) and Working Group (WG) meetings were held in the Hyatt Regency Hotel, Auckland, New Zealand, from November 13 to 15, 2001, hosted by the Ministry of Consumer Affairs, New Zealand. A total of 76 delegates and observers attended the meetings.
+## Eighth Meeting of the Asia-Pacific Legal Metrology Forum (APLMF)
+
+November 13 to 15, 2001 The Eighth Asia-Pacific Legal Metrology Forum (APLMF) and Working Group (WG) meetings were held in the Hyatt Regency Hotel, Auckland, New Zealand, from November 13 to 15, 2001, hosted by the Ministry of Consumer Affairs, New Zealand. A total of 76 delegates and observers attended the meetings.
 
 Delegates from the following nineteen APLMF economies were present: Australia, Brunei Darussalam, Cambodia, Canada, PR China, Hong Kong China, Indonesia, Japan, Republic of Korea, Laos PDR, Malaysia, New Zealand, Papua New Guinea, Russia, Singapore, Chinese Taipei, Thailand, USA and Vietnam. The following five international and regional organizations attended as observers: the Asia-Pacific Laboratory Accreditation Cooperation (APLAC), the Association of South East Asian Nations (ASEAN) secretariat, the BIML, the Cooperation for Metrology (COOMET), and the Southern African Development Community Cooperation in Legal Metrology (SADCMEL).
 
@@ -51,9 +55,11 @@ Mr. John Birch, President of the APLMF, reported on the progress of programs and
 
 - The WG on Rice Moisture Measurement obtained funding from APEC TILF to carry out its project, a study tour to Japan on metrological control of rice moisture measurements. This was the first stage of the project and was successfully conducted in October 2001 in Japan. The WG also obtained funding from APEC TILF for the second stage of this project to be conducted in 2003 in Thailand.
 
-APLMF Work Program for 2002–2003 The Working Group on Goods Packed by Measure seeks to:
+## APLMF Work Program for 2002–2003
 
-The Working Group on Training seeks to:
+The Working Group on Goods Packed by Measure seeks to:
+
+- Goods packed by measure; and
 
 - Follow up on the recent survey of APLMF economies seeking to establish the contact for goods packed by measure within each economy.
 
@@ -67,11 +73,7 @@ The Working Group on Training seeks to:
 
 - Prepare a report for the Ninth APLMF meeting on issues relating to Goods Packed by Measure including regulating prescribed sizes and unit pricing.
 
-RLMO MEETING ACCOUNTS
-
-- 8th APLMF Meeting
-
-- Goods packed by measure; and
+The Working Group on Training seeks to:
 
 - Conduct the Train-the-Trainer courses for verifying Non-Automatic Weighing Instruments (NAWIs) in Hanoi from April 8 to 13, 2002.
 
@@ -143,6 +145,8 @@ The APLMF Members seek to:
 
 - Consider organizing training courses in support of international trade on:
 
+- High-capacity weighing;
+
 - High-capacity flow measurements;
 
 - Measurement uncertainty in legal metrology.
@@ -171,9 +175,15 @@ Working Group meetings On November 13, 2001, Working Group meetings were held on
 
 Topic for discussion Ms. Lesley Harwood, advisor on consumer representation, Ministry of Consumer Affairs, New Zealand, was invited to the meeting and spoke on “Consumer involvement in legal metrology.”
 
-Major issues New President and Secretariat for the APLMF APLMF members were informed that effective January 1, 2002, the APLMF Presidency and Secretariat would be transferred from the National Standards Commission (NSC), Australia, to the National Metrology Institute of Japan (NMIJ) in the National Institute of Advanced Industrial Science and Technology (AIST), Japan.
+## Major issues
+
+New President and Secretariat for the APLMF APLMF members were informed that effective January 1, 2002, the APLMF Presidency and Secretariat would be transferred from the National Standards Commission (NSC), Australia, to the National Metrology Institute of Japan (NMIJ) in the National Institute of Advanced Industrial Science and Technology (AIST), Japan.
 
 The new APLMF President and Secretariat members are:
+
+- Dr. Akira Ooiwa, APLMF President, Director, Mechanical Metrology Division, NMIJ AIST.
+
+- Mr. Kazuo Neda, APLMF Executive Secretary, Director, Legal Weighing Metrology Division, NMIJ AIST.
 
 - Ayako Taniguchi, APLMF Secretary, International Metrology Cooperation Office, International Affairs Department, NMIJ AIST.
 
@@ -183,13 +193,11 @@ APLMF Executive Committee Members APLMF Executive Committee members introduced w
 
 Ninth and Tenth APLMF meetings Mr. Bui Quy Long, delegate from Vietnam, proposed on behalf of the Vietnamese delegation that the APLMF members hold the Ninth APLMF and WG meetings in November 2002 in Ho Chi Minh City. This is in association with the APMP General Assembly and the meeting of the ASEAN Working Group on Legal Metrology.
 
-- Dr. Akira Ooiwa, APLMF President, Director, Mechanical Metrology Division, NMIJ AIST.
-
-- Mr. Kazuo Neda, APLMF Executive Secretary, Director, Legal Weighing Metrology Division, NMIJ AIST.
-
 Dr. Akira Ooiwa, the new APLMF President, also proposed to the members that Japan would like to host the Tenth APLMF and WG meetings in 2003 in Kyoto, Japan, in association with the CIML Meeting.
 
-Meetings of the Regional Groups ASEAN Working Group on Legal Metrology (WGLM) On November 12, 2001, the ASEAN Working Group on Legal Metrology held its first meeting prior to the
+## Meetings of the Regional Groups
+
+ASEAN Working Group on Legal Metrology (WGLM) On November 12, 2001, the ASEAN Working Group on Legal Metrology held its first meeting prior to the
 
 Eighth APLMF and WG meetings in Auckland, New Zealand. Officials attended from Brunei Darussalum, Cambodia, Indonesia, Lao PDR, Malaysia, Singapore, Thailand, and Vietnam and a representative from the ASEAN secretariat and observers from Australia and New Zealand also attended. They discussed the terms of reference of the Working Group and proposed a work program for consideration at the next ACCSQ meeting in 2002.
 

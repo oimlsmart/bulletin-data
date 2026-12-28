@@ -55,7 +55,7 @@ improvement of the member-countries’ measurement standard base and internation
 
 a high level of administration and methodology, as well as highly effective work on educating the younger generation of metrologists.
 
-We hereby congratulate the multinational team of COOMET metrologists on the Anniversary and wish them to keep up the success they have achieved in strengthening the role of metrology in the most significant areas of science, industry, and trade on the global and regional levels, as well as within each and every one of the member countries! - RLMO NEWS COOMET’s 25th Anniversary COOMET Honoured Metrologists:
+We hereby congratulate the multinational team of COOMET metrologists on the Anniversary and wish them to keep up the success they have achieved in strengthening the role of metrology in the most significant areas of science, industry, and trade on the global and regional levels, as well as within each and every one of the member countries! - COOMET Honoured Metrologists:
 
 Zhagora N. (Belarus) Kochsiek M. (Germany) Hahnewald R. (Germany) Velfe H.-D. (Germany) Staugaitis O. (Lithuania) Hanganu E. (Moldova) Belotserkovskiy V. (Russia) Gorshkov B. (Russia) Korostin S. (Russia) Kuznetsov V. (Russia) Leonov V. (Russia) Durish S. (Slovakia) Kromkova E. (Slovakia) Musil S. (Slovakia)
 

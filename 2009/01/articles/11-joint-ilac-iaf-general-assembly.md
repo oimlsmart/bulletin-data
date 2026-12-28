@@ -65,6 +65,8 @@ source_pdf: oiml_bulletin_jan_2009.pdf
 series_continuation: false
 ---
 
+LIAISON ACTIVITIES Joint ILAC/IAF General Assembly
+
 ## 20 October 2008
 
 Stockholm, Sweden RÉGINE GAUCHER MAA Project Leader OIML Liaison Officer with ILAC and IAF BIML
@@ -79,7 +81,9 @@ A presentation of the OIML Certificate System and of the OIML Mutual Acceptance 
 
 A presentation of the cooperation with ILAC and IAF. The following issues related to this cooperation were highlighted.
 
-OIML cooperation with ILAC The OIML and ILAC signed a Memorandum of Understanding (MoU) in November 2006. The aim of the cooperation between ILAC and the OIML defined in the MoU comprises various aspects.
+## OIML cooperation with ILAC
+
+The OIML and ILAC signed a Memorandum of Understanding (MoU) in November 2006. The aim of the cooperation between ILAC and the OIML defined in the MoU comprises various aspects.
 
 The development of common approaches in the interpretation and implementation of ISO/IEC 17025 when applicable to testing in the field of legal metrology is a major issue. In 2008 the OIML finalized a guide for the application of ISO/IEC 17025 to testing laboratories involved in legal metrology testing (OIML D 29, approved at the 43rd CIML Meeting). ILAC participated in this OIML technical work as a liaison organization and was consequently able to comment on the successive drafts. This OIML Document will be a very useful tool to harmonize assessments procedures.
 
@@ -88,6 +92,8 @@ Having an appropriate assessment team is also key in guaranteeing harmonized ass
 The implementation of the OIML MAA requires that the assessment team includes at least one expert in management system evaluation, and also one technical and metrological expert in the relevant field of measuring instrument. To this end, ILAC and the OIML have developed a joint list of assessors and experts who are recognized as being able to conduct assessments in the field of legal metrology (see tables).
 
 Assessors who are responsible for assessing the management system requirements are qualified as lead assessors by the relevant national accreditation body and are trained by the OIML on legal metrology issues to be able to participate in OIML peer assessments.
+
+Technical and metrological experts are validated by an ad-hoc OIML Committee and are specially trained in assessing on the basis of ISO/IEC 17025 in cooperation with ILAC.
 
 ILAC and the OIML have agreed to not restrict this cooperation to the implementation of the OIML MAA, but to extend it to the accreditation of Testing Laboratories whenever legal metrology is included in the scope of the accreditation. To this end, the OIML will draw up a list of experts which is not limited to those categories of measuring instruments that are covered by a Declaration of Mutual Confidence.
 
@@ -99,15 +105,13 @@ The next step is to encourage this cooperation to be completed at national level
 
 The level of cooperation between the IAF and the OIML is not as developed as that between ILAC and the OIML, since the OIML has not yet defined formal requirements based on an evaluation of certification bodies (products and/or quality systems) or inspection bodies.
 
-LIAISON ACTIVITIES Joint ILAC/IAF General Assembly
+Consequently, the use of ISO/IEC Guide 65, ISO/IEC Guide 17021 and ISO/IEC 17020 is recommended only in certain OIML Documents and Basic Publications.
+
+Nevertheless, OIML Member States may already render them mandatory in their national regulations (e.g. ISO/ IEC Guide 65 for bodies responsible for type evaluation of measuring instruments, and ISO/IEC 17020 for bodies responsible for initial verification of measuring instruments).
 
 The provisions in the MoU related to cooperation between the IAF and the OIML are similar to those
 
 defined between ILAC and the OIML. They include recognition of experts and common interpretation of the appropriate ISO/IEC Standard.
-
-Consequently, the use of ISO/IEC Guide 65, ISO/IEC Guide 17021 and ISO/IEC 17020 is recommended only in certain OIML Documents and Basic Publications.
-
-Nevertheless, OIML Member States may already render them mandatory in their national regulations (e.g. ISO/ IEC Guide 65 for bodies responsible for type evaluation of measuring instruments, and ISO/IEC 17020 for bodies responsible for initial verification of measuring instruments).
 
 The OIML has this year finalized a guide for the application of ISO/IEC Guide 65 (OIML D 30, approved at the 43rd CIML Meeting) to the assessment of certification bodies in the field of legal metrology. This guide will be updated to include a common interpretation of the future ISO/IEC 17065 which will replace ISO/IEC Guide 65.
 
@@ -126,8 +130,6 @@ Nominated by ILAC/IAF Full Member Accreditation Bodies to Participate in OIML Pe
 ![](../figures/fig-p066-05.png)
 
 ## 2 Technical and Metrological Experts validated by the OIML
-
-Technical and metrological experts are validated by an ad-hoc OIML Committee and are specially trained in assessing on the basis of ISO/IEC 17025 in cooperation with ILAC.
 
 Committees on Participation Reviews (Ad-hoc OIML Committees)
 

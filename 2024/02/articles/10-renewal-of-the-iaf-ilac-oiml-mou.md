@@ -49,6 +49,6 @@ Etty Feller, ILAC Chair:
 
 “ILAC, the IAF and the OIML have maintained a strong relationship for many years, demonstrating the importance of cooperation between our organisations. I am delighted to formalise our continued cooperation with the renewed MoU.”
 
-Dr Bobjoseph Mathew, CIML President:
+## Dr Bobjoseph Mathew, CIML President:
 
-“I am pleased to see the renewal of the Memorandum of Understanding between ILAC, the IAF, and the OIML, marking over 16 years of fruitful collaboration. This emphasises our joint commitment to enhancing the integrity of measurements and fostering consumer protection, industry standards, and global trade. The continued partnership highlights the vital role of accreditation and legal metrology in ensuring compliance and trust among trading partners. I look forward to further strengthening our cooperation, for the benefit of all those involved.” - MOU Renewal of the IAF/ILAC/OIML MoU BIML
+“I am pleased to see the renewal of the Memorandum of Understanding between ILAC, the IAF, and the OIML, marking over 16 years of fruitful collaboration. This emphasises our joint commitment to enhancing the integrity of measurements and fostering consumer protection, industry standards, and global trade. The continued partnership highlights the vital role of accreditation and legal metrology in ensuring compliance and trust among trading partners. I look forward to further strengthening our cooperation, for the benefit of all those involved.” - BIML

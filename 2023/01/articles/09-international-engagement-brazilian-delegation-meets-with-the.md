@@ -42,9 +42,6 @@ series_continuation: false
 
 # Brazilian delegation meets with the OIML
 
-**16 November 2022**
-**BIML, Paris**
-
 BIML Director
 
 ![](../figures/fig-p031-01.png)
@@ -52,5 +49,8 @@ BIML Director
 ![](../figures/fig-p031-02.png)
 
 The International Organization of Legal Metrology (OIML) and Brazil continue to deepen and expand their relationship and collaboration. The BIML Director, Anthony Donnellan (pictured fourth from the right) met with a high-level delegation from INMETRO - Instituto Nacional de Metrologia, Qualidade e Tecnologia, led by Marcos Heleno Guerson de Oliveira Junior, President (pictured third from the right) on 16 November 2022 to discuss a number of strategic matters, including digitalisation and mutual recognition.
+
+**16 November 2022**
+**BIML, Paris**
 
 > The BIML Director, Anthony Donnellan, was scheduled to meet with His Excellency, Mr Endalew Mekonen Alemae, Ethiopian State Minister, Ministry of Trade and Regional Integration (MoTRI) and Mr Getachew Wollel Tiruneh, Ethiopian CIML Member, at the BIML in Paris on 24 January 2023. The meeting has been postponed to 1 February 2023 for logistics reasons, and a short account and photo will therefore be published in the April 2023 OIML Bulletin.

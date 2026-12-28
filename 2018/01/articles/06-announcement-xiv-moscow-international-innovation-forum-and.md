@@ -55,8 +55,6 @@ held under the motto “Measurements and the Global Energy Challenges” (the mo
 
 A detailed professional business program of the first All-Russian Congress of Metrologists and Instrument Makers (2016) aimed at sharing information with interested groups, enterprises and organizations (forum and exhibition participants) was developed, based on a survey conducted by the Metrology Department of Rosstandart together with the VNIIMS (All-Russian Scientific and Research Institute for Metrological Service).
 
-April 5, 2014 2 “The Strategy for Assurance of Measurement Uniformity in the Russian Federation until 2025”
-
 In 2016 and 2017 the “Strategy for assurance of measurement uniformity in the Russian Federation until 2025” (approved by the Government Resolution No.737-p dated April 19, 2017) was discussed within the scope of All-Russian Congress of Metrologists and Instrument Makers.
 
 The Strategy is based on the understanding that the System of measurement uniformity assurance is part of the state infrastructure ensuring the production of material wealth.
@@ -82,5 +80,7 @@ Contact: Alexander Puchkov Phone: +7 (495) 937-4023 E-mail: metrol@expoprom.ru A
 ## References
 
 ## 1 Russian Federation Government Order No. 541-p of
+
+April 5, 2014 2 “The Strategy for Assurance of Measurement Uniformity in the Russian Federation until 2025”
 
 (Government Resolution No. 737-p of April 19, 2017) 3 http://www.metrol.expoprom.ru/en/ Sergey S. Golubev – Deputy Head of the Federal Agency on Technical Regulating and Metrology, Ph.D (Tech.) Aleksandr Yu. Kuzin – Director of FGUP VNIIMS, Prof., D.Sc. (Tech.) Igor G. Zimin – Director General of Weststroiexpo exhibition company, Ph.D. (Economics) Aleksandr B. Puchkov – Director of “Accurate Measurements - the Basis of Quality and Safety” forum and exhibition, Ph.D (Tech.)

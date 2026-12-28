@@ -3,7 +3,13 @@ pubid: OIML Bulletin 2005-04-13
 issue: 2005/04
 seq: 13
 title: General requirements for electronic measuring instruments (2004)
-authors: []
+authors:
+- Giuseppe Ardimento
+- Rosario Gaudiosi
+- Silvana Iovieno
+- Liliana Smeraldo
+- Measures Officers – Camera di Commercio
+- Industria Artigianato e Agricoltura di Napoli
 lang: en
 kind: article
 era: digital-pdf

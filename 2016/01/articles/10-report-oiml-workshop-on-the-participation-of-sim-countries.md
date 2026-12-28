@@ -30,6 +30,12 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
+## 19 November 2015
+
+Punta Cana, Dominican Republic BIML
+
+![](../figures/fig-p031-01.png)
+
 ## Introduction
 
 With the exception of the United States and Canada, the member countries of the Interamerican Metrology System (SIM) do not actively participate in the work of the OIML.
@@ -73,9 +79,3 @@ f) Seminars should focus on creating awareness among policy-makers and not only 
 g) Ways to make more documents in Spanish (and other languages such as Dutch and Portuguese) widely available should be studied. One proposal is to have a pool of resources in SIM to translate Recom menda tions into Spanish for publication on the OIML website.
 
 More detailed information will be published on the OIML website. - REGIONAL ACTIVITIES OIML Workshop on the participation of SIM countries in the work of the OIML
-
-## 19 November 2015
-
-Punta Cana, Dominican Republic BIML
-
-![](../figures/fig-p031-01.png)

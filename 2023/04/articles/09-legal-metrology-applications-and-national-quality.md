@@ -21,12 +21,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-e v o l u ti o n s Table 1: Building blocks and pillars of the legal metrology regime (Source: Section 11. Legal Metrology, World Bank Report)
-
-e v o l u ti o n s Figure 1: Elements of National Quality Infrastructure (Source: Rui Sun et al., National Quality Infrastructure System and Its Application Progress in Photovoltaic Industry, Electronics 2022, 11(3), 426; https://doi.org/10.3390/electronics11030426)
-
-e v o l u ti o n s Figure 4: Organization Structure of the National Measurement and Calibration Center (NMCC)
-
 ## 1 Introduction
 
 The technical regulatory aspect of metrology, i.e. the process and practice of applying legislative and regulatory frameworks, as well as their enforcement, to metrology is known as legal metrology (OIML, 2015a). A comprehensive understanding of legal metrology encompasses regulation in numerous spheres of human existence, such as commerce, public health, the environment, and safety. Scientific and industrial metrology provides society with reliable and accurate measurements across a wide range. Although the necessity for fair commerce led to the development of legal metrology, its use has expanded significantly in recent years.
@@ -51,7 +45,9 @@ Table 1 enumerates the fundamental components of the legal metrology regime that
 
 ## 2 Trade measurement and non-compliance
 
-When commodities and services are bought and sold and their value is established by means of a measurement, this is referred to as a trade measurement. QI IN SAUDI ARABIA Legal metrology applications and National Quality Infrastructure, and its crucial role in Saudi Vision 2030 ASS. PROF. KHALED M. AHMED SASO, Saudi Arabia ENG. FAHAD ALMUHLAKI SASO-NMCC, Saudi Arabia
+When commodities and services are bought and sold and their value is established by means of a measurement, this is referred to as a trade measurement.
+
+e v o l u ti o n s Table 1: Building blocks and pillars of the legal metrology regime (Source: Section 11. Legal Metrology, World Bank Report)
 
 According to studies conducted in Australia, the United States, and Canada, measurement-related commercial transactions (such as prepackaged goods and utility metering) account for at least 50 % of the gross national income. About 25 % of this total comes from retail transactions, with business-to-business transactions making up the other three-quarters. These figures indicate that around USD 970 billion worth of trade transactions include measuring in Australia annually. Open and equitable competition is supported by measurements that are consistent and definite. By guaranteeing that all market participants, regardless of their size or financial strength, adhere to the same rules and have an equal opportunity to compete, it creates a level playing field for business. Accurate depictions of measures facilitate well-informed decision-making for organizations and customers alike. In a broader sense, they facilitate the market’s smooth functioning.
 
@@ -73,9 +69,9 @@ When focusing on compliance efforts and choosing the proper and proportionate re
 
 Risk is quantified by considering both the potential for harm and the chance of breaking regulations (noncompliance) based on the risk-based approach taken by NMIs. Several variables are taken into consideration when assessing harm, such as the following:
 
-the degree of financial injury to customers or the industry;
-
 the effect on consumer or industry confidence in the measuring system;
+
+the degree of financial injury to customers or the industry;
 
 the effect on preserving fair competition among businesses; and the capacity of consumers to make well-informed judgments about what to buy.
 
@@ -105,15 +101,17 @@ in Saudi Arabia Any country’s total progress is dependent on its National Qual
 
 It is a rudimentary system of empowerment that offers certification, testing, calibration, and inspection. A variety of behaviors can be considered as noncompliance, such as short measuring prepackaged products, using unapproved or inaccurate measuring instruments, and improper measurement practices (such as not adjusting shop scales to account for the weight of packaging in over-the-counter transactions). Not every incidence of non-compliance has an impact on the integrity of measurement-based transactions.
 
-The overall measurable capacities of international equivalency available with apex QI institutions and the mechanism for disseminating the availability of QI facilities to all stakeholders across the nation are the main factors determining the effectiveness of the national QI system. Figure 2 summarizes the QI organizations in the Kingdom of Saudi Arabia (KSA) and around the world. By properly establishing each of the QI’s constituent parts in the KSA, an internationally acclaimed QI has been created.
+e v o l u ti o n s Figure 1: Elements of National Quality Infrastructure (Source: Rui Sun et al., National Quality Infrastructure System and Its Application Progress in Photovoltaic Industry, Electronics 2022, 11(3), 426; https://doi.org/10.3390/electronics11030426)
 
-of Saudi Arabia NQS is the overarching framework that is in line with the Kingdom’s Vision 2030 and encompasses a broad e v o l u ti o n s Figure 2: Building blocks and pillars of the legal metrology regime (Source: V. Kumar et al., MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106)
+The overall measurable capacities of international equivalency available with apex QI institutions and the mechanism for disseminating the availability of QI facilities to all stakeholders across the nation are the main factors determining the effectiveness of the national QI system. Figure 2 summarizes the QI organizations in the Kingdom of Saudi Arabia (KSA) and around the world. By properly establishing each of the QI’s constituent parts in the KSA, an internationally acclaimed QI has been created.
 
 Quality infrastructure, with its four components:
 
 standards, conformity assessment, accreditation, and metrology (measurement and calibration), plays a vital role in enabling countries to achieve sustainability strategies in industrial and agricultural growth and human resources development, in addition to its effective contribution to increasing exports, protecting the environment, supporting health and safety, and ensuring consumer rights and monitoring sources of climate pollution.
 
 ### 4.1 National Quality Strategy (NQS)
+
+of Saudi Arabia NQS is the overarching framework that is in line with the Kingdom’s Vision 2030 and encompasses a broad e v o l u ti o n s Figure 2: Building blocks and pillars of the legal metrology regime (Source: V. Kumar et al., MAPAN-Journal of Metrology Society of India (March 2022) 37(1):97–106)
 
 understanding of quality and institutional excellence across a number of sectors in the KSA. Raising the standard of national goods and services will increase their competitiveness in the global market, grow all business sectors precisely and rationally with higher added value, and have a favorable effect on GDP and GNP. The NQS was created to support the government’s goal of increasing service provision to all KSA residents, highlighting their vital role in the country, and making it easier for them to access the services they need. The relationship between the three elements of NQI is summarized in Figure 3.
 
@@ -169,8 +167,6 @@ The importance of conformity assessment Conformity assessment activity is consid
 
 verifies the conformity of products and services in accordance with national and international requirements, standards and requirements, especially the e v o l u ti o n s
 
-support of civil society;
-
 requirements of the World Trade Organization, and helps protect the national economy from random supply or non-conformity with national regulations and specifications;
 
 ensures the provision of a high level of protection to the consumer from various types of risks that may result from the use of products or commercial fraud, including verification of weights and measures;
@@ -187,6 +183,8 @@ The NMCC, which is divided into five departments, houses twenty-two specialized 
 
 NMCC also includes a Quality and Technical Assistance department for maintaining the quality system and technical assistance to customers among other tasks for customer satisfaction and technical support to NMCC laboratories. It also comprises a Proficiency Testing Unit (PT Unit) that takes responsibility for organizing PT programs and schemes to support different sectors in the Saudi society. Figure 4 depicts the NMCC organization chart. Since 2011, the Kingdom is a signatory to the Metre Convention and the Mutual Recognition Arrangement It contributes to reducing production defects and the possibility of non-conformity of products, which leads to enhancing levels of consumer satisfaction and raising the levels of general confidence of consumers in the goods and services available in the market.
 
+e v o l u ti o n s Figure 4: Organization Structure of the National Measurement and Calibration Center (NMCC)
+
 The NMCC’S laboratories passed the peer evaluation conducted by the RMOs and submitted to the JCRB through the Asian Regional Metrology Organization (APMP).
 
 CMCs: Many entries/Calibration and measurement Capabilities (CMCs) have been published in a variety of fields, e.g. the field of length measurement and electrical measurements, and the fields of force, pressure, mass, time and frequency are under deployment procedures. The process in this regard (CMCs publishing) is steadily growing with a prominent yet practical strategy.
@@ -194,6 +192,8 @@ CMCs: Many entries/Calibration and measurement Capabilities (CMCs) have been pub
 ## 5 Conclusion
 
 Legal metrology offers many advantages to society, such as:
+
+support of civil society;
 
 technological education;
 

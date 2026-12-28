@@ -60,7 +60,7 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-seminar 2020 Seminar: What Will Legal Metrology be in the Year 2020
+seminar 2020
 
 - Program – Thursday 26 September 2002 G. Faber — Introduction T. Gaudin — The role of metrology in the cognitive society M. Kochsiek — Trends in legal metrology towards a global measurement system J.F. Magaña — How will the development of regional authorities and local authorities affect intergovernmental organizations such as the OIML?
 
@@ -108,7 +108,9 @@ According to the circular No. 03 DT/MPC dated October 6, 1995, the Department of
 
 According to Prakas No. P/PK dated May 13, 1999 of the MIME, the Office of Metrology in each province and city plays these roles on behalf of the Department, for the lower level business.
 
-INFRASTRUCTURES Metrology in Cambodia MEAS PHON, Deputy Director, Department of Metrology, MIME
+## INFRASTRUCTURES Metrology in Cambodia
+
+MEAS PHON, Deputy Director, Department of Metrology, MIME
 
 This will also include the legal units of measurement, especially the traditional and SI units and their equivalence. The harmonized legal metrology system will facilitate and promote commercial trade.
 

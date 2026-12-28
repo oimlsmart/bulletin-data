@@ -291,7 +291,9 @@ articles:
   pubid: OIML Bulletin 2023-01-19
   slug: oiml-meetings-new-members-committee-drafts-received-by-the
   title: OIML meetings, New Members, Committee Drafts received by the BIML
-  authors: []
+  authors:
+  - "\x01Republic of Korea"
+  - Jinseok Bae
   lang: en
   section: update
   kind: news

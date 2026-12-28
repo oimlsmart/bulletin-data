@@ -47,13 +47,7 @@ and the role of the national metrological services Metrology is a discipline in 
 
 Figure 1 shows a possible result of guaranteeing metrological equivalence of measurements and mutual recognition of their results in the Global Metrological System (GMS) [1–4].
 
-metrological systems In many developed countries, whereas before legal metrology did not influence certain production spheres, now at their own initiative manufacturers are Figure 1 Metrological equivalence of measurements and mutual recognition in the Global Metrological System (GMS)
-
-![](../figures/fig-p013-01.png)
-
 For the GMS to function effectively, above all harmonization is required at the national level of legislation in the field of metrology on the basis of the relevant documents, Recommendations and standards of the various international organizations involved. One OIML International Document (OIML D1 – Elements for a Law on Metrology [5]) is particularly instrumental in this.
-
-[5] OIML D1:2004: Elements for a Law on Metrology.
 
 ## 2 Metrological activity of international
 
@@ -61,7 +55,7 @@ and regional organizations Measurement provides the foundation for many types of
 
 Table 1 summarizes information on the basic tasks of these international and regional organizations that carry out work in the field of metrology [6, 7].
 
-Almost all the countries that are members of international metrological organizations also participate in RMOs. The most developed network of regional organizations engaged in metrology is located in Europe; on other continents such regional organizations GLOBALIZATION The optimization of multifunctional national metrological systems OLEH VELYCHKO Director of the Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine
+Almost all the countries that are members of international metrological organizations also participate in RMOs. The most developed network of regional organizations engaged in metrology is located in Europe; on other continents such regional organizations “Ukrmetrteststandard”, Kyiv, Ukraine
 
 make up groups within the framework of collaboration in regional political and economical associations, for example the Asia Pacific Economic Cooperation (APEC) or the Southern African Development Community (SADC).
 
@@ -70,6 +64,10 @@ In complement to the main RMO for the Americas, the Inter American Metrology Sys
 In complement to the main RMO for African countries, the Intra-African System for Metrology (AFRIMETS), many countries also participate in MAGMET (3 North African countries), CEMACMET (6 Central African countries), EAMET (6 South-East African countries), SADCMET (15 South African countries) and SOAMET (8 Western African countries). Table 2 shows the general basic characteristics of these international and regional organizations and the types of their metrological activities.
 
 ## 3 Models of functioning of the national
+
+metrological systems In many developed countries, whereas before legal metrology did not influence certain production spheres, now at their own initiative manufacturers are Figure 1 Metrological equivalence of measurements and mutual recognition in the Global Metrological System (GMS)
+
+![](../figures/fig-p013-01.png)
 
 voluntarily participating in various measures that go to form the national metrological system (NMS) aimed at improving the quality and economic viability of their products.
 
@@ -83,8 +81,6 @@ Model C – only secondary standards which provide traceability to the primary s
 
 Model D – primary and/or secondary standards are maintained in one or several NMIs which are under administrative supervision (in a country or region); Model E – standards are not maintained, and existing bodies only provide information concerning traceability to other NMIs (for example accredited laboratories, verification offices, etc.).
 
-participation as active permanent members in international and regional organizations in the field of metrology;
-
 Realization of the proposed models can be carried out in any country by one or several organizations depending on their metrological capabilities. In the resulting models (except models A and B), only work in the first direction of metrological activity is taken into account (see Tables 1 and 2).
 
 Considering the analysis of the activities of international and regional organizations in the field of metrology that was conducted, and also considering the specifics of metrological activity in various countries, other NMS functioning models are proposed taking into account all types of metrological work. Table 3 shows the basic characteristics and levels of the NMS models of functioning.
@@ -92,6 +88,8 @@ Considering the analysis of the activities of international and regional organiz
 Below are the basic characteristics of the NMS functioning models:
 
 Model A high national level for all directions of metrological activity;
+
+participation as active permanent members in international and regional organizations in the field of metrology;
 
 participation in multilateral agreements on questions of mutual recognition of standards, calibration certificates, and laboratory accreditation;
 
@@ -117,8 +115,6 @@ development of legal metrology and retraining of metrologists;
 
 low levels of normative basis in the field of metrology (only selected ND in the field of metrology);
 
-possibility of participating in selected regional organizations in the field of metrology Table 2 Types of metrological activities and their basic characteristics
-
 accreditation of calibration laboratories and NMIs quality systems (possible cases of accreditation);
 
 participation in separate international and regional organizations in the field of metrology as associate members Model D middle level of development of legal metrology (metrological supervision is for selected measuring instruments) and retraining of metrologists (in the selected field of measurement);
@@ -128,6 +124,8 @@ low level of standards basis (only the secondary standards which are traced to t
 practically non-existent normative basis in the field of metrology;
 
 absence of accredited calibration laboratories and NMIs quality systems;
+
+possibility of participating in selected regional organizations in the field of metrology Table 2 Types of metrological activities and their basic characteristics
 
 Model E low level of development for directions of metrological activity;
 
@@ -155,8 +153,6 @@ The basic features of the MID are the regulation of the application of the techn
 
 An important question is the comparison between the categories of measuring instruments that are regulated by the MID, and those that are applicable within the OIML Certificate System (see Table 4). A comparative analysis shows that certain divergences are acceptable in the categories in the scope of the MID and that of the Certificate System, therefore further harmonization of the approaches is necessary. On the basis of the analysis conducted, it is possible to select the basic constituents of the national normative basis in the field of metrology that would allow the NMS to function effectively. Such a normative document system must comply with the level of organization of the national economy, and its subsystems are selected mainly according to the types of objects of standardization [10, 11].
 
-[1] Kochsiek M., Odin A.: NMIs in present-day metrology.
-
 Table 5 Main objects for subsystems of standardization systems at international and national levels
 
 Table 5 shows the main objects for subsystems of standardization systems at international and national levels for models A and B.
@@ -173,11 +169,15 @@ The key issues raised in this article were reported at International Metrology C
 
 ## References
 
+[1] Kochsiek M., Odin A.: NMIs in present-day metrology.
+
 [2] Kochsiek M., Odin A.: An efficient metrological infrastructure – benefit for industry and society. OIML Bulletin Vol. XXXIX No. 2 April 1998 pp. 26–32.
 
 [3] Kochsiek M., Odin A.: Towards a global measurement system: Contributions of international organizations.
 
 [4] Kochsiek M.: Trends in legal metrology towards a global measurement system. OIML Bulletin Vol. XLIV No. 1 Jan. 2003 pp. 7–9.
+
+[5] OIML D1:2004: Elements for a Law on Metrology.
 
 [6] Velychko O.: Activity of international and regional organization for globalization of the world economy. XVIII IMEKO World Congress, Rio de Janeiro, Brazil 2006 CD 6 p.
 
@@ -187,6 +187,6 @@ The key issues raised in this article were reported at International Metrology C
 
 [9] Velychko O., Gordiyenko T.: Implementation of the European Directive on Measuring Instruments in Ukraine. OIML Bulletin Vol. LI No. 2 April 2010 pp. 23–29.
 
-[11] Velychko O.: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin Vol. XLI Number 2 April 2000 pp. 19–24.
-
 [10] Velychko O.: Metrological activity in Ukraine. OIML Bulletin Vol. XXXVIII Number 3 July 1997 pp. 36–41.
+
+[11] Velychko O.: Harmonization of the legislative acts and normative documents on metrology in Ukraine. OIML Bulletin Vol. XLI Number 2 April 2000 pp. 19–24.

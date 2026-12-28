@@ -2,9 +2,9 @@
 pubid: OIML Bulletin 2021-03-03
 issue: 2021/03
 seq: 2
-title: 'Blockchains and legal metrology: applications and possibilities - Wilson S.
-  Melo Jr.'
-authors: []
+title: 'Blockchains and legal metrology: applications and possibilities'
+authors:
+- Wilson S. Melo Jr
 lang: en
 section: technique
 kind: article
@@ -65,11 +65,11 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
+Brazilian National Institute of Metrology, Quality, and Technology (INMETRO)
+
 10 OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
 
 ## 5 MAY 2021
-
-Brazilian National Institute of Metrology, Quality, and Technology (INMETRO)
 
 ## 1 Abstract
 
@@ -83,33 +83,29 @@ Information is the elementary fuel in digital transformation [7], [9]. Consequen
 
 A blockchain implementation relies on a network of independent peers that work cooperatively, usually in a cloud computing-based environment.
 
-A blockchain implementation relies on a network of peers from independent organizations to ensure information reliability. Figure 1 illustrates a blockchain’s primary mechanism, which consists of clients sending transactions to the network that organizes these transactions in blocks and replicates these blocks among all the participating peers. The process of deciding the next block is called consensus. The network also assures the transaction order by cryptographically linking each block to the previous one, creating a “chain of blocks”. According to Cachin and Vukolic [10], four technical disciplines work as cornerstones in a blockchain’s architecture: cryptography, consensus, replication, and business logic. Cryptography is essential to assure the and integrating into the “physical world” (where information concerns concrete elements and physical quantities). This finding introduces a new challenge (and many opportunities) that we can synthesize in the following statements:
-
 Blockchains work as reliable and immutable data storage systems, so they also can support and consolidate Big data applications.
 
 Blockchains use smart contracts to automate workflows, enabling horizontal and vertical integration among different systems.
 
 One of the main features of blockchains is to create trust among parties that do not trust each other, enhancing cybersecurity.
 
-The possibilities of applying blockchains to digital transformation processes are countless [11], [13]. In a recent survey about blockchain-based applications, Dai et al. [11] cite ongoing projects in various sectors such as energy trading, vehicle life cycle management, and patients’ data protection in hospitals. One can notice that these applications are all expanding in the “cyber world” (where information is only a digitalized value) DIGITAL TRANSFORMATION Blockchains and legal metrology: applications and possibilities WILSON S. MELO JR.
-
-Legal metrology needs blockchains once many processes involving the trade of goods, people’s health, public safety, and the environment will become blockchain-based applications;
-
-## 3 Why legal metrology needs blockchains
-
-Blockchains need legal metrology support since much real-world information demands its translation into measurements of physical quantities.
-
-## 4 Why blockchains need legal metrology
-
-This article proposes the concept that there is a beneficial symbiotic relationship between legal metrology and blockchains. We present evidence that supports this idea by describing some research findings regarding blockchain-based applications in scopes involving measuring systems under regulation. These examples demonstrate that blockchains can enhance legal metrology activities, reducing costs and improving their efficiency. Furthermore, blockchains depend on reliable information from the real world, and measuring systems under legal control are the most indicated devices to fill this gap. We conclude that blockchains can be an essential tool to accelerate legal metrology’s digital transformation, leading its activities to a new technological level.
+The possibilities of applying blockchains to digital transformation processes are countless [11], [13]. In a recent survey about blockchain-based applications, Dai et al. [11] cite ongoing projects in various sectors such as energy trading, vehicle life cycle management, and patients’ data protection in hospitals. One can notice that these applications are all expanding in the “cyber world” (where information is only a digitalized value) WILSON S. MELO JR.
 
 Figure 1: Blockchain’s primary mechanism
 
 ![](../figures/fig-p012-01.png)
 
+Legal metrology needs blockchains once many processes involving the trade of goods, people’s health, public safety, and the environment will become blockchain-based applications;
+
+Blockchains need legal metrology support since much real-world information demands its translation into measurements of physical quantities.
+
+This article proposes the concept that there is a beneficial symbiotic relationship between legal metrology and blockchains. We present evidence that supports this idea by describing some research findings regarding blockchain-based applications in scopes involving measuring systems under regulation. These examples demonstrate that blockchains can enhance legal metrology activities, reducing costs and improving their efficiency. Furthermore, blockchains depend on reliable information from the real world, and measuring systems under legal control are the most indicated devices to fill this gap. We conclude that blockchains can be an essential tool to accelerate legal metrology’s digital transformation, leading its activities to a new technological level.
+
 ## 2 Blockchains in a nutshell
 
 One can define blockchains as a distributed append-only data structure (called a ledger) that can store data and self-executed software called smart contracts [10], [11], [13]. These features make blockchains not only a storage solution but also a complete service-oriented platform. Moreover, blockchains provide a mechanism to reach trust among parts that do not trust each other without the need for a third trusted party (TTP). This last aspect leads to the two main reasons for adopting blockchains: a) there is no available TTP, or b) the cost regarding a TTP is prohibitive [14].
+
+A blockchain implementation relies on a network of peers from independent organizations to ensure information reliability. Figure 1 illustrates a blockchain’s primary mechanism, which consists of clients sending transactions to the network that organizes these transactions in blocks and replicates these blocks among all the participating peers. The process of deciding the next block is called consensus. The network also assures the transaction order by cryptographically linking each block to the previous one, creating a “chain of blocks”. According to Cachin and Vukolic [10], four technical disciplines work as cornerstones in a blockchain’s architecture: cryptography, consensus, replication, and business logic. Cryptography is essential to assure the and integrating into the “physical world” (where information concerns concrete elements and physical quantities). This finding introduces a new challenge (and many opportunities) that we can synthesize in the following statements:
 
 Nowadays, there is a diversity of blockchain implementations which we call platforms [15], [16]. Adopting a blockchain platform is usually a wise decision due to the complexity of implementing a blockchain from scratch. However, each blockchain platform introduces its particularities and even its own working philosophy. There are two main platform categories in practical terms: permissioned (or private) and non-permissioned (also known as public) blockchains [10], [13]. The difference is that the former requires the identification of each peer taking part in the consensus, and the latter does not. This difference also impacts the consensus mechanism in the network. Permissioned blockchains can adopt voting-based consensus protocols, which generally perform better than proof-based consensus protocols. In contrast, non-permissioned blockchains constitute free-access platforms that are highly decentralized and ideal for cryptocurrency wallets and trading applications [10], [12].
 
@@ -118,6 +114,8 @@ Voting-based consensus protocols depend on a quorum of peers responsible for dec
 Currently, fault-tolerant consensus protocols are the most promising alternative, especially regarding reliability and performance. One classifies these protocols into crash-fault tolerant (CFT) and byzantinefault tolerant (BFT) [12]. In practical terms, we can say that a BFT consensus is more reliable than CFT since the former includes all the features of the latter.
 
 However, BFT is also more complex and resists collusion attacks of no more than a third of the peers integrating the consensus quorum, while CFT tolerates no more than a half of compromised peers.
+
+## 3 Why legal metrology needs blockchains
 
 Trust is an essential requirement in legal metrology. It is also the precise intersection point with blockchain technology. Although legal metrology has efficient methods for obtaining measurements with low uncertainty, digital information processing can be a problem
 
@@ -175,8 +173,6 @@ Regrettably, fraud in measurements is a disseminated practice, and the problem o
 
 ![](../figures/fig-p016-01.png)
 
-this happens, oracles will need measurements to describe the physical asset and provide information about it. We can illustrate this concept from the following blockchain-based applications:
-
 15 Fuel dispensers are a typical example of fraud where malicious entities collude among themselves and can even corrupt notified bodies’ agents. Leitao et al. [17] analyze the reality of fuel dispensers in Brazil and describe more than 20 different strategies of electronic fraud, most of which are hard to detect and expose even by experienced technicians. Moreover, Rodrigues Filho and Gonçalves [26] estimate that in Brazil alone, fraud in fuel measurements generate losses to society in the order of USD 300 million per year.
 
 One of our recent works uses blockchains as a tool to improve field surveillance of fuel dispensers [22]. The core idea behind this proposal is to involve different entities in metrological supervision activities. The blockchain serves as a reliable platform to store information from various sources. For instance, one expects that the fuel dispensers log any refilling event into the blockchain. But drivers can do the same by using vehicular embedded sensors to estimate the fuel amount on each refilling. Although these sensors do not have enough accuracy and precision, their information becomes valuable after a large number of events.
@@ -187,23 +183,19 @@ Furthermore, entities that participate as stakeholders in the blockchain can per
 
 Proficiency Testing (PTs) are methods for evaluating the performance of a set of participants - usually laboratories or entities that perform metrological tests - based on pre-established criteria. They are an essential tool in verifying the competence demonstrated by these laboratories in carrying out tests, trials, and experiments. Blockchains can provide an efficient platform for managing PTs by automating performance evaluation processes and providing secure information storage. We can implement this application as follows. The PT promoter (i.e. the organization responsible for leading the PT) publishes a cryptographic public key on the blockchain. Each participant generates its intercomparison results, encrypts the respective measurements using the promoter’s public key, and writes them on the blockchain. After this step, participants cannot change their measurements anymore. Once all the participants have provided their (encrypted) measurements, the promoter publishes the private key. This action triggers a smart contract that automatically decrypts each participant’s measurements and computes the PT final result. Further, this result can pass by auditing at any moment since the ledger permanently stores all information that influences it.
 
+## 4 Why blockchains need legal metrology
+
 Although most people clearly understand why blockchains are necessary to legal metrology, few people notice that the opposite is also true: blockchains need legal metrology. This dependency will become more evident over the coming years due to an essential group of actors: the blockchains’ oracles [27]. In the blockchain ecosystem, oracles are trustable entities that feed the blockchain network with information from the external world. This information is necessary for different purposes, but two are the more relevant: a) manage the binding between tangible assets and their digital representation; and b) provide information to smart contracts’ decision processes [28], [29].
 
 ### 4.1 Measuring instruments can work as oracles
 
 Blockchains are very good at managing digital assets (e.g. a cryptocurrency wallet, a document, a certificate). Still, these assets are often a digital representation of something in the physical world: a tangible asset. Many times, this tangible asset is also a physical asset. When
 
-consensus, performance, privacy, and oracles’ authentication.
+this happens, oracles will need measurements to describe the physical asset and provide information about it. We can illustrate this concept from the following blockchain-based applications:
 
 Energy trade: Several works have proposed blockchains as a platform for free trading among microgenerators in a smart grid. However, the blockchain needs a “physical attestation” about the existence of the traded energy amount. In practice, this attestation will emanate from a smart energy meter that works as an oracle and informs the blockchain how much energy the seller indeed produced.
 
 Properties trade: People can be interested in buying or renting a property (e.g. an apartment) using blockchains. Proposals related to this kind of application usually explore the opportunity of creating platforms for direct interaction among sellers and buyers without the need for a TTP. However, buyers or renters typically ask for specific information such as the property size, its conservation state, or the exact position to determine the incidence of natural light. Smart meters and IoT devices can provide all this information, serving as reliable oracles.
-
-reliable oracle?
-
-People working on any activity related to smart meter manufacturing who pay attention to Section 4.1 will probably ask themselves how to transform these meters into blockchain oracles. This question is relevant, especially when one considers that oracles work before the blockchain information flow, so the blockchain security directives do not apply to these devices [27]. At the same time, if oracles are not trustable, neither is the blockchain. This finding has deep implications for evaluating the reliability of blockchains. Blockchains will need independent mechanisms to attest to the reliability of oracles, including their authentication. Initially, we must remember that legal metrology already establishes guidelines and recommendations to protect legally relevant measuring instrument components and attest to their reliability. However, thinking of oracles as isolated trustable devices transforms them into a TTP, which blockchains do not want to depend on. Oracles will probably be redundant and complementary devices, so blockchain decisions will rely on information corroborated by a set of oracles instead of an isolated oracle [30].
-
-There is already scientific work proposing oracle authentication protocols, some of which are based on voting protocols [28], [29]. However, to the best of our knowledge, no research discusses integrating smart meters into practical protocols of mutual authentication. This investigation is undoubtedly a remarkable topic that metrology scientists can address in their studies over the coming years.
 
 Controlled drugs traceability: This application is fascinating since it can manage the complete life cycle of controlled medications (i.e. production, distribution, and consumption). Again, the processes involved require measurements from different physical quantities. For instance, production labs can use meters that attest to the proportions of each chemical component. In turn, inspection labs can use X-ray instruments to verify solid-state chemistry properties. In practice, different kinds of measuring systems feed the blockchain with information about the product (i.e. the physical asset).
 
@@ -212,8 +204,6 @@ Things are very similar when we talk about smart contracts decision processes. T
 Trade of chilled food: Blockchain applications can support smart contracts that determine the food’s price according to its conservation temperature. In practice, a thermometer monitors the food temperature during its transportation. Temperature variations (i.e. the temperature exceeds a specific threshold) impact the product’s final price.
 
 Monitoring of patient conditions: One can apply smart contracts in blockchain-based monitoring
-
-Performance is perhaps the blockchain bottleneck at the moment. The available blockchain platforms process a relatively low number of transactions per second (tps) compared to standalone solutions. Further, blockchain has serious scalability problems, which means that we cannot increase performance by simply adding more peers. This limitation is related to intrinsic properties from the consensus protocol. Although voting-based consensus protocols (suitable for permissioned blockchains) perform better than proof-based ones, they are still far less efficient than centralized solutions. Just to give an idea about numbers, famous permissionless blockchains platforms such as Bitcoin and Ethereum 1.0 can do around 7 and 30 tps, respectively. In a permissioned blockchain, we have Hyperledger Fabric delivering around 2 000 tps in a benchmark environment [16], although, in our deployment, we health systems to log the need for specific medical procedures due to the patient’s condition. Body sensors (e.g. sphygmomanometer, oximeter) can provide real-time information to a smart contract that triggers notifications or alarms on an abnormal situation. This registry protects both patients and healthy staff once it is immutable evidence that justifies the medical procedures.
 
 ### 4.2 Assuring oracles’ reliability
 
@@ -225,6 +215,8 @@ First of all, blockchains can ask for new features that standard smart meters do
 
 Blockchain is still a young technology. Thus there are many doubts and concerns about how this technology will change until it reaches maturity. This uncertainty also affects any application in the legal metrology field. Unavoidably, we must deal with these issues before blockchain applications become a more predictable alternative. At the same time, these challenges constitute singular opportunities for research and investigation by metrology scientists worldwide. In the following subsection, we highlight four of these challenges:
 
+consensus, performance, privacy, and oracles’ authentication.
+
 ### 5.1 What consensus should we use?
 
 So far, practically all works about blockchains and applications in legal metrology suggest permissioned blockchains as the most suitable alternative. Thiel and Weztlich [8] discuss integrating blockchains to the EMC architecture reference and justify the choice for permissioned blockchains by arguing that in the EMC (i) there is not a TTP, (ii) there are multiple and unknown users, and (iii) users can be untrustworthy. In the experiments developed by INMETRO and the PTB, permissioned blockchains were a premise in all the scenarios investigated. This aspect is relevant because it directly impacts the blockchain consensus.
@@ -232,6 +224,8 @@ So far, practically all works about blockchains and applications in legal metrol
 In a permissioned blockchain, one relevant question is about adopting CFT or BFT consensus. As we discussed above, BFT could imply interesting security properties in a truly decentralized blockchain network. Many practical scenarios in legal metrology can demand this kind of consensus to ensure fairness on deciding about transactions order and new blocks. However, its deployment is still a challenge. Most permissioned blockchain platforms do not implement BFT consensus natively. On the other hand, solutions using CFT consensus are more disseminated, as is the case of the Raft protocol. Some of our published experiments already use Raft to coordinate consensus among servers in Germany and Brazil. A necessary next step is a comparison among CFT and BFT alternatives.
 
 ### 5.2 Will my blockchain network perform correctly?
+
+Performance is perhaps the blockchain bottleneck at the moment. The available blockchain platforms process a relatively low number of transactions per second (tps) compared to standalone solutions. Further, blockchain has serious scalability problems, which means that we cannot increase performance by simply adding more peers. This limitation is related to intrinsic properties from the consensus protocol. Although voting-based consensus protocols (suitable for permissioned blockchains) perform better than proof-based ones, they are still far less efficient than centralized solutions. Just to give an idea about numbers, famous permissionless blockchains platforms such as Bitcoin and Ethereum 1.0 can do around 7 and 30 tps, respectively. In a permissioned blockchain, we have Hyperledger Fabric delivering around 2 000 tps in a benchmark environment [16], although, in our deployment, we health systems to log the need for specific medical procedures due to the patient’s condition. Body sensors (e.g. sphygmomanometer, oximeter) can provide real-time information to a smart contract that triggers notifications or alarms on an abnormal situation. This registry protects both patients and healthy staff once it is immutable evidence that justifies the medical procedures.
 
 One can safely affirm that, in the coming years, performance will be one of the leading research topics about blockchains. We also can expect that blockchain platforms will present increasing performance and address larger-scale applications.
 
@@ -251,6 +245,12 @@ this study faces tough challenges since homomorphic encryption still demands a s
 
 ### 5.4 How can I prove that my meter is a
 
+reliable oracle?
+
+People working on any activity related to smart meter manufacturing who pay attention to Section 4.1 will probably ask themselves how to transform these meters into blockchain oracles. This question is relevant, especially when one considers that oracles work before the blockchain information flow, so the blockchain security directives do not apply to these devices [27]. At the same time, if oracles are not trustable, neither is the blockchain. This finding has deep implications for evaluating the reliability of blockchains. Blockchains will need independent mechanisms to attest to the reliability of oracles, including their authentication. Initially, we must remember that legal metrology already establishes guidelines and recommendations to protect legally relevant measuring instrument components and attest to their reliability. However, thinking of oracles as isolated trustable devices transforms them into a TTP, which blockchains do not want to depend on. Oracles will probably be redundant and complementary devices, so blockchain decisions will rely on information corroborated by a set of oracles instead of an isolated oracle [30].
+
+There is already scientific work proposing oracle authentication protocols, some of which are based on voting protocols [28], [29]. However, to the best of our knowledge, no research discusses integrating smart meters into practical protocols of mutual authentication. This investigation is undoubtedly a remarkable topic that metrology scientists can address in their studies over the coming years.
+
 ### 5.5 The need for an inter-NMI blockchain network
 
 When we consider so many possibilities and opportunities regarding blockchain-based applications in metrology, it is natural to conclude that scientists and metrologists will need a proper environment to experiment with solutions. Aiming to spread this idea, the PTB and INMETRO have worked together on behalf of an inter-NMI blockchain network [23]. Figure 5 describes this proposal as a permissioned blockchain network. The NMIs integrating the network need to provide peers to implement applications of common interest to other participants. The NMIs can also obtained a value of approximately 400 tps [18], [21], [22]. Even so, in practice, these performance rates can be enough to implement tailored applications. We can exemplify this reasoning from the findings of our previous work, where we design a blockchain application to meet the demand of a hypothetical vehicle speed DMS, counting on 1,000 speed meters and a vehicular flow greater than 2 500 vehicles/hour [21].
@@ -269,9 +269,9 @@ Moreover, blockchains also will require help from legal metrology to manage phys
 
 ![](../figures/fig-p020-01.png)
 
-20 York, USA, 2017, p. 1–2. doi: 10.1145/3152824.3152829.
-
 strengthen the trustworthiness of blockchains and boost digital transformation in legal metrology processes that essentially depend on information immutability, reliability, and decision automation. -
+
+20 York, USA, 2017, p. 1–2. doi: 10.1145/3152824.3152829.
 
 ## 7 References
 

@@ -76,8 +76,6 @@ series_continuation: false
 
 ## Abstract
 
-MEDICAL The role of metrology in medical devices MARIA DO CÉU FERREIRA Instituto Português da Qualidade, Portugal
-
 Medical measurements are present in everyday life and are fundamental processes in the prevention, diagnosis and treatment of diseases. There is therefore growing interest in the role of metrological decisions and conformity assessment, notably where measurements are made to safeguard health.
 
 This paper focuses on the use of medical devices and looks to improve their metrological traceability, highlighting the specific role of metrology in the field of healthcare and the impact of legal control in the framework of the regulation of medical devices with a measuring function. A new regulatory approach for medical devices in use is proposed, in view of the fact that we are faced with increasing convergence between European policy enforcement and metrological regulations.
@@ -87,8 +85,6 @@ Keywords: Metrology, Traceability, Medical measurements
 ## 1 Introduction
 
 The science of measurement, as a field of technical and scientific activity, comprises a range of activities with a key role in all sectors of society. In the health sector, due to the inherent potential risk to life it is necessary to measure quantities as accurately as possible.
-
-In the context of metrology, “trust” means traceability of measurements to the SI with a certain confidence level. In the health sector, due to the inherent risk to human life it is necessary to measure quantities as accurately as possible [8].
 
 Although measurements that are used to arrive at a medical diagnosis are only “pieces” within the complex process of medical decision-making in general, they contribute incrementally. Therefore, the accuracy and reliability of medical measurements have direct consequences on each individual’s health.
 
@@ -106,13 +102,7 @@ The regulatory framework for medical devices consists of three main Directives:
 
 Directive 90/385/EEC regarding active implantable medical devices;
 
-[21] Council Directive 98/78/EEC of 27 October 1998 concerning in vitro diagnostic medical devices. Official Journal L 33, 7/12/1998
-
-[22] http://www.eucomed.org/ press/~/media/A4261DDBBA854C7F852CA16F7AC3C716.ashx
-
-![](../figures/fig-p028-01.png)
-
-- Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
+Directive 93/42/EEC regarding medical devices; and Directive 98/79/EEC regarding in-vitro diagnostic medical devices.
 
 These Directives create new responsibilities and technical requirements related to the design and manufacture of instruments prior to their being placed on the market, where each participant (manufacturer, distributer/importer, user, public and government) plays an important role.
 
@@ -170,6 +160,8 @@ of medical measurements The science of measurements is part of a technical commu
 
 Measurements are essential in medical diagnosis and the prevention and treatment of diseases, risk assessment and monitoring of patients. Such measurements are performed every day; moreover, as the measurement results become more important in medicine so they must be more accurate and also comparable in different locations over time. Only then is it possible to optimize patient care and to efficiently manage healthcare funds. In the Portuguese health sector, a large number of initiatives have been implemented that aim at ensuring the certification/accreditation of public and private hospitals. In this context, the use of medical devices that incorporate a measuring function should not be omitted from the qualification process. However, at the present time, the requirements of the metrological traceability standard are sometimes neglected. Thus, as a part of accredited/certified activities, the measuring instruments must demonstrate compliance with the metrological traceability chain by means of their calibration/ verification certificates on the basis of voluntary or policy regulation. These certificates are valid if issued by Usually, the manufacturer is engaged in the first three phases of the medical device’s life-span and the user is a professional in a healthcare facility (but the user may also be the patient). The manufacturer is responsible for ensuring that products conform to the applicable legal requirements, and plays an important role in a) producing the device and b) representing the principal entity (technology/industry sector) involved in the pre-marketing device.
 
+In the context of metrology, “trust” means traceability of measurements to the SI with a certain confidence level. In the health sector, due to the inherent risk to human life it is necessary to measure quantities as accurately as possible [8].
+
 A simple example is incorrectly measured blood pressure, which is a major risk to an individual’s health. Here, metrological control has to play a key role through technical guidelines.
 
 In order to demonstrate the impact of ensuring adequate traceability of medical equipment in public health, several studies have been conducted, mainly focusing on the accuracy of measurements and the traceability chain as an essential tool to guarantee results. The findings are worthy of reflection and consideration [9, 10, 11, 12, 13, 14] and in this same context the World Health Organization (WHO) has published information promoting good practices for the use of medical equipment. Considering the analogy with other sectors of society in which the practice of metrological traceability is supposed to be regularly enforced, so the health and medical sector should not continue to be isolated from legal metrological checks.
@@ -186,23 +178,19 @@ The combined application of medical safety by measurement standards and referenc
 
 On the other hand, Directive 93/42/EEC, 10th item, Annex I related to the requirements of the devices, states that those devices with a measuring function must be designed in such a way as to ensure measurement accuracy. This requirement is referred to throughout the Directive [16]. Moreover, as part of quality assurance, this Directive is relatively demanding as it is based on ISO 13485 [17] as the reference standard for the regulatory requirements. However, the 8th section of this standard introduces the requirements for measurement systems which are not that stringent. Through its supplement, the technical report ISO/TR 14969 [19] deepens the measurement requirements. In order to enforce this approach, Table 2 shows the relation between the relevant OIML Recommendations and the corresponding European standards.
 
-Directive 93/42/EEC regarding medical devices; and Directive 98/79/EEC regarding in-vitro diagnostic medical devices.
-
 ### 3.1.1 A new approach for medical measurements
 
 International Organizations such as the WHO and the European Commission identify medical technology and medical devices as being key to ensuring public health [20]. Training of health professionals is also essential. Another fundamental pillar is the consolidation of metrological knowledge, which must be part of any organization’s strategy. The development of this culture and its consequent application to safety and the performance of instruments require long-term actions with widespread monitoring. Probably, these aspects are as important as the concerns about the technical and legal regulatory framework.
 
 According to the group of risk, medical devices fall into four groups [21]:
 
-Group IIa requires declaration of correspondence and certification of the quality system;
-
 Group I requires declaration of correspondence;
+
+Group IIa requires declaration of correspondence and certification of the quality system;
 
 Group IIb requires declaration of correspondence and independent testing and certification of the quality system; and Group III requires independent assessment of the design, declaration of correspondence, and independent testing and certification of the quality system.
 
 These modules can be compared to the Directive on Measuring Instruments 2004/22/EC (MID). As we know, the philosophy of the MID was to adopt a decisively modern regulatory approach, leaving much more room for technological innovation and more choice for manufacturers in conformity assessment procedures, aligning Community legislation with international standards. The objective was to allow free movement of goods between the Member States, while allowing for a laboratory accredited for the activities concerned, or by a national metrology laboratory (both signatories of their corresponding mutual recognition agreements).
-
-This paper has presented a brief overview of the key role of metrology and legal control in the field of medical the possibility of continuing to manufacture in conformity with national rules for the home market.
 
 This is the same philosophy for the medical devices Directive.
 
@@ -212,6 +200,10 @@ Indeed, this new approach will cover the specific metrological requirements for 
 
 Each Member State should strive to improve its national legislation in order to apply the specific requirements for the instruments they are placing on the market and putting into use. Prior to being placed on the market, the devices must meet the applicable metrological requirements and if they are in use for some time then they are subject to re-verification tests. If it is demonstrated that they are operating outside their metrological limits (i.e. the maximum permissible errors) then they will be rejected.
 
+## Acknowledgements
+
+Taking into account specific national operating conditions, Member Sates should set up a generic network to support and harmonize the metrological Table 2 OIML Recommendations and European Standards for certain categories of medical devices
+
 limits for each group of medical devices, as a holistic approach. The role of metrology in this field must also be highlighted by new International Standards, in order to improve the definition of the metrological requirements, focusing on those medical devices that have an in-built measuring function.
 
 In this context, the verification requirements could be drawn up for each type of instrument of an enforcement system and based on specific national regulations. Special attention must be paid to all systems including software, to ensure the integrity, authenticity and privacy of the data.
@@ -220,11 +212,11 @@ Some countries have already successfully implemented metrological verification f
 
 ## 4 Conclusions
 
-The Author Engª Maria do Céu Ferreira Portuguese Institute for Quality Department of Metrology Rua C. à Av. dos três Vales 2825 Monte de Caparica, Portugal Tel.: +351 212 948 100 - Fax: +351 212 948 188 E-mail: mcferreira@mail.ipq.pt measurements, and has also provided some suggestions for a new approach focusing on the present national and European regulatory system. Taking into account technological innovations, economic significance and technical barriers, an explanation was provided concerning the legal framework of Member States and the consequent impact of metrological regulations. The current situation in Portugal was also highlighted, where no further regulatory metrological control exists for the majority of medical devices with measuring functions exists after they are placed on the market and put into service. Undoubtedly, this issue plays an important role in the field of medical measurements. -
+This paper has presented a brief overview of the key role of metrology and legal control in the field of medical the possibility of continuing to manufacture in conformity with national rules for the home market.
 
-## Acknowledgements
+## The Author
 
-Taking into account specific national operating conditions, Member Sates should set up a generic network to support and harmonize the metrological Table 2 OIML Recommendations and European Standards for certain categories of medical devices
+Engª Maria do Céu Ferreira Portuguese Institute for Quality Department of Metrology Rua C. à Av. dos três Vales 2825 Monte de Caparica, Portugal Tel.: +351 212 948 100 - Fax: +351 212 948 188 E-mail: mcferreira@mail.ipq.pt measurements, and has also provided some suggestions for a new approach focusing on the present national and European regulatory system. Taking into account technological innovations, economic significance and technical barriers, an explanation was provided concerning the legal framework of Member States and the consequent impact of metrological regulations. The current situation in Portugal was also highlighted, where no further regulatory metrological control exists for the majority of medical devices with measuring functions exists after they are placed on the market and put into service. Undoubtedly, this issue plays an important role in the field of medical measurements. -
 
 The author expresses her thanks to Engº Cartaxo Reis (Director of the Legal Metrology Unit of the IPQ) for his contribution to the revision of this paper.
 
@@ -272,17 +264,33 @@ The author expresses her thanks to Engº Cartaxo Reis (Director of the Legal Met
 
 u p d a t e OIML CERTIFICATE SYSTEM List of OIML Issuing Authorities The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin. For more details, please refer to our web site: www.oiml.org/certificates. There are no changes since the last issue of the Bulletin. 3 2 O I M L B U L L E T I N V O L U M E L I I • N U M B E R 4 • O C T O B E R 2 0 1 1
 
+[21] Council Directive 98/78/EEC of 27 October 1998 concerning in vitro diagnostic medical devices. Official Journal L 33, 7/12/1998
+
+[22] http://www.eucomed.org/ press/~/media/A4261DDBBA854C7F852CA16F7AC3C716.ashx
+
+![](../figures/fig-p028-01.png)
+
+## OIML Systems Basic and MAA Certificates registered 2011.07–2011.09
+
+Information: www.oiml.org section “OIML Systems”
+
+![](../figures/fig-p029-01.png)
+
+![](../figures/fig-p029-02.png)
+
+www.oiml.org
+
+The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
+
+An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
+
 The OIML MAA In addition to the Basic System, the OIML has developed a Mutual Acceptance Arrangement (MAA) which is related to OIML Type Evaluations. This Arrangement - and its framework - are defined in OIML B 10-1 (Edition 2004) and its Amendment (2006), and B 10-2 (2004).
 
 The OIML MAA is an additional tool to the OIML Basic Certificate System in particular to increase the existing mutual confidence through the System. It is still a voluntary system but with the following specific aspects:
 
-The System provides the possibility for manufacturers to obtain an OIML Basic Certificate and an OIML Basic Evaluation Report (called “Test Report” in the appropriate OIML Recommendations) indicating that a given instrument type complies with the requirements of the relevant OIML International Recommendation.
-
 Increase in confidence by setting up an evaluation of the Testing Laboratories involved in type testing;
 
 Assistance to Member States who do not have their own test facilities; Possibility to take into account (in a Declaration of Mutual Confidence, or DoMC) additional national requirements (to those of the relevant OIML Recommendation).
-
-An OIML Recommendation can automatically be included within the System as soon as all the parts - including the Evaluation Report Format - have been published. Consequently, OIML Issuing Authorities may issue OIML Certificates for the relevant category from the date on which the Evaluation Report Format was published; this date is now given in the column entitled “Uploaded” on the Publications Page. Other information on the System, particularly concerning the rules and conditions for the application, issue, and use of OIML Certificates, may be found in OIML Publication B 3 OIML Certificate System for Measuring Instruments (Edition 2003, ex. P 1) and its Amendment (2006) which may be downloaded from the Publications page.
 
 The aim of the MAA is for the participants to accept and utilize MAA Evaluation Reports validated by an OIML MAA Certificate of Conformity. To this end, participants in the MAA are either Issuing Participants or Utilizing Participants.
 
@@ -290,35 +298,19 @@ For manufacturers, it avoids duplication of tests for type approval in different
 
 Participants (Issuing and Utilizing) declare their participation by signing a Declaration of Mutual Confidence (Signed DoMCs).
 
-OIML Systems Basic and MAA Certificates registered 2011.07–2011.09 Information: www.oiml.org section “OIML Systems”
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
 
-![](../figures/fig-p029-01.png)
-
-![](../figures/fig-p029-02.png)
+- Issuing Authority Office Fédéral de Métrologie METAS, Switzerland R76/2006-CH1-09.01 Type NewClassic MF Mettler-Toledo AG, Im Langacher, CH-8606 Greifensee, Switzerland This list is classified by Issuing Authority Generic number of the Recommendation (without indication of the parts) Year of publication Note: If the Recommendation is published in separate parts, the year of Publication relates to the part which defines the requirements (in this case R 76-1, published in 2006) Certified type(s) Applicant Signifies that the Certificate is issued by the first Issuing Authority of the OIML Member State (in this case Switzerland) with the ISO code “CH”
 
 INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Water meters intended for the metering of cold potable water R 49 (2006)
-
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually). In this case, the first Certificate issued in 2009 on the basis of R 76-1:2006 and R 76-2:2007 Year of issue (in this case 2009) The OIML Basic Certificate System The OIML Basic Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower the costs associated with the international trade of measuring instruments subject to legal requirements. The System, which was initially called “OIML Certificate System”, is now called the “OIML Basic Certificate System”. The aim is for “OIML Basic Certificates of Conformity” to be clearly distinguished from “OIML MAA Certificates”.
 
 - Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R049/2006-CZ1-2011.01 Magnetic Flow Meter - Type: Transmitter type 8732 and Flow Sensor types 8705 and 8711 Emerson Process Management/ Rosemount Flow Division, 12001 Technology Drive, US-553 44 MN Eden Prairie, United States
 
 - Issuing Authority / Autorité de délivrance Laboratoire National de Métrologie et d’Essais, Certification Instruments de Mesure, France R049/2006-FR2-2009.01 Rev. 1 Water meters types 171 A and 171 B Hydrometer GmbH, Industriestrasse 13, DE-91522 Ansbach, Germany R049/2006-FR2-2011.04 Water meters ITRON type FLOSTAR TU1 65, 80, 100 & 150 Itron France, 11, Boulevard Pasteur, FR-67500 Haguenau, France
 
-- Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R085/2008-CZ1-2011.01 Magnetostrictive level gauge - Type: AMT (probe) / MASTER LEVEL AT06907 (console) Assytech S.r.l., Via Val d’Aosta 169, I-23018 Talamona (SO), Italy R085/2008-CZ1-2011.02 Magnetostrictive level gauge - Type: XMT (probe) / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy R085/2008-CZ1-2011.03 Magnetostrictive level gauge - Type: XMT-SI-485 / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy
-
-- Issuing Authority / Autorité de délivrance Slovak Legal Metrology (Banska Bystrica), Slovakia R117/1995-SK1-2011.01 Measurement Transducer (to be used as a part of LPG dispenser) - Type: PRIMA 2 A Mühendislik A.S., Kagithane Cad. N°: 2 Kagithane, 34400 Istanbul, Turkey 31 OIML Certificates, Issuing Authorities, Categories, Recipients:
-
-www.oiml.org
-
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R049/2006-DE1-2007.03 Rev. 4 Water meter intended for the metering of cold potable water - Type: SM100VR, SM150VR Elster Metering Ltd., 130 Camford Way, Sundon Park, Luton LU3 3AN, Bedfordshire, United Kingdom R049/2006-DE1-2011.02 Water meter intended for the metering of cold potable water and hot water - Type: M200, M210, M210 genius Elster messtechnik GmbH, Otto-Hahn Strasse 25, DE-68623 Lampertheim, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic catchweighing instruments Instruments de pesage trieurs-étiqueteurs à fonctionnement automatique R 51 (2006)
 
 - Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R051/2006-DE1-2007.07 Rev. 2 Automatic catchweighing instrument - Type: AB C Mettler-Toledo Garvens GmbH, Kampstr. 7, DE-31180 Giesen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Metrological regulation for load cells (applicable to analog and/or digital load cells) Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique) R 60 (2000)
-
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2007.08 Rev. 2 (MAA) Non-automatic price-computing weighing instrument for direct sales to the public - Type: BC II..
-
-- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/2006-DE1-2009.01 Rev. 2 Nonautomatic electromechanical weighing instrument - Type: MSX SARTORIUS Weighing Technology GmbH, Weender Landstrasse 94-108, DE-37075 Gottingen, Germany
-
-INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed storage tanks Jaugeurs automatiques pour les réservoirs de stockage fixes R 85 (2008)
 
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R060/2000-DK3-2011.01 Stainless steel, compression load cell with digital output - Type: TZD Societa Cooperativa Bilanciai s.r.l, Via S. Ferrari, 16, IT-41011 Campogalliano (Modena), Italy
 
@@ -328,19 +320,29 @@ INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed s
 
 ![](../figures/fig-p030-01.png)
 
-30 R060/2000-JP1-2010.16 Rev. 1 (MAA) DC002-10T, DC002-20T, DC002-25T, DC002-30T, DC002-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.05 (MAA) LCM19K500, LCM19T001, LCM19T1,5, LCM19T002 A&D Company Ltd., 3-23-14 Higashi-Ikebukuro, Toshima-Ku, JP-170-0013 Tokyo, Japan R060/2000-JP1-2011.06 (MAA) DCC-20T, DCC11-24T, DCC11-36T Yamato Scale Co. Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan R060/2000-JP1-2011.07 (MAA) Beam (shear) load cell - Type: C2T1-1T-M1 Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.08 (MAA) DC003-10T, DC003-20T, DC003-30T, DC003-40T, KDC003-10T, KDC003-20T, KDC003-30T, KDC003-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
-
 - Issuing Authority / Autorité de délivrance International Metrology Cooperation Office, National Metrology Institute of Japan (NMIJ) National Institute of Advanced Industrial Science and Technology (AIST), Japan R117/1995-JP1-2011.01 Fuel dispenser for motor vehicles, A series Tokico Technology Ltd., 3-9-27 Tsurumi Chuo, Tsurumi-ku, Yokohama City, Kanagawa, Japan
+
+30 R060/2000-JP1-2010.16 Rev. 1 (MAA) DC002-10T, DC002-20T, DC002-25T, DC002-30T, DC002-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.05 (MAA) LCM19K500, LCM19T001, LCM19T1,5, LCM19T002 A&D Company Ltd., 3-23-14 Higashi-Ikebukuro, Toshima-Ku, JP-170-0013 Tokyo, Japan R060/2000-JP1-2011.06 (MAA) DCC-20T, DCC11-24T, DCC11-36T Yamato Scale Co. Ltd., 5-22 Saenba-cho, JP-673-8688 Akashi, Hyogo, Japan R060/2000-JP1-2011.07 (MAA) Beam (shear) load cell - Type: C2T1-1T-M1 Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan R060/2000-JP1-2011.08 (MAA) DC003-10T, DC003-20T, DC003-30T, DC003-40T, KDC003-10T, KDC003-20T, KDC003-30T, KDC003-40T, Minebea Co. Ltd., 1-1-1 Katase Fujisawa-shi, JP-251-8531 Kanagawa-ken, Japan INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Nonautomatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (1992), R 76-2 (1993)
 
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/1992-GB1-2011.01 Rev. 2 (MAA) XT Series, Models XT 100, XT 101, XT 200, XT 300, XT 400, XT 410 and XT 420 non-automatic weighing instruments Avery Berkel, Foundry Lane, Smethwick, West Midlands B66 2LP, United Kingdom R076/1992-GB1-2011.02 (MAA) PDI CAS Corporation, #19, Ganap-Ri, Gwangjuk-Myoun, Yangju-Si, KR-482-841 Kyunggi-Do, Korea (R.)
 
 - Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R076/2006-GB1-2011.01 (MAA) OP-960+ Atrax Group (NZ) Ltd., 390 A Church Street, Penrose, Auckland, New Zealand
 
-- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R085/2008-GB1-2011.01 AMETEK 7100 PSU Controller and AMETEK Petro-Stik probe Dem. G. Spyrides S.A., 24 Athinon Avenue, GR-10441 Athens, Greece INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) + R 118 (1995)
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/1992-DE1-2007.08 Rev. 2 (MAA) Non-automatic price-computing weighing instrument for direct sales to the public - Type: BC II..
 
 Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Non-automatic weighing instruments Instruments de pesage à fonctionnement non automatique R 76-1 (2006), R 76-2 (2007)
 
 - Issuing Authority / Autorité de délivrance Dansk Elektronik, Lys & Akustik (DELTA), Denmark R076/2006-DK3-2011.06 Non-automatic weighing instrument - Type: FT-11 / FT-11D / FT-12 / FT-13 / FT-15 / FT-15D / FT-16 / FT-16D Flintec GmbH, Bemannsbruch 9, DE-74909 Meckesheim, Germany
+
+- Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany R076/2006-DE1-2009.01 Rev. 2 Nonautomatic electromechanical weighing instrument - Type: MSX SARTORIUS Weighing Technology GmbH, Weender Landstrasse 94-108, DE-37075 Gottingen, Germany
+
+INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Automatic level gauges for fixed storage tanks Jaugeurs automatiques pour les réservoirs de stockage fixes R 85 (2008)
+
+- Issuing Authority / Autorité de délivrance Czech Metrology Institute (CMI), Czech Republic R085/2008-CZ1-2011.01 Magnetostrictive level gauge - Type: AMT (probe) / MASTER LEVEL AT06907 (console) Assytech S.r.l., Via Val d’Aosta 169, I-23018 Talamona (SO), Italy R085/2008-CZ1-2011.02 Magnetostrictive level gauge - Type: XMT (probe) / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy R085/2008-CZ1-2011.03 Magnetostrictive level gauge - Type: XMT-SI-485 / MAGLINK32 (console) Start Italiana srl., via Napoli 29A, I-20030 Bovisio Masciago (MB), Italy
+
+- Issuing Authority / Autorité de délivrance National Measurement Office (NMO), United Kingdom R085/2008-GB1-2011.01 AMETEK 7100 PSU Controller and AMETEK Petro-Stik probe Dem. G. Spyrides S.A., 24 Athinon Avenue, GR-10441 Athens, Greece INSTRUMENT CATEGORY CATÉGORIE D’INSTRUMENT Fuel dispensers for motor vehicles Distributeurs de carburant pour véhicules à moteur R 117 (1995) + R 118 (1995)
+
+- Issuing Authority / Autorité de délivrance Slovak Legal Metrology (Banska Bystrica), Slovakia R117/1995-SK1-2011.01 Measurement Transducer (to be used as a part of LPG dispenser) - Type: PRIMA 2 A Mühendislik A.S., Kagithane Cad. N°: 2 Kagithane, 34400 Istanbul, Turkey 31 OIML Certificates, Issuing Authorities, Categories, Recipients:
 
 33 A meeting of OIML TC 12 was held in London on 22–24 June 2011, hosted by the NMO (United Kingdom). The purpose of the meeting was to discuss the 5th Committee Draft (5CD) for the revision of OIML R 46 Active electrical energy meters.
 
@@ -366,13 +368,13 @@ There are several definitions related to current used in R 46. In order of decre
 
 However, the requirements in the 5CD set fixed ratios for Imin and Ist relative to Itr . The USA raised concerns over this parameterisation, arguing that ANSI meters may perform within the maximum permissible errors over the entire current range, but would fail against R 46 because of the way the current is parameterised. To resolve this, it was agreed to modify Tables 1 and 2 to firstly remove the fixed ratios, and secondly to parameterise relative to Imax.
 
-## 4 Maximum permissible errors
-
-The maximum permissible errors (mpe) in Table 2 were specified slightly differently over different current ranges. It was proposed to extend the table to explicitly state maximum permissible errors for unity and nonunity power factors separately. This was agreed and values were proposed and agreed upon by all present.
-
 ## 3 Poly-phase measurement
 
 Following a comment by Austria, it was agreed to remove a sentence stating that for poly-phase meters, the mean flow shall be over the sum of all phases. This is because mean flow may be defined differently where flow is recorded for individual phases or directions of flow.
+
+## 4 Maximum permissible errors
+
+The maximum permissible errors (mpe) in Table 2 were specified slightly differently over different current ranges. It was proposed to extend the table to explicitly state maximum permissible errors for unity and nonunity power factors separately. This was agreed and values were proposed and agreed upon by all present.
 
 ## 5 Disturbances
 
@@ -420,11 +422,13 @@ For the impulse voltage test, multiple test voltages are specified for different
 
 Concluding remarks The Secretariat would like to thank all the participants for the high level of cooperation and technical expertise provided during the meeting. It believes that the text is now essentially complete, although further work may be needed in future to address issues not included in the draft such as the use of modular meters and current and voltage transformers. It is planned to circulate a 6th Committee Draft for voting prior to proceeding to Draft Recommendation status.
 
-MEETING REPORT OIML TC 5/SC 1 Environmental conditions 27–28 June 2011 Centraal Museum, Utrecht, The Netherlands GEORGE TEUNISSE, OIML TC 5/SC 1 Secretariat
+## MEETING REPORT OIML TC 5/SC 1 Environmental conditions 27–28 June 2011 Centraal Museum, Utrecht, The Netherlands
 
-Revision of OIML D 11 OIML D 11 is a horizontal document, which serves as a tutorial and catalog to support OIML Technical Committees and Subcommittees in selecting the appropriate environmental immunity requirements for measuring instruments and related harmonized test methods simulating environmental influences. Since the publication of the current version in 2004, the world has experienced significant innovations in wireless and wire-bound communication technology. International standards laying down requirements and test methods to prevent mutual incompatibility or interference between instruments have been amended or further developed since then. This is one of the reasons why the CIML approved the revision of OIML D 11:2004 at its meeting in 2008 in Sydney.
+GEORGE TEUNISSE, OIML TC 5/SC 1 Secretariat
 
 36 A meeting of OIML TC 5/SC 1 Environmental conditions took place in Utrecht, the Netherlands, on 27 and 28 June 2011, in conjunction with a meeting of the CIML Presidential Council and the first OIML Seminar on Conformity to Type. The meeting discussed the most important topics from the comments received on the first Committee Draft (1 CD) of the revision of OIML D 11:2004 General requirements for electronic measuring instruments.
+
+Revision of OIML D 11 OIML D 11 is a horizontal document, which serves as a tutorial and catalog to support OIML Technical Committees and Subcommittees in selecting the appropriate environmental immunity requirements for measuring instruments and related harmonized test methods simulating environmental influences. Since the publication of the current version in 2004, the world has experienced significant innovations in wireless and wire-bound communication technology. International standards laying down requirements and test methods to prevent mutual incompatibility or interference between instruments have been amended or further developed since then. This is one of the reasons why the CIML approved the revision of OIML D 11:2004 at its meeting in 2008 in Sydney.
 
 Moreover, it was decided at that CIML Meeting to widen the scope of the Document. The new scope covers the requirements and tests concerning the exposure of all kinds of measuring instruments (electronic as well as non-electronic) to environmental quantities.
 

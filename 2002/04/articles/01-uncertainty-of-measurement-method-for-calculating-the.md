@@ -93,8 +93,6 @@ rectangular and normal distributions by a symmetrical trapezoidal distribution T
 
 (2) The deviation δT does not exceed ± 1.5 % for a coverage probability of 95 %. This approximation can be compared with the one resulting from the traditional standpoint, in other words with the approximation of a coverage factor for R*N distribution by a coverage factor for normal distribution or for rectangular distribution. This situation is presented in Fig. 3, which represents the functions of coverage factor deviations for R*N distribution approximated by normal distribution (δN), by rectangular distribution (δR) and by trapezoidal distribution (δT). The suitable functions are formulated by:
 
-UNCERTAINTY OF MEASUREMENT Method for calculating the coverage factor in calibration PAWEL FOTOWICZ, General Metrology Division Central Office of Measures, Poland
-
 Fig. 1 Coverage factor functions for a coverage probability of 95 % 0 2 4 6 8 10 12 0 2 4 6 8 10 12 1.95 1.9 1.85 1.8 1.75 1.7 1.65 1.6 1.5 1 0.5 0
 
 - 0.5

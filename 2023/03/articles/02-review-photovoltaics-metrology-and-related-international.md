@@ -4,7 +4,9 @@ issue: 2023/03
 seq: 2
 title: 'Review: Photovoltaics metrology and related international standards: Towards
   improved energy efficiency Khaled M. Ahmed'
-authors: []
+authors:
+- Ass. Prof. Khaled M. Ahmed
+- Saudi Arabia
 lang: en
 section: technique
 kind: article
@@ -21,8 +23,6 @@ series_continuation: false
 ---
 
 Photovoltaics metrology and related international standards:
-
-Towards improved energy efficiency ASS. PROF. KHALED M. AHMED (PHD) SASO, Saudi Arabia
 
 ## 1 Introduction
 
@@ -74,13 +74,13 @@ According to IEC 60904-4, ESTI, for instance, uses three of these secondary stan
 
 The dilemma of whether they all concur and, if so, which primary calibration approach is best arises since many primary calibration techniques have historically been used in the PV community. A consensus was reached during international round-robins, and it was decided that all legitimate measurements should be taken into account for calculating the average reference When the primary calibration (i.e. transfer to a PV reference device, often a solar cell) has been accomplished traceably using these procedures, the secondary calibration (i.e. transfer to other PV devices) can be carried out and is governed by distinct IEC standards [IEC 60904-2] [IEC 60904-1]. The first PV device in the PV traceability chain must be calibrated against a measurement standard (i.e. a calibrated reference), which measures irradiance traceable to international measurement standards, even though the traceability transfer between two PV devices is fairly simple due to their shared operating principle. In the case of natural sunlight, the WRR, which is determined via cavity radiometers (commonly referred to as cavities), serves as the international standard for irradiance. However, compared to PV devices, cavity radiometers have fundamentally different properties, most notably a very broad spectral responsivity that extends well beyond the visible portion of the electromagnetic spectrum and a substantially slower reaction to incident electromagnetic radiation. As a result, specialized testing techniques and knowledge are needed for the calibration of PV devices against cavities. As it calibrates a PV device against something that is not a PV device, the metrological transfer from the WRR to the first PV reference cell in the traceability chain is referred to as a primary calibration. After that, the transfer is made between more similar PV devices (secondary calibrations), making it easier and, to some extent, more economical for a larger range of measurement facilities. Figure 2: Schematic diagram of the traceability chain for PV reference devices. WSG: World Standard Group − WRR: World Radiometric Reference − IPC: International Pyrheliometer Comparison [Source: JRC, 2020]
 
-13 [Lop, 2018]. The determination of the power calibration and energy yield [Gra, 2019] for PV devices is influenced by two crucial irradiance measurement factors. In order to maintain a high level of comparability with other facilities, measurements made using cavities and spectroradiometers must be made.
-
 It has been validated and demonstrated that the techniques for calibrating the irradiance of PV devices generate outcomes that are compatible with one another within specified measurement accuracy. However, a key comparison reference value (KCRV) can be determined based on all legitimate measurements taken on the same device, as is customary in international metrology at the highest level. In most cases, the weighted average is employed, with the contributing findings’ measurement accuracy serving as the basis for the weighting. As it incorporates data from all verified techniques, this will produce a value that is more trustworthy than any individual value, enhancing the accuracy of the final average in the process. The Photovoltaic Solar Energy Project (PEP) of the Technology, Growth and Employment Working Group of the G7 summit, which was executed in the 1990s as a result, served as the inspiration for the WPVS [Ost, 1998].
 
 ## 6 Interlaboratory comparisons in the field
 
 Sun irradiance measurements, from broadband measurements with cavity radiometers to those with spectroradiometers to the calibration of PV reference cells and modules, are compared across laboratories. These measurements serve the objective of periodically comparing the laboratory’s measuring techniques and results to those of other laboratories in the field. This is crucial to ensuring that the outcomes from all reputable laboratories are equivalent on a global scale. Additionally, as a fact-based quality-control evaluation, participation in such inter-laboratory comparisons is mandatory for ISO/IEC 17025 accredited laboratories. Peer laboratories include the National Renewable Energy Laboratory (NREL) in the United States, the National Institute of Advanced Industrial Science and Technology (AIST) in Japan, and the Physikalisch-Technische Bundesanstalt (PTB) and Fraunhofer Institute for Solar Energy Systems (FhG-ISE) in Germany, respectively, for reference cell calibration and PV module calibration. A reduction over time in the gap between labelled and confirmed PV module power is indicative of the impact of global standardization and periodic inter-laboratory comparisons of PV device performance measurements
+
+13 [Lop, 2018]. The determination of the power calibration and energy yield [Gra, 2019] for PV devices is influenced by two crucial irradiance measurement factors. In order to maintain a high level of comparability with other facilities, measurements made using cavities and spectroradiometers must be made.
 
 The first is the use of broadband radiation detectors (such cavity radiometers) to measure the amount of direct normal (beam) sun irradiance (DNI). Such a measurement is crucial for the development and deployment of solar energy conversion systems, for improving our comprehension of the Earth’s energy budget for studies on climate change, and for science and technology applications involving the solar flux, in addition to being essential for determining the incident irradiance in PV device calibrations.
 

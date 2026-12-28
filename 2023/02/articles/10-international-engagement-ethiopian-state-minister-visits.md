@@ -43,9 +43,6 @@ INTERNATIONAL ENGAGEMENT
 
 # Ethiopian State Minister visits Paris to meet with the BIML
 
-**1 February 2023**
-**BIML, Paris**
-
 BIML Director
 
 ![](../figures/fig-p055-01.png)
@@ -53,6 +50,9 @@ BIML Director
 ![](../figures/fig-p055-02.png)
 
 The BIML Director, Anthony Donnellan was delighted to meet with His Excellency, Mr Endalew Mekonen Alemae, Ethiopian State Minister, Ministry of Trade and Regional Integration (MoTRI), Mr Getachew Wollel Tiruneh, Ethiopian Member of the Comité International de Métrologie Légale (CIML), and Mr Mesfin Mersha from the Ethiopian Embassy, Paris, at the BIML in Paris on 1 February 2023.
+
+**1 February 2023**
+**BIML, Paris**
 
 The visit by Minister Endalew Mekonen Alemae follows Ethiopia re-joining the OIML in 2022. Ethiopia is the most recent Member State of the OIML which now comprises 127 Members, of which 63 are Member States. The OIML and Ethiopia have a long and esteemed history of working together dating back to 1974 and have cooperated in a number of areas of legal metrology and technical regulations.
 

@@ -196,7 +196,7 @@ articles:
 - seq: 11
   pubid: OIML Bulletin 2015-04-11
   slug: announcement-milestones-in-metrology-v
-  title: 'Announcement: Milestones in Metrology V'
+  title: 25-27 May 2016
   authors: []
   lang: en
   section: update
@@ -215,7 +215,8 @@ articles:
   pubid: OIML Bulletin 2015-04-12
   slug: container-weighing-seminar-2015
   title: Container Weighing Seminar 2015
-  authors: []
+  authors:
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

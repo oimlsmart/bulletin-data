@@ -28,11 +28,15 @@ source_pdf: oiml_bulletin_jan_2021.pdf
 series_continuation: false
 ---
 
-25 OIML Certification System (OIML-CS)
+The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
+
+The OIML-CS comprises two Schemes: Scheme A and Scheme B. Competence of the OIML Issuing Authorities and their Test Laboratories is demonstrated through self-declaration under Scheme B and accreditation or peer assessment under Scheme A. The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s). It is a voluntary system and OIML Member States and Corresponding Members are free to participate.
 
 ## Introduction
 
 Participating in the OIML-CS commits, in principle, the signatories to abide by the rules of the OIML-CS that are established in OIML B 18:2018 Framework for the OIML Certification System (OIML-CS). Signatories voluntarily accept and utilize OIML type evaluation and test reports, when associated with an OIML Certificate issued by an OIML Issuing Authority, for type approval or recognition in their national or regional metrological controls.
+
+The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
 
 Further information can be found at:
 
@@ -43,12 +47,6 @@ OIML certificates OIML certificates issued under Scheme A and Scheme B can be do
 OIML Issuing Authorities, Utilizers and Associates A summary of the approved OIML Issuing Authorities is published on the next page, followed by a summary of those Utilizers and Associates that have declared that they will accept OIML certificates and/or OIML type evaluation reports as the basis for a national or regional approval.
 
 Transition update A number of OIML Recommendations in the OIMLCS transitioned from Scheme B to Scheme A on
-
-The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
-
-The OIML-CS comprises two Schemes: Scheme A and Scheme B. Competence of the OIML Issuing Authorities and their Test Laboratories is demonstrated through self-declaration under Scheme B and accreditation or peer assessment under Scheme A. The aim of the OIML-CS is to facilitate, accelerate and harmonize the work of national and regional bodies that are responsible for type evaluation and approval of measuring instruments subject to legal metrological control. In the same way, instrument manufacturers, who are required to obtain type approval in some countries in which they wish to sell their products, should benefit from the OIML-CS as it will provide evidence that their instrument type complies with the requirements of the relevant OIML Recommendation(s). It is a voluntary system and OIML Member States and Corresponding Members are free to participate.
-
-The OIML-CS was launched on 1 January 2018 and has replaced the former OIML Basic Certificate System and the OIML Mutual Acceptance Arrangement (MAA).
 
 ## 1 January 2021 (see https://www.oiml.org/en/oimlcs/
 
@@ -61,6 +59,10 @@ OIML Recommendation R 150:2020 Continuous totalizing automatic weighing instrume
 Upcoming OIML-CS event The sixth OIML-CS Management Committee (MC) meeting will be held as an online meeting on 24−25 March 2021.
 
 ![](../figures/fig-p026-01.png)
+
+25 OIML Certification System (OIML-CS)
+
+## List of OIML Issuing Authorities and their scopes
 
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities.
 
@@ -81,21 +83,13 @@ The list of OIML Issuing Authorities is published in each issue of the OIML Bull
 | SE1 | Research Institutes of Sweden (RISE) |  |  |  |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |
 | SK1 | Slovak Legal Metrology (SLM) |  |  | ✓ | ✓ |  |  |  |  |  |  |  |  | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-## List of OIML Issuing Authorities and their scopes
-
 ## List of Utilizers, Associates and their scopes
-
-## List of Utilizers, Associates and their scopes (Cont’d)
-
-*Updated: 2021-01-08*
-
-Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
 The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates.
 
 *Updated: 2021-01-08*
 
-Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
+*Updated: 2021-01-08*
 
 | Code | Utilizer / Associate | R 107:2007 | R 110:1994 | R 117:1995 | R 117:2007 | R 117:2019 | R 122:1996 | R 126:1998 | R 128:2000 | R 129:2000 | R 129:2020 | R 133:2002 | R 134:2006 | R 136:2004 | R 137:2012 | R 139:2014 | R 139:2018 | R 143:2009 | R 144:2013 | R 145:2015 | R 146:2016 | R 148:2020 | R 149:2020 | R 150:2020 |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -166,3 +160,9 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 | US | National Conference on Weights and Measures (NCWM) |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ZA | NRCS: Legal Metrology |  |  |  | 3 | 3 |  | 3 |  |  | 1 |  |  |  |  | 1 | 1 |  | 3 |  |  |  |  |  |  |
 | ZM | Zambia Metrology Agency | 3 |  | 3 | 3 | 3 | 3 | 3 |  |  | 1 |  | 3 |  | 3 | 1 | 1 |  | 3 |  |  |  | 3 |  |  |
+
+## List of Utilizers, Associates and their scopes (Cont’d)
+
+Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
+
+Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only

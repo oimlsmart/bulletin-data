@@ -55,7 +55,8 @@ articles:
   pubid: OIML Bulletin 2019-02-06
   slug: 36th-welmec-committee-meeting
   title: 36th WELMEC Committee meeting
-  authors: []
+  authors:
+  - Czech Republic
   lang: en
   section: update
   kind: news
@@ -88,7 +89,8 @@ articles:
   pubid: OIML Bulletin 2019-02-08
   slug: 25th-aplmf-working-group-and-forum-meeting
   title: 25th APLMF Working Group and Forum meeting
-  authors: []
+  authors:
+  - New Zealand
   lang: en
   section: update
   kind: news
@@ -105,7 +107,8 @@ articles:
   pubid: OIML Bulletin 2019-02-09
   slug: 29th-coomet-committee-meeting
   title: 29th COOMET Committee meeting
-  authors: []
+  authors:
+  - Czech Republic
   lang: en
   section: update
   kind: news
@@ -122,7 +125,8 @@ articles:
   pubid: OIML Bulletin 2019-02-10
   slug: 6th-meeting-of-the-international-partnership-on-regulatory
   title: 6th Meeting of the International Partnership on Regulatory Cooperation
-  authors: []
+  authors:
+  - New York
   lang: en
   section: update
   kind: news
@@ -187,7 +191,8 @@ articles:
   pubid: OIML Bulletin 2019-02-14
   slug: 2nd-medea-caburek-workshop
   title: 2nd MEDEA CABUREK Workshop
-  authors: []
+  authors:
+  - Sri Lanka
   lang: en
   section: update
   kind: news
@@ -235,7 +240,8 @@ articles:
   pubid: OIML Bulletin 2019-02-17
   slug: second-oiml-cs-management-committee-meeting
   title: Second OIML-CS Management Committee meeting
-  authors: []
+  authors:
+  - The Netherlands
   lang: en
   section: update
   kind: news

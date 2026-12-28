@@ -2,9 +2,12 @@
 pubid: OIML Bulletin 2024-02-01
 issue: 2024/02
 seq: 1
-title: 'Metrology of light pollution on a legal basis: Current and future challenges
-  Constantinos A. Bouroussis, Florian Stuker, Peter Blattner'
-authors: []
+title: 'LIGHT Metrology of light pollution on a legal basis: Current and future challenges'
+authors:
+- Constantinos A. Bouroussis*
+- Florian Stuker
+- Peter Blattner
+- Federal Institute of Metrology Metas
 lang: en
 section: technique
 kind: article
@@ -99,7 +102,7 @@ The common denominator in all the studies and assessment efforts of the impact f
 
 ## 2 State of the art in light pollution
 
-measurements Sources that contribute to light pollution use technologies that come both from the past (e.g. high intensity LIGHT Metrology of light pollution on a legal basis: Current and future challenges CONSTANTINOS A. BOUROUSSIS*, FLORIAN STUKER, PETER BLATTNER Federal Institute of Metrology METAS, Bern, Switzerland 5 *Contact: constantinos.bouroussis@metas.ch
+measurements Sources that contribute to light pollution use technologies that come both from the past (e.g. high intensity Bern, Switzerland 5 *Contact: constantinos.bouroussis@metas.ch
 
 sports facilities visitors [9] and typical locations that potentially suffer from obtrusive light [10], but none of the current documents describe methods and instruments to measure light pollution with respect to other observer positions and for the environmental impact. To date, the most commonly used measurement application is the measurement of sky glow [11] using commercial digital single-lens reflex (DSLR) cameras or handheld broadband detectors with non-standardized spectral responsivity that do not use units that are traceable to the SI. Ecological studies frequently use handheld illuminance meters that measure the light emanating from the area under investigation. Larger areas profit from remotely sensed satellite data at a resolution of around 500 m using the Visible Infrared Imaging Radiometer Suite (VIIRS probe). Even if such “approximate” resolutions are the state-of-the-art, they discharge lamps) and state of the art ones (e.g. Light Emitting Diodes, LEDs), as shown in Fig. 2. Stakeholders dealing with light pollution measurement and assessment are investigating the issue from different perspectives and scientific bases. Therefore, each group tends to apply a different approach to the quantification of light. Some groups only observe light pollution in a more qualitative rather than quantitative way, for example using aerial and satellite imagery or by performing observations by naked eye. This lack of standardization has so far resulted in issues relating to comparability, repeatability, and traceability of measurements. In many cases, research results did not report on the measurement methods or types of instruments used. On the other hand, various international standards and technical reports describe the measurement of light from a human perspective, e.g. driver’s position [7, 8], Figure 1: Examples of the most frequent forms of light pollution. a) Sky glow, b) glare, c) spill light, d) intrusive light. Source: C. Bouroussis b) c) a) d)
 
@@ -111,9 +114,11 @@ sports facilities visitors [9] and typical locations that potentially suffer fro
 
 ![](../figures/fig-p007-04.png)
 
-7 Quantities and metrics Since the measurement of light pollution refers to the measurement of light and visible radiation in general, the specific quantities should be selected or defined adhoc for specific applications. In addition, specific metrics can be derived from the measurement quantities for the qualitative assessment. For example, in glare measurement there are specific glare metrics which are derived from the measurement of the luminance contrast of a scene, whereas no commonly accepted metrics have yet been defined for sky glow measurement. The quantities shall be defined using SI-based units of their derivatives.
+Figure 2: Common light sources used for outdoor light at night Figure 3: Spectral responsivity of common instruments used in light pollution measurements
 
-Instruments Measurement devices that can serve the needs of light pollution measurement quantities are more or less currently state of the art. In most cases, photometric instrumentation such as Imaging Luminance Measurement Devices (ILMDs) and photometers cover the majority of human based responsivities (photopic, are neither adequate nor dedicated for the measurement of light pollution especially for multispectral assessments, or for comparative long-term measurements [12]. Recent studies rely on airborne solutions such as balloons, planes, and drones [13]. Various spectral responsivities of the above-mentioned instruments are shown in Fig. 3.
+![](../figures/fig-p008-01.png)
+
+![](../figures/fig-p008-02.png)
 
 ## 3 Light pollution under legal metrology
 
@@ -121,11 +126,15 @@ Instruments Measurement devices that can serve the needs of light pollution meas
 
 Even though the measurement of visible radiation in many applications is already standardized, the extension of the scope for light pollution aspects needs some additional effort on the part of the standardization bodies and the stakeholders involved in the field. In order to develop a metrology system for light pollution, the following key parameters should be commonly agreed and standardized.
 
-Figure 2: Common light sources used for outdoor light at night Figure 3: Spectral responsivity of common instruments used in light pollution measurements
+7 Quantities and metrics Since the measurement of light pollution refers to the measurement of light and visible radiation in general, the specific quantities should be selected or defined adhoc for specific applications. In addition, specific metrics can be derived from the measurement quantities for the qualitative assessment. For example, in glare measurement there are specific glare metrics which are derived from the measurement of the luminance contrast of a scene, whereas no commonly accepted metrics have yet been defined for sky glow measurement. The quantities shall be defined using SI-based units of their derivatives.
 
-![](../figures/fig-p008-01.png)
+Instruments Measurement devices that can serve the needs of light pollution measurement quantities are more or less currently state of the art. In most cases, photometric instrumentation such as Imaging Luminance Measurement Devices (ILMDs) and photometers cover the majority of human based responsivities (photopic, are neither adequate nor dedicated for the measurement of light pollution especially for multispectral assessments, or for comparative long-term measurements [12]. Recent studies rely on airborne solutions such as balloons, planes, and drones [13]. Various spectral responsivities of the above-mentioned instruments are shown in Fig. 3.
 
-![](../figures/fig-p008-02.png)
+Measurement methods As described in the previous chapter, current measurement methods are driven by the needs of the relevant stakeholders, where in many cases the lack of expertise complicates the measurement procedure and can lead to the measurement results not being trustworthy or reproduceable. The majority of the standardization effort should therefore be invested in the development of the measurement methods for each one of the aspects of light pollution. In this respect, measurements shall follow the way in which light propagates in 3D space. The established standardized methods are limited to ground measurements from specific typical observer positions. The new methods should take into account the measurement above and around the lighting installations (e.g. aerial measurements using drones or planes) and dedicated geometries. The spectral, temporal and spatial characteristics should also be considered for the holistic quantification of light propagation. A similar multiaspect approach should be followed for sky glow measurement and assessment.
+
+National Metrology Institutes The National Metrology Institutes (NMIs) should play a key role in the establishment of the metrology for light pollution. The development of the corresponding Calibration and Measurement Capabilities (CMCs) will lead the effort for the wide acceptance of the methods and instrumentation. Following the normal metrology pyramid, industry and stakeholders will have NMIs as the reference point for the measurement of light pollution.
+
+Stakeholders The diversity of stakeholders around the issue of light pollution, namely astronomers, lighting engineers, biologists, environmentalists, medical researchers and others, mandates a significant effort towards the education and spread of knowledge towards those groups. No system can succeed if there are no end users who recognize and accept it. The educational and dissemination activities shall be carried out by standardization bodies, NMIs, and relevant organizations and authorities.
 
 8 Standardization organizations The connection means in this standardization effort are the organizations that prepare, publish and maintain the measurement standards and technical guides. The effort in this case is more collaborative and is shared among all the relevant stakeholders. The standardization effort will also play a key role in the potential establishment of a legal metrology of light pollution.
 
@@ -137,11 +146,15 @@ Since light propagates in all directions and is reflected by surfaces, it is rat
 
 Common outdoor lighting applications Road lighting plays a significant role in the safety and comfort of drivers, cyclists and pedestrians but at the same time can easily increase the issue of light pollution in terms of glare, spill light and upward directed light. The measurement of the light propagation around road lighting installations can be standardized using a combination of ground and aerial measurements, whereas relevant metrics can classify the impact of the installation towards its surroundings. The same concept also applies to sports facilities and industrial infrastructures. In all these cases, the responsible authority scotopic, tri-chromatic, etc.). Regarding the spectral domain, spectrometers or hyperspectral imaging devices can be used correspondingly. However, new dedicated instruments may be developed for specific light pollution measurement applications upon request of potentially new measurement quantities.
 
-Measurement methods As described in the previous chapter, current measurement methods are driven by the needs of the relevant stakeholders, where in many cases the lack of expertise complicates the measurement procedure and can lead to the measurement results not being trustworthy or reproduceable. The majority of the standardization effort should therefore be invested in the development of the measurement methods for each one of the aspects of light pollution. In this respect, measurements shall follow the way in which light propagates in 3D space. The established standardized methods are limited to ground measurements from specific typical observer positions. The new methods should take into account the measurement above and around the lighting installations (e.g. aerial measurements using drones or planes) and dedicated geometries. The spectral, temporal and spatial characteristics should also be considered for the holistic quantification of light propagation. A similar multiaspect approach should be followed for sky glow measurement and assessment.
+or legal entity shall take responsibility for the lighting installations and the verification of their minimum possible impact. However, the latter is too complicated to be applied to private lighting.
 
-National Metrology Institutes The National Metrology Institutes (NMIs) should play a key role in the establishment of the metrology for light pollution. The development of the corresponding Calibration and Measurement Capabilities (CMCs) will lead the effort for the wide acceptance of the methods and instrumentation. Following the normal metrology pyramid, industry and stakeholders will have NMIs as the reference point for the measurement of light pollution.
+Accredited and trustable measurement methods and instruments The measurement of light at night on the applications mentioned can be carried out at a commonly agreed standardized and accredited level. As described earlier in the text, the state of the art in light measurement for road, sports and other facilities is already well established for ground observers and should be extended to additional relevant observers in 3D space. This will offer the holistic quantification of light in a trustworthy and repeatable way.
 
-Stakeholders The diversity of stakeholders around the issue of light pollution, namely astronomers, lighting engineers, biologists, environmentalists, medical researchers and others, mandates a significant effort towards the education and spread of knowledge towards those groups. No system can succeed if there are no end users who recognize and accept it. The educational and dissemination activities shall be carried out by standardization bodies, NMIs, and relevant organizations and authorities.
+Research evidence on the impacts In order to ensure the acceptance of mitigation measures for the enforcement of legal metrology for light pollution, a systematic research effort is needed to deliver good evidence on the impact of light at night on humans, flora and fauna. Due to the multidiscipline character of the impact, the research groups frequently need to collaborate in multi-thematic research projects. In recent years, a number of multi-discipline research projects have demonstrated the key impact of light under specific conditions to the affected areas, but more research results are definitely needed.
+
+Legislation initiatives Given that all the previous steps are completed and that social pressure for mitigation measures exists, this generates the mandate for legal support of metrology of Figure 4: Flow of activities related to measurement, assessment and mitigation of light pollution under legal metrology
+
+![](../figures/fig-p010-01.png)
 
 light pollution. This effort should start from the key applications of outdoor lighting by regulating the impact of the installations under specific accepted limits. This will trigger the need for field measurements, using the defined methods and instruments and the calibration and traceability of measurements. It is therefore the responsibility of the legal authorities to kick-start the enforcement of legal measurements for all outdoor lighting installations which fall under specific well-defined categories. By this, valuable experience can be gained for the feasibility of such efforts and the potential extension to additional light pollution aspects.
 
@@ -153,15 +166,27 @@ From the perspective of the NMIs, METAS is currently developing facilities assoc
 
 A dedicated research project [15] will begin in September 2024 in Switzerland under the funding of the Swiss National Science Foundation (SNSF) on the impact of light on the environment and society and the standardization of light pollution measurements. This project, named “Sustainability potential of outdoor light technology: trade-off between social needs and environmental impact, Spotlight”, is a multi-discipline research project which aims to link outdoor lighting at night with its ecological impact and to investigate the effects of its mitigation strategies for society. The project involves researchers from METAS, the Swiss Federal Institute for Forest, Snow and Landscape Research (WSL), the University of Zurich (UZH), and the Electricity Company of Kanton Zürich (EKZ). The key expected outcome of the project related to measurements is to set the basis for the metrology of light pollution and the assessment tools for its impact. METAS aims to develop a holistic approach in the quantification and assessment of light pollution produced by artificial light at night by utilizing ground and aerial means of visible radiation measurement. Additional research projects around ecology and light pollution are funded by the EU Horizon program, EURAMET, or national level funding agencies. This is expected to provide additional understanding regarding the impact of light at night which is a key component in the legislation effort for mitigation measures.
 
-or legal entity shall take responsibility for the lighting installations and the verification of their minimum possible impact. However, the latter is too complicated to be applied to private lighting.
+CIE and CEN have formed dedicated technical committees to gather state-of-the-art knowledge and to propose the best possible measurement techniques given the current technology and, in parallel, to propose emission limits for various light pollution aspects. Below are some key TCs working on the measurement or limitation of light pollution, and it is expected that they will form the basis for the legislation effort towards its mitigation:
 
-Accredited and trustable measurement methods and instruments The measurement of light at night on the applications mentioned can be carried out at a commonly agreed standardized and accredited level. As described earlier in the text, the state of the art in light measurement for road, sports and other facilities is already well established for ground observers and should be extended to additional relevant observers in 3D space. This will offer the holistic quantification of light in a trustworthy and repeatable way.
+CIE TC2-95 “Measurement of obtrusive light and sky glow”
 
-Research evidence on the impacts In order to ensure the acceptance of mitigation measures for the enforcement of legal metrology for light pollution, a systematic research effort is needed to deliver good evidence on the impact of light at night on humans, flora and fauna. Due to the multidiscipline character of the impact, the research groups frequently need to collaborate in multi-thematic research projects. In recent years, a number of multi-discipline research projects have demonstrated the key impact of light under specific conditions to the affected areas, but more research results are definitely needed.
+CIE TC4-58 “Obtrusive Light from Colourful and Dynamic Lighting and its Limitation”
 
-Legislation initiatives Given that all the previous steps are completed and that social pressure for mitigation measures exists, this generates the mandate for legal support of metrology of Figure 4: Flow of activities related to measurement, assessment and mitigation of light pollution under legal metrology
+CIE TC4-61 “Artificial Lighting and its Impact on the Natural Environment”
 
-![](../figures/fig-p010-01.png)
+CIE TC4-57 “Guide for Sports Lighting”
+
+CIE TC4-59 “Guide for Lighting Urban Elements”
+
+CEN/TC 169/WG 15 “Assessment and control of obtrusive light in outdoor spaces”
+
+## 5 Conclusions and outlook
+
+Light pollution is a multi-aspect negative effect of artificial lighting at night which, under specific conditions, has a significant impact on safety, human health, and the environment. As in all cases, the impact can only be documented and justified using a solid and standardized metrological system that is accepted and adopted by all the relevant parties.
+
+Mitigation of the negative impact shall be based on legislation and a systematic control of the measurement and verification chain, thus, close to the concept of legal metrology. To this day, scattered efforts in the standardization of light pollution have been made in terms of research projects and under the work of relevant technical committees. The pathway towards a proper metrology system takes the path of a wellorganized effort on the part of international organizations, national agencies, and society itself. The legal metrology authorities should take over the initiatives from the relevant stakeholders and together with NMIs they should pave the way towards the establishment of a legal metrology system of light pollution.
+
+The momentum seems to be promising given the parallel efforts of various countries to minimize the negative effects of light at night; however, the final target is still relatively far away. -
 
 ## References
 
@@ -209,34 +234,6 @@ Duriscoe, D.; Jechow, A.; Kollath, Z.; Lolkema, D.E.; Moore, C.; Schmidt, N.; et
 
 Quant. Spectrosc. Radiat. Transf. 2018, 205, 278–290.
 
-CIE and CEN have formed dedicated technical committees to gather state-of-the-art knowledge and to propose the best possible measurement techniques given the current technology and, in parallel, to propose emission limits for various light pollution aspects. Below are some key TCs working on the measurement or limitation of light pollution, and it is expected that they will form the basis for the legislation effort towards its mitigation:
-
-CIE TC2-95 “Measurement of obtrusive light and sky glow”
-
-CIE TC4-58 “Obtrusive Light from Colourful and Dynamic Lighting and its Limitation”
-
-CIE TC4-61 “Artificial Lighting and its Impact on the Natural Environment”
-
-CIE TC4-57 “Guide for Sports Lighting”
-
-CIE TC4-59 “Guide for Lighting Urban Elements”
-
-CEN/TC 169/WG 15 “Assessment and control of obtrusive light in outdoor spaces”
-
-## 5 Conclusions and outlook
-
-Light pollution is a multi-aspect negative effect of artificial lighting at night which, under specific conditions, has a significant impact on safety, human health, and the environment. As in all cases, the impact can only be documented and justified using a solid and standardized metrological system that is accepted and adopted by all the relevant parties.
-
-Mitigation of the negative impact shall be based on legislation and a systematic control of the measurement and verification chain, thus, close to the concept of legal metrology. To this day, scattered efforts in the standardization of light pollution have been made in terms of research projects and under the work of relevant technical committees. The pathway towards a proper metrology system takes the path of a wellorganized effort on the part of international organizations, national agencies, and society itself. The legal metrology authorities should take over the initiatives from the relevant stakeholders and together with NMIs they should pave the way towards the establishment of a legal metrology system of light pollution.
-
-The momentum seems to be promising given the parallel efforts of various countries to minimize the negative effects of light at night; however, the final target is still relatively far away. -
-
-[14] Arrêté du 27 décembre 2018 relatif à la prévention, à la réduction et à la limitation des nuisances lumineuses NOR : TREP1831126A, Le ministre d’Etat, ministre de la transition écologique et solidaire, et la secrétaire d’Etat auprès du ministre d’Etat, ministre de la transition écologique et solidaire, 2019, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT00 0037864346
-
-[15] Sustainability potential of outdoor light technology: trade-off between social need and environmental impact, Spotlight.
-
-https://www.wsl.ch/de/projekte/spotlight/
-
 [12] Bouroussis, C.A.; Topalis, F.V. The effect of the spectral response of measurement instruments in the assessment of night sky brightness. J. Quant.
 
 Spectrosc. Radiat. Transf. 2018, 216, 56–69.
@@ -244,3 +241,9 @@ Spectrosc. Radiat. Transf. 2018, 216, 56–69.
 [13] Bouroussis, C.A.; Topalis, F.V. Assessment of outdoor lighting installations and their impact on light pollution using unmanned aircraft systems— The concept of the drone-gonio-photometer. J.
 
 Quant. Spectrosc. Radiat. Transf. 2020, 253, 107155.
+
+[14] Arrêté du 27 décembre 2018 relatif à la prévention, à la réduction et à la limitation des nuisances lumineuses NOR : TREP1831126A, Le ministre d’Etat, ministre de la transition écologique et solidaire, et la secrétaire d’Etat auprès du ministre d’Etat, ministre de la transition écologique et solidaire, 2019, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT00 0037864346
+
+[15] Sustainability potential of outdoor light technology: trade-off between social need and environmental impact, Spotlight.
+
+https://www.wsl.ch/de/projekte/spotlight/

@@ -3,8 +3,10 @@ pubid: OIML Bulletin 2013-04-03
 issue: 2013/04
 seq: 3
 title: Variation in the mass concentration of alcohol due to the temperature of exhaled
-  breath - Mirela-Adelaida Anghel and Prof. Fanel Iacobescu
-authors: []
+  breath
+authors:
+- Mirela-Adelaida Anghel
+- Fanel Iacobescu
 lang: en
 section: technique
 kind: article
@@ -143,8 +145,6 @@ Breath alcohol analyzers are widely accepted as legal measuring instruments used
 
 Medical research studies show that the temperature of exhaled breath of a human being varies between 33.3 °C and 34.4 °C. This is why the reference temperature of exhaled breath was chosen to be 34 °C. In this respect, OIML R 126 Evidential breath analyzers states that the exhaled breath temperature delivered by a simulator system shall be 34 °C. However, this exhaled breath temperature was chosen taking into consideration the fact that the people tested are healthy individuals whose body temperature is about 37 °C. The question is, what is the temperature of exhaled breath when the body temperature is 38 °C, 39 °C or 40 °C?
 
-Figure 6 presents the calibration curve of all six levels of mass concentration of alcohol in exhaled breath for 34 °C (the value stated in OIML R 126 as being the temperature of exhaled breath [11]).
-
 Moreover, how does this temperature variation affect the mass concentration of alcohol in exhaled breath?
 
 This paper describes the influence of temperature on exhaled breath alcohol measurements, using certified reference materials (CRMs) with documented traceability to the LNE France, the AlcoCal simulator system with traceability to the PTB, Germany, and the Alcotest 9510 breath analyzer with traceability to the LNE, France. The measurements were made for seven levels of mass concentration of alcohol at five different temperatures: 32 °C, 33 °C, 34 °C, 35 °C and 36 °C. The temperature values were controlled by a PC.
@@ -158,8 +158,6 @@ Loved by some, cursed by others, but accepted by many as a means of stimulation 
 After drinking, the alcohol diffuses through the stomach and the small intestine wall, passing via the capillaries into the bloodstream. It is well known that on the one hand alcohol is a stimulant but on the other hand, from a medical point of view, it is a cellular toxin. Due to the volatile nature of ethanol, a certain quantity of alcohol, proportionate to the blood alcohol concentration, transfers from the blood to the lung alveoli (in the same way that CO2 moves from the blood to the lung alveoli) in order to be eliminated, as illustrated in Figures 1 and 2. Based on this phenomenon, it is possible to measure the alcohol concentration from a deep exhaled breath sample with high accuracy.
 
 According to Henry’s law1 and as illustrated in Figure 3, “The alcohol continues to diffuse into the blood until a stable state is reached”. In this respect, when an aqueous mixture of a volatile substance reaches equilibrium with the air, there will be a fixed ratio between the mass concentration of the substance in the air and its mass concentration in the standard solution. This remains constant for a given temperature. In accordance with Henry’s law, a fixed equilibrium is generated between the mass concentration of alcohol in the blood in the lungs (BAC) and the mass concentration of alcohol in the air in the lungs (BrAC), as a result of a diffusion compensation process, as illustrated in Figure 4.
-
-12 BREATH ALCOHOL Variation in the mass concentration of alcohol due to the temperature of exhaled breath MIRELA-ADELAIDA ANGHEL AND PROF. FANEL IACOBESCU, Romanian Bureau of Legal Metrology
 
 ## 1 See: https://en.wikipedia.org/wiki/Henry’s_law
 
@@ -191,21 +189,23 @@ The simulator system used was the AlcoCal, a new wet bath simulator system with 
 
 Additionally, a calibrated thermometer DTM 3000, manufactured in Germany, was used. During the measurements, the thermometer’s thermocouple was directly in contact with the inner cylinder of the coaxial simulator system [2].
 
+CRMs prepared by LNE, with calibration certificates with numbers M060126/01-07, were used as presented in Table 1.
+
 ## 2 Results and discussions
 
 According to OIML R 126 Evidential breath analyzers, the temperature of exhaled breath is 34 °C. In order to understand how one or two degrees Celsius [7] influence Table 1 CRMs prepared by LNE and used by INM Figure 5 Measurement set-up for mass concentration of alcohol within simulated breath measurements
 
 ![](../figures/fig-p015-01.png)
 
-15 Table 2 Variation in the mass concentration of alcohol due to temperature using CRMs and the predicted value of mass concentration for 37 °C are presented.
-
-CRMs prepared by LNE, with calibration certificates with numbers M060126/01-07, were used as presented in Table 1.
-
 the mass concentration of alcohol, a number of repeated measurement were made at 32 °C, 33 °C, 34 °C, 35 °C and 36 °C. The measurement data are presented in Table 2, for each LNE-CRM value presented in Table 1. 20 repeated measurements were made for each mass concentration of alcohol and for each temperature in the table. The averages of these data, gm, were calculated and are presented in Table 2.
 
 From the results presented in Table 2, a synthesis of data is presented in Table 3. A temperature variation of 1 °C, for the 6 levels of mass concentration of alcohol in exhaled breath used in the experiments, leads to a variation of between 0.75 % and 6.75 % in the measured mass concentration of alcohol, while a temperature variation of 2 °C leads to a variation of between 0.53 % and 6.29 % in the measured mass concentration of alcohol.
 
+Figure 6 presents the calibration curve of all six levels of mass concentration of alcohol in exhaled breath for 34 °C (the value stated in OIML R 126 as being the temperature of exhaled breath [11]).
+
 The influence on all the mass concentrations of alcohol at each chosen temperature value is presented in Figures 7–12, taking into account all the data presented in Table 2. In each figure the best fit equations (linear, logarithmic and polynomial) [4], the correlation factor, flow rate is independent of the air temperature and pressure. Air leaving the mass flow controller first passes through the outer then through the inner of two incident vessels containing ethanol-in-water solutions and is enriched with water and ethanol vapor according to the current fluid temperature and the associated vapor pressure. To improve the quality of measurement, a mass flow controller F-201AVABD-33-V was used, manufactured by Bronkhorst, with a calibration certificate dated 09.08.2011.
+
+15 Table 2 Variation in the mass concentration of alcohol due to temperature using CRMs and the predicted value of mass concentration for 37 °C are presented.
 
 The best fit equations, presented in Figures 7–12, have been calculated for each set of measurements, using three methods: linear, logarithmic and polynomial, in order to check the tendency of the correlation factor to be as close as possible to 1. The value of the calculated correlation factor proves a positive correlation between the considered random variables: the temperature and the mass alcohol concentration, which in turn leads us to conclude that the mass alcohol concentration increases as the temperature rises.
 
@@ -233,8 +233,6 @@ alcohol concentration, 20 repeated measurements were performed at five fixed tem
 
 0.9005 g/L (equivalent to 0.3500 mg/L at 34 °C);
 
-7.41 % (for 0.9005 g/L);
-
 1.0292 g/L (equivalent to 0.399 0 mg/L at 34 °C);
 
 1.8011 g/L (equivalent to 0.6980 mg/L at 34 °C); and 2.4444 g/L (equivalent to 0.9500 mg/L at 34 °C).
@@ -260,6 +258,8 @@ A variation in the exhaled breath temperature of 3 °C (from 34 °C to 37 °C) g
 1.84 % (for 0.2573 g/L);
 
 3.80 % (for 0.5146 g/L);
+
+7.41 % (for 0.9005 g/L);
 
 8.22 % (for 1.0292 g/L);
 

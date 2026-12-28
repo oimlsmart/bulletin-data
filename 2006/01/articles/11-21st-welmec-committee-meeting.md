@@ -131,9 +131,7 @@ Edinburgh, UK
 
 WELMEC Secretary
 
-left to the producers. The Chairman agreed that flexibility was important and if there were any problems with dual labeling, WELMEC would inform the EC about it. A European Directive extending again the period of dual labeling should be drawn up in due course.
-
-## WG 10 Measuring Equipment for Liquids Other Than Water
+The 21st Committee meeting was held in Edinburgh (United Kingdom) on 11-12 May 2005. The meeting was opened by the Lord Provost, major of Edinburgh, following which Dr. J.W. Llewellyn, Chief Executive, NWML, gave a presentation of metrology in the UK and highlighted recent developments and changes in the Organization.
 
 Mr. Freistetter (WELMEC Chairman) presented the Chairman's Report as well as the meeting notes of the EC Working Group Measuring Instruments from February 2005. The topics discussed in this EC Working Group would have a direct influence on the work of WELMEC in the coming years.
 
@@ -156,6 +154,8 @@ Mr. Brekelmans informed members that the first meeting of the Commission Working
 Concerning prepackages, Mr. Brekelmans informed the Committee about the latest developments concerning the deregulation of the sizes of prepackages at national and EU level. Following the survey of metrological requirements last year, no major changes were to be expected.
 
 Dual labeling on packages had been extended up to 2009. Mrs. van Spronssen raised the question about the situation in the USA and Mr. Brekelmans informed the Committee that the USA would go metric; a lot of the States were already metric, but dual labeling was still permitted. If Europe was to forbid dual labeling this would cause a lot of problems, so the decision should be
+
+left to the producers. The Chairman agreed that flexibility was important and if there were any problems with dual labeling, WELMEC would inform the EC about it. A European Directive extending again the period of dual labeling should be drawn up in due course.
 
 A letter received from the EC (Mr. Brekelmans) to WELMEC (Mr. Freistetter) concerning the evaluation of OIML Recommendations was followed by lively discussion on how to approach the task. Some of the points were: format, distribution of work load, conformity and travel expenses. Mrs. Lagauterie presented a draft version of a paper that might serve as an example for further papers as required by the Commission. The different Working Groups of WELMEC were charged with analyzing OIML Recommendations in comparison to the requirements of the MID. Furthermore, it was agreed to create a harmonized procedure for the work.
 
@@ -193,19 +193,21 @@ Mr. Lagauterie gave the report on WG 8. This WG worked in accordance with a prio
 
 prepared to share information any time via e-mail. The Terms of Reference of WG 8 were amended by the question of a harmonized approach towards taking into account national or EEC Type Approvals for MID purposes. In this WG many documents would be prepared to help the uniform application of the MID requirements in Europe. Most of the papers would be ready by next year.
 
+## WG 10 Measuring Equipment for Liquids Other Than Water
+
 Mr. Volmer was confirmed as Convenor of WG 10. Mrs. van Spronssen informed the Committee about the recent activities of this WG and suggested voting via email about the new Guide on Test Procedures for Flow Computers. WG 10 had also included work on MID relevant annexes.
 
 ## WG 11 Utility Meters
 
 Mr. Kramer presented the WG report and stressed that he felt no need to create sub-groups; he suggested establishing a procedure allowing WG 11 to contribute guidelines to the EC Working Group Measuring Instruments by a simplified approval procedure or on a preliminary basis.
 
-Confirmms Mr. Wim Volmer as Convenor of WG 10
-
 ## Ad hoc Working Group on Information Exchange
 
 Mr. Hahnewald was confirmed as the new Convenor and the Committee thanked Mr. Burghart for his work.
 
 Mr. Birdseye gave the EMeTAS report and stated that the UK was the biggest user of EMeTAS by far. Additionally, Mr. Gainsford and Mr. Hacking presented the work and tasks of EMeTAS. They stressed the importance of cooperation between WELMEC and EMeTAS as a basis for the MID and their commercial interest in cooperation. This analysis, and the requirements for the exchange of information, was already covered and given to the Ad Hoc Group on Information Exchange.
+
+Confirmms Mr. Rainer Hahnewald as Convenor of the ad hoc group on Information Exchange
 
 ## Other reports
 
@@ -263,9 +265,9 @@ Approves WELMEC Guide 2.3
 
 Amends TOR WG 5 (Information concerning nonconforming NAWI)
 
-Approves WELMEC Guide 7.1 (re-titled)
-
 Approves WELMEC Guide 6.4 (without certificate)
+
+Approves WELMEC Guide 7.1 (re-titled)
 
 Approves WELMEC Guide 7.2 (slight amendment)
 
@@ -273,9 +275,9 @@ Confirm Ms. Karen Lawrence as Co-convenor of WG 5
 
 Confirmms Mr. Roman Schwartz as Convenor of WG 7
 
-Thanks Mr. Michael Harvey for his work as Coconvenor of WG 5
+Confirmms Mr. Wim Volmer as Convenor of WG 10
 
-Confirmms Mr. Rainer Hahnewald as Convenor of the ad hoc group on Information Exchange
+Thanks Mr. Michael Harvey for his work as Coconvenor of WG 5
 
 Thanks Mr. Burghart for his work as Convenor of the ad hoc group on Information Exchange
 
@@ -284,8 +286,6 @@ Takes note of the report of EMeTAS
 Agrees to remove the notified body information on the web site (replacing with link to nando-is data base)
 
 Thanks NWML for hosting the 21st Committee Meeting
-
-The 21st Committee meeting was held in Edinburgh (United Kingdom) on 11-12 May 2005. The meeting was opened by the Lord Provost, major of Edinburgh, following which Dr. J.W. Llewellyn, Chief Executive, NWML, gave a presentation of metrology in the UK and highlighted recent developments and changes in the Organization.
 
 Accepts the invitation to hold the 22nd WELMEC Committee Meeting on 4-5 May 2006 in Bulgaria
 

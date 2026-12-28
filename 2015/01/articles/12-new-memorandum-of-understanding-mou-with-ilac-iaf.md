@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2015-01-12
 issue: 2015/01
 seq: 12
 title: New Memorandum of Understanding (MoU) with ILAC/IAF
-authors: []
+authors:
+- Willem Kool
 lang: en
 section: update
 kind: news
@@ -83,7 +84,7 @@ To support the Mutual Acceptance Arrangement (MAA) on type evaluations of measur
 
 ## 16 October 2014 at the occasion of the IAF-ILAC Joint
 
-General Assembly in Vancouver, Canada. The revised MoU is reproduced hereafter. - LIAISONS Renewal of the OIML-ILAC-IAF Memorandum of Understanding WILLEM KOOL, BIML The CIML President addressing the IAF-ILAC Joint General Assembly, Vancouver, Canada,
+General Assembly in Vancouver, Canada. The revised MoU is reproduced hereafter. - The CIML President addressing the IAF-ILAC Joint General Assembly, Vancouver, Canada,
 
 ## 16 October 2014
 

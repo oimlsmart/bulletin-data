@@ -47,19 +47,13 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-More than 50 percent of the overall number of COOMET projects are projects concerning measurement standards and the realization of the MRA. COOMET Member countries actively participate in completing the international database on CMCs of NMIs. The portion of CMCs submitted by COOMET NMIs and published in the database amounts to over 15 % of the total number of entries published. CMCs are submitted to the database through COOMET by Belarus, Cuba, Russia and Ukraine. In January 2006 the MRA was signed by Kazakhstan, and Moldova is currently in the process of signing. Bulgaria, Germany, Lithuania, Romania and Slovakia submit their CMCs to the BIPM through EUROMET.
-
 History of Euro-Asian cooperation between national metrological institutions Foundation of COOMET COOMET was established just before the discharge of the Council for Mutual Economic Assistance (CMEA).
 
 By that time, metrologists of the former USSR and other CMEA Member countries had gained a 20-year experience of successful multilateral cooperation in the framework of a Metrology Group of the Permanent Commission on Standardization of the CMEA (headed over various periods by B. Isaev, N. Rambidi, V. Kiparenko, L. Isaev, V. Pushkov, and V. Belotserkovsky). During this period a number of multilateral intergovernmental and inter-departmental agreements had been implemented in different fields of cooperation. Also, normative documents regulating cooperation projects and measurement standard/reference material infrastructures of the CMEA countries were worked out, along with the establishment of helpful contacts between CMEA metrologists. The effectiveness of this cooperation predetermined the need for its continuation in the face of new political and economical environments. Following a suggestion by the Metrology Group leader V. Belotserkovsky, also supported by other members, coordination of the multilateral cooperation between metrologists of the former CMEA countries and the establishment of a corresponding regional organization was entrusted to the Metrology Group member Mr. Zbignev Referovski, Deputy Director of the Polish Committee on Standardization, Measures and Quality (PKNMiJ). This choice was dictated by Mr. Referovski’s experience gained during his seven years as Assistant Director at the BIML. He was familiar with trends and the current state of cooperation in the field of metrology and had numerous contacts with representatives of the majority of international and regional metrological organizations. He also had the ability to freely communicate with people in various foreign languages such as Russian, English, French or German and was a devoted supporter of cooperation between metrologists of Eastern and Central Europe.
 
-At the 37th meeting of the CMEA Metrology Group in Ulan-Bator, Mongolia (June 1990) held in parallel with a meeting of the NPO “Interetalonpribor” (see RLMOs COOMET:
-
-15 years of collaboration NIKOLAI ZHAGORA, COOMET President, Director of the Belarussian State Institute of Metrology Fig 1 Participants at the joint meeting of the CMEA Metrology Group and NPO “Interetalonpribor” in “Gold yurta” (Mongolia). In the center, a descendant of Chingiz Han (seated).
+At the 37th meeting of the CMEA Metrology Group in Ulan-Bator, Mongolia (June 1990) held in parallel with a meeting of the NPO “Interetalonpribor” (see NIKOLAI ZHAGORA, COOMET President, Director of the Belarussian State Institute of Metrology Fig 1 Participants at the joint meeting of the CMEA Metrology Group and NPO “Interetalonpribor” in “Gold yurta” (Mongolia). In the center, a descendant of Chingiz Han (seated).
 
 ![](../figures/fig-p053-01.png)
-
-Naturally, the first elected President of COOMET was Mr. Referovski, who presided two consecutive Fig. 1), preliminary suggestions were put forward on the reorganization of cooperation, assuming self-regulation of cooperation in the field of metrology (i.e. separately from cooperation in the field of standardization) at the level of national metrology organizations.
 
 The 38th meeting of the CMEA Metrology Group took place in Konstanzin, Poland, in November 1990. By that time it was clear that the CMEA would soon discontinue its work and metrologists had the urgent task of facilitating the establishment of a community of metrologists. At this meeting a resolution about “the advisability of preserving cooperation in a transition period (until the establishment of a new organization) on the basis of multilateral agreements on metrology for the realization of projects and meetings of experts” was adopted.
 
@@ -73,8 +67,6 @@ Mr. Referovski and his colleagues, on behalf of Poland, contributed a lot to the
 
 The contribution of Russian metrologists in the establishment of COOMET was also substantial. During recent meetings of the CMEA Metrology Group (led by Mr. V. Belotserkovsky with Mr. B. Gorshkov as secretary), some good ideas were put forward by the former USSR delegation. These ideas concerned the principle of the new cooperation and structure of the regional organization to be established. Representatives of other countries played an active role in the COOMET
 
-lapped with the period of transformation and revision of national legislation in the field of metrology which was provoked by the conception of free trade. Major efforts concentrated on defining the scope of the legal metrology area and new principles of market surveillance. These issues are still vital for a number of COOMET Member countries and have been discussed in the Legal Metrology Technical Committee, led by experts from Germany.
-
 foundation: Bulgaria (V. Gavrailov, E. Alexandrov), Hungary (D. Beledi, A. Szilvássy), Germany (M. Kochsiek, R. Brust), Romania (A. Millea), and Czechoslovakia (M. Cibak, J. Orlovsky).
 
 A ceremony to mark the signing of the COOMET MoU and the official declaration of the establishment of COOMET was held on 12 June 1991 in Warsaw (in PCSMK). The MoU was signed by representatives of the state metrology organizations of five countries:
@@ -87,13 +79,17 @@ Unfortunately, not all the signatories of the COOMET MoU became full members. Fo
 
 After the political “divorce” of Slovakia and the Czech Republic only the Slovak Metrology Institute (SMU) (on behalf of Slovakia) remained a member of COOMET.
 
-Development of COOMET The first years of COOMET cooperation witnessed rapid growth and a number of proposed projects. This fact was maybe due to a sense of euphoria in the field of metrology caused by the unleashed independence of the countries of the former USSR. By the end of 1992 more than 111 projects had been registered!
+## Development of COOMET
+
+The first years of COOMET cooperation witnessed rapid growth and a number of proposed projects. This fact was maybe due to a sense of euphoria in the field of metrology caused by the unleashed independence of the countries of the former USSR. By the end of 1992 more than 111 projects had been registered!
 
 In November 1991 Germany and Cuba became COOMET Members, in 1992 Belarus and Ukraine, in 1993 Lithuania, in 1997 Moldavia, and in 1998 Kazakhstan.
 
 In May 2000, for the purpose of facilitating granting COOMET Membership to European and Asian metrology organizations, COOMET changed its name to “Euro-Asian Cooperation of National Metrological Institutions”. Unfortunately, in the meantime (June
 
 2000) Poland left COOMET for EUROMET which was due to Poland joining the EC. Despite this, Poland continued its work on some COOMET projects and COOMET was sad to see this country leave. COOMET went on to welcome new members: in 2000 Kyrgyzstan, in 2002 the DPR of Korea, and in 2004 Uzbekistan.
+
+Naturally, the first elected President of COOMET was Mr. Referovski, who presided two consecutive Fig. 1), preliminary suggestions were put forward on the reorganization of cooperation, assuming self-regulation of cooperation in the field of metrology (i.e. separately from cooperation in the field of standardization) at the level of national metrology organizations.
 
 In 1994 the COOMET management (President Z. Referovski, Secretary M. Klarner-Sniadowska) moved from Poland to Slovakia (R. Spurny, E. Kromkova), in 1998 to Russia (V. Belotserkovsky, B. Gorshkov), and in 2001 to Belarus (N. Zhagora, L. Astafijeva). Each presiding country successfully contributed to the improvement of COOMET activities and its regional status.
 
@@ -102,6 +98,8 @@ COOMET also considerably benefited from the participation of PTB specialists: Vi
 The initial development stage of COOMET overFig. 2 New organizational structure of COOMET
 
 ![](../figures/fig-p055-01.png)
+
+lapped with the period of transformation and revision of national legislation in the field of metrology which was provoked by the conception of free trade. Major efforts concentrated on defining the scope of the legal metrology area and new principles of market surveillance. These issues are still vital for a number of COOMET Member countries and have been discussed in the Legal Metrology Technical Committee, led by experts from Germany.
 
 Taking into consideration the active participation of the PTB in several international (notably the Metre Convention and the OIML) and regional (EUROMET, WELMEC) metrology organizations its contribution in highlighting and solving legal metrology issues within COOMET has been inestimable.
 
@@ -151,7 +149,9 @@ Participation of COOMET in the implementation of the MRA gave direction to COOME
 
 It is worth mentioning the key role that the Slovak Metrology Institute (SMU) plays in Quality Forum activities relating to the realization of the MRA. An important point of the MRA realization is the active participation of regional metrology organizations in the Joint Committee of Regional Metrology Organizations and the BIPM (JCRB). COOMET fulfills this condition, as do other RMOs such as EUROMET, APMP, SADCMET, and SIM.
 
-COOMET today Today, COOMET is an internationally recognized regional metrology organization with wide-ranging international contacts and having the necessary organizational, juridical and methodological basis for developing and improving cooperation. The COOMET Development program for 2005–2007 is being realized accordingly.
+## COOMET today
+
+Today, COOMET is an internationally recognized regional metrology organization with wide-ranging international contacts and having the necessary organizational, juridical and methodological basis for developing and improving cooperation. The COOMET Development program for 2005–2007 is being realized accordingly.
 
 Today we can proudly note the results of COOMET cooperation:
 
@@ -164,6 +164,8 @@ Today we can proudly note the results of COOMET cooperation:
 - Cooperation is implemented by more than 200 experts in COOMET Member countries who are involved in the activities of the COOMET Committee, TCs, SCs, etc.
 
 - Additional resources are annually estimated as approximately 300 experts engaged in COOMET projects.
+
+More than 50 percent of the overall number of COOMET projects are projects concerning measurement standards and the realization of the MRA. COOMET Member countries actively participate in completing the international database on CMCs of NMIs. The portion of CMCs submitted by COOMET NMIs and published in the database amounts to over 15 % of the total number of entries published. CMCs are submitted to the database through COOMET by Belarus, Cuba, Russia and Ukraine. In January 2006 the MRA was signed by Kazakhstan, and Moldova is currently in the process of signing. Bulgaria, Germany, Lithuania, Romania and Slovakia submit their CMCs to the BIPM through EUROMET.
 
 For the purpose of the international recognition of measurement standards and CMCs, the accuracy of standards has to be supported by the results of international comparisons. Thus, at the 15th COOMET Committee meeting a COOMET Program of comparisons was adopted together with its rules of implementation, and provision was made for comparisons between COOMET Member countries including participation of NMIs from the United Kingdom, Denmark, Israel, Poland, Latvia and Turkey.
 

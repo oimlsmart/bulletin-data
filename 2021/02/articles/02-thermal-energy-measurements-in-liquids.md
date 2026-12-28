@@ -286,9 +286,7 @@ Heating and cooling accounts for 50 % of global final energy consumption, which 
 
 ii. To make the consumer aware of the benefits of using thermal energy in a more economic and environment-friendly way, assuming that alternatives are offered. iii. To ensure that more reliable measurements improve the efficiency of heating or cooling systems as processes run closer to optimum.
 
-For example, the European Union aims at fulfilling its climate goals, for example by raising energy efficiency [2]. Member states of the European Union are obliged to measure thermal energy, not only coming from district heating, but also individually in multi-apartment buildings. The latter can be done either by thermal energy meters or in combination with heat cost allocators [3: (Phrase 28)].
-
-THERMAL ENERGY MEASUREMENTS IN LIQUIDS Heat and cooling meters in legal metrology DR. SEBASTIAN BAACK, DR. JÜRGEN ROSE, MARTIN STRAKA Physikalisch-Technische Bundesanstalt DR. ARNE KAEHLER Techem Energy Services GmbH HUMPHREY SPOOR Belimo, Sontex 12
+For example, the European Union aims at fulfilling its climate goals, for example by raising energy efficiency [2]. Member states of the European Union are obliged to measure thermal energy, not only coming from district heating, but also individually in multi-apartment buildings. The latter can be done either by thermal energy meters or in combination with heat cost allocators [3: (Phrase 28)]. HUMPHREY SPOOR Belimo, Sontex 12
 
 13 Compared to the use of heat cost allocators, thermal energy meters have advantages. Individually consumed thermal energy is directly indicated by the meter in legal units (e.g. kW∙h). Consumption determined by heat cost allocators (i) splits up the relative proportions between other consumers in the building using a superordinated thermal energy meter and (ii) is based on complicated procedures computed in the aftermath, which are often not transparent for consumers. Another advantage of thermal energy meters is the place of installation, which can be chosen independently of various radiator designs and outside the living space. However, the technical requirements that thermal energy meters are subject to are, compared to other consumption meters, relatively high. For example, a heat meter intended for domestic use must measure correctly and consistently under a much more demanding scope of services compared to an electrical energy meter.
 
@@ -424,17 +422,15 @@ Fast response thermal energy metering is typically required in heating systems w
 
 - district heating systems with small heating in-house substations without hot water storage. The EU market share of these systems is growing and is today in the range of around 10 % to 15% for new installations [32]. State of the art thermal energy meters (heat meters) typically use sampling intervals longer than or equal to 16 seconds, applying different types of temperature sensors (with lower or higher inertness). Some types of thermal energy meters apply different adaption modes for sampling or integration, which influences the registration essentially. The challenging questions deal with (i) the real influence on energy consumption calculation and billing and (ii) with the requirements to minimize this influence regarding sensor inertness, sampling times, integration time and integration methods of thermal energy meter calculators in fast thermal metering appliances. To answer these questions, it is necessary to research the influence of dynamic hot water generation processes on the energy consumption calculation depending on the tapping profiles of consumers and dynamic characteristics of the thermal energy meter. The practical (in this case monetary) influence on energy consumption calculation and billing of deviations in hot water consumption should be estimated. The following parameters are assumed: costs of 6 Eurocents/kW∙h for gas and oil, 9 Eurocents/kW∙h for district heating, a flat with a typical living space of 70 m², and an energy consumption for hot water generation of 32 kW∙h/m² [32].
 
-20 Figure 6-1: Energy and cost distribution of hot water generation in relation to total energy consumption compared to annual costs for space heating and hot water generation in multi-family apartment buildings in Germany [32] The average annual total costs for space heating and hot water generation for multi-family apartment buildings in Germany are in the range of 600 Euros per flat with a typical size of around 70 m² [32]. Figure 6-1 shows the spread of energy and cost distribution of hot water generation in comparison to the total energy consumption for space heating and hot water generation for multi-family apartment buildings in Germany.
-
 Figure 6-2 illustrates the resulting typical cost allocation shift per year caused by measurement deviations of thermal energy for hot water generation for a typical flat in a multi-family apartment building. As observable, the amount of costs is up to 100 Euros per flat and year. By the way: The annual CO2 emissions caused by space heating and hot water generation with natural gas or oil consumptions are in the range of around 2.5 tons per flat.
-
-Figure 6-2: Influence of measurement deviations for hot water generation in multi-family apartment buildings in Germany To avoid these cost shifts it is necessary to correctly assign the real consumed heat and the resulting costs. Consequently, it is very important to measure the amount of thermal energy for space heating and hot water generation with the appropriate precision and accuracy. The current standard EN 1434/1:2015 addresses this problem by defining the following requirements on fast response meters [33]:
 
 0% 5% 10% 15% 20% 25% 30% 0 - 5 5 - 10 10 - 15 15 - 20 20 - 25 25 - 30 30 - 35 35 - 40 40 - 45 45 - 50 50 - 55 Distribution [%] Thermal energy consumption for hot water [kWh/m²a] District heating Natural gas Oil 0 20 40 60 80 100 120 05 10 15 20 25 30 35 40 45 50 Cost shift [€] Deviation of Hot Water Generation Measurement [%] Cost Allocation Shift per year Gas / Oil Cost Allocation Shift per year District Heating
 
 ![](../figures/fig-p021-01.png)
 
 ![](../figures/fig-p021-02.png)
+
+Figure 6-2: Influence of measurement deviations for hot water generation in multi-family apartment buildings in Germany To avoid these cost shifts it is necessary to correctly assign the real consumed heat and the resulting costs. Consequently, it is very important to measure the amount of thermal energy for space heating and hot water generation with the appropriate precision and accuracy. The current standard EN 1434/1:2015 addresses this problem by defining the following requirements on fast response meters [33]:
 
 - Response time (τ0.5): max. 6 s for long temperature sensors; max. 2.5 s for short temperature sensors;
 
@@ -461,6 +457,8 @@ The goal of the research is to clarify whether these requirements describe the r
 ### 6.1.2 Research methodology
 
 Symbols and abbreviations HEX Heat exchanger circle K Fitting parameter heat exchanger model Transmission factor of sensor (stationary ratio between inlet and outlet, set to 1) Heat coefficient of water Transmission factor of valve (stationary ratio between inlet and outlet, set to 1) ̇ Mass flow in hot water circle ̇ Mass flow in heat exchanger circle µ Ratio of volume flow rate between heat exchanger circle and hot water circle η Energy efficiency of heat exchanger p Laplace operator Φ Heat transfer characteristic of ideal stationary heat exchanger q Flow rate qp Nominal flow rate of sensor ̇ Rate of heat flow during tapping ̇, Rate of heat flow from heat exchanger to hot water circle ̇ Rate of heat flow in heat exchanger circle ̇, Ideal rate of heat flow in heat exchanger circle (=̇,)
+
+- heat exchanger;
 
 22 ̇, Rate of heat flow calculated by “ideal” reference thermal energy meter ̇ Rate of heat flow calculated by “real” thermal energy meter ̇ Rate of heat flow due to losses in heat exchanger , Heat output calculated by “ideal” reference thermal energy meter Heat output calculated by “real” thermal energy meter ∆̇ Deviation of rate of heat flow between “ideal” and “real” thermal energy meter ∆24ℎ Daily deviation of heat output between “ideal” and “real” thermal energy meter tTransport Transport time of valve for control of flow temperature t50% Time until temperature amplitude reaches 50 % of set value tSampling,Temp Sampling time of temperature values tSampling,Volume Sampling time of volume values Temperature in hot water circle Temperature at inlet of the temperature sensor Temperature at inlet of heat exchanger , Theoretic ideal stationary intermediate variable of outlet temperature Theoretic stationary intermediate variable of outlet temperature with losses Temperature output by temperature sensor Temperature of cold water , Temperature of water in hot water circle entering the heat exchanger , Temperature of water in hot water circle leaving the heat exchanger , Outlet temperature of heat exchanger circle Tapping temperature , Measured temperature of sensor in outlet of heat exchanger circle , Measured temperature of sensor in inlet of heat exchanger circle , Temperature in outlet of heat exchanger circle , Temperature in inlet of heat exchanger circle ,, Temperature in inlet of heat exchanger circle, after control valve τ1 Time constant of temperature sensor τ2 Time constant of temperature sensor τHEX Time constant of heat exchanger τValve Time constant of control valve ̇ Volume flow in hot water circle ̇, Volume flow of tapped hot water ̇ Volume flow of cold water ̇, Volume flow of tapped cold water ̇ Volume flow of tapping valve ̇ Volume flow of thermal energy meter in heat exchanging circle ̇ Volume flow in heat exchanging circle ̇, Volume flow of water from the heating system entering the heat exchanger circle (inlet) ̇,, Volume flow of water in the heat exchanger circle inlet exiting the control valve ̇, Volume flow of water leaving the heat exchanger in the heat exchanger circle (outlet)
 
@@ -489,8 +487,6 @@ Figure 6-3: Modularized and dynamical modelling and simulation of hot water tapp
 - Shower (SWE): 300 … 600 s at a flow rate of 8 L/min The combination of these tapping types with different frequencies within a daily 24 h cycle allows a very flexible generation of different daily tapping profiles. To analyze the influence of different user behavior three basic daily tapping profiles, shown in Figure 6.4 were applied, (i) the residential building, (ii) the nonresidential building and (iii) a Swedish profile from RISE Institute and BBR. Figure 6-4: Applied tapping profiles for residential and non-residential buildings Modelling of the heating system and the thermal energy calculation Regarding the heating system for hot water generation, its dynamic modelling approach (as shown in Fig. 6.5) includes following components:
 
 - temperature sensors (in the inlet and outlet of the heat exchanger circle);
-
-- heat exchanger;
 
 - control valve for controlling the heat exchanger power to set the hot water temperature. The configuration of the system basically consists of three major groups: the heat exchanger circle, the hot water circle and the tapping valve.
 
@@ -554,6 +550,14 @@ Residential building tapping profiles such as typical family tapping profiles wi
 
 ![](../figures/fig-p028-04.png)
 
+FastSensors_FamilyProfile FastSensors_NonResidentialProfile SlowSensors_FamilyProfile SlowSensors_Non_ResidentialProfile FastSensors_Sweden_RISE_FamilyProfile -100 -90 -80 -70 -60 -50 -40 -30 -20 -10 0 248 16 32 Relative Deviation [%] Sampling ratio Temperature:Volume Sampling ratio: 'n:2'
+
+FastSensors_FamiliyProfile FastSensors_Non_ResidentialProfile SlowSensors_FamiliyProfile SlowSensors_Non_ResidentialProfile FastSensors_Sweden_RISE_FamilyProfile
+
+![](../figures/fig-p029-01.png)
+
+![](../figures/fig-p029-02.png)
+
 28 Figure 6-10: Connected modelling and simulation results for different tapping profiles and sampling ratios Based on the performed parameter studies embedded in modularized modelling and simulation, the following recommendations on requirements for fast response thermal energy meters or sub-assemblies could be derived and included in EN 1434/2020 (Annex C of part 1):
 
 - Temperature sampling time / sampling time interval should be: o 4 seconds or lower for non-residential buildings, e.g. for medical practices; o 8 seconds or lower for residential buildings (family houses, multi-apartment buildings);
@@ -582,13 +586,7 @@ Residential building tapping profiles such as typical family tapping profiles wi
 
 - only 5 out of 15 deviations determined for all 6 samples are allowed to exceed the MPE. -100 -90 -80 -70 -60 -50 -40 -30 -20 -10 0 1248 16 32 Relative Deviation [%] Sampling ratio Temperature:Volume Sampling ratio: 'n:1'
 
-FastSensors_FamilyProfile FastSensors_NonResidentialProfile SlowSensors_FamilyProfile SlowSensors_Non_ResidentialProfile FastSensors_Sweden_RISE_FamilyProfile -100 -90 -80 -70 -60 -50 -40 -30 -20 -10 0 248 16 32 Relative Deviation [%] Sampling ratio Temperature:Volume Sampling ratio: 'n:2'
-
-FastSensors_FamiliyProfile FastSensors_Non_ResidentialProfile SlowSensors_FamiliyProfile SlowSensors_Non_ResidentialProfile FastSensors_Sweden_RISE_FamilyProfile
-
-![](../figures/fig-p029-01.png)
-
-![](../figures/fig-p029-02.png)
+20 Figure 6-1: Energy and cost distribution of hot water generation in relation to total energy consumption compared to annual costs for space heating and hot water generation in multi-family apartment buildings in Germany [32] The average annual total costs for space heating and hot water generation for multi-family apartment buildings in Germany are in the range of 600 Euros per flat with a typical size of around 70 m² [32]. Figure 6-1 shows the spread of energy and cost distribution of hot water generation in comparison to the total energy consumption for space heating and hot water generation for multi-family apartment buildings in Germany.
 
 29 Table 6-1: Tapping flow profile consisting of flow and pause durations for fast response flow sensor test [34] i 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Flow duration [s] 6 10 17 14 7 10 9 13 16 9 13 15 14 13 12 Pause duration [s] 30 25 20 25 30 35 60 30 35 25 10 30 15 20 20 i 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 Flow duration [s] 7 90 5 12 11 60 14 30 5 15 6 15 8 8 11 Pause duration [s] 20 35 15 30 10 25 10 15 10 35 20 25 60 15 15 Figure 6-11: Tapping flow profile for fast response flow sensor test consisting of flow and pause durations [s], [34] Alternatively, the required sampling times (defined in EN 1434-1 rev. 2020, Annex C [34]) can be proven by measuring the sampling times of temperature sensor pairs and the volume sensor e.g. with the help of an oscilloscope or a counter. In this case, the manufacturer has to specify the testing procedure. Additionally, it shall be proven that the software for the calculation of thermal energy is able to fulfil the requirements for fast response meters.
 

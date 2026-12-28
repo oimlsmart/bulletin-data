@@ -142,7 +142,7 @@ source_pdf: oiml_bulletin_jan_2008.pdf
 series_continuation: false
 ---
 
-OIML Meetings
+## OIML Meetings
 
 ## 20 February 2008 - Pfäffikon SZ, Switzerland
 
@@ -156,7 +156,7 @@ Mr. Peter Mason Corresponding Members Montenegro Sudan www.oiml.org Stay informe
 
 Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 

@@ -39,6 +39,8 @@ source_pdf: oiml_bulletin_oct_2011.pdf
 series_continuation: false
 ---
 
+SI UNITS Proposed change to the definition of the kilogram:
+
 Consequences for legal metrology RICHARD DAVIS Consultant, International Bureau of Weights and Measures (BIPM) 5
 
 The General Conference on Weights and Measures [CGPM] invites the CIPM [International Committee for Weights and Measures], the Consultative Committees, the BIPM and National Metrology Institutes [NMIs] significantly to increase their efforts to initiate awareness campaigns aimed at alerting user communities and the general public to the intention to redefine various units of the SI and to encourage consideration of the practical, technical, and legislative implications of such redefinitions, so that comments and contributions can be solicited from the wider scientific and user communities.
@@ -53,13 +55,11 @@ The above text is part of Draft Resolution A [1] which has been submitted for co
 
 One of these units is the kilogram. It is the purpose of this paper to examine the proposed change to the definition of the kilogram in the context of legal metrology, which is to say in the context of OIML R 111-1 [2] and OIML D 28 [3]. In addition, a brief Appendix explains why the proposed redefinition of the kelvin will have no effect on mass metrology in general and R 111-1 in particular.
 
-SI UNITS Proposed change to the definition of the kilogram:
-
-of the kilogram Among the fundamental constants that can be considered, the most obvious are those which are simply masses themselves: m(X), where X is an entity which might be chosen to be a stable atomic isotope such as carbon-12 (12C) or silicon-28 (28Si). At present, the SI value of m(X) in all these cases must be traceable to the mass of the IPK. Say, for instance, that the most recent experimental result of such a measurement is a, so that: m(X) = a (2) where both m(X) and a are in kilograms. Based on traceability to the IPK as shown in (1), m(X)/m(IPK) = a/kg (3) Equation (3) is useful for the purposes of this discussion because it shows both the IPK and the kilogram unit explicitly. The quantity a is measured in kg. Therefore, a/kg is dimensionless, as is the ratio on the left hand side of (3). Suppose that the measured quantity a has a standard relative uncertainty ur (a) (k = 1). At present, the standard relative uncertainty of m(X), ur (m(X)), equals ur (a) because, by definition, ur (IPK) = 0.
-
 This article begins by recalling the present definition of the kilogram and the practical problems it poses for mass metrology in particular and for science generally. Next, the concept of a redefinition of the kilogram based on fundamental constants is presented - this shows that any reasonable redefinition can be realized by at least two different approaches. Then the prospects for a redefinition of the kilogram in approximately five years’ time, with an emphasis on the impact, if any, on legal metrology is discussed. This article should be considered to be a progress report.
 
 ## 1 The present definition
+
+In the present SI, 1 kg is defined as exactly equal to the mass of an object known as the international prototype of the kilogram, now commonly abbreviated as IPK.
 
 This definition dates from 1889. The definition means that the numerical value in kg of any object, X, is equal to m(X)/m(IPK):
 
@@ -77,6 +77,8 @@ the IPK could, at least in principle, be damaged during use;
 
 after long periods when it is not used, the IPK must be carefully cleaned in order to remove accumulated surface contamination without removing the underlying alloy;
 
+the mass of the IPK and similar artefacts might be affected over very long periods of time by chemical or physical processes which are too slow to be easily detected;
+
 by convention, in the SI the mass of the IPK is always 1 kg; it was exactly 1 kg in 1889 and, after cleaning, its mass would be exactly 1 kg today.
 
 In addition, the present definition of the ampere, which is an SI base unit, refers to a force between two current-carrying wires [4]. The unit of force contains the kilogram, and thus the kilogram definition affects electrical units as well. The electrical community recommends a new SI where two fundamental constants, the Planck constant and the elementary electrical charge, have exactly defined values [5]. Meanwhile, since 1990, the electrical community has adopted very precise “representations” of voltage and resistance units, sometimes referred to in the scientific literature as conventional 1990 electrical units (see footnote 3 in the Appendix on the need for such conventions).
@@ -89,13 +91,11 @@ observed mass changes after the reference weight has been calibrated several tim
 
 This, of course, is excellent advice but it is impossible to apply it to the IPK, whose mass must always be exactly 1 kg by definition!
 
-the mass of the IPK and similar artefacts might be affected over very long periods of time by chemical or physical processes which are too slow to be easily detected;
-
 Finally, in modern physics it is illogical to measure perfectly stable physical constants - often referred to as the “fundamental” constants - in terms of some manufactured object whose long-term stability is suspect. Logically, it should be the other way around: the mass of the IPK and of all other reference weights should be traceable to the mass of a fundamentally stable constant of nature. Clearly, many problematic aspects associated with the present IPK would disappear for metrology in particular and science in general if the kilogram were somehow to be redefined in terms of fundamental constants. It must, however, be understood to what extent new problems may arise. This will be discussed in Section 4. First a brief comment is provided of how fundamental constants of mass are measured today and how one of them might serve to redefine the kilogram in the future.
 
 ## 2 Constraints on a new definition
 
-type (a) experiment This experiment is usually referred to as measuring the Avogadro constant, NA. For our purposes, however, it is preferable to view this experiment simply as a determination of the mass of one silicon-28 atom, m(28Si), in kg(1) . The challenge is to compare two masses as in (2) above, where a/kg is nominally about 5 ¥ 10–26 and to carry out this comparison with a relative uncertainty that is much smaller than, for example, the class E1 maximum permissible error (mpe) at 1 kg. This remarkable feat has required a world-wide collaboration One possibility to redefine the kilogram would be to specify that a is the exact numerical value of m(X) when this mass is expressed in kg. If that were to happen, ur (m(X)) = 0 and the value of m(X) would forever be a, its measured value just before the redefinition took effect. In this case, immediately after the redefinition takes effect, (3) would be rearranged to become:
+of the kilogram Among the fundamental constants that can be considered, the most obvious are those which are simply masses themselves: m(X), where X is an entity which might be chosen to be a stable atomic isotope such as carbon-12 (12C) or silicon-28 (28Si). At present, the SI value of m(X) in all these cases must be traceable to the mass of the IPK. Say, for instance, that the most recent experimental result of such a measurement is a, so that: m(X) = a (2) where both m(X) and a are in kilograms. Based on traceability to the IPK as shown in (1), m(X)/m(IPK) = a/kg (3) Equation (3) is useful for the purposes of this discussion because it shows both the IPK and the kilogram unit explicitly. The quantity a is measured in kg. Therefore, a/kg is dimensionless, as is the ratio on the left hand side of (3). Suppose that the measured quantity a has a standard relative uncertainty ur (a) (k = 1). At present, the standard relative uncertainty of m(X), ur (m(X)), equals ur (a) because, by definition, ur (IPK) = 0.
 
 m(IPK)/m(X) = a–1/kg (3’) The value of m(X) in kg is defined for all time to be exactly a. Remember, m(X) is a fundamental constant of physics. Its mass will not change. Suppose that sometime after the redefinition of the kilogram a new measurement of m(IPK)/m(X) does not equal a-1/kg.
 
@@ -123,29 +123,29 @@ a) By comparison with a weight or a mass standard as a reference, using a balanc
 
 ### 3.1 Traceability of m(28Si) to m(IPK) -
 
-### 3.2 Traceability of h to m(IPK) using a watt
-
-balance - type (b) experiment Simply put, the watt balance is a weighing instrument which, after a future redefinition of the kilogram, can serve as a reference instrument to determine the mass of a weight piece. The operation of a watt balance has two parts, often referred to as “weighing” and “moving”
+type (a) experiment This experiment is usually referred to as measuring the Avogadro constant, NA. For our purposes, however, it is preferable to view this experiment simply as a determination of the mass of one silicon-28 atom, m(28Si), in kg(1) . The challenge is to compare two masses as in (2) above, where a/kg is nominally about 5 ¥ 10–26 and to carry out this comparison with a relative uncertainty that is much smaller than, for example, the class E1 maximum permissible error (mpe) at 1 kg. This remarkable feat has required a world-wide collaboration One possibility to redefine the kilogram would be to specify that a is the exact numerical value of m(X) when this mass is expressed in kg. If that were to happen, ur (m(X)) = 0 and the value of m(X) would forever be a, its measured value just before the redefinition took effect. In this case, immediately after the redefinition takes effect, (3) would be rearranged to become:
 
 Figure 1. Linking the mass of a silicon-28 atom to the IPK. A sphere, with mass approximately 1 kg, is manufactured from a perfect crystal of silicon. Only the isotope silicon-28 is used to grow the crystal. The number of atoms, n, in the sphere is found by dividing the volume of the sphere by the average volume occupied by a single atom. Comparing the mass of the sphere to the mass of a 1 kg reference weight traceable to the IPK establishes the link between the mass of a silicon-28 atom and the IPK. There are many experimental challenges to achieving high accuracy [7].
 
-experiments [8]. The weighing experiment is very similar to that which occurs in an analytical balance of the type well known in legal metrology. As shown schematically in Fig. 2-1, the gravitational force, mr g, is balanced by an electro-magnetic force. The latter is produced by an electrical current, Ir , flowing through a length, L, of wire that is in a magnetic field, B. The current can also be thought of as the balance indication: mr = (BL/g)Ir (5) In an analytical balance, (BL/g) is determined by the ratio mr /Ir . In a watt balance, however, the gravitational acceleration, g, is measured and BL is eliminated by carrying out the “moving” experiment. As shown in Fig. 2-2, BL is the ratio of a voltage, U, to a velocity v: BL = U/v (6) so that:
-
-mr = (U/vg)Ir (7) or:
-
 involving many NMIs and other laboratories. The procedure was to create a nearly perfect crystal, with a mass close to 1 kg, composed entirely of silicon-28 atoms. The perfection of the crystal allows the experimenters to determine the number of atoms, n, in the crystal by a combination of innovative techniques. Thus the mass of the crystal is n ¥ m(28Si). The crystal is manufactured to be a sphere with mass of approximately 1 kg. Its actual mass, m, is found with respect to a reference standard, mr , by performing a series of weighing cycles. Of course the value of mr is traceable to the IPK (Fig. 1). Thus the ratio m(28Si)/m(IPK) is known from this experiment:
-
-mr vg = UIr (7’) The left hand side of (7’) is a mechanical power and the right hand side is an electrical power. Both powers are measured in watts, hence the name “watt balance”. But (7’) does not yet contain a fundamental constant. Many NMIs now calibrate voltage and resistance standards not in terms of the SI definitions of these units, but in terms of quantum electrical devices. Hence the 1990 conventions mentioned briefly in Section 1 which are commonly used at the highest levels of electrical metrology [5]. Voltage standards are based on the “Josephson effect” and resistance standards are based on the “quantum Hall effect”. (A Nobel prize was awarded for the discovery of each effect). For this article it is sufficient to state that (7) becomes:
 
 (4) Note that (4) has the same form as (1) and (3). The experiment consists of measuring m/n to high accuracy, and this is extremely challenging [7].
 
 The Avogadro collaboration has determined the average of m/n in two different crystalline spheres to a standard relative uncertainty of 30 ¥ 10–9, or 30 µg/kg, and work continues to reduce this uncertainty even further.
 
+### 3.2 Traceability of h to m(IPK) using a watt
+
+balance - type (b) experiment Simply put, the watt balance is a weighing instrument which, after a future redefinition of the kilogram, can serve as a reference instrument to determine the mass of a weight piece. The operation of a watt balance has two parts, often referred to as “weighing” and “moving”
+
+experiments [8]. The weighing experiment is very similar to that which occurs in an analytical balance of the type well known in legal metrology. As shown schematically in Fig. 2-1, the gravitational force, mr g, is balanced by an electro-magnetic force. The latter is produced by an electrical current, Ir , flowing through a length, L, of wire that is in a magnetic field, B. The current can also be thought of as the balance indication: mr = (BL/g)Ir (5) In an analytical balance, (BL/g) is determined by the ratio mr /Ir . In a watt balance, however, the gravitational acceleration, g, is measured and BL is eliminated by carrying out the “moving” experiment. As shown in Fig. 2-2, BL is the ratio of a voltage, U, to a velocity v: BL = U/v (6) so that:
+
+mr = (U/vg)Ir (7) or:
+
+mr vg = UIr (7’) The left hand side of (7’) is a mechanical power and the right hand side is an electrical power. Both powers are measured in watts, hence the name “watt balance”. But (7’) does not yet contain a fundamental constant. Many NMIs now calibrate voltage and resistance standards not in terms of the SI definitions of these units, but in terms of quantum electrical devices. Hence the 1990 conventions mentioned briefly in Section 1 which are commonly used at the highest levels of electrical metrology [5]. Voltage standards are based on the “Josephson effect” and resistance standards are based on the “quantum Hall effect”. (A Nobel prize was awarded for the discovery of each effect). For this article it is sufficient to state that (7) becomes:
+
 (1) m(X) of any atomic entity X is related to the Avogadro constant, NA, through the molar mass of X, M(X): M(X) = m(X)NA. In the present SI, the value of M(12C) is defined as exactly 0.012 kg/mol. Thus a measurement of m(12C) with relative uncertainty ur (m(12C)) can be reported as a measurement of NA having the same relative uncertainty. From measurements in atomic physics, the mass ratio m(28Si)/m(12C) is already known with a negligible uncertainty. Therefore a measurement of m(28Si) can easily be converted to a value of m(12C), and hence to a measured value of NA. (Note: In the “new” SI, it has been proposed that NA have an exactly defined value in mol -1 and that, consequently, M(12C) will acquire a very small uncertainty.)
 
 ![](../figures/fig-p009-01.png)
-
-9 of mass standards to h can in principle be achieved through m(28Si) or through h.
 
 At present, watt balance experiments described in (8) have already been used to measure the Planck constant with great accuracy. In analogy to (1), (3) and (4) it is seen that, in the present SI, the watt balance is a means to relate h to the IPK:
 
@@ -159,6 +159,8 @@ One might think that the choice of whether to redefine the kilogram through an a
 
 ![](../figures/fig-p010-01.png)
 
+9 of mass standards to h can in principle be achieved through m(28Si) or through h.
+
 Results of the Avogadro experiment to determine m(28Si) can easily be compared with results of watt balance experiments to determine h, with which they should agree within their combined uncertainties.
 
 Again, this is because the value of (h/m(28Si)) is already known to 1 part in109. Thus a measurement of m(28Si) to a relative uncertainty of, say, 10 ¥ 10–9, when multiplied by the recommended value of (h/m(28Si)) provides a value of h to the same relative uncertainty of 10 ¥ 10-9. Conversely, a measurement of h made on a watt balance can easily be converted to a value of m(28Si) or, indeed, to a value of the Avogadro constant, NA, as explained in the footnote referenced at the beginning of 3.1.
@@ -170,8 +172,6 @@ of the kilogram After considering the various recommendations of its relevant co
 In large part, this decision was motivated by: (i) the central role of h in modern science; (ii) the fact that defining an exact value for h, along with an exactly defined value for the charge on the electron, would bring the quantum electrical standards (see Section 1) within the SI [5]; and (iii) the fact that the kilogram can be disseminated equally well from a new definition based on h, m(28Si) or m(12C). Thus the proposed draft recommendation for consideration at the October 2011 meeting of the CGPM, as cited at the start of this paper, proposes the following redefinition of the kilogram based on an exact fixed value for h :
 
 …the SI will continue to have the present set of seven base units, in particular the kilogram will continue to be the unit of mass, but its magnitude will be set by fixing the numerical value of the Planck constant to be equal to exactly 6.626 06X × 10-34 when it is expressed in the SI unit m2 kg s-1, which is equal to J s,…[1] It should be noted that the “X” in the numerical value of the Planck constant refers to digits that have yet to be determined because high-accuracy experimental work is still ongoing. As discussed above, defining the numerical value of h to be equal to that of its recommended value in the present SI will ensure that there will be no discontinuity in mass measurements caused by the redefinition (see Section 2). The same procedure has already been followed for successive redefinitions of the metre. It is interesting to note that since 1983 the metre has not been defined by a fundamental constant of length but by a combination of a fixed value of the speed of light in a vacuum and the SI definition of the second. Similarly, the proposed new definition of the kilogram would not be based on a fundamental constant of mass but rather on a fixed value for the Planck constant and the existing SI definitions of the second and the metre.
-
-In the present SI, 1 kg is defined as exactly equal to the mass of an object known as the international prototype of the kilogram, now commonly abbreviated as IPK.
 
 ### 4.1 Our present knowledge of the value of h
 
@@ -194,8 +194,6 @@ What will be the mise en pratique for the proposed new definition of the kilogra
 Who is responsible for developing the mise en pratique?
 
 What will be the uncertainty with which the new kilogram can be realized in practice?
-
-kilogram can be realized in practice?
 
 How will the new kilogram be disseminated?
 
@@ -223,6 +221,8 @@ kilogram to the smallest practical uncertainty. The CCM working group on changes
 
 ### 4.2.3 What will be the uncertainty with which the new
 
+kilogram can be realized in practice?
+
 This depends on the results of experiments that are still under way. If the minimum conditions recommended by the CCM can be achieved, then there should be no transitional problems when the redefinition takes effect [11, 12]. After that, one would expect the uncertainty of the realization to decrease with time as experiments are improved.
 
 ### 4.2.4 Does every NMI need to construct a watt balance
@@ -232,6 +232,16 @@ or a crystal of 28Si?
 The answer to this question is no. At present, both the watt balance approach and the silicon crystal approach to a realization of a future definition of the kilogram are relatively costly, time consuming and metrologically demanding. The kilogram can be disseminated from any recognized source that realizes the definition of the kilogram. This will not change. For example, the BIPM plans to continue to disseminate the kilogram to its Member States whether or not the BIPM watt balance is operational at the time of the redefinition. The BIPM plans to rely on a weighted average of the realizations available at the time of the redefinition. However, a detailed dissemination scheme has not yet been defined because many experiments that have the potential to realize the new definition are still under development. Any NMI wanting to disseminate the kilogram directly from its own realization of the new definition, such as
 
 (2) Of interest to the readership of the OIML Bulletin is the fact that the Chair of WG-SI kg is currently a member of the CIML Presidential Council, and a member of the WG-SI kg is currently the contact person for the Secretariat of OIML TC 9/SC 3. This Secretariat has technical responsibility for both R 111-1 and D 28.
+
+The redefinition of the kilogram in terms of a fundamental constant of physics is still a work in progress. The BIPM has centralized much of the important information on progress towards a new SI at a publicly accessible URL [1]. The site is, of course, kept current. The redefinition of the kilogram, when it occurs, will take the needs of legal metrology into account (e.g. discussion in Section 4.2.1) so that any impact will be minimal. Nevertheless, it is important for the legal metrology community to be aware of the efforts underway and to contribute as it sees fit to this enterprise.
+
+## Appendix: mass metrology, legal metrology and the new kelvin
+
+OIML R 111-1 specifies many temperature measurements. These are needed in calculations of air density (for buoyancy corrections) and of water density (for density determinations of weight pieces). As Section 3 of R 111-1 explicitly states, the temperature in kelvin or in Celsius referred to is derived from the International Temperature Scale of 1990 (ITS-90). This is generally true for all temperature measurements required by mass metrologists. The ITS-90 is a conventional scale which is a very close approximation to “thermodynamic temperature”. The advantage of the ITS-90 is that temperatures defined on this scale can be efficiently disseminated with high precision and reproducibility(3) .
+
+Continued use of the ITS-90 is independent of the redefinition of the kelvin [14], which is the SI base unit of thermodynamic temperature. Therefore legal metrology should be unaffected by the redefinition of the SI kelvin.
+
+(3) In 1995 the directors of the PTB and the BIPM published an article which acknowledged that “in many fields where precise metrology is applied, for example, in industry, the uniformity and reproducibility of measurements are of greater immediate interest than compatibility with the SI” [15].
 
 ## References
 
@@ -272,11 +282,3 @@ http://www.bipm.org/wg/CCT/TGSI/Allowed/Documents/Report_to_CIPM_2.pdf
 [15] D. Kind and T. Quinn, T. IEEE Trans. Instrum.
 
 Meas.44, 1995, pp.85–89 its own watt balance, will presumably be constrained by the rules of the CIPM MRA for the international acceptance of its calibration and measurement capabilities. The BIPM will be under similar constraints. Conclusion – What will be the effect on legal metrology?
-
-The redefinition of the kilogram in terms of a fundamental constant of physics is still a work in progress. The BIPM has centralized much of the important information on progress towards a new SI at a publicly accessible URL [1]. The site is, of course, kept current. The redefinition of the kilogram, when it occurs, will take the needs of legal metrology into account (e.g. discussion in Section 4.2.1) so that any impact will be minimal. Nevertheless, it is important for the legal metrology community to be aware of the efforts underway and to contribute as it sees fit to this enterprise.
-
-Appendix: mass metrology, legal metrology and the new kelvin OIML R 111-1 specifies many temperature measurements. These are needed in calculations of air density (for buoyancy corrections) and of water density (for density determinations of weight pieces). As Section 3 of R 111-1 explicitly states, the temperature in kelvin or in Celsius referred to is derived from the International Temperature Scale of 1990 (ITS-90). This is generally true for all temperature measurements required by mass metrologists. The ITS-90 is a conventional scale which is a very close approximation to “thermodynamic temperature”. The advantage of the ITS-90 is that temperatures defined on this scale can be efficiently disseminated with high precision and reproducibility(3) .
-
-Continued use of the ITS-90 is independent of the redefinition of the kelvin [14], which is the SI base unit of thermodynamic temperature. Therefore legal metrology should be unaffected by the redefinition of the SI kelvin.
-
-(3) In 1995 the directors of the PTB and the BIPM published an article which acknowledged that “in many fields where precise metrology is applied, for example, in industry, the uniformity and reproducibility of measurements are of greater immediate interest than compatibility with the SI” [15].

@@ -2,9 +2,9 @@
 pubid: OIML Bulletin 2011-02-05
 issue: 2011/02
 seq: 5
-title: Legal metrology in the Inter-American Metrology System (SIM) - Marcos J. H.
-  Senna
-authors: []
+title: Legal metrology in the Inter-American Metrology System (SIM)
+authors:
+- Marcos J. H. Senna
 lang: en
 section: evolutions
 kind: article
@@ -49,8 +49,6 @@ series_continuation: false
 
 ## Introduction
 
-INFRASTRUCTURES Legal metrology in the Inter-American Metrology System (SIM) MARCOS J. H. SENNA Chairman of the SIM Legal Metrology Working Group
-
 ## Conclusions
 
 Organized in five subregions (Noramet, Carimet, Camet, Andimet and Suramet), SIM is comprised of the National Metrology Institutes from 34 countries in the Americas.
@@ -63,9 +61,13 @@ Following these guidelines, a regular program of training courses has been imple
 
 The major sources of financial support for the activities of the SIM LMWG have been the OAS Project and certain agencies and organizations, including FINEP (the Brazilian Innovation Agency), the German Ministry of Cooperation (managed by PTB Q5), and CROSQ (the Regional Organization for Standards and Quality of the Caribbean Community).
 
-Objectives The main goal of the training courses and associated events was to provide a reference on how to implement legal metrological control activities, including the legal control of measuring instruments and the legal control of the quantity in prepackages. The contents of the courses were usually based on OIML Recommendations, which are model regulations that provide an agreed upon basis for the establishment of national legislation on legal metrology matters. Training courses usually include topics such as terminology, metrological requirements, technical requirements, methods and equipment for testing and verifying the conformity to requirements.
+## Objectives
 
-Results Table 1 shows the details of the events held from March 2008 to December 2010. At least four events are scheduled to take place in 2011.
+The main goal of the training courses and associated events was to provide a reference on how to implement legal metrological control activities, including the legal control of measuring instruments and the legal control of the quantity in prepackages. The contents of the courses were usually based on OIML Recommendations, which are model regulations that provide an agreed upon basis for the establishment of national legislation on legal metrology matters. Training courses usually include topics such as terminology, metrological requirements, technical requirements, methods and equipment for testing and verifying the conformity to requirements.
+
+## Results
+
+Table 1 shows the details of the events held from March 2008 to December 2010. At least four events are scheduled to take place in 2011.
 
 The instructors and speakers for the events came from CENAM (Mexico), PTB (Germany), INTI (Argentina) and INMETRO (Brazil).
 

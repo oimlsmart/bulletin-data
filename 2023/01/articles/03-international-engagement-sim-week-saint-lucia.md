@@ -40,9 +40,6 @@ BIML Director
 
 ![](../figures/fig-p016-01.png)
 
-Anthony Donnellan delivering his presentation.
-Photo: Saint Lucia Bureau of Standards
-
 The BIML Director, Anthony Donnellan, was delighted to accept the invitation from Sistema Interamericano de Metrología (SIM) to the SIM Week comprising of the General Assembly and other technical discussions from 31 October to 4 November 2022 in Saint Lucia.
 
 The General Assembly and break-out sessions enabled the OIML, represented by the BIML Director to have deep and engaging discussions with most SIM member countries and a number of SIM economies who are actively working to accede to the OIML Convention to become a full Member State of the OIML.
@@ -50,6 +47,9 @@ The General Assembly and break-out sessions enabled the OIML, represented by the
 The SIM Steering Council was delighted that the OIML could be present at the SIM Week in 2022 in person. In recognition of the effort made by the OIML to participate, the SIM Steering Council seized upon the opportunity to have a dedicated separate session with the BIML Director to discuss a diverse array of subjects related to international legal metrology, to discuss ways of forging better and deeper collaborative relationships, and to enhance the integration of the work of the OIML and legal metrology in all SIM member economies. This was in addition to the presentation which was given by the BIML Director at the SIM General Assembly itself.
 
 As the SIM Week in 2022 was held in Saint Lucia it also permitted the BIML Director to publicly congratulate Saint Lucia and to welcome the OIML’s newest member. It also facilitated the discussion of a number of strategic and operational matters that were of importance to Saint Lucia and the Saint Lucia Bureau of Standards (SLBS).
+
+Anthony Donnellan delivering his presentation.
+Photo: Saint Lucia Bureau of Standards
 
 In addition to all of the above, participation also permitted the BIML Director to directly and publicly acknowledge the excellent work of the Co-operative Republic of Guyana in implementing and enforcing their legal metrology framework and the progress that has been made in Guyana by the Guyana National Bureau of Standards (GNBS) with regard to protecting consumers and developing new and innovative ways of ensuring a robust and rigorous legal metrology framework. This acknowledgement and recognition built upon Guyana receiving the OIML CEEMS award at the 57th CIML Meeting.
 

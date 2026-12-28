@@ -4,7 +4,9 @@ issue: 2007/04
 seq: 9
 title: 'R 60 and R 76 Declarations of Mutual Confidence (DoMC): Third R 60/R 76 CPR
   Meeting Régine Gaucher'
-authors: []
+authors:
+- Régine Gaucher
+- Maa Project Leader
 lang: en
 section: update
 kind: news
@@ -29,9 +31,11 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-MAA IMPLEMENTATION R 60 and R 76 Declarations of Mutual Confidence (DoMC) Third R 60/R 76 CPR Meeting Tsukuba, Japan 6–7 June 2007 RÉGINE GAUCHER, MAA Project Leader, BIML
+The R 60/R 76 Committee on Participation Review (CPR) held its third meeting on 6-7 June 2007 in Tsukuba, Japan.
 
 Nineteen CPR Members attended, including the provisional representatives from new potential participating countries. The main purpose of the meeting was to examine the new candidacies received for participating in the first two DoMCs and in particular:
+
+the application files submitted;
 
 the accreditation assessment reports; and any additional national requirements requested to be included in the DoMCs.
 
@@ -46,10 +50,6 @@ the requirements for issuing OIML MAA Certificates before the respective DoMC is
 ## 1 Examination of new candidacies
 
 for participation The CPR reviewed the application files of those countries wishing to sign the R 60 and/or R 76 DoMCs as Issuing Participants and, based on this review, decided on the peer assessments to be conducted. For reasons of confidentiality, none of the new potential Issuing Participants can be identified by name outside of the CPR until formally accepted by the other Participants.
-
-the application files submitted;
-
-The R 60/R 76 Committee on Participation Review (CPR) held its third meeting on 6-7 June 2007 in Tsukuba, Japan.
 
 CPR Members’ proposals for new Participants were recorded in two reports (R 60 CPR Report/R 76 CPR Report) which will be circulated among all the Participants in the relevant DoMCs for final acceptance. Considering the timetable necessary for completing this formal acceptance, it is expected that the R 60 and R 76 DoMCs will be revised before the end of 2007 to include the new Participants.
 

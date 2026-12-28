@@ -84,8 +84,6 @@ TSUYOSHI MATSUMOTO³
 
 ## 1 Introduction
 
-The metrological control system of prepackaged goods aims to protect consumers regarding the net quantity of products, and also helps international trade of prepackaged goods through maintaining confidence in the goods. Controlling prepackaged goods is not only a legal requirement for the packers, but it also helps consumers by enabling informed decisions to be made when purchasing prepackaged products based on the reliability of the declared net quantity. Therefore, governments, businesses, and consumers should work together to improve the metrological control system on prepackaged goods. ■
-
 According to OIML R 87 *Quantity of product in prepackages*, a prepackaged product (also called prepackaged goods) is defined as:
 
 > *A single item for presentation as such to a consumer, consisting of a product and its packing material, made up before being offered for sale and in which the quantity of the product has a predetermined value, whether the packing material encloses the product completely or only partially, but in any case in such a way that the actual quantity of product cannot be altered without the packing material either being opened or undergoing a perceptible modification [1].*
@@ -124,6 +122,8 @@ Figure 3: Consumer perception for purchasing packaged foods considering sustaina
 
 Figure 4: Example of prepackaged goods control with market surveillance
 
+Prepackaged goods are considered to provide confidence in availability due to their long shelf-life, and high quality at a relatively reasonable price guaranteed by the manufacturer. These positive factors will potentially lead to the growth of the prepackaged goods market. For instance, prepackaged foods such as frozen food, canned food, cereals, instant noodles, and others which are sealed in a box, bag, can or another container, are easily transported to the global marketplace and can be stored over a sufficiently long period of time. For environmental issues, consumers can also make purchases that best align with their values such as a preference for green and sustainable products.
+
 However, although 40 percent of consumers care about sustainability, only 3–15 percent actually act on their intentions by purchasing prepackaged goods including foods which are considered to be sustainable (Figure 3). One reason of this behavior is the fact that consumers generally have insufficient information about the available sustainable options when they purchase prepackaged goods. In addition, they do not necessarily trust the sustainability claims provided by the manufacturer when they select the foods.
 
 However, in local and international trading, some prepackaged goods are often rejected due to a non-conformity in the indicated net quantity. This is referred to as “short weight”, where the actual net content is below the predetermined amount (declared net content minus an allowance), which leads to a non-conformity with the labelling. The main reasons for this are the limitations of government resources to control a wide range of prepackaged goods produced by a large number of packers operating both domestically and internationally. Hence, legal metrology authorities play a key role to control and regulate prepackaged goods in term of conformity with the quantity requirements. The scheme for regulating prepackaged goods around the world is generally based on relevant domestic and international standards which are represented by OIML R 87 *Quantity of product in prepackages* [1] and OIML R 79 *Labeling requirements for prepackages* [5]. It is clear that regulations, or the development of a legal metrological control for prepackaged goods, aim not only at increasing consumer protection but also at establishing fair trade among the operators in the economy and the provision of value-added products [6, 7].
@@ -133,8 +133,6 @@ However, in local and international trading, some prepackaged goods are often re
 Legal metrological control systems for prepackaged goods employed by the economies within the Asia-Pacific Region are mostly based on the 2004 edition of OIML R 87. Some are aligned with the 2016 edition.
 
 In order to ensure that prepackaged goods are aligned with the technical regulations (both labelling and quantity requirements), most legal metrology authorities within the Asia-Pacific Region conduct market surveillance (Figure 4). Metrological supervision of prepackaged goods is a control exercised over the manufactures or packers, and is performed in order to check the correctness of the net quantities contained in prepackages based on the laws and regulations on metrology [8, 9]. Traditional metrological supervision is conducted based on both complaints from consumers and regular inspections in the market. Prepackaged goods are also inspected by inspectors at warehouses, factories, wholesalers, and retailers. If a non-conformity is found among the inspected products, the inspectors may trace back to the manufacturer or packer. In some cases of imported goods, the associated legal metrology authorities take collaborative action with the customs authority in order to control the prepackaged goods under cross border issues.
-
-Prepackaged goods are considered to provide confidence in availability due to their long shelf-life, and high quality at a relatively reasonable price guaranteed by the manufacturer. These positive factors will potentially lead to the growth of the prepackaged goods market. For instance, prepackaged foods such as frozen food, canned food, cereals, instant noodles, and others which are sealed in a box, bag, can or another container, are easily transported to the global marketplace and can be stored over a sufficiently long period of time. For environmental issues, consumers can also make purchases that best align with their values such as a preference for green and sustainable products.
 
 In the economies in this Region, there is not much statistical information related to the outcomes of inspection of prepackaged goods. However, major non-conformities are associated with either the labelling requirement in terms of the font size of the quantity indication, or a short weight below the declared net quantity. Two general actions are carried out by the legal metrology authorities:
 
@@ -196,6 +194,8 @@ Indonesia also has concerns in promoting prepackaged goods to increase consumer 
 
 Figure 6: Examples of educational material on prepackaged goods in Indonesia
 
+## 5 Asia-Pacific Legal Metrology Forum’s strategies under the *Working Group on Goods Packaged by Measure*
+
 Vast quantities of goods are traded in the form of prepackages and accordingly, their metrological control becomes an essential part of a viable control system for the economies within the APLMF. This Forum, through its *Working Group on Goods Packaged by Measure*, has strategies for promoting the harmonization, uniform interpretation and implementation of the legal metrological requirements for the quantities of products in prepackages including labelling requirements and production systems. These strategies are summarized below:
 
 i) facilitation of the removal of technical barriers to trade through harmonization of the requirements for prepackaged goods;
@@ -208,9 +208,9 @@ iv) collaboration for delivering the necessary information on prepackaged goods 
 
 The APLMF *Working Group on Goods Packaged by Measure* has conducted many training courses in this field (Figure 7). It is also developing an e-Learning module based on OIML R 87 and R 79. The contents of this e-Learning module were drawn from practical training experiences, including textbooks. The module is developed to be used by the APLMF economies for conducting online training courses and/or allowing self-learning to refresh the competencies of the legal metrology authorities.
 
-## 5 Asia-Pacific Legal Metrology Forum’s strategies under the *Working Group on Goods Packaged by Measure*
-
 ## 6 Closing remarks
+
+The metrological control system of prepackaged goods aims to protect consumers regarding the net quantity of products, and also helps international trade of prepackaged goods through maintaining confidence in the goods. Controlling prepackaged goods is not only a legal requirement for the packers, but it also helps consumers by enabling informed decisions to be made when purchasing prepackaged products based on the reliability of the declared net quantity. Therefore, governments, businesses, and consumers should work together to improve the metrological control system on prepackaged goods. ■
 
 ## 7 References
 

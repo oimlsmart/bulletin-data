@@ -15,9 +15,13 @@ articles:
 - seq: 1
   pubid: OIML Bulletin 2024-02-01
   slug: metrology-of-light-pollution-on-a-legal-basis-current-and
-  title: 'Metrology of light pollution on a legal basis: Current and future challenges
-    Constantinos A. Bouroussis, Florian Stuker, Peter Blattner'
-  authors: []
+  title: 'LIGHT Metrology of light pollution on a legal basis: Current and future
+    challenges'
+  authors:
+  - Constantinos A. Bouroussis*
+  - Florian Stuker
+  - Peter Blattner
+  - Federal Institute of Metrology Metas
   lang: en
   section: technique
   kind: article
@@ -34,7 +38,10 @@ articles:
   slug: catch-the-motion-measurement-of-pir-sensor-detection-range
   title: 'Catch the motion: measurement of PIR sensor detection range in the sensLAB
     at METAS Sumita Pommerol, Florian Stuker'
-  authors: []
+  authors:
+  - Sumita Pommerol*
+  - Florian Stuker
+  - Federal Institute of Metrology Metas
   lang: en
   section: technique
   kind: article
@@ -49,9 +56,13 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2024-02-03
   slug: phosphorus-recycling-from-sewage-sludge-an-emerging
-  title: 'Phosphorus recycling from sewage sludge: an emerging technology that comes
-    with novel challenges for metrology Lena Märki, Sylvain Bouchet'
-  authors: []
+  title: 'RECYCLING Phosphorus recycling from sewage sludge: an emerging technology
+    that comes with novel challenges for metrology'
+  authors:
+  - Lena Märki
+  - Sylvain Bouchet
+  - Department of Chemistry
+  - Federal Institute of Metrology Metas
   lang: en
   section: technique
   kind: article
@@ -67,7 +78,9 @@ articles:
   pubid: OIML Bulletin 2024-02-04
   slug: accelerating-climate-action-with-iso-standards
   title: Accelerating climate action with ISO standards
-  authors: []
+  authors:
+  - Sergio Mujica
+  - Iso Secretary-General
   lang: en
   section: evolutions
   kind: article
@@ -83,7 +96,9 @@ articles:
   pubid: OIML Bulletin 2024-02-05
   slug: the-crucial-role-of-metrology-for-a-sustainable-future
   title: The crucial role of metrology for a sustainable future
-  authors: []
+  authors:
+  - Khaled M. Ahmed
+  - Kingdom of Saudi Arabia
   lang: en
   section: evolutions
   kind: article
@@ -99,7 +114,11 @@ articles:
   pubid: OIML Bulletin 2024-02-06
   slug: sustainability-what-does-it-mean-to-metrology
   title: Sustainability - What does it mean to metrology
-  authors: []
+  authors:
+  - Pamela Dagg
+  - Director of Legal Metrology
+  - Nsai Principal Scientific Officer
+  - Nsai Legal Metrology Services
   lang: en
   section: evolutions
   kind: article
@@ -116,7 +135,11 @@ articles:
   slug: developing-metrological-competencies-to-streamline
   title: Developing metrological competencies to streamline innovation and promote
     sustainable development in Cuba
-  authors: []
+  authors:
+  - Msc Alejandra Regla Hernández Leonard
+  - National Metrology Research Institute
+  - Scd María Luisa Zamora Rodríguez
+  - Ministry of Science
   lang: en
   section: evolutions
   kind: article
@@ -131,8 +154,9 @@ articles:
 - seq: 8
   pubid: OIML Bulletin 2024-02-08
   slug: metrology-a-tool-to-support-climate-action-robert-wielgosz
-  title: 'Metrology: a tool to support climate action Robert Wielgosz, Anna Cypionka'
-  authors: []
+  title: 'COP 28 UAE Metrology: a tool to support climate action'
+  authors:
+  - Anna Cypionka
   lang: en
   section: evolutions
   kind: article
@@ -213,7 +237,8 @@ articles:
   pubid: OIML Bulletin 2024-02-13
   slug: report-on-the-ninth-oiml-cs-management-committee-meeting
   title: Report on the Ninth OIML-CS Management Committee meeting
-  authors: []
+  authors:
+  - Paul Dixon
   lang: en
   section: update
   kind: news

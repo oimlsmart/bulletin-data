@@ -286,11 +286,21 @@ source_pdf: oiml_bulletin_jan_2013.pdf
 series_continuation: false
 ---
 
+Roman Schwartz, Philippe Richard, Charles Ehrlich, Yukinobu Miki, PTB METAS NIST NMIJ/AIST Germany Switzerland United States Japan
+
+![](../figures/fig-p015-01.png)
+
+![](../figures/fig-p015-02.png)
+
+![](../figures/fig-p015-03.png)
+
+![](../figures/fig-p015-04.png)
+
 ## 1 Introduction
 
 In response to Resolution 1 of the 24th International Conference on Weights and Measures (CGPM) [1], the CIML took a resolution (no. 25) in 2011 [2] encouraging all CIML Members and relevant Technical Committees (TCs) to actively participate in the discussion and provide comments to a respective OIML Working Group, which consisted of the authors of the present article. The results were reported to the CIML which, in turn, approved an OIML statement on the proposed new SI in 2012 (CIML Resolution no. 23) [3].
 
-the proposed new SI is generally supported provided it has a sound, reliable experimental basis. The final According to draft Chapter 2 of the 9th SI brochure [6], the new “explicit-constant” definition of the kilogram would read:
+## The Authors
 
 The intention of this article is to:
 
@@ -308,7 +318,7 @@ redefinition of the kilogram. Any new definition would need to be consistent wit
 
 The uncertainties of all SI electrical units realized directly or indirectly by means of the Josephson and quantum Hall effects together with the SI values of the Josephson and von Klitzing constants KJ and RK would be significantly reduced if the kilogram were redefined so as to be linked to an exact numerical value of the Planck constant h, and if the ampere were to be redefined so as to be linked to an exact numerical value of the elementary charge e.
 
-The kelvin is currently defined in terms of an intrinsic property of water (temperature of the triple point) that, while being an invariant of nature, in practice depends on the purity and isotopic composition UNITS OF MEASUREMENT The proposed new SI and consequences for legal metrology ROMAN SCHWARTZ, PHILIPPE RICHARD, CHARLES EHRLICH AND YUKINOBU MIKI 5 Fig. 1 The seven base units and their relationship in the current SI
+The kelvin is currently defined in terms of an intrinsic property of water (temperature of the triple point) that, while being an invariant of nature, in practice depends on the purity and isotopic composition 5 Fig. 1 The seven base units and their relationship in the current SI
 
 ![](../figures/fig-p006-01.png)
 
@@ -339,6 +349,8 @@ Fix the values of all these constants to an exact number (with zero uncertainty)
 - see Table 2. Using the “explicit-constant” formulation each definition will state explicitly which numerical value it fixes [7].
 
 For example, the second would still be defined in terms of the hyperfine splitting frequency of the ground state of the caesium 133 atom, Dn(133Cs)hfs , but the formulation would be changed into an “explicitconstant” one, where the unit (here the second) would be defined indirectly by specifying explicitly an exact value for Dn(133Cs)hfs (9 192 631 770 hertz). The same would hold for the metre (defined in terms of the speed of light in vacuum c), and the candela (defined in terms fundamental constant symbol proposed exact value unit ground state hyperfine splitting Dv(133Cs)hfs 9 192 631 770 hertz frequency of the caesium 133 atom speed of light in vacuum c 299 792 458 metre per second Planck constant h 6.626 06X × 10-34 joule second elementary charge e 1.602 17X × 10-19 coulomb Boltzmann constant k 1.380 6X × 10-23 joule per kelvin Avogadro constant NA 6.022 14X × 10-23 reciprocal mole luminous efficacy of monochromatic radiation Kcd 683 lumen per watt of frequency 540 × 1012 Hz Table 2 The International System of Units, the SI, will be the system of units in which seven fundamental or atomic constants are fixed, where the symbol X represents one or more additional digits to be added to the numerical values of h, e, k, and NA, using values based on the most recent CODATA adjustment.
+
+7 of the luminous efficacy Kcd of monochromatic radiation of frequency 540 THz).
 
 The new “explicit-constant” definition for the kilogram and its consequences are described in chapter 4.
 
@@ -402,10 +414,6 @@ The above CCM recommendations, especially the first three, have not yet been met
 
 In response to Resolution 1 of the CGPM, the CIML took Resolution no. 25 at its 43rd Meeting in 2011 [2] that “encourages all its Members and relevant Technical Committees, in particular TC 2, TC 9, TC 9/SC 3 and TC 11, to actively participate in the discussion and provide comments to the ad-hoc OIML Working Group “New SI”...”.
 
-In response to Resolution 1 of the CGPM (2011) the following statement on the proposed “New SI” was approved by the CIML at its 47th meeting in 2012 (Resolution no. 23) [3]:
-
-The OIML supports the CGPM’s intention to revise the SI in order that it will continue to meet the needs of science, technology, and commerce in the 21st century. From the inquiry amongst the OIML Technical Committees TC 2, TC 9, TC9/SC 3 and TC 11, and the CIML Members, it is concluded that the new SI definitions are considered to have little to no impact on routine measurements of time, length, luminous intensity, electric current, temperature, amount of substance, and related derived SI quantities.
-
 Based on this resolution an inquiry was carried out amongst all CIML Members and also the OIML Technical Committees TC 2 Units of measurement, TC 9 Mass and density, TC 9/SC 3 Weights and TC 11 Temperature in order to explore in more detail the possible practical consequences of a revised SI in general, and a redefined kilogram in particular, with the aim to provide an official statement on the proposed revision of the SI to the CGPM in October 2012 [3].
 
 The responses received from the Technical Committees and some CIML Members are summarized in the following.
@@ -416,13 +424,13 @@ General comments related to the new SI were received from TC 2, TC 9, TC9/SC3 an
 
 They indicate that:
 
+the proposed new SI is generally supported provided it has a sound, reliable experimental basis. The final According to draft Chapter 2 of the 9th SI brochure [6], the new “explicit-constant” definition of the kilogram would read:
+
 Fig. 6 Measurement results for the Avogadro constant NA with standard uncertainties (k = 1), represented as relative deviations from the CODATA 2006 value (NA = 6.02214179(30) × 1023 mol -1). The results for Planck’s constant, h, (watt balance) and for KJ (voltage balance) have been converted by means of the CODATA 2006 constants.
 
 Explanations: “NPL-07-h”, for instance, means: NPL’s result in 2007 for a measurement of h. WGAC: CCM Working Group Avogadro Constant, IAC: International Avogadro Coordination. Currently, the three results with the smallest uncertainties are: (1) NIST-07-h (ur = 3.6 · 10-8), (2) IAC-10-NA (ur = 3.0 · 10-8) and (3) NRC-12-h (ur = 6.5 · 10-8)
 
 ![](../figures/fig-p011-01.png)
-
-would be the risk that accredited calibration laboratories would no longer be able to calibrate class E1 weights according to OIML R 111:2004.
 
 ### 5.2 Impact on mass measurement
 
@@ -432,15 +440,17 @@ the continuity and accuracy of mass measurements, the traceability of mass measu
 
 As to the continuity and accuracy it was stated that from the OIML and from a practical metrology point of view the new definition of the kilogram can only be accepted if the 2010 CCM conditions are met and if a sufficient number of independent realizations of the definition (XRCD method with silicon-28 spheres or watt balances) will be simultaneously available and decision is to be made by the CGPM considering all experimental data and the benefits of a revised SI, the new SI definitions will most likely have no impact on routine measurements of time, length, luminous intensity, electric current, temperature, amount of substance, and derived quantities, the biggest potential impact may be on high accuracy mass measurements. These comments are in line with recent publications [14, 15, 16], there is still work to be done to inform and educate the legal metrology community, manufacturers, testing laboratories and end users about the changes and ensure that a new SI will remain understandable to all those who need to use it. This is in line with CGPM Resolution 1 (2011) which itself invites “the CIPM to continue its work towards improved formulations for the definitions of the SI base units in terms of fundamental constants, having as far as possible a more easily understandable description for users in general, consistent with scientific rigour and clarity”.
 
-As for the traceability of mass measurements it was pointed out that OIML Document D 2 [19], ISO 17025 [20] in general and OIML Recommendation R 111 [17] in particular require traceability of measurements under legal control to be traceable to SI units. R 111 defines E1 weights as weights intended to ensure traceability between national mass standards, with values derived from the IPK [17]. This language in R 111 would need to be revised under a new SI to indicate that E1 weights will be traceable to the new SI definition of the kilogram and not the IPK. It is considered important that under a new SI, weights according to OIML R 111 remain traceable to the SI, and that there is no confusion possible between any new definition of the unit of mass and the “conventional mass” (or “conventional value of mass”) as defined in OIML D 28 [21] for practical reasons.
+A thorough examination of the realization, dissemination chain and uncertainty propagation for the redefined kilogram shows that [14, 16]:
 
 if the above CCM recommendations are closely observed and met, no serious changes in the calibration chain of mass standards will occur, even if the CCM recommendations are met, the uncertainty values in the “calibration and measurement capabilities” (CMCs) of NMIs will increase by up to a factor of 2 (see Figure 7), and if the CCM recommendations were not met, mass standards of high accuracy with a relative uncertainty smaller than or equal to 5 · 10-8, as presently offered by NMIs, would no longer be available, and there Fig. 7 Calibration and Measurement Capabilities (CMCs) for mass standards in the range from 10 g to 100 kg of eight selected NMIs [18] compared with different uncertainty limits for the realization of a redefined kilogram (blue and red marked range) [14], relative standard uncertainties of primary density standards (see pointer “Density”), reference standards of class E1 calibration laboratories (see range indicated), and for class E1 weights themselves (see pointer “Class E1”). The blue marked range indicates the relative standard uncertainty required by the CCM for the best realization of the new kilogram (XRCD or watt balance method). The red marked range indicates the relative standard uncertainties that can best be reached after the redefinition of the kilogram, if the CCM conditions were met.
 
 ![](../figures/fig-p012-01.png)
 
-TC 3/SC 9 rejects any concept of a non-SI “practical mass”, be it a “conventional value of the kilogram” or maintained. The ideal situation would be reached if the present uncertainty for the calibration and measurement capabilities of mass standards at the highest accuracy level (see Figure 7) remains the same before and after the redefinition of the kilogram. This being said, a slight increase of the measurement uncertainty for mass calibrations at the highest accuracy level would be acceptable in exchange for the expected better long term stability of the kilogram.
+would be the risk that accredited calibration laboratories would no longer be able to calibrate class E1 weights according to OIML R 111:2004.
 
-A thorough examination of the realization, dissemination chain and uncertainty propagation for the redefined kilogram shows that [14, 16]:
+As for the traceability of mass measurements it was pointed out that OIML Document D 2 [19], ISO 17025 [20] in general and OIML Recommendation R 111 [17] in particular require traceability of measurements under legal control to be traceable to SI units. R 111 defines E1 weights as weights intended to ensure traceability between national mass standards, with values derived from the IPK [17]. This language in R 111 would need to be revised under a new SI to indicate that E1 weights will be traceable to the new SI definition of the kilogram and not the IPK. It is considered important that under a new SI, weights according to OIML R 111 remain traceable to the SI, and that there is no confusion possible between any new definition of the unit of mass and the “conventional mass” (or “conventional value of mass”) as defined in OIML D 28 [21] for practical reasons.
+
+TC 3/SC 9 rejects any concept of a non-SI “practical mass”, be it a “conventional value of the kilogram” or maintained. The ideal situation would be reached if the present uncertainty for the calibration and measurement capabilities of mass standards at the highest accuracy level (see Figure 7) remains the same before and after the redefinition of the kilogram. This being said, a slight increase of the measurement uncertainty for mass calibrations at the highest accuracy level would be acceptable in exchange for the expected better long term stability of the kilogram.
 
 As to the practical realization and dissemination of the new kilogram it is emphasized that there is a need for a mise en pratique (see chapter 2), where, because of the expected impact on routine mass measurements, the CCM should continue to consult and engage with the OIML during the development process.
 
@@ -449,6 +459,8 @@ As to the present uncertainties specified in R 111 for high-precision weights th
 Here it must be responded that the current definition of the kilogram has up to now never suffered from any limitations due to a possible drift of the IPK (see Figure 8). It has quite successfully guaranteed up to now, that - all over the world - high-precision mass standards and weights of OIML accuracy classes E1 and E2 are calibrated and used in the global market without any problems, the CMCs (see Figure 7) being the basis. To estimate “more realistic uncertainties” is not possible without respective experimental data which are unavailable.
 
 Figure 8 shows the long-term mass changes of platinum-iridium kilogram prototypes since 1889. This is contrasted with the values for h resulting from the CODATA adjustments since 1998 [9,16]. The CODATA values jump within four years by up to 1 · 10-7 which is a factor two worse than the assumed (“hidden”) instability of the IPK during the past hundred years. These jumps are due to the very active experimental work on the determination of h which is ongoing across the globe. It is obvious that jumps of such an order must be avoided if at all possible for mass calibrations, because of the consequences for high-precision mass standards and E1 weights which would have to be corrected on the calibration certificates from mass calibration laboratories.
+
+In summary it is concluded that the redefinition of the kilogram is still considered critical by the legal metrology community in the field of mass, mainly due to a possible negative impact on high-accuracy mass measurements, if the kilogram is redefined without a close observation of the respective recommendations set up by the CCM.
 
 ### 5.3 Impact on temperature measurement
 
@@ -476,8 +488,6 @@ Consequently, there will be no change of the assigned value of TTPW for the fore
 
 However, the ITS-90 will no longer be the only practical option for temperature measurement. The most immediate and beneficial consequence of the change is for temperatures above ~1 000 °C where primary thermometers may offer users a lower thermodynamic uncertainty than is currently available with ITS-90. Therefore, the mise en pratique for the kelvin will be expanded to describe recognized primary methods for measuring thermodynamic temperature, and the sources of uncertainty associated with the measurements [26].
 
-In summary it is concluded that the redefinition of the kilogram is still considered critical by the legal metrology community in the field of mass, mainly due to a possible negative impact on high-accuracy mass measurements, if the kilogram is redefined without a close observation of the respective recommendations set up by the CCM.
-
 In summary it is concluded that the legal metrology community in the field of thermometry welcomes the proposal for a new SI and seems to be well prepared for the new definition of the temperature unit kelvin.
 
 ### 5.4 Impact on the measurement of other SI
@@ -490,6 +500,10 @@ The OIML, via the TC 2 Secretariat, will continue to cooperate with the Consulta
 
 ## 6 Summary and OIML statement
 
+In response to Resolution 1 of the CGPM (2011) the following statement on the proposed “New SI” was approved by the CIML at its 47th meeting in 2012 (Resolution no. 23) [3]:
+
+The OIML supports the CGPM’s intention to revise the SI in order that it will continue to meet the needs of science, technology, and commerce in the 21st century. From the inquiry amongst the OIML Technical Committees TC 2, TC 9, TC9/SC 3 and TC 11, and the CIML Members, it is concluded that the new SI definitions are considered to have little to no impact on routine measurements of time, length, luminous intensity, electric current, temperature, amount of substance, and related derived SI quantities.
+
 14 A potential impact may be on accurate mass measurements using class E weights according to OIML R 111. The OIML considers the careful adherence to the 2010 recommendations of the CCM as fundamental for the redefinition of the kilogram in order to avoid potential negative impacts on routine mass measurements.
 
 The OIML supports the intention of the CGPM to further improve formulations for the definitions of the SI base units so that the new SI remains understandable to all those who need it. Finally it should be mentioned that, on the basis of Resolution 1 of the CGPM (2011) [1], members of “user communities” and the “general public”, for instance, CIML Members, OIML Corresponding Members and representatives of OIML liaison organizations, may submit comments directly to the BIPM.
@@ -497,18 +511,6 @@ The OIML supports the intention of the CGPM to further improve formulations for 
 ## 7 Acknowledgement
 
 The support and valuable input of several CIML Members and the chairpersons of Technical Committees, especially Richard Goblirsch (TC 2), John Barton (TC 9), Michael Borys (TC 9/SC 3) and Joachim Fischer (TC 11) is highly appreciated. - seems to be reluctant to accept the new definition, because the consequence will be that the new “molar mass constant” will no longer be exactly 1, and it will have an uncertainty.
-
-The Authors Roman Schwartz, Philippe Richard, Charles Ehrlich, Yukinobu Miki, PTB METAS NIST NMIJ/AIST Germany Switzerland United States Japan
-
-![](../figures/fig-p015-01.png)
-
-![](../figures/fig-p015-02.png)
-
-![](../figures/fig-p015-03.png)
-
-![](../figures/fig-p015-04.png)
-
-7 of the luminous efficacy Kcd of monochromatic radiation of frequency 540 THz).
 
 ## 8 References
 

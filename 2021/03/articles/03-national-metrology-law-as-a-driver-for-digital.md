@@ -74,15 +74,13 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
-
-## 7 References
-
 S. Golubev A. Kuzin Federal Agency on Technical Regulating and Metrology (Rosstandart)
 
 ![](../figures/fig-p027-01.png)
 
 ![](../figures/fig-p027-02.png)
+
+## OIML-PTB WEBINAR DIGITAL TRANSFORMATION IN LEGAL METROLOGY
 
 ## 5 MAY 2021
 
@@ -120,7 +118,7 @@ definition of type approval procedures;
 
 certification of reference materials.
 
-In the Russian Federation, legal metrology is mainly based on the verification procedure of measuring instruments. Now this procedure is in many ways close to the traditional understanding of calibration. Usually, the result is not only a conclusion as to the suitability or unsuitability of the measuring instrument, but also DIGITAL TRANSFORMATION National metrology law as a driver for digital transformation S. GOLUBEV, A. KUZIN Federal Agency on Technical Regulating and Metrology (Rosstandart) 21
+In the Russian Federation, legal metrology is mainly based on the verification procedure of measuring instruments. Now this procedure is in many ways close to the traditional understanding of calibration. Usually, the result is not only a conclusion as to the suitability or unsuitability of the measuring instrument, but also Federal Agency on Technical Regulating and Metrology (Rosstandart) 21
 
 Figure 1 Number of standards and measuring instruments in the Russian Federation Figure 2 Volume of verification data on the platform per year
 
@@ -128,15 +126,11 @@ Figure 1 Number of standards and measuring instruments in the Russian Federation
 
 ![](../figures/fig-p023-02.png)
 
-As practice has shown, the three-step cycle of developing technical legislation in the Russian Federation takes about three years:
-
 information about its performance, e.g. the measurement errors. The transfer of SI units from level to level down to the end user is also largely implemented through a chain of verifications.
 
 Verification is the most widespread task in the field of legal metrology in the Russian Federation. By different estimations, about 50–60 million verifications are carried out in the Russian Federation per year. The task of storing and processing such a large amount of data is very difficult, however, Rosstandart made this decision. Through the information on the verification of measuring instruments, Rosstandart receives data about all measuring instruments used in the field of legal metrology in the Russian Federation (Fig. 1, Fig. 2). At this stage, it is also very important to estimate the required capacity of the technical platform being created. This will play a crucial role in choosing its implementation.
 
 The platform should be capable of processing about 500 verifications from 2000 verification authorities per minute. This means that at peak performance it should be able to process several thousand verifications per minute.
-
-verification authorities;
 
 As this data is often used for legal actions, for example in legal courts, and another important technical issue is that the legal significance of the data on the platform requires, first of all, digital signatures. In the case of verifications, this is the signature of the verification authority. Also, the information must be protected against unauthorized changes, including hacker attacks.
 
@@ -161,6 +155,8 @@ Table 1 Approximate timescale of coordination of the technical platform developm
 Russian Federation Table 1 shows an approximate timescale of the coordination of the technical platform development and the changes in legislation in the Russian Federation.
 
 The technical platform development by the outsourced company was started a short time previously. However, during the testing and implementation of the product received, the federal agency and several organizations revealed the problems mentioned above. In 2019, the technical platform was developed and successfully implemented in the Federal Agency. Shortly afterwards, the platform developed was also integrated by all the participants and stakeholders.
+
+As practice has shown, the three-step cycle of developing technical legislation in the Russian Federation takes about three years:
 
 the first step in the development cycle is to work out the legislative framework with the professional community;
 
@@ -200,6 +196,8 @@ infrastructure There are four key groups of participants in new infrastructure:
 
 federal agency for technical regulation and metrology; national accreditation system;
 
+verification authorities;
+
 manufactures and users of measuring instruments.
 
 The measuring instrument users are not only companies and authorities, but also individuals. This is a very important point, because the key objective of the law on metrology in Russia is, among other things, the protection of citizens. Now, with the help of a mobile application (Fig. 4), if desired anyone can, for example, check the verification of scales in a supermarket, fuel dispensers at gas stations, or the water meter in their house or apartment. Therefore, this project has also had an important social effect.
@@ -225,6 +223,8 @@ Another key benefit is that due to human error, the results of the metrological 
 In addition, the system proposes automated tracking of verification periods.
 
 Lastly, users may analyze the market and locate the most appropriate verification authority.
+
+## 7 References
 
 [1] Lebedeva I.O. Changes in legislation and some updates in the verification unit of FGIS ARSHIN, Glavniy metrolog, 2021, No. 1, p.54.
 

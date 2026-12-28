@@ -12,11 +12,17 @@ source_pdf: oiml_bulletin_jan_2006.pdf
 series_continuation: false
 ---
 
+www.oiml.org
+
+CONFORMITY ASSESSMENT
+
 The OIML Certificate System for Measuring Instruments was introduced in 1991 to facilitate administrative procedures and lower costs associated with the international trade of measuring instruments subject to legal requirements.
 
 The System provides the possibility for a manufacturer to obtain an OIML Certificate and a test report indicating that a given instrument type complies with the requirements of relevant OIML International Recommendations.
 
 Certificates are delivered by OIML Member States that have established one or several Issuing Authorities responsible for processing applications
+
+This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
 
 by manufacturers wishing to have their instrument types certified.
 
@@ -24,23 +30,19 @@ The rules and conditions for the application, issuing and use of OIML Certificat
 
 OIML Certificates are accepted by national metrology services on a voluntary basis, and as the climate for mutual confidence and recognition of test results develops between OIML Members, the OIML Certificate System serves to simplify the type approval process for manufacturers and metrology authorities by eliminating costly duplication of application and test procedures.
 
-This list is classified by Issuing Authority; updated information on these Authorities may be obtained from the BIML.
+For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
 
 Cette liste est classée par Autorité de délivrance; les informations à jour relatives à ces Autorités sont disponibles auprès du BIML.
 
 OIML Recommendation applicable within the System/ Year of publication
 
-Recommandation OIML applicable dans le cadre du Système / Année d'édition
-
-Certified type(s)
-
-Type(s) certifié(s)
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
 R60/2000-NL1-02.02
 
+R60(2000)
+
 Type 0765 (Class C)
+
+Pour chaque catégorie d'instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
 
 Mettler-Toledo Inc., 150 Accurate Way,
 
@@ -48,21 +50,23 @@ Inman, SC 29349, USA
 
 The code (ISO) of the Member State in which the certificate was issued, with the Issuing Authority's serial number in that Member State.
 
-For each instrument category, certificates are numbered in the order of their issue (renumbered annually).
+Year of issue
+
+Recommandation OIML applicable dans le cadre du Système / Année d'édition
+
+Année de délivrance
 
 Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le numéro de série de l'Autorité de Délivrance dans cet État Membre.
 
-Pour chaque catégorie d'instrument, les certificats sont numérotés par ordre de délivrance (cette numérotation est annuelle).
+Certified type(s)
 
-Year of issue
-
-Année de délivrance
+Type(s) certifié(s)
 
 Applicant Demandeur
 
 # Système de Certificats OIML:
 
-Certificats enregistrés 2005.08-2005.10
+## Certificats enregistrés 2005.08-2005.10
 
 Informations à jour (y compris le B 3): www.oiml.org
 
@@ -80,6 +84,34 @@ Les services nationaux de métrologie légale peuvent accepter les certificats s
 
 ## INSTRUMENT CATEGORY
 
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+## INSTRUMENT CATEGORY
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
+CATÉGORIE D'INSTRUMENT
+
 CATÉGORIE D'INSTRUMENT
 
 Automatic catchweighing instruments
@@ -92,7 +124,21 @@ R 51 (1996)
 
 Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
 
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
+Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+
 R051/1996-NL1-2005.01 Rev.1
+
+R051/1996-NL1-2005.02
 
 Type: SV series
 
@@ -100,27 +146,27 @@ Anritsu Industrial Solutions Co. Ltd., 1800 Onna,
 
 Atsugi-shi 243, Kanagawa-Prefecture, Japan
 
-R051/1996-NL1-2005.02
-
 Type: DACS-W-***-**, DACVS-W-***-**N, BC-W-***-**
 
 and DACS-H-***-**
 
 Ishida Co., Ltd., 959-1 Shimomagari, Kurita-Gun,
 
+Ishida Co., Ltd., 959-1 Shimomagari, Kurita-Gun,
+
 Ritto-cho, 520-3026 Shiga, Japan
 
-Issuing Authority / Autorité de délivrance
+Ritto-cho, 520-3026 Shiga, Japan
 
-Physikalisch-Technische Bundesanstalt (PTB),
+Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
 
-Germany
+Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
+
+Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
+
+Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
 
 R051/1996-DE1-2005.04 Automatic Weigh Price Labelling Instrument. Type: CPS Kuchler Electronics GmbH. S.A.M. Headquarters, Klatteweg 4-6, A-9010 Klagenfurt, Austria
-
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
 
 Metrological regulation for load cells
 
@@ -132,7 +178,7 @@ Réglementation métrologique des cellules de pesée
 
 analogique et/ou numérique)
 
-R60(2000)
+Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom
 
 Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom
 
@@ -142,13 +188,17 @@ R060/2000-GB1-2005.06 Stainless steel, compression load cell with digital output
 
 R060/2000-GB1-2005.07 Stainless steel, compression strain gauge load cell Weightron Bilanciai Ltd., Bridge Way (off Broombank Road), Chesterfield Trading Estate, Chesterfield S41 9QJ, United Kingdom
 
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+Issuing Authority / Autorité de délivrance
+
+## Issuing Authority / Autorité de délivrance
 
 R060/2000-NL1-2005.08 Type: HOC Vishay Transducers Celtron/Technologies Inc., Binguan Nan Dao Youyi Road, Hexi District, Tianjin, China
 
 R060/2000-NL1-2005.09 Type: SBC\1R Mettler-Toledo (Changzhou) Precision Instruments Ltd., 5 HuaShanZhong Lu, ChangZhou, JiangSu, China
 
 R060/2000-NL1-2005.10 Type: SK...
+
+R060/2000-NL1-2005.14
 
 Scaime S.A., Z.I. de Juvigny, B.P. 501,
 
@@ -160,8 +210,6 @@ R060/2000-NL1-2005.12 Type: CSI... Precia Molen, BP 106, F-07001 Privas Cedex, F
 
 R060/2000-NL1-2005.13 Type: SWRC... Scaime S.A., Z.I. de Juvigny, B.P. 501, F-74105 Annemasse Cedex, France
 
-R060/2000-NL1-2005.14
-
 Type: PW10
 
 Hottinger Baldwin Messtechnik GmbH,
@@ -170,17 +218,15 @@ Im Tiefen See 45, D-64293 Darmstadt, Germany
 
 R060/2000-NL1-2005.15 Type: SSP1260 Mettler-Toledo (Changzhou) Scale & System Ltd., 111 Changxi Road, Changzhou, Jiangsu 213001, China
 
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
-
 Automatic gravimetric filling instruments
 
 Doseuses pondérales à fonctionnement automatique
 
 R 61 (1996)
 
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
+Physikalisch-Technische Bundesanstalt (PTB),
+
+Germany
 
 R061/2004-DE1-2005.02 Automatic Gravimetric Filling Instrument Type: Bagging Controller Chrotec CHROTECH GmbH, Joseph-Dietzgen-Strasse 12, D-5773 Hennef, Germany
 
@@ -191,10 +237,6 @@ Automatic Gravimetric Filling Instrument. Type: Bagging Controller BMT
 BMT GmbH, Schäferstrasse 34a, D-59174 Kamen,
 
 Germany
-
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
 
 Nonautomatic weighing instruments
 
@@ -214,13 +256,15 @@ BIOSPACE Co., Ltd., #823, Yeoksam 1-dong,
 
 Gangnam-gu, 135-784 Seoul, Korea (R.)
 
-Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom
-
 R076/1992-GB1-2005.01 E1150, and E1250 Avery Weigh-Tronix, Foundry Lane Smethwick B66 2LP, West Midlands, United Kingdom
 
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
 R076/1992-NL1-2005.20
+
+R076/1992-NL1-2005.22
+
+R076/1992-NL1-2005.23
+
+## R076/1992-NL1-2005.25
 
 Type: CL5000 Series
 
@@ -230,8 +274,6 @@ Kangdong-KU, Seoul, Korea (R.)
 
 R076/1992-NL1-2005.21 Type: DC-788 Shanghai Teraoka Electronic Co., Ltd., Tinglin Industry Developmental Zone, Jinshan District, Shanghai 201505, China
 
-R076/1992-NL1-2005.22
-
 Type: ECO
 
 Grupo Epelsa, S.L. or EXA, Ctra. Sta. Cruz de Calafell,
@@ -240,33 +282,21 @@ Grupo Epelsa, S.L. or EXA, Ctra. Sta. Cruz de Calafell,
 
 E-08830 Sant Boi de Llobregat, Barcelona, Spain
 
-R076/1992-NL1-2005.23
-
 Type: IPC, IPC-WP, JC or JC-WP
 
-Ishida Co., Ltd., 959-1 Shimomagari, Kurita-Gun,
-
-Ritto-cho, 520-3026 Shiga, Japan
-
 R076/1992-NL1-2005.24 Type: ULIS Siraga SA, ZI Les Hervaux, BP 14, F-36500 Buzancais France
-
-## R076/1992-NL1-2005.25
 
 Type: D-POS DIBAL S.A., c/ Astintze Kalea, 24, Poligono Industrial Neinver, E-48016 Derio (Bilbao-Vizcaya), Spain
 
 R076/1992-NL1-2005.26 Types: WB-100...MA; WB-110...MA; DC-320MA (STMA) Tanita Corporation (Brand names: Tanita, Rhewa, Wunder), 14-2, 1-Chome, Maeno-cho, Itabashi-ku, 147-8630 Tokyo, Japan
 
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
-
 ## R076/1992-DE1-2005.04
 
-Non-automatic electromechanical baby weighing instruments. Types: M375x1 (multi-interval instrument) / M376x1 (multiple range
-
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
-
 ## R076/1992-DE1-2005.05
+
+## R076/1992-DE1-2005.06
+
+Non-automatic electromechanical baby weighing instruments. Types: M375x1 (multi-interval instrument) / M376x1 (multiple range
 
 Seca GmbH & Co.KG., Hammer Steindamm 9-25 D-22089 Hamburg, Germany
 
@@ -274,17 +304,13 @@ Nonautomatic electromechanical weighing instrument. Types: EC 100, EC 100 E, EC 
 
 Nonautomatic electromechanical weighing instrument. Types: SC(-H)100, SC(-H)200,SC(-H)400, SC(-H)500, SC(-H)800, SC-C
 
-## R076/1992-DE1-2005.06
-
-Automatic level gauges for measuring the level of liquid in fixed storage tanks
-
-Jaugeurs automatiques pour le mesurage des niveaux de liquide dans les réservoirs de stockage fixes
-
 Bizerba GmbH & Co. KG, Wilhelm-Kraut-Straße 65, D-72336 Balingen, Germany
 
 R85(1998)
 
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
+Automatic level gauges for measuring the level of liquid in fixed storage tanks
+
+Jaugeurs automatiques pour le mesurage des niveaux de liquide dans les réservoirs de stockage fixes
 
 ## R085/1998-NL1-2005.10
 
@@ -292,41 +318,27 @@ Automatic level gauge for measuring the level of liquid in fixed storage tanks, 
 
 Enraf B.V., Delftechpark 39, NL-2628 XJ Delft, The Netherlands
 
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
-
 Discontinuous totalizing automatic weighing instruments (Totalizing hopper weighers)
-
-Instruments de pesage totalisateurs discontinus à fonctionnement automatique (Peseuses totalisatrices à trémie)
-
-R107(1997)
-
-## Issuing Authority / Autorité de délivrance
 
 Laboratoire National de Métrologie et d'Essais Certification Instruments de Mesure, France
 
+R107(1997)
+
 ## R107/1997-FR2-2005.01
+
+Instruments de pesage totalisateurs discontinus à fonctionnement automatique (Peseuses totalisatrices à trémie)
 
 Instruments de pesage totalisateurs discontinus à fonctionnement automatique (peseuses totalisatrices à trémie) type Executive+
 
 Janodet SA, 34 rue Debordeaux, F-02200 Soissons, France
 
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
 R107/1997-NL1-2005.01 Type: DisCon Penko Engineering B.V., Wageningselaan 52-54 NL-3903 La Veenendaal, The Netherlands
-
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
 
 ## R107/1997-DE1-2005.01
 
 Discontinuous Totalizing Automatic Weighing Instrument Type: Bulk Controller CHROTEC Chrotech GmbH, Joseph-Dietzgen-Strasse 12, D-5773 Hennef, Germany
 
 R107/1997-DE1-2005.02 Discontinuous Totalizing Automatic Weighing Instrument. Type: Bulk Controller BMT BMT GmbH, Schäferstrasse 34a, D-59174 Kamen, Germany
-
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
 
 Fuel dispensers for motor vehicles
 
@@ -354,15 +366,11 @@ Mercantile & Industrial Development Company Ltd., 39/44 Scheme 6, Road 2, Sion (
 
 MIDCO Flow meter for Fuel Dispensing Pump Mercantile & Industrial Development Company Ltd., 39/44 Scheme 6, Road 2, Sion (East), 400022 Mumbai India
 
-## INSTRUMENT CATEGORY
+## Multi-dimensional measuring instruments
 
-CATÉGORIE D'INSTRUMENT
-
-Multi-dimensional measuring instruments Instruments de mesure multidimensionnels
+Instruments de mesure multidimensionnels
 
 ## R129(2000)
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
 
 ## R129/2000-NL1-2004.03 Rev. 1
 
@@ -370,14 +378,8 @@ Multi-dimensional measuring instrument for measuring dynamical, rectangular, non
 
 Accu-Sort Europe GmbH, Ruhlsdorfer Strasse 95, D-14532 Stahnsdorf, Germany
 
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
-
 ## R129/2000-DE1-2005.01
 
 Vitronic Dr.-Ing. Stein Bildverarbeitungssysteme GmbH, Hasengartenstrasse 14, D-65189 Wiesbaden, Germany
 
-Lists and PDF files of OIML Certificates:
-
-www.oiml.org
-
-CONFORMITY ASSESSMENT
+## Lists and PDF files of OIML Certificates:

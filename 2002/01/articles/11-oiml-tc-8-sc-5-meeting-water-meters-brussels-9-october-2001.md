@@ -49,19 +49,7 @@ Part 3: Test report format It was agreed that this document requires further wor
 
 of 5 September 2002.
 
-- The draft, with any further editing that may be required, would then be sent to the BIML for a CIML postal vote and thereafter for publication if accepted. OIML TC 8/SC 5 Meeting Water Meters Brussels, 9 October 2001 JIM WILLIAMSON, TC 8/SC 5 Secretary
-
-Note: If the Subcommittee requires new work to be carried out on hot water meters and combination meters then it is likely that there will be a need to produce an initial draft (a working document) and for a Working Group to take on the task.
-
-Member States were asked to give some advance consideration to the possibility of its delegates participating in this work, should the need arise.
-
-Secretary of SC 5 Dr. Alan Paton (Flow Centre, NEL, UK) was introduced as the Secretary designate of OIML TC 8/SC 5, due to the retirement of Mr. Williamson in December 2002.
-
-However, Mr. Williamson will continue with his secretarial duties in a transitional period during the coming year, in order to complete the work required on R 49-1, -2 and -3.
-
-Next meeting of OIML TC 8/SC 5 As the outcome of the vote on R 72 Hot water meters and work on combination meters will influence the main future workload of the Subcommittee it was decided not to set a meeting date until that outcome is known. The Secretariat will correspond with members regarding a date and venue for the next meeting.
-
-Member States in a position to offer a venue are invited to contact the Secretary. K Future work of the Subcommittee The opinion of the members was sought regarding the need to update R 72 Hot water meters and on requirements for cold water combination meters (for which there are no existing OIML prescriptions).
+- The draft, with any further editing that may be required, would then be sent to the BIML for a CIML postal vote and thereafter for publication if accepted. Brussels, 9 October 2001 JIM WILLIAMSON, TC 8/SC 5 Secretary
 
 Initially a poll was taken of the delegates to find out which of the countries already had national legislation on hot water meters, with the following results:
 
@@ -82,5 +70,17 @@ Under OIML rules, a postal vote of P-members will be initiated to find out if th
 - Other options.
 
 A similar vote will be taken to ascertain whether there is a need for prescriptions for combination meters.
+
+Note: If the Subcommittee requires new work to be carried out on hot water meters and combination meters then it is likely that there will be a need to produce an initial draft (a working document) and for a Working Group to take on the task.
+
+Member States were asked to give some advance consideration to the possibility of its delegates participating in this work, should the need arise.
+
+Secretary of SC 5 Dr. Alan Paton (Flow Centre, NEL, UK) was introduced as the Secretary designate of OIML TC 8/SC 5, due to the retirement of Mr. Williamson in December 2002.
+
+However, Mr. Williamson will continue with his secretarial duties in a transitional period during the coming year, in order to complete the work required on R 49-1, -2 and -3.
+
+Next meeting of OIML TC 8/SC 5 As the outcome of the vote on R 72 Hot water meters and work on combination meters will influence the main future workload of the Subcommittee it was decided not to set a meeting date until that outcome is known. The Secretariat will correspond with members regarding a date and venue for the next meeting.
+
+Member States in a position to offer a venue are invited to contact the Secretary. K Future work of the Subcommittee The opinion of the members was sought regarding the need to update R 72 Hot water meters and on requirements for cold water combination meters (for which there are no existing OIML prescriptions).
 
 Contact Information MR. JIM WILLIAMSON Secretary, OIML TC 8/SC 5 NEL Flow Centre, East Kilbride Glasgow G75 OQU, Scotland Tel.: +44 (0)1355 272089 Fax: +44 (0)1355 272449 e-mail: jwilliamsn@nel.uk

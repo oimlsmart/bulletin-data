@@ -66,33 +66,11 @@ series_continuation: false
 
 impact or an increase in unfair trade practices, may be the way to obtain additional resources. The use of national surveys is again seen as an important tool for collecting such information, and efforts are currently under way.
 
-## Conclusion
-
 In conclusion, we have provided our perspective on those issues and trends in legal metrology that are considered most likely to lead to significant changes in the future. We have noted that the rapid growth of electronics and computerization will have the largest, and hardest to predict, influence on the state of legal metrology over the next twenty years, as it has during the last thirty years. Means for developing and harmonizing standards more quickly will result.
 
 ![](../figures/fig-p014-01.png)
 
-International Organization of Legal Metrology
-
-## Conclusions
-
-and Report
-
-## 1 Background
-
-## 2 Globalization of economies
-
-## 3 International geopolitical background
-
-## 4 Political evolutions
-
-## 5 Technologies
-
-## 6 Consequences for legal metrology
-
-## 7 Between now and 2020
-
-## 8 Conclusion
+International
 
 OIML Secretariat:
 
@@ -102,7 +80,43 @@ Bureau International de Métrologie Légale 11, rue Turgot - 75009 Paris - Franc
 
 ![](../figures/fig-p015-02.png)
 
+## Conclusion
+
+## Conclusions
+
+and Report
+
 ## 1 Background
+
+## 1 Background
+
+## 2 Globalization of economies
+
+## 2 Globalization of economies
+
+## 3 International geopolitical background
+
+## 3 International geopolitical background
+
+## 4 Political evolutions
+
+## 4 Political evolutions
+
+## 5 Technologies
+
+## 5 Technologies
+
+## 6 Consequences for legal metrology
+
+## 6 Consequences for legal metrology
+
+## 7 Between now and 2020
+
+## 7 Between now and 2020
+
+## 8 Conclusion
+
+## 8 Conclusion
 
 The idea of organizing a Seminar on Legal Metrology in 2020 was put forward in 2001 by Jean-François Magaña, BIML Director. The main objectives were:
 
@@ -110,19 +124,19 @@ The idea of organizing a Seminar on Legal Metrology in 2020 was put forward in 2
 
 - To open the floor to OIML Member States and Corresponding Members, to Regional Legal Metrology Organizations and to manufacturers and users of measuring instruments with a view to sharing experience about the most predictable developments of legal metrology during the next two decades.
 
+OIML Member States have the responsibility for legal metrology in their countries, but they also share the responsibility of the OIML’s success or failure to meet these objectives. Failure in this respect would dramatically affect the national metrology systems. All those who participate in OIML work must consider that the progress of our projects is of common interest. They do not have to leave aside national interests, but they must be highly committed to building an international and global legal metrology system. K seminar 2020 For the full Program, please see page 20 This report contains certain proposals for action on the part of the OIML that are derived from the lectures delivered in Saint-Jean-de-Luz.
+
+These will be considered by the Presidential Council and by the International Committee of Legal Metrology.
+
 The Seminar, held in Saint-Jean-de-Luz (France) on 26–27 September 2002, reviewed the evolutions that legal metrology is facing, and the long term perspectives in which the goals of legal metrology will have to be attained.
 
 The most clear-cut developments that can be observed relate to the fundamental economical, political and technical background of metrology and legal metrology.
-
-## 2 Globalization of economies
 
 The first point that appears clear to all observers is the tendency towards the globalization of economies. The shift from local to national economies started centuries ago, but the worldwide development of this trend has shown such an acceleration over the last twenty years that no activity in any country can be isolated from the influence and competition of the rest of the world.
 
 The development of international trade has allowed commodities and industrial products to circulate throughout the world and although tariff and technical barriers to trade still remain, worldwide competition has become a reality. No industry in any part of the world can ignore what competitors from other countries, even far away, are developing and providing. Barriers to trade are a fallacious protection for industry, because they are a burden for clients who demand the best possible products and services.
 
 The globalization of financial markets and their interconnection using new information technologies results in the development of multinational industrial groups that are able to better develop new products and new technologies, and that are able to allocate their production resources worldwide in the most strategic way. The trend is now that manufacturers of measuring instruments are merging (or have already merged) into large multinational companies. Small manufacturers may still exist when small segments of markets remain, but they mainly adapt components or modules developed and produced by these multinational manufacturers. In the not too distant future, it is likely that all technical progress and all new technologies in measuring instruments will emanate from a limited number of multinational manufacturers and be used worldwide, and very often at a lower cost than traditional technologies. National manufacturers will probably limit their activity to adapting these international products to specific local needs.
-
-## 3 International geopolitical background
 
 It became increasingly apparent that individual countries could not handle the problems raised by this globalization on a stand-alone basis. International organizations were set up to address issues that states could not manage independently and as a result economic and social issues have been addressed (UNDP, UNICEF, UNESCO, FAO, WHO, etc.).
 
@@ -140,8 +154,6 @@ The gap between industrialized countries and developing countries still remains,
 
 increasingly been taken into consideration, and support offered to developing countries is now quite an important issue in each international summit and within all international organizations.
 
-## 4 Political evolutions
-
 Most developed countries have adopted a liberal economic approach whereby the state avoids any unnecessary constraints on the economy and withdraws as few resources as possible from it. The state is then limited to fundamental tasks.
 
 This results in progressively reducing the resources allocated by the state to activities which are deemed to be transferable to the private sector or ones that could conceivably be financed by industry.
@@ -154,8 +166,6 @@ Metrology has to date rarely been considered as a major issue for developing cou
 
 The situation in 2020 will doubtless be that efforts made by the state in the field of metrology in each industrialized country will be significantly less than today, while some potential in metrology will probably exist in what are today developing countries, so long as the development programs are efficient enough.
 
-## 5 Technologies
-
 New technologies have transformed all aspects of the economy and day-to-day life in a major way, and of course they have deeply affected measuring instruments and legal metrology. Industrial products are no longer limited to material artifacts but their value is now largely composed of “intelligence”, thus allowing them to analyze their environment and their interfaces, and to adapt their behavior to these interactions.
 
 Peoples’ consumption of information has considerably increased, and will continue to do so. We are entering a post-industrial civilization in which most of the human production and economic value will come from information delivery and management. Metrology is the fundamental tool for societies in this new context. As far as legal metrology is concerned, the context in 2020 will be quite different from the context we have witnessed over the last years:
@@ -165,8 +175,6 @@ Peoples’ consumption of information has considerably increased, and will conti
 - Instruments and systems will be able to carry out tasks that are presently reserved only for metrology or other specialized bodies: self-verification, selfcalibration, maintenance assistance and adaptation of their behavior to environmental conditions or to measuring conditions. Future instruments and systems may even be able to develop relatively intelligent fraudulent behavior and to prevent such behavior from being detected by legal metrology officials;
 
 - The scope of these measuring systems will be considerably enlarged. They will cover a wide variety of measurements and quantities in nearly all fields of human activity. The integration of measuring devices in global networks, often using the internet, will require legal metrology to address the entirety of these networks.
-
-## 6 Consequences for legal metrology
 
 All these changes will have major consequences for legal metrology at both national and international levels. At national level, legal metrology authorities will have to face up to the new, considerably higher stakes of metrology. They will have to carry out their tasks with limited or partial resources, and still address a wider scope of measurements and advanced technologies.
 
@@ -196,8 +204,6 @@ These regional networks will have to base their activities on mutual internation
 
 The acceleration in the rate of technical progress will also have to be answered by a considerable acceleration of OIML technical work. This is a challenge for our Organization as it is an outstanding challenge for all the standardization bodies. The new information technologies will be widely used by the OIML and new methods of work in the OIML will have to be used.
 
-## 7 Between now and 2020
-
 The metrology community should study these trends and be prepared for these evolutions.
 
 To face the questions raised by the evolutions in technology, the OIML must considerably accelerate its technical work, since the typical period for the evolution of measuring instrument types does not exceed just a few years. The requirements laid down in OIML Recommendations must be as functional as possible so that they do not depend on changing technologies, and when necessary these requirements must be revised very quickly.
@@ -209,9 +215,3 @@ The OIML has not developed a guidance document concerning the fundamental tasks 
 Increasing awareness of metrology and legal metrology is an urgent need, and the OIML must work actively on this issue. It is necessary to raise the awareness of political decision makers in all countries, as well as the awareness of development agencies so that they seriously take metrology into account in their programs. It is also necessary to raise the awareness of the public as to the role of metrology and legal metrology.
 
 Developing mutual confidence and mutual recognitions is also a priority for the OIML. The draft Mutual Acceptance Arrangement which is in progress is only a first step towards an international conformity assessment system. This step must be achieved urgently in order to proceed to the next steps. The final goal is that in 2020, Member States will be able to rely on and participate in the OIML conformity assessment program and take it into account in their legal metrology systems. This will require that Member States strongly commit themselves to developing mutual confidence, not only providing elements to provide confidence to others, but also willing to recognize other Members’ certifications. Mutual confidence and recognition is necessary for all OIML Member States and requires efforts, open-mindedness and a broad sense of common interest.
-
-## 8 Conclusion
-
-OIML Member States have the responsibility for legal metrology in their countries, but they also share the responsibility of the OIML’s success or failure to meet these objectives. Failure in this respect would dramatically affect the national metrology systems. All those who participate in OIML work must consider that the progress of our projects is of common interest. They do not have to leave aside national interests, but they must be highly committed to building an international and global legal metrology system. K seminar 2020 For the full Program, please see page 20 This report contains certain proposals for action on the part of the OIML that are derived from the lectures delivered in Saint-Jean-de-Luz.
-
-These will be considered by the Presidential Council and by the International Committee of Legal Metrology.

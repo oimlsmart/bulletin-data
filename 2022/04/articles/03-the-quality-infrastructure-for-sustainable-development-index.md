@@ -50,8 +50,6 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-## Introduction
-
 e v o l u ti o n s
 
 P l
@@ -70,23 +68,11 @@ y I erit Q Qf o o ts pec s t o A x t ink l i p cil Gs x n e o ( ) DS
 
 Policy
 
-Aspects of S
-
-f SDGs (no explicit link to QI)
-
-e v o l u ti o n s
-
-e v o l u ti o n s
-
-e v o l u ti o n s Table 2: QI4SD Scores for countries in the L group (grey boxes indicate missing data; truncated to the top 20)
-
-e v o l u ti o n s
-
-UNIDO The Quality Infrastructure for Sustainable Development Index – A standardised tool for measuring and tracking the performance of national QI in achieving the SDGs WILLIAM BECKER, JUAN PABLO DAVILA SANCHEZ, HEDVIG NORLÉN AND DAVID TOMLINSON United Nations Industrial Development Organization (UNIDO) All rights reserved: UNIDO, 2022. Quality Infrastructure for Sustainable Development Index Report. United Nations Industrial Development Organisation, Vienna, Austria.
-
 On 25th September 2015, the Member States of the United Nations adopted the 2030 Agenda for Sustainable Development which was a universal call to action to end poverty, protect the planet, and ensure that by 2030 all people enjoy peace and prosperity. At the core of the 2030 Agenda are 17 Sustainable Development Goals (SDGs) that outline the globally unified plan to achieve a more sustainable future for all. These SDGs make up the internationally agreed upon minimum expectations in order to fulfil the 2030 Agenda, and achieving them will require a radical and harmonised change in business practices and human behaviour. The SDGs are built on five pillars also called the 5 P’s – people, planet, prosperity, peace and partnership.
 
 Quality Infrastructure (QI) is one of the systems currently being developed in support of achieving the SDGs. While many people expect that systems exist to prevent fraud in economic transactions and protect human life and safety, very few are aware that there is an internationally harmonised system called QI that achieves this purpose and more. The International Network of Quality Infrastructure (INetQI) defines QI as “the system comprising the organizations (public and private) together with the policies, relevant legal and regulatory framework, and practices needed to support and enhance the quality, safety and environmental soundness of goods, services and processes”.
+
+e v o l u ti o n s Organization (UNIDO) All rights reserved: UNIDO, 2022. Quality Infrastructure for Sustainable Development Index Report. United Nations Industrial Development Organisation, Vienna, Austria.
 
 https://hub.unido.org/sites/default/files/publications/online_MAIN_ REPORT_final.pdf
 
@@ -96,9 +82,35 @@ Within developed economies, it has long been established that a robust QI is req
 
 Since resources are limited and the needs of developing economies vary, the interventions developed must be focused in order to achieve the most sustainable outcome. UNIDO, recognising that there was not yet a way to quantify and present the state of QI in relation to supporting countries in achieving the SDGs, set about creating a new tool. This tool would be beneficial especially within international technical cooperation as it would allow governments and organisations to prioritise interventions, compare development between similar countries and regions as well as track progress over time.
 
+## Introduction
+
+Aspects of S
+
+f SDGs (no explicit link to QI)
+
+e v o l u ti o n s
+
+e v o l u ti o n s
+
 Figure 1: Proposed conceptual framework/matrix of the QI4SD Index
 
 ![](../figures/fig-p013-01.png)
+
+1. Standards (also including technical regulations);
+
+2. Accreditation;
+
+3. Metrology (scientific, legal and industrial);
+
+4. Conformity Assessment (Management System, Product and Personnel Certification Bodies, Test and Calibration Laboratories and Inspection Bodies);
+
+5. Market Surveillance (for technical regulations only); and
+
+6. Policy.
+
+After further consultations with the INetQI organisations, it was however decided that while the dimension of Market Surveillance was relevant, it would be removed from the Index at this time because there was no feasible way to collect data within the project timeline. The remaining five dimensions were analysed in relation to the 3 Ps of sustainable development (Prosperity, People and Planet) and illustrated in the matrix provided in Figure 1.
+
+This analysis revealed that there are at least three distinct types of indicators. These are:
 
 1. Indicators which measure specific intersections between QI dimensions and the SDGs. An example would be adopted environmental standards:
 
@@ -112,27 +124,15 @@ Clearly, this kind of data is not always possible to obtain, although it is avai
 
 2. Indicators which measure aspects of QI, but have no explicit link to SDGs. For example, this could be the number of accredited laboratories in a country, or the membership of international QI organisations. Such indicators are very relevant to QI, and these activities no doubt contribute to SDGs, but there is way to decompose or link them to specific dimensions of sustainable development.
 
-1. Standards (also including technical regulations);
-
-2. Accreditation;
-
-3. Metrology (scientific, legal and industrial);
-
-4. Conformity Assessment (Management System, Product and Personnel Certification Bodies, Test and Calibration Laboratories and Inspection Bodies);
-
-5. Market Surveillance (for technical regulations only); and
-
 3. Indicators which measure sustainable development but have no particular link to QI. These are generic indicators linked to SDGs, which can be found in various indexes. They are likely to be the least relevant indicators since we are interested in measuring the contribution of QI to SDGs and not the SDG outcomes themselves.
 
 The “matrix” framework developed for the QI4SD Index is somewhat unconventional in composite indicators, in that it attempts to merge two multidimensional concepts (QI and Sustainable Development). This will present challenges in data collection Conceptualisation of the QI4SD Index Recognising this opportunity, UNIDO set about assembling an expert team to create the Quality Infrastructure for Sustainable Development (QI4SD) Index. In addition to experts on the development of Indexes, UNIDO collaborated with experts from the partner organisations of the INetQI. Along with funding provided by the State Secretariat for Economic Affairs (SECO) of Switzerland, the team set about designing the conceptual framework for the Index. This meant taking the main dimensions of QI and understanding their correlation to the SDG pillars. The team started out with the main QI dimensions and after discussions with INetQI organisations came up with a list of the six QI dimensions relevant for the Index. The six dimensions that were identified are:
 
-6. Policy.
+## Data collection
 
-After further consultations with the INetQI organisations, it was however decided that while the dimension of Market Surveillance was relevant, it would be removed from the Index at this time because there was no feasible way to collect data within the project timeline. The remaining five dimensions were analysed in relation to the 3 Ps of sustainable development (Prosperity, People and Planet) and illustrated in the matrix provided in Figure 1.
+## Indicator formulation
 
-This analysis revealed that there are at least three distinct types of indicators. These are:
-
-Indicator formulation With the conceptual framework developed, the next step was a literature review and the creation of a first list of indicators. This list of indicators was then used as the basis for several discussions with INetQI organisations to elicit their opinions and to see whether they could help with data acquisition. INetQI organisations work primarily within one dimension of QI and therefore provided expert guidance on their respective dimension, but in many cases, they can also offer valuable input on other dimensions.
+With the conceptual framework developed, the next step was a literature review and the creation of a first list of indicators. This list of indicators was then used as the basis for several discussions with INetQI organisations to elicit their opinions and to see whether they could help with data acquisition. INetQI organisations work primarily within one dimension of QI and therefore provided expert guidance on their respective dimension, but in many cases, they can also offer valuable input on other dimensions.
 
 To help further refine the indicators, experts from each INetQI organisation were asked questions on the following issues, among others:
 
@@ -156,15 +156,21 @@ The outcome of this was a set of indicators which could be used to build prelimi
 
 Finally, the preliminary results were presented to QI experts as a first quality check. The methodology and indicators were then refined based on the feedback received from the experts. This process was necessarily iterative, and involved feedback from the experts at each step in the index construction in order to ensure the best outcome and keep the index on track. The process of selecting the indicators is shown in Figure 2.
 
-Indicator selection The literature review and the expert consultations resulted in a set of candidate indicators, which were then subjected to a set of indicator criteria, beginning with qualitative considerations. After data was collected for the remaining indicators, it was possible to also and processing, as well as how the index is eventually presented and communicated. In particular, each country would have (potentially) three scores at the index level – one for People, one for Planet, and one for Prosperity. This is also true at the level of each dimension.
+## Indicator selection
+
+The literature review and the expert consultations resulted in a set of candidate indicators, which were then subjected to a set of indicator criteria, beginning with qualitative considerations. After data was collected for the remaining indicators, it was possible to also and processing, as well as how the index is eventually presented and communicated. In particular, each country would have (potentially) three scores at the index level – one for People, one for Planet, and one for Prosperity. This is also true at the level of each dimension.
 
 re review, UNIDO consultation ool of indicators (no data yet)
 
 Re Exper Revi Scr
 
+) ative criteria
+
+D
+
 evised indicator pool (no data yet t consultation (INetQI meetings) sed indicator pool (no data yet) eening indicators based on qualitat
 
-Data collection First set of indicators (with data) Statistical analysis Second (screened)set of indica
+First set of indicators (with data) Statistical analysis Second (screened)set of indica
 
 ) ators (with data)
 
@@ -175,10 +181,6 @@ of expert consultation gy, indicators nal results
 Figure 2: The indicator selection process
 
 ![](../figures/fig-p014-01.png)
-
-) ative criteria
-
-D
 
 apply quantitative criteria, such as checking data availability – this is discussed in the next section. Indicator selection criteria were as follows:
 
@@ -204,7 +206,9 @@ It is worth noting that although repetitions and overlaps should be avoided in t
 
 In general, these criteria were used as guidance for selection, but compromises sometimes have to be made between relevance, data availability, and sometimes data reliability.
 
-Index construction With the final set of indicators, the index was constructed following the statistical methodology found in the JRC and OECD Handbook on Constructing Composite Indicators, which is the main reference for composite indicator construction (JRC and OECD, 2008). This consists of the following main steps:
+## Index construction
+
+With the final set of indicators, the index was constructed following the statistical methodology found in the JRC and OECD Handbook on Constructing Composite Indicators, which is the main reference for composite indicator construction (JRC and OECD, 2008). This consists of the following main steps:
 
 1. Outlier treatment (treating any outlying/extreme values that may have negative effects on the aggregation).
 
@@ -234,6 +238,8 @@ QI, as measured here, is strongly linked to the economic size of a country: bigg
 
 High QI4SD Index scores mainly occur in countries that enjoy high GDP and there is a reciprocal relationship between economic prosperity and QI.
 
+Germany has the strongest QI in the world, both in the main QI4SD Index and in the “3P”-indexes (People, Planet and Prosperity).
+
 QI is inextricably linked with economic development in the first place because QI boosts economic output. But equally, QI costs money, so larger economies are able to have a more extensive QI. This is intuitively clear from Figure 3, which shows the largest economies scoring highest on QI: Germany, P.R. China and the USA, among others.
 
 It is more relevant to present scores that gather together countries into peer groups. Four GDP groups are identified based on 2020 GDP values:
@@ -248,15 +254,11 @@ Five of the top ten countries are European (Germany, France, UK, Spain and Italy
 
 Germany has the highest scores in the world in metrology and conformity assessment. This is due, among other things, to having some of highest numbers of certified management certificates, a wide network of certification bodies, heavy involvement in both the BIPM (including the largest number of key and supplementary comparisons of any country, however this is partly due to active engagement in two Regional Metrology Organisations) and the OIML (highest involvement in OIML Project Groups).
 
-Germany has the strongest QI in the world, both in the main QI4SD Index and in the “3P”-indexes (People, Planet and Prosperity).
-
 P.R. China closely follows, with broadly similar scores, but with a slightly lower value in metrology due to a slightly lesser involvement in OIML Project Groups, and a slightly lower involvement in key and supplementary comparisons. Nevertheless, P.R. China still scores very highly in all five dimensions of QI.
 
 Some countries shown have missing data values in the Policy dimension. The Policy score is only calculated when at least 60 % of its indicators have data available, and since the Policy dimension was based on the UNIDO/ISO survey, missing data occurs for countries that did not respond to the survey, or did not respond to the Policy questions in the survey. The index-level ranks of these countries should be treated with a little caution since they are based on scores of four dimensions rather Results The QI4SD Index is a rich data set aggregated into four composite indicators, each of which can be used to look at specific dimensions of QI. This section begins to unpack the data, in order to bring out some initial messages from the study.
 
 Table 1: QI4SD scores for countries in the XL group (grey boxes indicate missing data)
-
-Table 3: QI4SD scores for countries in the M group, (grey boxes indicate missing data, truncated to the top 20)
 
 than five. This includes countries such as the UK, the USA, India, and Australia. Still, these countries score highly on the other four dimensions.
 
@@ -265,6 +267,8 @@ In the L group of countries (GDP USD 100 Bn–1 Tn), Table 2 shows the scores of
 Let us take Switzerland as an example of a high-QI country in the L group. In Standards, Switzerland has full membership of ISO and IEC and has strong involvement in both of these organisations’ technical committees (which are responsible for defining standards, among other things), having the 12th and 14th rank worldwide, which is the third highest score in both cases within the L group. According to the ISO/UNIDO survey, it has a fully-fledged Quality Policy in place covering all dimensions of QI, and with political/government support and monitoring/evaluation facilities. In Metrology, it is a full member of nine of ten CIPM Consultative Committees (the highest score in the L group) and is a full member of both the BIPM and the OIML. In Conformity Assessment it has the 13th and 20th highest number of recognised certificates according to the International Certification Network (IQNet) and ISO databases respectively. Finally, in Accreditation it is a signatory to both the IAF Multilateral Recognition Arrangement (MLA) and the ILAC MRA, and its accreditation body scores highly in terms of the overall scope. Overall, this shows that for its size, Switzerland has a high level of QI.
 
 Other countries in the L group include South Africa, which is the highest-ranking African country, and the United Arab Emirates, which is the highest ranking Middle Eastern country.
+
+e v o l u ti o n s Table 2: QI4SD Scores for countries in the L group (grey boxes indicate missing data; truncated to the top 20)
 
 The scores for the M group are shown in Table 3.
 
@@ -280,11 +284,15 @@ Finally, the scores in the S group (GDP below USD
 
 scores are lower, with the exception of the Policy dimension. Here Mauritania has the highest score.
 
+Table 3: QI4SD scores for countries in the M group, (grey boxes indicate missing data, truncated to the top 20)
+
 In the Accreditation dimension, Kyrgyzstan stands out as having a much higher score than the other countries in the group. This is because, unlike many of its peers, it is a signatory to the ILAC MRA. We recall that having a score of 1 in accreditation does not mean that the country has no capacity in accreditation.
 
 Indeed, some of these countries have other membership types with ILAC or IAF but are not signatories to the MRA or MLA.
 
-Challenges A number of challenges were faced along the way. In the first place, data is not readily available and indicators had to generally be created from scratch, sometimes using data downloaded from websites, and in other cases extracted from documents and tables. This is in contrast to many composite indicators for which data is taken from central statistical sources, such as the OECD, World Bank, and the UN. As a consequence, indicators were created using the best interpretations of the data by the authors, with the methodology cross-checked by INetQI experts. A positive implication of this is that the e v o l u ti o n s Table 4: QI 4SD score s for countries in the S group (grey boxes indicate missing data)
+## Challenges
+
+A number of challenges were faced along the way. In the first place, data is not readily available and indicators had to generally be created from scratch, sometimes using data downloaded from websites, and in other cases extracted from documents and tables. This is in contrast to many composite indicators for which data is taken from central statistical sources, such as the OECD, World Bank, and the UN. As a consequence, indicators were created using the best interpretations of the data by the authors, with the methodology cross-checked by INetQI experts. A positive implication of this is that the e v o l u ti o n s Table 4: QI 4SD score s for countries in the S group (grey boxes indicate missing data)
 
 QI4SD data set represents a unique centralised resource which can be used to examine the state of QI and its relations to SDGs, for individual countries, and to investigate global trends.
 

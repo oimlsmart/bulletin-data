@@ -80,15 +80,13 @@ series_continuation: false
 
 ## Abstract
 
-CALIBRATION OF WEIGHTS Uncertainty contribution due to eccentricity PABLO CANALEJO CABRERA, Internacional de Bienes, Servicios e Ingeniería S.A. de C.V. (IBSEI) AUGUSTO MAURY TOLEDO, MESS Servicios Metrológicos, S. de R.L de C.V.
-
 This paper discusses the formula C.6.4.3 recommended by Annex C of OIML R 111 to estimate the contribution to uncertainty due to eccentricity loading when weights are manually placed on the load receptor and manually exchanged. The discussion is based on the assumption that the use of such a formula leads to an underestimation of the uncertainty. A calibration of an M1 20 kg rectangular weight is used as example. In order to improve the formula and avoid any underestimation, amendments are proposed.
-
-Annex C of OIML R 111-1 provides the formulae to calculate each relevant contribution to the uncertainty of a calibrated weight, which can be used depending on the accuracy class of the weight under test, type and number of weighing cycles, weights exchange, and other calibration situations.
 
 ## 1 Introduction
 
 Most accredited laboratories for the calibration of weights in Mexico define their uncertainty budgets in accordance with the national calibration guideline [1] which is based on OIML R 111-1 [2].
+
+Annex C of OIML R 111-1 provides the formulae to calculate each relevant contribution to the uncertainty of a calibrated weight, which can be used depending on the accuracy class of the weight under test, type and number of weighing cycles, weights exchange, and other calibration situations.
 
 This paper focuses on the uncertainty contribution due to eccentric loading (uE) when the calibration involves the manual exchange of weights. According to R 111, to calculate this contribution, formula C.6.4.3 should be used.
 
@@ -103,6 +101,10 @@ According to R 111, the acceptable solution for the calculation of the uncertain
 D is the difference between the maximum and minimum values from the eccentricity test performed according to OIML R 76-2 [3];
 
 d1 is the estimated distance between the centers of the weights under comparison; and d2 is the distance from the center of the load receptor to one of the corners.
+
+In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, this contribution has to be calculated using formula (1) and has to be considered in the uncertainty budget.
+
+In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, in the authors’ opinion the current acceptable solution (OIML R 111, Annex C, formula C.6.4.3) to estimate the uncertainty due to eccentric loading when manual exchange is used, leads to an underestimation of the uncertainty of the conventional mass of the calibrated weight.
 
 ### 2.1 Distance d1
 
@@ -138,8 +140,6 @@ The distance d1 can then be estimated by the following equation:
 
 ### 2.2 Distance d2
 
-[2] OIML R 111-1:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Part 1: Metrological and technical requirements.
-
 OIML R 111 defines d2 as the distance from the center to one of the corners of the load receptor.
 
 For scales with circular load receptors the authors consider that such a definition is not quite appropriate. In that case it would be more appropriate to define d2 as the radius of the load receptor, as there are no corners in circular load receptors.
@@ -170,15 +170,15 @@ An overestimation of d2 leads to an underestimation of uE.
 
 ### 2.3 Difference D
 
+According to R 76, the maximum and minimum values are corrected errors calculated as follows:
+
+Ec = E – E0 (3) where:
+
 E = I + ½ e – DL – L, is the corrected error for the eccentricity test load, I the corresponding balance indication, e the verification scale, DL the additional load added to the load receptor in steps of 1/10 e to obtain a change from I to I + e, L the eccentricity test load, and E0 the corrected error calculated at zero or a load close to zero (e.g. 10 e).
 
 One of the limits for the definition of D given in OIML R 111 is that corrected errors can only be obtained in scales with d ≥ 1 mg. Many calibration
 
 weight laboratories use balances with d &lt; 1 mg. Another limit is that the difference between the corrected errors may be zero even if there is an eccentric loading error with respect to the center of the load receptor. According to R 76, the load is not located at the center of the load receptor.
-
-According to R 76, the maximum and minimum values are corrected errors calculated as follows:
-
-Ec = E – E0 (3) where:
 
 Thus, in the authors’ opinion D should be redefined as the absolute value of the maximum difference between the indications obtained at the off center load zones with respect to the center of the load receptor as specified in Euramet cg 18 [5].
 
@@ -208,10 +208,6 @@ As can be seen, it is very important for the mass comparator to have a D value a
 
 ## 4 Conclusions and future discussion
 
-In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, this contribution has to be calculated using formula (1) and has to be considered in the uncertainty budget.
-
-In those cases where the eccentricity effect is not covered by the uncertainty of the weighing process, in the authors’ opinion the current acceptable solution (OIML R 111, Annex C, formula C.6.4.3) to estimate the uncertainty due to eccentric loading when manual exchange is used, leads to an underestimation of the uncertainty of the conventional mass of the calibrated weight.
-
 The causes of such an underestimation are the inconsistent definitions of d2 and D and the omission of a convenient factor to take the load dependence of the eccentric load into account.
 
 To avoid this underestimation, the use of a new formula is proposed by the authors (Eq. 5).
@@ -222,6 +218,8 @@ The authors are interested in exchanging and in continuing such discussions with
 
 [1] Guía técnica de trazabilidad metrológica e incertidumbre de medida en la magnitud de masa para la calibración de pesas clases E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Guía de calibración de pesas M-01 Pesas.
 
+[2] OIML R 111-1:2004 Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Part 1: Metrological and technical requirements.
+
 [3] OIML R 76-2:2007 Non-automatic weighing instruments. Part 2: Test report format.
 
 [4] OIML R 76-1:2006 Non-automatic weighing instruments. Part 1: Metrological and technical requirements. Tests.
@@ -229,5 +227,4 @@ The authors are interested in exchanging and in continuing such discussions with
 [5] Euramet cg 18. Version 4.0 (11/2015 Guidelines on the Calibration of Non-Automatic Weighing Instruments.
 
 As mentioned above, D is defined as the difference between the maximum and minimum values from the eccentricity test performed in accordance with OIML R 76-2.
-
 Since the eccentricity test in subclause 3.1 of OIML R 76-2 refers to corrected errors (Ec) compared with the maximum permissible errors specified in OIML R 76-1 [4], in the authors’ opinion the definition of D is limited and confusing.

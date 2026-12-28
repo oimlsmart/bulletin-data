@@ -2,8 +2,10 @@
 pubid: OIML Bulletin 2015-03-10
 issue: 2015/03
 seq: 10
-title: 'OIML Seminar in Chengdu, P.R. China: Metrology in daily life'
-authors: []
+title: OIML SEMINAR Metrology in daily life
+authors:
+- Anna Cypionka
+- Ian Dunmill
 lang: en
 section: update
 kind: news
@@ -101,11 +103,7 @@ this seminar targeted “countries and economies with emerging metrology systems
 
 Based on the reports, a group of experts identified common problems and challenges for the CEEMS community. The group included the CIML President Peter Mason, former CIML Presidents Manfred Kochsiek and Alan Johnston, BIML Assistant Director Ian Dunmill, Guo Su from AQSIQ on behalf of the Chair of the Advisory Group Pu Changcheng, and Anna Cypionka as a representative of the PTB’s Technical Cooperation Department. The following three challenges were identified as being most urgent for CEEMS:
 
-How can a legal metrology authority develop its capabilities, including the recruitment, training and retention of competent staff?
-
-OIML SEMINAR Metrology in daily life ANNA CYPIONKA, PTB Technical Cooperation Dept.
-
-IAN DUNMILL, BIML Assistant Director The Seminar was attended by about 100 delegates
+How can a legal metrology authority develop its capabilities, including the recruitment, training and retention of competent staff? The Seminar was attended by about 100 delegates
 
 ![](../figures/fig-p041-01.png)
 
@@ -118,6 +116,14 @@ The morning of the second day was dedicated to a discussion of the above topics,
 The group of participants was quite large – about 20 international participants from 15 different countries plus around 80 participants from China – so to give everybody a chance to contribute to the discussions a participatory workshop approach was chosen. The process was facilitated by Guo Su for the Chinese participants and Anna Cypionka for the international participants.
 
 The participants were split into three Englishspeaking and three Chinese-speaking groups according to their interest in the above topics. Each group discussed one of the topics. The English-speaking groups were accompanied and advised by the OIML experts.
+
+The participants were split into three Englishspeaking and three Chinese-speaking groups to discuss the challenges facing CEEMS
+
+![](../figures/fig-p044-01.png)
+
+![](../figures/fig-p044-02.png)
+
+![](../figures/fig-p044-03.png)
 
 In the beginning, each group chose a presenter to report the results in the plenary session at the end of the morning.
 
@@ -146,11 +152,3 @@ The ideas put forward by the Seminar participants open many avenues for future a
 ![](../figures/fig-p043-01.png)
 
 ![](../figures/fig-p043-02.png)
-
-The participants were split into three Englishspeaking and three Chinese-speaking groups to discuss the challenges facing CEEMS
-
-![](../figures/fig-p044-01.png)
-
-![](../figures/fig-p044-02.png)
-
-![](../figures/fig-p044-03.png)

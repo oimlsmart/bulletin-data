@@ -61,23 +61,17 @@ series_continuation: false
 
 Many national governments and several business organisations worldwide promote the circular economy as a substitute to today’s linear system. In a circular economy a product at the end of its shelf life will become a resource for others, thus closing loops in industrial ecosystems and minimising waste. Metrology can be an enabler of such changes, e.g. by tackling analytical challenges to collect, assess, sort, or recycle waste. In general, multi-disciplinary approaches and new measures are necessary to overcome such challenges. Three examples are shown ranging from assessing the amount of content from technological critical elements in electronic waste, the recovery of phosphorous from wastewater, sewage sludge or sewage sludge ash to the absence of peat in growing media.
 
-The circular economy has emerged as a substitute to today’s linear system, which now appears to be reaching its physical limitations. The linear system based on “extraction-production-disposal” maximises the flow of resources [1]. According to [2] the world generated 2.01 billion tonnes of municipal solid waste in 2018. For the estimated population growth to 9 billion people in 2050 global waste will reach 3.40 billion tonnes. In particular, 75 % of all plastics ever produced have become waste, and volumes are rising quickly. The global production of plastics was over 450 million metric tons in 2018 and, if present growth rates continue, will triple by 2050 [3]. Other products of major anthropological and environment concerns are e.g. cement and electronics. In contrast to the linear system, a circular economy will turn a product at the end of its shelf life into a resource for others, thus closing loops in industrial ecosystems and minimising waste (see Figure 1). The concept of a circular economy is not a new one. Already CIRCULAR ECONOMY Circular economy and metrology GISELA UMBRICHT, MIRJAM UTTERS, LENA MÄRKI, HANSPETER ANDRES Department of Chemistry, Federal Institute of Metrology METAS, Bern 3003, Switzerland 5 Figure 1: In a circular economy, cycles are created by sharing, reusing, repairing, remanufacturing, refurbishing, and recycling [5].
-
-![](../figures/fig-p006-01.png)
-
-Examples of instances where a change from a linear system to a circular industry was economically beneficial include Xerox (selling modular goods as services), Caterpillar (remanufacturing used diesel engines), USM (modular furniture), Adidas (renting shoes) and AB InBev (drinks in returnable glass bottles). It is expected that more industries will develop circular material flow if there is a resulting economic advantage. Metrology can be an enabler of such changes, e.g. by tackling analytical challenges to collect, assess, sort or recycle waste. In general, multi-disciplinary approaches and new measures are necessary to overcome such challenges. In cases where the change is not economically beneficial regulatory measures, such as prohibition, limits or taxations, are necessary. These cases resemble analytical questions already addressed for other legal limits or prohibited goods. In the following paragraph, three examples show where metrology can be an enabler for the change to the circular economy.
-
-assessing the amount content from technological critical elements in electronic waste, the recovery of phosphorous from wastewater, sewage sludge or sewage sludge ash, and the absence of peat in growing media show that metrology is a key enabler for a swift transition from today’s linear system to a circular economy. Both industry as well as regulators are in need of multi-disciplinary metrological solutions to undertake and monitor this transition. Metrological solutions range from advanced analytical methods to certified reference materials. It is expected that more industries will develop circular material flows in the near future, triggered by either economic benefits or regulatory measures. Thus, metrology institutes around the world need to engage with key stakeholders and develop new capabilities to address their needs. -
-
-- 20 2 4
-
 Applied metrological solutions range from advanced analytical methods to certified reference materials, which enable industry to make a swift transition and provide the legislator with the means to monitor and assess regulatory measures.
 
 ## 1 Introduction
 
-- 2 0 2 4 CPI even / odd chain length n-alkanes C31 [%] C33 [%] Hopanoids C27 / C31 C29 [%] Peat samples Peat-free samples principal component 2 (13%) principal component 1 (71%) Figure 4: Principal components of n-alkanes and hopanoids in peat and peat-free growing media. Analysed parameters are:
+The circular economy has emerged as a substitute to today’s linear system, which now appears to be reaching its physical limitations. The linear system based on “extraction-production-disposal” maximises the flow of resources [1]. According to [2] the world generated 2.01 billion tonnes of municipal solid waste in 2018. For the estimated population growth to 9 billion people in 2050 global waste will reach 3.40 billion tonnes. In particular, 75 % of all plastics ever produced have become waste, and volumes are rising quickly. The global production of plastics was over 450 million metric tons in 2018 and, if present growth rates continue, will triple by 2050 [3]. Other products of major anthropological and environment concerns are e.g. cement and electronics. In contrast to the linear system, a circular economy will turn a product at the end of its shelf life into a resource for others, thus closing loops in industrial ecosystems and minimising waste (see Figure 1). The concept of a circular economy is not a new one. Already 5 Figure 1: In a circular economy, cycles are created by sharing, reusing, repairing, remanufacturing, refurbishing, and recycling [5].
+
+![](../figures/fig-p006-01.png)
 
 ## 2 A topic for metrology?
+
+Examples of instances where a change from a linear system to a circular industry was economically beneficial include Xerox (selling modular goods as services), Caterpillar (remanufacturing used diesel engines), USM (modular furniture), Adidas (renting shoes) and AB InBev (drinks in returnable glass bottles). It is expected that more industries will develop circular material flow if there is a resulting economic advantage. Metrology can be an enabler of such changes, e.g. by tackling analytical challenges to collect, assess, sort or recycle waste. In general, multi-disciplinary approaches and new measures are necessary to overcome such challenges. In cases where the change is not economically beneficial regulatory measures, such as prohibition, limits or taxations, are necessary. These cases resemble analytical questions already addressed for other legal limits or prohibited goods. In the following paragraph, three examples show where metrology can be an enabler for the change to the circular economy.
 
 ## 3 Case studies
 
@@ -125,6 +119,8 @@ None of the tested parameters in peat samples clearly differs from their values 
 
 Furthermore, we tested the identification of peat by microscopy. In a peat-containing growing media, the tissue of peat-forming plants should be identifiable under a microscope. The most evident peat-markers are sphagnum species [23] as they occur in most peat bogs worldwide. We were able to detect the tissue of sphagnum in most of the peat samples studied. The main issue of this method is, however, that in strongly decomposed peat samples, the sphagnum tissues are no longer identifiable. Therefore, we are testing a new method focusing on the identification of microorganisms. Some microorganisms that are preserved over long periods of time in sediments are specific to peatlands and can therefore be used as a marker for peat.
 
+- 2 0 2 4 CPI even / odd chain length n-alkanes C31 [%] C33 [%] Hopanoids C27 / C31 C29 [%] Peat samples Peat-free samples principal component 2 (13%) principal component 1 (71%) Figure 4: Principal components of n-alkanes and hopanoids in peat and peat-free growing media. Analysed parameters are:
+
 Hopanoids (total concentration), C31 (relative concentration of C31 n-alkane:
 
 C31/(C23+C29+C31+C33)), CPI (carbon preference index), C33 (C33/(C23+C29+C31+C33)), C29 (C29/(C23+C29+C31+C33)), C27/C31, even/odd chain length n-alkanes (C24+C26+C28+C30+C32+C34+C36)/ (C23+C25+C27+C29+C31+C33).
@@ -134,6 +130,10 @@ C31/(C23+C29+C31+C33)), CPI (carbon preference index), C33 (C33/(C23+C29+C31+C33
 ## 4 Summary and conclusions
 
 The three examples described:
+
+assessing the amount content from technological critical elements in electronic waste, the recovery of phosphorous from wastewater, sewage sludge or sewage sludge ash, and the absence of peat in growing media show that metrology is a key enabler for a swift transition from today’s linear system to a circular economy. Both industry as well as regulators are in need of multi-disciplinary metrological solutions to undertake and monitor this transition. Metrological solutions range from advanced analytical methods to certified reference materials. It is expected that more industries will develop circular material flows in the near future, triggered by either economic benefits or regulatory measures. Thus, metrology institutes around the world need to engage with key stakeholders and develop new capabilities to address their needs. -
+
+- 20 2 4
 
 ## References
 

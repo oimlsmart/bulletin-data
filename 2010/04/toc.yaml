@@ -84,9 +84,11 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2010-04-05
   slug: metrological-activities-between-the-tcs-of-the-oiml-and
-  title: Metrological activities between the TCs of the OIML and other International
-    Organizations. Oleh Velychko and Tetyana Gordiyenko
-  authors: []
+  title: UKRAINE Metrological activities between the TCs of the OIML and other International
+    Organizations
+  authors:
+  - Oleh Velychko
+  - Director of the Institute of State Enterprise
   lang: en
   section: evolutions
   kind: article
@@ -159,7 +161,9 @@ articles:
   slug: winner-of-the-2009-oiml-award-for-excellent-contribution
   title: Winner of the 2009 OIML Award for Excellent Contribution to Legal Metrology
     in Developing Countries
-  authors: []
+  authors:
+  - Osama Melhem
+  - Jordanian Institution for
   lang: en
   section: update
   kind: news
@@ -176,8 +180,8 @@ articles:
 - seq: 10
   pubid: OIML Bulletin 2010-04-10
   slug: article-third-international-metrology-conference-cafmet-2010
-  title: 'Article: Third International Metrology Conference CAFMET 2010 Meeting Report:
-    26th WELMEC Committee Meeting'
+  title: CAFMET Third International Metrology Conference CAFMET 2010 Cairo, Egypt
+    - 19–23 April 2010
   authors:
   - Grega Kovacic
   lang: en

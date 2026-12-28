@@ -44,11 +44,13 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
-INTERNATIONAL CONFERENCE Committee Drafts received by the BIML 1999.11.01–2000.01.31 Papers on:
+INTERNATIONAL CONFERENCE Papers on:
 
 - Industrial Weighing
 
-- Weighing Machine Design
+## - Weighing
+
+Machine Design
 
 - Mass Calibration
 

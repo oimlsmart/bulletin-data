@@ -94,9 +94,7 @@ Measuring systems of this type comprise sensors, data transmission equipment and
 
 processing of data If the binding data is stored on film or video, one can be confident that these measurements are unaltered on the original film or tape. This confidence is based on experience, is not founded on the technical characteristics of the documentation and does not yet exist in the new electronic form of documentation of measurements and visual data. The general public still regards this technology with skepticism, due to reports of data manipulation.
 
-In Switzerland, the aim of METAS is to dispel this doubt by using transparent technical procedures. This calls for the procedures employed to be comprehensible at all times for those involved, including the law courts. The criteria below illustrate how digitally transmitted measurements can be secured.
-
-ROAD SAFETY Online traffic surveillance WALTER FASEL Head of Traffic Laboratory METAS, Switzerland Fig. 1 Speed measuring instruments are compared with the METAS reference installation under realistic traffic conditions (Photo: METAS)
+In Switzerland, the aim of METAS is to dispel this doubt by using transparent technical procedures. This calls for the procedures employed to be comprehensible at all times for those involved, including the law courts. The criteria below illustrate how digitally transmitted measurements can be secured. METAS, Switzerland Fig. 1 Speed measuring instruments are compared with the METAS reference installation under realistic traffic conditions (Photo: METAS)
 
 ![](../figures/fig-p018-01.png)
 
@@ -118,17 +116,17 @@ A typical example of this is the documentation of a speeding violation within va
 
 The correct incorporation of different measurements, data and photographic documentation from various locations to form one record can be solved technically, yet it is a costly and complex operation to demonstrate this and make it comprehensible to those involved. An initial attempt is to provide each measurement with a fixed time stamp at the time of registration. The superimposition in of a clock and the authorized speed limit is a confidence-building measure.
 
-### 2.3 Intactness/integrity
-
 ### 2.2 Data compression/data format
-
-Data records must be protected against unidentifiable alteration along the path of transmission. In order to ensure this, so-called digital signatures are employed. The digital signature of a data record is a “fingerprint” of the data that includes the sender’s private key. The recipient examines the intactness of the data record by de-coding the enclosed “fingerprint” using the sender’s public key, and comparing this with the new “fingerprint” created on arrival of the data record (see Fig. 4).
 
 Once a traffic violation has occurred and the data record is complete, it can then be transmitted to another location for evaluation, though if the data record includes high-resolution photographs, this results in large quantities of data, which can cause capacity problems during digital transmission. A solution to this problem lies in the compression of the data.
 
 There is no danger of losing data with loss-free compression methods. These processes are, however, inefficient for digitally recorded photographs. For this reason, irreversible compression processes are generally applied, which results in parts of the data record being irreversibly lost during compression.
 
 The authorized compression level for metrological applications, which still guarantees reliable data, cannot be established generally but can only be empirically determined, due to the different varying compression algorithms used [5].
+
+### 2.3 Intactness/integrity
+
+Data records must be protected against unidentifiable alteration along the path of transmission. In order to ensure this, so-called digital signatures are employed. The digital signature of a data record is a “fingerprint” of the data that includes the sender’s private key. The recipient examines the intactness of the data record by de-coding the enclosed “fingerprint” using the sender’s public key, and comparing this with the new “fingerprint” created on arrival of the data record (see Fig. 4).
 
 A further aspect of digital data reports is the data format. Should publicly accessible or proprietary data formats be used? Proprietary formats increase protection against unauthorized access, although it is essential here that the manufacturer’s software is also stored. As digital data can be modified at any time with the aid of a trivial editor, the integrity of the data is not increased by proprietary formats. Figure 5 The padlock blended into the picture reveals the data integrity (Photo: METAS) Figure 4 Functioning of the digital signature: the scheme on the left illustrates the creation of the digital signature, and the one on the right the verification after transmission (Illustration: METAS) Above: Data integrity is intact: the data record is complete and was not altered during transmission Below: Data integrity is no longer guaranteed: individual data or even the entire data record may have been manipulated
 
@@ -184,11 +182,9 @@ The work of the verification laboratories will prove more demanding and complex 
 
 ventional measuring systems: the new systems with on site measuring facilities, digital transmission and evaluation, are to be regarded and examined as a single unit. This is essential in order to guarantee that they can function reliably both autonomously and for the required number of years, 24 hours a day. In the future, a driver involved in a case of traffic violation should still be confident that a report filed against him is correct and that, in case of doubt, the facts of the case can be reconstructed. K
 
-[1] Fasel, W. (2002): Verkehrsüberwachung online.
-
 ## References
 
-metINFO Vol. 9, No. 3, pp. 13–16.
+[1] Fasel, W. (2002): Verkehrsüberwachung online.
 
 [2] Kochsiek, M. (2003): Wie entwickelt sich das gesetzliche Messwesen international?, wdm wägen dosieren mischen Vol. 34, No. 3, pp. 19–21.
 
@@ -197,3 +193,5 @@ metINFO Vol. 9, No. 3, pp. 13–16.
 [4] Grottker, U. and Roman Schwartz (2003): Software in Legal Metrology, OIML Bulletin Vol. 44, No. 2, pp. 24–31.
 
 [5] Systeme für die automatische Verkehrskontrolle mit digitaler Bildtechnik; Studie im Auftrtag des Bundesamts für Strassen ASTRA, erarbeitet durch Rapp Ingenieure + Planer, September 2002.
+
+metINFO Vol. 9, No. 3, pp. 13–16.

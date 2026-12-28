@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2003-03-02
 issue: 2003/03
 seq: 2
-title: Confidence levels of measurement-based decisions - Jos G.M. van der Grinten
-authors: []
+title: Confidence levels of measurement-based decisions
+authors:
+- Jos G.M. van der Grinten
 lang: en
 section: technique
 kind: article
@@ -64,17 +65,9 @@ source_pdf: oiml_bulletin_july_2003.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-In line with previous discussion, Sommer and Kochsiek [8] propose acceptance criteria obtained by reduction of the tolerance with the expanded measurement uncertainty. They also state that this results in a de-facto reduction of error limits and that common use in legal metrology seems to be unlikely due to the commercial implications of such a reduction. Moreover the acceptance criteria are variable, depending on the uncertainties that are obtained by different laboratories. It is very clear that 100 % confidence or zero risk can never be obtained when taking metrological decisions. For a given confidence level a smaller measurement uncertainty results in acceptance criteria closer to the applicable tolerances. This is an advantage for manufacturers that have their instruments verified with a low uncertainty. The confidence level or risk is also influenced by the Gaussian knowledge distribution assumed. If it can be proven that another statistical in which z = (e – eobs)/us , ztol± = (etol± – eobs)/us where e is the deviation of the meter, etol± are the + and – tolerances and us is the standard uncertainty of the observed meter deviation eobs. Of course zobs = 0. The decision to accept the instrument has a risk of 1 – P(etol– &lt; eobs &lt; etol+). The confidence level is also influenced by the ratio of the tolerance and uncertainty as is shown in Table 3.
-
 Metrological decisions are based on measurements that have uncertainties. Examples are car velocity measurements for law enforcement, tests, verifications and inspections that lead to the decision to approve or reject an instrument, and the significance of differences found during intercomparisons. This paper shows for each of these examples the relationship between acceptance criterion, tolerance, uncertainty and confidence level. From the discussion of these examples it can be concluded that uncertainties must be known in order to evaluate the risk on an erroneous decision. Confidence levels are associated with decisions for which it is impossible to achieve 100 % confidence.
 
-K From a statistical perspective, confidence levels and risks are associated with decisions, not with uncertainties. K It is impossible to achieve 100 % confidence for any decision taken, i.e. there is always a risk of an incorrect decision.
-
 Conformance and non-conformance are not two complementary notions. If the accepted risk on an erroneous decision is less than 50 % there is a range of observations for which the instrument is not conforming and not non-conforming at the same time.
-
-neither be approved nor rejected: the instrument is both not conforming and not non-conforming at the same time.
 
 For verifications, an increasing number of verification points leads to an increased risk of making an incorrect decision. In order to appreciate the extra information of more observations, a curve fit procedure described by Van der Grinten and Peters [1] can be followed. If there are sufficient data, i.e. at least 6 degrees of freedom, it is best to make a curve fit with a 95 % confidence envelope. In all of the examples discussed above the statistical distribution of the observed results is not known. So the risk analysis is based on the assumption of a Gaussian distribution of the measurement results that is the worstcase representation of our knowledge. If other distributions can be demonstrated to describe the measurement results this will certainly lead to a higher degree of confidence or acceptance criteria that are closer to the tolerances.
 
@@ -94,7 +87,11 @@ a) The object is within tolerances and is approved.
 
 b) The object is within tolerances and is not approved. c) The object is outside tolerances and is not approved.
 
-d) The object is outside tolerances and is approved. UNCERTAINTY Confidence levels of measurement-based decisions JOS G.M. VAN DER GRINTEN, NMi Certin B.V., Dordrecht, The Netherlands This Paper was presented by the Author at the 11th Flomeko Conference, May 2003, Groningen, The Netherlands. The Editors of the
+d) The object is outside tolerances and is approved. This Paper was presented by the Author at the 11th Flomeko Conference, May 2003, Groningen, The Netherlands. The Editors of the
+
+The relationship between confidence level (risk), tolerance, observed deviation (error) and uncertainty will be demonstrated in the following sections:
+
+J Inspection and law enforcement in traffic, J Testing and verification of flow meters for a single observation and observations over a range of flow rates, and J Intercomparison of laboratories.
 
 Inspection and law enforcement:
 
@@ -104,10 +101,6 @@ ticket has to stand up in a court of law beyond all reasonable doubt, or in othe
 
 The legal tolerance or maximum permissible error MPE for in-field speed measurements is 3 km/h and above 100 km/h it is 3 %. The meaning of this requirement is that the reading of the speed control instrumentation can actually deviate 3 km/h or 3 % from the reference to which the speed meter is traceable. Based on this information the uncertainty of the speed control instrument is obtained by assuming a rectangular distribution. The relationship between the MPE and the standard uncertainty is obtained from the GUM [2] or EA-4/02 [3].
 
-The relationship between confidence level (risk), tolerance, observed deviation (error) and uncertainty will be demonstrated in the following sections:
-
-J Inspection and law enforcement in traffic, J Testing and verification of flow meters for a single observation and observations over a range of flow rates, and J Intercomparison of laboratories.
-
 (1) The expanded uncertainty (k=2) is:
 
 (2) The results of these calculations are tabulated in Table 1.
@@ -116,13 +109,13 @@ Range MPE Standard Expanded uncertainty us uncertainty Uk=2 0 – 100 km/h 3 km/
 
 ![](../figures/fig-p006-01.png)
 
+In Figure 1 four examples are given of a speed control measurement as might be observed on a motorway. On the abscissa the velocity relative to the speed limit is shown. For each of the cars the observed velocity and the expanded uncertainty (k=2) are plotted. Case (1) is the motorist that is below the speed limit. Due to the uncertainty of the measurement there is a small probability that he is actually driving faster than the speed limit. For the second motorist (2) this probability is actually 50 %. The third motorist (3) is exceeding the speed limit, however there is still a probability that he is driving at less than the speed limit. The fourth motorist (4) is clearly exceeding the speed limit. Only in this fourth case is a fine the result of a decision with sufficient confidence.
+
 The relationship between excess speed, uncertainty and the risk of erroneously fining the motorist is a classical problem in statistical process control [4][5], which is well documented if the measurement result has a Gaussian distribution. In metrology, hardly any Cases b and d result in incorrect decisions. In practice people want to limit the risk that an erroneous decision is taken. This risk is dependent on the tolerance, the actual deviation and the uncertainty of the measurement result. A special case is where the deviation equals the tolerance, a situation displayed in Figure 1, case (2). The uncertainty band shows that 50 % of the values that can reasonably attributed to the measurand, is above the tolerance, the other 50 % is below the tolerance. The probability that this instrument is performing within the tolerance is 50 %. The decision of approving this instrument results in a confidence level of 50 %. In other words the risk associated with the approval of this result is 50 %. High risks are not acceptable in cases of health, safety and custody transfer where disputes or lawsuits may have enormous financial consequences.
 
 (4) information is available on the statistical distribution associated with the measurement uncertainty. So an assumption needs to be made that corresponds to the worst-case situation: i.e. the Gaussian distribution where the standard uncertainty equals the standard deviation. This distribution function is not a distribution in the statistical meaning but is a knowledge representation. An example is given in Figure 2 for a car that is driving 2,5 km/h too fast, which corresponds to car (3) in Figure 1.
 
 Now the probability that a motorist is driving faster than the speed limit P(vobs &gt; vtol) can be calculated from the cumulative Gaussian distribution:
-
-In Figure 1 four examples are given of a speed control measurement as might be observed on a motorway. On the abscissa the velocity relative to the speed limit is shown. For each of the cars the observed velocity and the expanded uncertainty (k=2) are plotted. Case (1) is the motorist that is below the speed limit. Due to the uncertainty of the measurement there is a small probability that he is actually driving faster than the speed limit. For the second motorist (2) this probability is actually 50 %. The third motorist (3) is exceeding the speed limit, however there is still a probability that he is driving at less than the speed limit. The fourth motorist (4) is clearly exceeding the speed limit. Only in this fourth case is a fine the result of a decision with sufficient confidence.
 
 (3) in which z = (v – vobs)/us , ztol = (vtol – vobs)/us where v is the velocity, vtol the speed limit and us is the standard uncertainty of the observed car velocity vobs. The risk that the car is driving at less than the speed limit is 1 – P(vobs &gt; vtol) and is displayed as the shaded area in Figure 2. Since only one tolerance is involved, this test is called a single side test.
 
@@ -136,7 +129,9 @@ Table 2 Confidence levels P(vobs &gt; vtol) for a single sided test depending on
 
 ![](../figures/fig-p007-01.png)
 
-Testing and verifications, single point case In the previous section the confidence of exceeding one tolerance was calculated. This section deals with testing and verification where it needs to be demonstrated that the instrument stays within two tolerances or MPEs.
+## Testing and verifications, single point case
+
+In the previous section the confidence of exceeding one tolerance was calculated. This section deals with testing and verification where it needs to be demonstrated that the instrument stays within two tolerances or MPEs.
 
 The starting hypothesis is that the instrument is performing within tolerances. Since two tolerances are involved, this test is called a two-sided test. The confidence level of the test, i.e. the probability that the observed value is between tolerances, equals:
 
@@ -148,13 +143,19 @@ The alternative hypothesis is that the meter is performing outside the tolerance
 
 (5) and (6) The risks associated with the decisions based on these test are 1 – P(eobs &lt; etol–) and 1 – P(eobs &gt; etol+), respectively. A graphical display of the risks associated with the acceptance or rejection of the instrument is shown in Figure 3. This figure shows that there is a high risk associated with the acceptance of an instrument if observations are outside tolerances. Likewise, rejection of an instrument if observations are within tolerances has a high risk. If the maximum acceptable risk on an erroneous decision is 5 %, the width of the rectangles in Figure 3 represents the range of observations in which no decision can be taken. Between the shaded areas the instrument is said to be conforming, outside the shaded areas the instrument is non-conforming. Inside the shaded areas the instrument is not conforming and not non-conforming at the same time. The width of the rectangles is dependent on the risk level accepted: the larger the risk the smaller the width of the rectangle. In case of a 50 % risk there will be no rectangle at all. In the latter case, acceptance or rejection of an instrument comes close to tossing coins.
 
+## Abstract
+
+In line with previous discussion, Sommer and Kochsiek [8] propose acceptance criteria obtained by reduction of the tolerance with the expanded measurement uncertainty. They also state that this results in a de-facto reduction of error limits and that common use in legal metrology seems to be unlikely due to the commercial implications of such a reduction. Moreover the acceptance criteria are variable, depending on the uncertainties that are obtained by different laboratories. It is very clear that 100 % confidence or zero risk can never be obtained when taking metrological decisions. For a given confidence level a smaller measurement uncertainty results in acceptance criteria closer to the applicable tolerances. This is an advantage for manufacturers that have their instruments verified with a low uncertainty. The confidence level or risk is also influenced by the Gaussian knowledge distribution assumed. If it can be proven that another statistical in which z = (e – eobs)/us , ztol± = (etol± – eobs)/us where e is the deviation of the meter, etol± are the + and – tolerances and us is the standard uncertainty of the observed meter deviation eobs. Of course zobs = 0. The decision to accept the instrument has a risk of 1 – P(etol– &lt; eobs &lt; etol+). The confidence level is also influenced by the ratio of the tolerance and uncertainty as is shown in Table 3.
+
 (9) distribution gives a more adequate knowledge representation, this will most certainly result in acceptance criteria that are closer to the tolerances. The use of distributions will be an important research issue in the near future.
 
 The current practice of initial verification and law enforcement by in-field inspection of fuel dispensers in The Netherlands is already aiming at limiting the risks of metrological decisions. Accredited organizations that perform the initial verification of a fuel dispenser use as an acceptance criterion ± 0,4 % where the tolerance is ± 0,5 %. The law enforcement officers close the fuel dispenser if it is deviating more than + 0,7 %. For deviations within ± 0,5 % no action is required. In all other cases repair by the owner is required. This practice has worked for more than 10 years to the satisfaction of all parties involved [9] due to a reduced risk that an already approved fuel dispenser will appear non-conforming.
 
 Another example of risk reduction concerns coriolis meters intended for metering gasses, which may be verified with water if reduced tolerances are used. The reason is that the use of gas introduces additional uncertainties. This practice has not been established yet for other metrology areas in The Netherlands. In the light of these different metrological practices, the question of which risks are acceptable should be elevated to the level of the OIML Technical Committee on verification.
 
-Testing and verifications, multi-point case In the previous section the confidence level of a single point test was determined. However most instruments operate in a range and the result of a test or verification is based on observations spread over the range of the instrument. If one of the observed deviations does not meet the acceptance criteria, the meter is not approved. Now the risk that the instrument is not conforming, is the sum of the risks of all individual observations. An example of a verification of a turbine gas meter is shown in Table 4. For a normal initial verification the deviation is measured at 6 different flow rates. For curve fitting purposes two additional verification points are added. The right-hand column shows for each observation the risk that the observation leads to an erroneous approval of the meter. The highest contribution is found at 20 m3/h where the difference between the observed deviation and the tolerance equals the uncertainty. If the difference between tolerance and observed deviation is two uncertainties (k=2) or more, its contribution to the risk of erroneously approving the meter can be neglected. For a better impression of the performance of the meter more observations can be made. The paradox Flow rate Deviation Ue (k=2) Tolerance Risk m3/h e 5 – 1,50 % 0,40 % 2 % 0,62 % 10 0,00 % 0,40 % 2 % 0,00 % 20 0,70 % 0,30 % 1 % 2,28 % 40 0,55 % 0,30 % 1 % 0,13 % 70 0,40 % 0,30 % 1 % 0,00 % 100 0,00 % 0,30 % 1 % 0,00 % 3,03 % 55 0,50% 0,30% 1% 0,04% 85 0,30% 0,30% 1% 0,00% Table 4 Example of a verification of a turbine gas flow meter. The third column represents the uncertainty of the observed deviation. The last column represents the risk that an observation leads to an erroneous approval of the meter. At the 8th row the sum of all risks is displayed. The two bottom lines are additional verification points that are used in the curve fit.
+## Testing and verifications, multi-point case
+
+In the previous section the confidence level of a single point test was determined. However most instruments operate in a range and the result of a test or verification is based on observations spread over the range of the instrument. If one of the observed deviations does not meet the acceptance criteria, the meter is not approved. Now the risk that the instrument is not conforming, is the sum of the risks of all individual observations. An example of a verification of a turbine gas meter is shown in Table 4. For a normal initial verification the deviation is measured at 6 different flow rates. For curve fitting purposes two additional verification points are added. The right-hand column shows for each observation the risk that the observation leads to an erroneous approval of the meter. The highest contribution is found at 20 m3/h where the difference between the observed deviation and the tolerance equals the uncertainty. If the difference between tolerance and observed deviation is two uncertainties (k=2) or more, its contribution to the risk of erroneously approving the meter can be neglected. For a better impression of the performance of the meter more observations can be made. The paradox Flow rate Deviation Ue (k=2) Tolerance Risk m3/h e 5 – 1,50 % 0,40 % 2 % 0,62 % 10 0,00 % 0,40 % 2 % 0,00 % 20 0,70 % 0,30 % 1 % 2,28 % 40 0,55 % 0,30 % 1 % 0,13 % 70 0,40 % 0,30 % 1 % 0,00 % 100 0,00 % 0,30 % 1 % 0,00 % 3,03 % 55 0,50% 0,30% 1% 0,04% 85 0,30% 0,30% 1% 0,00% Table 4 Example of a verification of a turbine gas flow meter. The third column represents the uncertainty of the observed deviation. The last column represents the risk that an observation leads to an erroneous approval of the meter. At the 8th row the sum of all risks is displayed. The two bottom lines are additional verification points that are used in the curve fit.
 
 of this approach is that despite obtaining a better impression of the meter performance, the risk attributed to erroneously approving the meter increases with an increasing number of observations.
 
@@ -164,15 +165,13 @@ A method that utilizes the additional information of the extra verification poin
 
 (8) in which U(m) and U(e0) are the combined uncertainties of the regression coefficients m and e0. The trend line will meet the tolerances with a confidence level 1 – α if the bounds e±(x) are within the tolerances, where:
 
-K There are two types of tests: one is carried out with the objective of approving the meter; the other type is to find instruments that are performing outside the metrological tolerances. If the accepted risk on an erroneous decision is less than 50 % there is a range of observations for which the instrument can and t1-α/2 follows from the Student-t distribution for 6 degrees of freedom. The results of applying this method to all the experimental data of Table 4 are displayed in Figure 4, where the results are transformed back to the flow rate domain. Figure 4 shows that the 95 % confidence envelope is within the tolerances everywhere except for the lowest flow rate. A better fit with smaller uncertainties will be obtained if higher order curve fits are utilized for the trend of the meter curve. To this end the method developed in [1] has to be generalized for the multi-linear regression case.
-
 Figure 4 Linear curve fit (solid line) together with the 95 % confidence envelope (dotted lines) of the verification data of Table 4. The deviation is plotted versus the indicated flow rate in m3/h.
 
 For the moment it seems practical to use the following strategy to determine the risk associated with approving an instrument. For low numbers of data the risk of erroneously approving an instrument is the sum of the risks that an individual data point leads to an incorrect decision. If there are sufficient data, i.e. at least 6 degrees of freedom, it is best to make a curve fit with a 95 % confidence envelope.
 
-K For the moment it seems practical to use the following strategy to determine the risk associated with approving an instrument based on a multipoint verification. For low numbers of data the risk of erroneously approving an instrument is the sum of the risks that an individual data point leads to an incorrect decision. If there are sufficient data, i.e. at least 6 degrees of freedom, it is best to make a curve fit with a 95 % confidence envelope.
+## Intercomparisons
 
-Intercomparisons The last example of taking decisions concerns intercomparisons and round robins when measurement results from different laboratories are compared. If two or more laboratories measure the same specific quantity under fully comparable conditions they will obtain different results. According to EA recommendation EA2/03 [10] two measurement results differ significantly if
+The last example of taking decisions concerns intercomparisons and round robins when measurement results from different laboratories are compared. If two or more laboratories measure the same specific quantity under fully comparable conditions they will obtain different results. According to EA recommendation EA2/03 [10] two measurement results differ significantly if
 
 ![](../figures/fig-p010-01.png)
 
@@ -190,9 +189,17 @@ Applying the transformation z = (r – ∆R)/s the confidence level is obtained 
 
 From the preceding analysis the following conclusions can be drawn:
 
+K From a statistical perspective, confidence levels and risks are associated with decisions, not with uncertainties. K It is impossible to achieve 100 % confidence for any decision taken, i.e. there is always a risk of an incorrect decision.
+
+K There are two types of tests: one is carried out with the objective of approving the meter; the other type is to find instruments that are performing outside the metrological tolerances. If the accepted risk on an erroneous decision is less than 50 % there is a range of observations for which the instrument can and t1-α/2 follows from the Student-t distribution for 6 degrees of freedom. The results of applying this method to all the experimental data of Table 4 are displayed in Figure 4, where the results are transformed back to the flow rate domain. Figure 4 shows that the 95 % confidence envelope is within the tolerances everywhere except for the lowest flow rate. A better fit with smaller uncertainties will be obtained if higher order curve fits are utilized for the trend of the meter curve. To this end the method developed in [1] has to be generalized for the multi-linear regression case.
+
+neither be approved nor rejected: the instrument is both not conforming and not non-conforming at the same time.
+
 K In order to establish a relationship between acceptance criteria, tolerance, uncertainty and confidence level a statistical distribution has to be assumed that represents our knowledge of the measurement results. For this purpose the worst case approximation is the Gaussian distribution.
 
 This means that in practice the confidence level of the decision taken will always be higher than calculated. If our knowledge can be represented by other statistical distributions this will certainly result in acceptance criteria that are closer to the tolerances.
+
+K For the moment it seems practical to use the following strategy to determine the risk associated with approving an instrument based on a multipoint verification. For low numbers of data the risk of erroneously approving an instrument is the sum of the risks that an individual data point leads to an incorrect decision. If there are sufficient data, i.e. at least 6 degrees of freedom, it is best to make a curve fit with a 95 % confidence envelope.
 
 K In intercomparisons the criterion for a significant difference is if the difference of two results is bigger than the uncertainty (k=2) of the difference. The confidence level of this decision is 95,4 %.
 

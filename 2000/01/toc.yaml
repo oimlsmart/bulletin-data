@@ -204,7 +204,9 @@ articles:
   slug: report-6th-meeting-of-the-asia-pacific-legal-metrology-forum
   title: REPORT 6th Meeting of the Asia-Pacific Legal Metrology Forum Nusa Dua, Bali,
     Indonesia (7–9 September 1999), Loon Hooi, APLMF Secretariat
-  authors: []
+  authors:
+  - Loon Hooi
+  - Aplmf Secretariat
   lang: en
   section: null
   kind: article
@@ -295,8 +297,8 @@ articles:
 - seq: 16
   pubid: OIML Bulletin 2000-01-16
   slug: conditions-and-potential-of-legal-metrology-at-the-dawn-of
-  title: Conditions and Potential of Legal Metrology at the Dawn of the 21st Century,
-    Summary of the presentation given by G. Faber and M. Kochsiek
+  title: REPORT 2nd South American Congress of Metrology - METROSUL ‘99 (9–11 August
+    1999)
   authors: []
   lang: en
   section: null

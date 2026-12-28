@@ -147,11 +147,17 @@ source_pdf: oiml_bulletin_apr_2013.pdf
 series_continuation: false
 ---
 
+Over the last five years, domestic trade in Indonesia – similarly to other countries – has been faced with tough challenges. The economic crisis has had effects worldwide, including effects on the dynamics of trade exchanges within many economies, in particular in developing countries. Prices have risen sharply both for food and other basic products such as fuel and electricity.
+
 This condition has made things difficult for society as a whole, but particularly for the lower to middle class sector. In considering this society with a low income level and a high demand level, the situation gives rises to problems in terms of the cost of living. But, from the point of view of consumer protection, it poses a challenge in terms of minimizing losses for society. Weights and measures become the “X” factor in determining the level of losses in terms of accuracy. Inaccurate measurements in scales or in the weighing operation during trading causes unfair trade transactions – for example, a customer might be sold 900 g but charged for 1 kg. He ends up bearing the cost of higher prices and runs a greater risk of being defrauded.
 
 For example, national rice consumption per person in 2010 was an average 6.9 kg per month or 4.4 USD equivalent. If, therefore, there is say a 6 % rate of inaccurate measurement or weighing then the loss per person will be 0.4 kg per month. This figure becomes significant when scaled up to the total national rice consumption which is, on average, 1 656 million kg per month. This translates to a financial loss caused by inaccurate measurement of up to 96 million kg per month, or 612 173 USD equivalent per month.
 
 In the light of these facts, the government has to take action to protect the interests of consumers, which is its responsibility. The above example shows that even for a small inaccurate measurement occurring in everyday individual trade transactions, the impact quickly becomes nationally statistically significant and can potentially prejudice consumers.
+
+Insufficient government resources are the main problem in providing adequate consumer protection, in particular for legal metrology. In 2012, there were only 801 verification officers to cover 240 million people and ±1.9 million km2 of land. It is recognized that it is not easy to correctly protect public interests. The scope of consumer protection activities (particularly in the field Figure 1: Dimensions and specifications of the weighing scales re-checker unit Specification for the standard (certified) weighing instrument: a. Capacity: ≥ 30 kg b. Readability: 5 – 100 g c. Complementary: printer for printing result
+
+![](../figures/fig-p025-01.png)
 
 c) She goes to the weighing scales re-checker unit (above) and checks the weight of the purchased rice (below).
 
@@ -163,15 +169,9 @@ c) She goes to the weighing scales re-checker unit (above) and checks the weight
 
 ![](../figures/fig-p026-04.png)
 
-Insufficient government resources are the main problem in providing adequate consumer protection, in particular for legal metrology. In 2012, there were only 801 verification officers to cover 240 million people and ±1.9 million km2 of land. It is recognized that it is not easy to correctly protect public interests. The scope of consumer protection activities (particularly in the field CONSUMER PROTECTION Weighing scales re-checker unit: a tool to boost public awareness and encourage participation in legal metrological control RIFAN ARDIANTO, M.Si Head of Section of Cooperation – Directorate of Metrology, Indonesia Figure 1: Dimensions and specifications of the weighing scales re-checker unit Specification for the standard (certified) weighing instrument: a. Capacity: ≥ 30 kg b. Readability: 5 – 100 g c. Complementary: printer for printing result
-
-![](../figures/fig-p025-01.png)
-
 Figure 2: Weighing scales re-checker unit in operation at a traditional market (cont’d) g) After checking the verification mark, he discovers that there is something wedging the weighing scales, which causes them to not function correctly.
 
 of legal metrology) is very wide due both to the large number of consumers to be protected, the wide range of regulated measuring instruments to be monitored, and also the prevailing economic situation over the last five years – namely rising prices, which has become a major issue.
-
-Over the last five years, domestic trade in Indonesia – similarly to other countries – has been faced with tough challenges. The economic crisis has had effects worldwide, including effects on the dynamics of trade exchanges within many economies, in particular in developing countries. Prices have risen sharply both for food and other basic products such as fuel and electricity.
 
 It is therefore not sufficient to rely on government resources, but the public’s participation must be ensured in monitoring the use of measuring instruments in trading activities. Increasing public awareness of legal metrology requirements also encourages the users of measuring instruments to actively make efforts to verify that the instruments meet the appropriate requirements. The low level of awareness of users in verifying the measuring instruments they come into contact with has in fact actively generated more work for the verification officers, who have to travel to rural areas and even to traditional country markets to carry out verification activities.
 

@@ -37,15 +37,15 @@ source_pdf: oiml_bulletin_jan_2005.pdf
 series_continuation: false
 ---
 
-40th CIML Meeting International Metrology Congress Lyon (France), 17–23 June 2005 Monday 20 June Tuesday 21 June Wednesday 22 June Thursday 23 June Congress Program Oral Sessions J Legal metrology J Fluids flow & volume J Round Table Salle Blanche Poster Sessions J Chemical metrology J Uncertainties J Health Oral Sessions J Euromet J OIML Closing of the CIML and Opening of the Congress Reception offered by the OIML on the occasion of its 50th Anniversary Poster Sessions J Materials J Hydraulic units J Legal metrology Poster Sessions J Dimensional J Mass & mechanical units J Metrology organization Closing of the Congress Oral Sessions J Traceability & uncertainty in chemistry J Fluids flow & speed J Uncertainties J Round Table Health Oral Sessions J Quality of measures J Electricity Oral Sessions J Data processing J Materials J Time-frequency Poster Sessions J Thermal units J Electricity J Time-Frequency Poster Sessions J Optics, Training J Data processing J Process monitoring Oral Sessions J Dimensional J Mass J Round Table Environment Oral Sessions J Sensorial & immaterial metrology J Materials J Temperature J RT Metrology function
-
-![](../figures/fig-p054-01.png)
-
 This Congress, which will address a number of issues concerning legal metrology, represents:
 
 J A meeting place for exchanges between 800 to 1000 industrialists and specialists through:
 
 J 200 oral and poster conferences, 4 round tables dedicated to industrialists’ questions, and 5 technical visits.
+
+Monday 20 June Tuesday 21 June Wednesday 22 June Thursday 23 June Congress Program Oral Sessions J Legal metrology J Fluids flow & volume J Round Table Salle Blanche Poster Sessions J Chemical metrology J Uncertainties J Health Oral Sessions J Euromet J OIML Closing of the CIML and Opening of the Congress Reception offered by the OIML on the occasion of its 50th Anniversary Poster Sessions J Materials J Hydraulic units J Legal metrology Poster Sessions J Dimensional J Mass & mechanical units J Metrology organization Closing of the Congress Oral Sessions J Traceability & uncertainty in chemistry J Fluids flow & speed J Uncertainties J Round Table Health Oral Sessions J Quality of measures J Electricity Oral Sessions J Data processing J Materials J Time-frequency Poster Sessions J Thermal units J Electricity J Time-Frequency Poster Sessions J Optics, Training J Data processing J Process monitoring Oral Sessions J Dimensional J Mass J Round Table Environment Oral Sessions J Sensorial & immaterial metrology J Materials J Temperature J RT Metrology function
+
+![](../figures/fig-p054-01.png)
 
 J An exhibition of 70 stands with professional firms in the voluntary or regulated measurements domains.
 

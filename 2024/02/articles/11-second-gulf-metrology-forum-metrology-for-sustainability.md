@@ -37,6 +37,4 @@ The theme of the second panel discussion was The Strategic Direction of the Gulf
 
 The Forum was very successful and the event will help to strengthen regional cooperation in metrology, fostering partnerships among Gulf countries and sharing resources, expertise, and knowledge. By collaborating on metrological research, capacity building initiatives, and the development of common infrastructure, the Gulf countries can collectively address the challenges that they face and drive progress in the field of metrology.
 
-Holding such an event, which brought together such a wide range of experts from across the metrology and Quality Infrastructure communities, has demonstrated a commitment to advancing the field of metrology and harnessing its potential for economic growth and supporting efforts to ensure a sustainable future.
-
-RLMO Second Gulf Metrology Forum - Metrology for Sustainability BIML
+Holding such an event, which brought together such a wide range of experts from across the metrology and Quality Infrastructure communities, has demonstrated a commitment to advancing the field of metrology and harnessing its potential for economic growth and supporting efforts to ensure a sustainable future. BIML

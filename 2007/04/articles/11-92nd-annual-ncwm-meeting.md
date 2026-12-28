@@ -28,8 +28,6 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
-NCWM 92nd Annual Meeting 8-12 July 2007 Salt Lake City, USA RÉGINE GAUCHER, MAA Project Leader, BIML
-
 The 92nd Annual NCWM Meeting took place in Salt Lake City, USA, from 8-12 July 2007 and brought together government officials and representatives from business, industry, and trade organizations for the purpose of hearing and discussing subjects related to weights and measures technology and administration.
 
 During the annual NCWM Meetings, representatives of the States vote on the recommendations of the NCWM Committees for amending the relevant NCWM Publications. The Meetings are composed of several sessions, among which:

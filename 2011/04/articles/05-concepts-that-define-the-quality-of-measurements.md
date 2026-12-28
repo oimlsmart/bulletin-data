@@ -48,17 +48,11 @@ series_continuation: false
 
 UNCERTAINTY Metrological traceability and uncertainty of measurement:
 
-The quality of products and services depends increasingly on the accuracy of the measurements made. One of the mandatory requirements for obtaining accurate measurement results is that they must be metrologically traceable. Metrological traceability represents the “property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty” (VIM 3, [6]). The metrological traceability chain represents the sequence of measurement standards and calibrations that is used to relate a measurement result to a reference, and is defined through a calibration hierarchy which represents a sequence of calibrations from a reference to the final measuring system, where the outcome of each calibration depends on the outcome of the previous calibration.
-
-The concept of “traceability” was adopted relatively recently in the Romanian metrological vocabulary. In 1996 the International vocabulary of basic and general terms in metrology (VIM) was adopted as a Romanian standard.
-
 Traceability and uncertainty of measurement represent the basic concepts for the quality of measurement, as stipulated in ISO/IEC 17025:2005. In order to have a coherent metrological system it is important to use the same reference documents to express the uncertainty of measurement, for example the GUM.
 
-The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
+Concepts that define the quality of measurements ELVIRA BUZAC Romanian Bureau of Legal Metrology 17
 
 concepts that define the quality of measurements The quality of the measuring process involves:
-
-Concepts that define the quality of measurements ELVIRA BUZAC Romanian Bureau of Legal Metrology 17
 
 providing metrological traceability by using a standard with traceable results, in accordance with the International System of Units (SI);
 
@@ -73,6 +67,10 @@ using the correct procedure for calculating the measured value and also the unce
 choosing the correct standard for performing the calibration/verification;
 
 making intermediary checks to increase confidence in the measurements made. These checks are needed to maintain the confidence in the standard (reference, transfer or working standard).
+
+The quality of products and services depends increasingly on the accuracy of the measurements made. One of the mandatory requirements for obtaining accurate measurement results is that they must be metrologically traceable. Metrological traceability represents the “property of a measurement result whereby the result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty” (VIM 3, [6]). The metrological traceability chain represents the sequence of measurement standards and calibrations that is used to relate a measurement result to a reference, and is defined through a calibration hierarchy which represents a sequence of calibrations from a reference to the final measuring system, where the outcome of each calibration depends on the outcome of the previous calibration.
+
+The concept of “traceability” was adopted relatively recently in the Romanian metrological vocabulary. In 1996 the International vocabulary of basic and general terms in metrology (VIM) was adopted as a Romanian standard.
 
 In accordance with EN ISO/IEC 17025:2005 a calibration/test laboratory establishes the traceability of its own standards and measuring instruments to the SI by an unbroken chain of calibrations or comparisons which links them to the relevant realization of the units. The link to the SI may be achieved by reference to national measurement standards.
 
@@ -102,7 +100,7 @@ In general, the result of a measurement is only an approximation or estimate of 
 
 Without such an indication, measurement results cannot be compared, either among themselves or with reference values given in a specification or a standard. It is therefore necessary that there be a readily implemented, easily understood, and generally accepted procedure for characterizing the quality of a result of a measurement, that is, for evaluating and expressing its uncertainty.
 
-19 to our everyday lives. As our economy develops and scientific and technical progress is made, the use of instruments that ensure high quality measurements becomes inevitable because metrology is a part of this invisible infrastructure.
+The uncertainty of measurement comprises, in general, many components. Some of these components may be evaluated from the statistical distribution of the results of a series of measurements and can be characterized by experimental standard deviations. The other components, which can also be characterized by standard deviations, are evaluated from assumed probability distributions based on experience or other information.
 
 The components of the measurement uncertainty may be grouped into two categories:
 
@@ -140,11 +138,13 @@ In general, society relies on a vast infrastructure, often invisible, of service
 
 ![](../figures/fig-p020-02.png)
 
+19 to our everyday lives. As our economy develops and scientific and technical progress is made, the use of instruments that ensure high quality measurements becomes inevitable because metrology is a part of this invisible infrastructure.
+
 20 Given the definition of traceability, we can conclude that we cannot talk about traceability unless we also refer to the uncertainty of measurement.
 
-Although it is well known that obtaining accurate measurements is expensive, incorrect measurements may also have implications such as higher costs because the results of various measurements have a direct impact on the lives of every citizen. Developed countries spend significant amounts of money on measurementrelated activities. Is very important to treat the measurement results obtained at metrological verification for an active electrical energy meter carefully, and to make a correct interpretation of these results so that there is no danger of accidentally rejecting an instrument because the measurement result erroneously indicates that it is not in accordance with a set of technical specifications that relate to its accuracy.
-
 The traceability chain involves a series of comparisons that use the standards with growing accuracy. In each comparison the uncertainty associated with the conventional true value of the reference should be noticeably lower than that of the measuring instrument.
+
+Although it is well known that obtaining accurate measurements is expensive, incorrect measurements may also have implications such as higher costs because the results of various measurements have a direct impact on the lives of every citizen. Developed countries spend significant amounts of money on measurementrelated activities. Is very important to treat the measurement results obtained at metrological verification for an active electrical energy meter carefully, and to make a correct interpretation of these results so that there is no danger of accidentally rejecting an instrument because the measurement result erroneously indicates that it is not in accordance with a set of technical specifications that relate to its accuracy.
 
 The relation between these two uncertainties, called the “accuracy reserve”, is an essential feature of the calibration process. Traceability is not possible if this parameter is not known for each step of the chain of traceability. This parameter is important to demonstrate that the chain of traceability is reliable.
 

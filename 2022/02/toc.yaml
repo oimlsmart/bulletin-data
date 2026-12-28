@@ -95,8 +95,10 @@ articles:
 - seq: 5
   pubid: OIML Bulletin 2022-02-06
   slug: e-vehicle-charging-dr-christian-mester-and-dr-matthijs-h-d
-  title: E-vehicle charging - Dr Christian Mester and Dr Matthijs H.D. van der Wiel
-  authors: []
+  title: E-vehicle charging
+  authors:
+  - Christian Mester
+  - Matthijs H.D. van der Wiel
   lang: en
   section: technique
   kind: article

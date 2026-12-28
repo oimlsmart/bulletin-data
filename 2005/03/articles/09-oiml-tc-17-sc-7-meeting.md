@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2005-03-09
 issue: 2005/03
 seq: 9
 title: OIML TC 17/SC 7 Meeting
-authors: []
+authors:
+- Estelle Moëns
 lang: en
 section: update
 kind: news
@@ -49,4 +50,4 @@ J Test gases have been reviewed according to the legal limits applicable in vari
 
 The next step will be the development of a second Committee Draft which it is planned to circulate in December 2005 for comments before April 15, 2006.
 
-According to the comments received, the Secretariat will decide whether or not to hold a second meeting and if so the date and venue will be advised in due course.K TC/SC NEWS OIML TC 17/SC 7 Meeting Paris, France 9–10 May 2005 ESTELLE MOËNS LNE, France Department for Certification of Measuring Instruments TC 17/SC 7 Secretariat
+According to the comments received, the Secretariat will decide whether or not to hold a second meeting and if so the date and venue will be advised in due course.K LNE, France Department for Certification of Measuring Instruments TC 17/SC 7 Secretariat

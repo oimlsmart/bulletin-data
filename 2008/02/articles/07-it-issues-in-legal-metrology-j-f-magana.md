@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2008-02-07
 issue: 2008/02
 seq: 7
-title: IT issues in legal metrology - J.F. Magana
-authors: []
+title: IT issues in legal metrology
+authors:
+- J.F. Magana
 lang: en
 section: evolutions
 kind: article
@@ -42,14 +43,12 @@ When microprocessors were first introduced into instruments, legal metrology spe
 
 The first consequence is that the type approval body can only be aware of information described by the manufacturer in the documentation. Instruments are increasingly based on a PC board accompanied by external peripherals, sensors and acquisition interfaces. Some parts of the software may be developed specifically for different countries whose needs and requirements are different; other parts are developed only for the manufacturer’s validation of the design, etc. To study what should be activated and what should not requires a thorough knowledge of the software, which may not be the case. How to prevent the activation of non authorized parts or functions of the software is a difficult issue.
 
-SOFTWARE IT issues in legal metrology J.F. MAGANA, BIML Director
+What possibilities exist to access “protected” data or commands through the operating system, is it possible to capture data from peripherals and sensors without using the software of the instrument, is it possible to install different, alternative software on the same hard disk (software that could use the same user interface and which could easily be confused with the approved original software) - these are questions that the type approval authorities are not yet able to answer correctly. Is the software protected against viruses and trojans, could spy software be uploaded to transmit confidential data, and are the software and databases correctly protected against hackers - these are new issues which can never be solved once and for all in a system. Hackers constantly develop new attacks and the security mechanisms have to be upgraded regularly. So what is
+
+![](../figures/fig-p030-01.png)
 
 the risk of breaking the security and what should be done when it has been broken, is a question that legal metrology is for the moment unable to answer consistently. But it is clear that all these questions are crucial for legal metrology, whose objective is to provide confidence in measurement results which are given by instruments operating without the systematic permanent supervision of a competent third party.
 
 If the security of information technologies is not applied to these instruments, confidence cannot be assured and all the other metrological and technical evaluations carried out by legal metrology are of very limited interest.
 
 The work of OIML TC 5/SC 2 Software is therefore crucial for the credibility and existence of legal metrology.
-
-What possibilities exist to access “protected” data or commands through the operating system, is it possible to capture data from peripherals and sensors without using the software of the instrument, is it possible to install different, alternative software on the same hard disk (software that could use the same user interface and which could easily be confused with the approved original software) - these are questions that the type approval authorities are not yet able to answer correctly. Is the software protected against viruses and trojans, could spy software be uploaded to transmit confidential data, and are the software and databases correctly protected against hackers - these are new issues which can never be solved once and for all in a system. Hackers constantly develop new attacks and the security mechanisms have to be upgraded regularly. So what is
-
-![](../figures/fig-p030-01.png)

@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2006-03-08
 issue: 2006/03
 seq: 8
-title: Conformity assessment and metrology - Ysabel Reyes Ponce and Alejandra R. Hernández
-  Leonard
-authors: []
+title: Conformity assessment and metrology
+authors:
+- Ysabel Reyes Ponce
+- Alejandra R. Hernández Leonard
 lang: en
 section: evolutions
 kind: article
@@ -56,21 +57,17 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-Conformity assessment is present in each of the stages of a product’s life-cycle [4], shown in Fig. 1 with remarks made by A. El-Tawil.
-
-(10) (10) (1) (1) (1) (9) (9) (2) (2) (2) (8) (8) (3) (3) (3) (7) (7) (6) (6) (4) (4) (4) Sales and Distribution Installation Servicing Market research Design and development Process planning Contracting Production and verification Supplies Acquisition Packaging and Storage Fig. 1 Product’s life-cycle
-
 ## 1 Introduction
 
 Conformity assessment is defined as the demonstration that the specified requirements for a product, process, system, person or body are fulfilled [1], and its field includes such activities as testing, inspection, certification, and accreditation of conformity assessment bodies. Also defined are the terms requirement as a stated need or expectation, generally implicit or obligatory, and specified requirement, which is declared, for example, in a document, and could be a product standard and specifications or society-stated legal regulations of another kind [2].
 
 In this paper we try to approach the topic of conformity assessment when the “specified requirements” are metrological requirements related to a product, process, or system, or when product conformity can only be assessed through metrology-related actions.
 
-## 2 Developments in conformity assessment
-
-CONFORMITY ASSESSMENT Conformity assessment and metrology YSABEL REYES PONCE and ALEJANDRA R. HERNÁNDEZ LEONARD National Metrology Research Institute, NC - CITMA, Cuba
+## 2 Developments in conformity assessment National Metrology Research Institute, NC - CITMA, Cuba
 
 Conformity assessment aims to provide confidence in the quality of the assessed item, and since each of its techniques and activities contributes to that confidence they can be represented as a pyramid, on whose top we find the most complex and important activities to achieve such a desired level of confidence [3].
+
+Conformity assessment has a functional approach
 
 [1] through three functions that satisfy a need or a request to demonstrate that specified requirements are fulfilled, namely:
 
@@ -86,8 +83,6 @@ complete information about the fulfillment of requirements specified by the obje
 
 before the important decision on whether or not the object of conformity assessment has been shown to reliably fulfill specified requirements, ending with a statement based on a decision taken after the review that the specified requirements have been fulfilled.
 
-Conformity assessment has a functional approach
-
 Such demonstration can strengthen the statements that the specified requirements have been fulfilled and make them more reliable, thus providing more confidence among users [1]. In general, the standards used are “specified requirements”, since they represent a wide consensus of what is pursued in a given situation. As a result, conformity assessment is often deemed to be a standardrelated activity [1]. Conformity assessment involves various levels, all of which are committed to product quality. In this connection, a laboratory is conducting an internal conformity assessment when it pays attention to the fulfillment of requirements that prove its competence, as in the case of a supplier’s conformity statement which is made by the supplier himself to provide a certain confidence but falls short of a certification process [3].
 
 Conformity is also assessed when a given product is found to fulfill the requirements specified in normative documents concerning quantified parameters and tests, and the relevant certificate is issued. Certification entails highly complicated processes and decisions and many demanding requirements laid down in relevant International Standards and Guides and periodically evaluated by the accreditation body, and also because of its third-party status that makes it independent from the manufacturer and the buyer, free of any conflict of interests in its assessments, and therefore highly reliable [3].
@@ -99,6 +94,10 @@ Consequently, the accreditation body is assessing conformity when it evaluates t
 Accreditation provides the necessary confidence that the conformity of a product, service or management system has been assessed with the sufficient degree of objectivity, impartiality and competence [3].
 
 In this regard it is important to mention peer assessment, defined as the conformity assessment system applied to a body by representatives of other bodies that are members of, or applicants to, an agreement group [1], and it is one of the most important definition activities in the field of metrology.
+
+Conformity assessment is present in each of the stages of a product’s life-cycle [4], shown in Fig. 1 with remarks made by A. El-Tawil.
+
+(10) (10) (1) (1) (1) (9) (9) (2) (2) (2) (8) (8) (3) (3) (3) (7) (7) (6) (6) (4) (4) (4) Sales and Distribution Installation Servicing Market research Design and development Process planning Contracting Production and verification Supplies Acquisition Packaging and Storage Fig. 1 Product’s life-cycle
 
 ## 3 Metrology and trade
 

@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2022-04-03
 issue: 2022/04
 seq: 2
-title: What does it take to start a career in legal metrology? - Cord A. Müller
-authors: []
+title: What does it take to start a career in legal metrology?
+authors:
+- Cord A. Müller
 lang: en
 section: evolutions
 kind: article
@@ -36,10 +37,6 @@ While OIML D 14:2004 offers quite substantial information on what should be taug
 
 Under the revolutionising impact of digitalisation, we now face the twofold task of keeping up with the technological progress of measuring instruments and of finding the best blend of digital and analogue methods for the training of legal metrology officers. Ideally, our methods of teaching should evolve at the same rate of digitalisation that also drives the metrology infrastructure. What should be taught then, today, and tomorrow, and how?
 
-A revised D 14 should be of interest to most members of the OIML and to the greater metrological community, no matter whether they enjoy a highly developed quality infrastructure at the forefront of technological innovation or wish to boost their emerging metrology system. The D 14 revision project is now open, and we welcome constructive participation so that, in the end, we can answer the question raised, anew and perhaps even better.
-
-OIML D 14 What does it take to start a career in legal metrology?
-
-CORD A. MÜLLER Deutsche Akademie für Metrologie (DAM) Bavarian State Office of Weights and Measures D-83435 Bad Reichenhall Germany
+A revised D 14 should be of interest to most members of the OIML and to the greater metrological community, no matter whether they enjoy a highly developed quality infrastructure at the forefront of technological innovation or wish to boost their emerging metrology system. The D 14 revision project is now open, and we welcome constructive participation so that, in the end, we can answer the question raised, anew and perhaps even better. D-83435 Bad Reichenhall Germany
 
 ![](../figures/fig-p011-01.png)

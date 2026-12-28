@@ -135,8 +135,6 @@ All mass measurements must be traceable to the IPK, which is held at the BIPM. T
 
 During its lifetime, the NPK – which is copy no. 2 of the IPK – was calibrated six times at the BIPM: three “periodic verifications” occurred between 1899–1911, 1939–1953 and 1988–1992 and there were three additional calibrations in 1976, 2005 and 2013.
 
-e (n,1) is the vector of the deviations from the expected values of the mass differences;
-
 In Romania, the most important standard after the NPK is represented by a stainless steel kilogram, Ni81. In 2005 and 2013, this mass standard was sent together with the NPK to the BIPM for calibration and received a new mass value. The first task after receiving these standards back from the BIPM was to perform comparisons between the NPK, Ni81 and all the reference stainless steel mass standards (a set of two 1 kg mass standards and two sets of disc weights from 50 g to 500 g). From January 2014 to January 2015 an extraordinary calibration using the IPK was carried out at the BIPM. After this calibration campaign, it was concluded that the results obtained for the set of BIPM working standards indicate the existence of an offset from the IPK of 35 µg over 22 years. Therefore, the Consultative Committee for Mass and Related Quantities (CCM) recommended that all mass calibrations of national prototypes and of mass standards issued by the BIPM over the period 2003–2013 need to be amended with this value.
 
 ## 2 The impact of amended mass values on
@@ -145,7 +143,7 @@ the Romanian mass dissemination and actions taken in consequence After receiving
 
 Given these circumstances, our Mass Laboratory had two options: either to make the necessary corrections only by simply changing the calibration certificates of the reference standards, or to assign new mass values by performing additional comparisons starting from the NPK and the reference mass standards. The laboratory opted for the second option.
 
-Even if the amended mass difference lies within uncertainty values of the reference mass standards (having a magnitude of one half of the expanded uncertainty given in the calibration certificate), it was considered that it was safer to perform additional comparisons at this level of mass dissemination. In this way, as a first stage, three reference kilogram standards MASS The impact of BIPM amendments on Romanian mass dissemination ADRIANA VÂLCU BRML - National Institute of Metrology, Romania 5
+Even if the amended mass difference lies within uncertainty values of the reference mass standards (having a magnitude of one half of the expanded uncertainty given in the calibration certificate), it was considered that it was safer to perform additional comparisons at this level of mass dissemination. In this way, as a first stage, three reference kilogram standards BRML - National Institute of Metrology, Romania 5
 
 were compared directly to the National Prototype Kilogram no. 2. Then, as a second stage, two sets of disc weights were compared with the stainless steel kilogram, Ni81. These two steps of comparisons are represented in Figure 1.
 
@@ -193,15 +191,13 @@ Figure 2 First stage of the measurements Figure 3 Second stage of the measuremen
 
 ![](../figures/fig-p008-02.png)
 
-The terms from formula (4) are determined according to [4].
-
 7 To calculate the mass of the standards, seven complete measurements were performed. Each comparison between two weights was carried out using six ABBA cycles. In the scheme, the standard S is represented in yellow whereas the “test” weight T is represented in orange.
 
 The second stage of the calibration was divided into two parts: from 1000 to 100 g and 100 to 50 g.
 
-The measurement scheme for 100 to 50 g is presented in Table 3. The weight 100NB calibrated before, acted as the check standard.
-
 The possible mass comparisons for the interval 1000 to 100 g are presented in Table 2. Using the notations from [3], the disc weights were calibrated using the model (1,1,1,1,1,1,2,2,0,2,2,0). The weight denoted by 655, which was calibrated in the first stage, acted as the check standard.
+
+The measurement scheme for 100 to 50 g is presented in Table 3. The weight 100NB calibrated before, acted as the check standard.
 
 ## 6 Estimated mass values and uncertainties
 
@@ -215,6 +211,8 @@ b (k,1) is the vector of the k mass values of the standards;
 
 X (n,k) is the design matrix;
 
+e (n,1) is the vector of the deviations from the expected values of the mass differences;
+
 Y (n,1) is the vector of n mass differences obtained by weighing (including buoyancy corrections). Each element “y” of the vector is calculated as follows:
 
 y = Δm + ρa (VTt – VSt ) + Cml = Δm + ρa {VT20*[1 + aTt × (t – 20)] – VS20*[1 + aSt × (t – 20)]} + Cml (2) where:
@@ -223,17 +221,19 @@ y = Δm + ρa (VTt – VSt ) + Cml = Δm + ρa {VT20*[1 + aTt × (t – 20)] –
 
 ρa is the air density at the time of the weighing;
 
-VTt ,VSt are the volumes of the weights involved in a measurement at temperature “t”;
-
 VT20; VS20 are the volumes of the weights involved in a measurement, at 20 °C;
 
 aTt ; aSt is the volume expansion coefficient of the weights, temperature dependent;
+
+VTt ,VSt are the volumes of the weights involved in a measurement at temperature “t”;
 
 Cml is the correction due to different center-ofmass heights calculated as: Cml = m × g × dh/g (3) with: m nominal value of the weight, g gravitational gradient, g acceleration due to gravity, dh represents the distance between the centers of mass of the two artifacts being compared.
 
 The expected values of the unknown masses are calculated using formulas [4]:
 
 〈b〉= (X ‘ T × X ‘)-1 X ‘ T × Y‘ (4) Figure 4 “Cause and effect” diagram
+
+The terms from formula (4) are determined according to [4].
 
 The mass of the check standards was measured and compared to the accepted values using T-test statistics according to [1].
 

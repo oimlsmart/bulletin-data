@@ -3,8 +3,8 @@ pubid: OIML Bulletin 2006-03-03
 issue: 2006/03
 seq: 3
 title: Measuring systems for the determination of the mass of liquids in storage tanks
-  - W. Kolaczia
-authors: []
+authors:
+- W. Kolaczia
 lang: en
 section: technique
 kind: article
@@ -128,9 +128,7 @@ source_pdf: oiml_bulletin_july_2006.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-OIML R 125 Measuring systems for the determination of the mass of liquids in storage tanks W. KOLACZIA, BEV – Bundesamt für Eich- und Vermessungswesen OIML TC8/SC1 Secretariat
+## Abstract OIML TC8/SC1 Secretariat
 
 OIML R 125 specifies the metrological and technical requirements for the pattern approval and verification of instruments used to determine the mass of liquid contained in a tank using methods which measure the mass-related properties of the liquid while it is in a static state. But it does not include instruments which determine the mass of the liquid by methods such as weighing, or measuring the volume and the density and converting this into mass. This paper presents a method based on the hydrostatic pressure of the liquid determining the mass of the liquid directly in accordance with OIML R 125.
 
@@ -148,10 +146,6 @@ The procedure for a direct mass determination of liquids in vertical cylindrical
 
 The liquid column above the dip-plate level gives rise to a hydrostatic pressure, which also depends on the height of the column and on the density of the liquid in the storage tank. If h is the height of the liquid column and ρ the density of the liquid, then:
 
-Vo ⋅ Uρ/mo = Uρ/ρ (13) Therefore the contribution of the relative uncertainty of the determination of the density to the total relative uncertainty Um+m0 / (m + m0) of the mass of the total amount of liquid in the storage tank is:
-
-≤ [3.5 × 10-3 m/(m + mo)+ mo/(m + mo)] ⋅ Uρ/ρ (14)
-
 Δp = ρ ⋅ g ⋅ h (1) where Δp is the difference of pressure between the surface of the liquid and the (lower) reference level and g is the acceleration due to gravity. For the mass m the following applies:
 
 m = ρ ⋅ V = ρ ⋅ h ⋅ A (2) where A is the mean cross-sectional area of the storage tank between the surface of the liquid and the reference level. Substituting for h according to (1) in (2) leads to (3) This shows that the mass is completely determined by the parameters Δp, A and g. In order to determine the mass, it is therefore sufficient if one knows the difference of the pressure at the surface of the liquid and that in the lower reference level, the mean crosssectional area of the storage tank and the acceleration due to gravity at the site of the storage tank.
@@ -164,17 +158,13 @@ Equation (3) is only a first approximation, of course, which has to be corrected
 
 (6) But also the mean cross-sectional area of the storage tank changes due to the head of liquid in the tank. If ΔA represents this change of the cross-sectional area, then for the mass m of the liquid equation (7) applies:
 
-(16) If one takes into account the corrections for the change of air pressure which is dependent on height and the change of the mean cross-sectional area of the storage tank because of the liquid head, for the calculation of the mass m the following equation applies: (17) where:
+(7) For the change of the mean cross-sectional area of the storage tank equation (8) applies [2]:
 
-(18) applies.
+(8) where ρref is the density, which is the base for the calculation of the capacity table, E is Young’s modulus of elasticity, ri are the mean radii of the single courses, ti is the thickness of the courses, Δhi is the height of the courses and hi is the distance of the upper edge of the i th course from the lower reference level, where hn = h applies.
 
 For the mass m of the liquid equation (9) applies:
 
 (9)
-
-(7) For the change of the mean cross-sectional area of the storage tank equation (8) applies [2]:
-
-(8) where ρref is the density, which is the base for the calculation of the capacity table, E is Young’s modulus of elasticity, ri are the mean radii of the single courses, ti is the thickness of the courses, Δhi is the height of the courses and hi is the distance of the upper edge of the i th course from the lower reference level, where hn = h applies.
 
 If all corrections shall be carried out as given above, a series of parameters has to be known besides the difference of pressure, the mean cross-sectional area of the storage tank and the acceleration due to gravity. These include, especially, the factor f A for the correction of the air pressure for the altitude and the density ρ of the liquid. The remaining parameters are constant quantities, which can be taken either from the calibration certificate or from the tank calibration data. The factor f A has to be determined as follows [1]:
 
@@ -184,13 +174,15 @@ f A = 1.25 × 10-4 m-1 × 101 325 Pa = 12.67 Pa ⋅ m-1 The density ρ of the li
 
 Δp’ = ρ ⋅ g ⋅Δh and therefore:
 
-mtotal = m + mo = m + Vo ⋅ ρ (12) where Vo can be found in the calibration certificate. The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass mo of the amount of liquid below the reference level and is:
-
 (11) The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass m as follows: for a density ρ ≥ 650 kg/m3 the contribution due to the correction of the air pressure is ≤ 2.0 × 10-3 Uρ/ρ and a deformation of the storage tank due to hydrostatic pressure is ≤ 1.5 × 10-3 Uρ/ρ; Therefore, even in the case of a strict correlation of the two uncertainty components where they have to be added arithmetically this leads to a contribution to the relative uncertainty Um/m of the mass being ≤ 3.5 × 10-3 Uρ/ρ .
 
 The mass m of an amount of liquid above the lower reference level can be determined by the procedure as described above. For inventory or for fiscal control the mass of the whole amount of liquid in the storage tank has to be determined. This is the sum of the mass m of the amount of liquid above the lower reference level and the mass mo of the amount of liquid below, which can be determined as the product of the volume Vo below the lower reference level and the density ρ of the liquid. For the mass mtotal of the total amount of liquid in the storage tank, equation (12) applies:
 
-where Apiston is the cross-sectional area of the piston in the pressure sensor. According to equation (3) the mass m of a liquid in a storage tank can be calculated in a first approximation as follows:
+mtotal = m + mo = m + Vo ⋅ ρ (12) where Vo can be found in the calibration certificate. The relative uncertainty of the determination of the density ρ of the liquid adds to the relative uncertainty of the determination of the mass mo of the amount of liquid below the reference level and is:
+
+Vo ⋅ Uρ/mo = Uρ/ρ (13) Therefore the contribution of the relative uncertainty of the determination of the density to the total relative uncertainty Um+m0 / (m + m0) of the mass of the total amount of liquid in the storage tank is:
+
+≤ [3.5 × 10-3 m/(m + mo)+ mo/(m + mo)] ⋅ Uρ/ρ (14)
 
 ## 3 Technical realization
 
@@ -234,6 +226,12 @@ The measured value is based on the mass mind indicated at the weighing instrumen
 
 ![](../figures/fig-p014-02.png)
 
+where Apiston is the cross-sectional area of the piston in the pressure sensor. According to equation (3) the mass m of a liquid in a storage tank can be calculated in a first approximation as follows:
+
+(16) If one takes into account the corrections for the change of air pressure which is dependent on height and the change of the mean cross-sectional area of the storage tank because of the liquid head, for the calculation of the mass m the following equation applies: (17) where:
+
+(18) applies.
+
 ### 3.3 Control devices
 
 ensures that errors in this part of the system are identified and indicated at the indicating unit of the evaluation electronics. In case an error is identified, an error message has to be given and the processing of measured values has to be inhibited. The program for the processing of measured values has to be stored in such a way that no changes in the program flow or changes or manipulations of the processing and of the indication of measured values are possible.
@@ -258,17 +256,17 @@ The blockage of the indication or of the processing of measured values can be ca
 
 [3] ISO 7507-1: Petroleum and Liquid Petroleum Products – Calibration of Vertical Cylindrical Tanks
 
-- Part 1: Strapping Method
-
 The evaluation electronics for data processing has to be provided with an error detection function, which Author contact details Dr. Wilhelm Kolaczia BEV - Bundesamt für Eich- und Vermessungswesen Division E2: Mechanics and Flow Arltgasse 35 A-1160 Vienna, Austria Tel.: +43 1 49 110 - 509 Fax: +43 1 49 20 875 E-mail: w.kolaczia@metrologie.at
+
+- Part 1: Strapping Method
 
 ## Abstract
 
 Within trade, but increasingly also within the health and environmental sectors, the confidence needed to avoid unnecessary repeated measurements, disputes or legal actions can be provided by legal metrology. An important recent step is the introduction of the Measuring Instruments Directive (MID) [1]. The present Nordic project examines appropriate measurement requirements - focusing amongst others on the treatment of measurement uncertainty for verified measuring instruments in legal metrology. This paper provides a basis for discussions on how to establish principles and uniform procedures for handling measurement uncertainties in relation to maximum permissible errors for the different measuring instruments.
 
-Introduction and general considerations In today’s society, measurements are used for many applications not only in industry and science but also in day-to-day life. Measurements are involved when purchasing petrol or food, when trying to keep to the speed limit when driving, when the doctor measures your blood pressure, or when the authorities make measurements to control air pollution. The common factor to all these measurements is that they need to be accepted (with confidence) to avoid repeated measurements, disputes and legal actions. In most cases, the consumer or even the user of the measuring instrument have neither the knowledge nor the possibility or equipment to check whether the measurement that is so important for us is correct or not. In all countries, the authorities have therefore decided to set accuracy requirements for key measurements. The most common of these are measurements related to trade, but increasingly, also those related to the health and environmental sectors.
+## Introduction and general considerations
 
-In legal metrology in Europe, mainly the notified bodies act as third parties in product conformity assessment.
+In today’s society, measurements are used for many applications not only in industry and science but also in day-to-day life. Measurements are involved when purchasing petrol or food, when trying to keep to the speed limit when driving, when the doctor measures your blood pressure, or when the authorities make measurements to control air pollution. The common factor to all these measurements is that they need to be accepted (with confidence) to avoid repeated measurements, disputes and legal actions. In most cases, the consumer or even the user of the measuring instrument have neither the knowledge nor the possibility or equipment to check whether the measurement that is so important for us is correct or not. In all countries, the authorities have therefore decided to set accuracy requirements for key measurements. The most common of these are measurements related to trade, but increasingly, also those related to the health and environmental sectors.
 
 Ongoing harmonization in Europe will help the authorities in the establishment of requirements for measurements as these are partly stated in various Directives, amongst others the MID. There remains, however, a need to further clarify how the metrological characteristics of various measuring instruments are specified and handled in legal metrology, for instance when assessing conformity in different modules of the MID. Examples of earlier work in this field include reviews of requirements of weighing in legal metrology
 
@@ -278,15 +276,23 @@ Against this background, this Nordic project is developing a Guide (specifically
 
 After an overview of conformity assessment and how specifically metrological instrument characteristics fall under the scope of the MID, the Guide then summarizes the requirements on measurement uncertainty in the Directive. A brief discussion of how to evaluate measurement uncertainty is followed by a main section concerning how measurement uncertainty and associated risks are dealt with in decision-making in the MID. Some more detailed discussions of a more technical nature are deferred to a number of annexes. The Guide concludes with a number of examples and recommendations for the future.
 
-Requirements on measurement uncertainty are referred to in the MID through two separate channels:
+## The MID and metrological characteristics
 
-The MID and metrological characteristics Conformity assessment The MID prescribes a system of control in legal metrology aimed at providing confidence for the consumer and supplier alike that requirements on CONFORMITY ASSESSMENT Uncertainty in conformity assessment in legal metrology (related to the MID) HÅKAN KÄLLGREN, LESLIE PENDRILL SP Measurement Technology KNUT LINDLØV Norwegian Metrology Service (JV) 12th Metrology Congress
+Conformity assessment The MID prescribes a system of control in legal metrology aimed at providing confidence for the consumer and supplier alike that requirements on CONFORMITY ASSESSMENT Uncertainty in conformity assessment in legal metrology (related to the MID) HÅKAN KÄLLGREN, LESLIE PENDRILL SP Measurement Technology KNUT LINDLØV Norwegian Metrology Service (JV) 12th Metrology Congress
+
+20 12th Metrology Congress A similar harmonization would be desirable even in the broader conformity assessment area when providing confidence for the consumer and supplier alike that requirements on products and services are met, specifically in sectors where such confidence is essential, such as health, safety, environmental protection and fair trading.
 
 products and services are met, specifically in sectors where such confidence is essential, such as health, safety, environmental protection and fair trading.
 
 The first step is to formulate a specification based on a balance between consumer demands and supplier promises. When making a decision about whether a product meets specifications, in general both qualitative attributes as well as quantitative variables associated with the product may be inspected and measured.
 
 Limited sampling and measurement uncertainties can lead to certain risks that incorrect decisions of conformity of product may arise, with some consequences for both consumer and supplier. Those products judged to be conforming are certified.
+
+In legal metrology in Europe, mainly the notified bodies act as third parties in product conformity assessment.
+
+16 12th Metrology Congress Metrological requirements The MID stipulates a system of control of various types of measuring instrument, including various routes to certification. Amongst others, it requires a definition in the technical documentation of the metrological characteristics of the instrument under assessment, that is, of those factors [4] (such as repeatability, stability, etc.) which contribute to measurement uncertainty.
+
+Specification with respect to metrological characteristics is in terms of instrument performance in different parts of the MID (see Figure 1). There is a progression from general towards more specific metrological requirements in going from Annex 1 through to the harmonized standards and normative documents. In addition to qualitative inspection and sampling, some routes to certification require quantitative testing of the performance of measuring instruments in terms of various metrological characteristics.
 
 Figure 1 MID general and instrument-specific metrological requirements
 
@@ -302,19 +308,19 @@ Figure 1 MID general and instrument-specific metrological requirements
 
 ![](../figures/fig-p017-06.png)
 
-16 12th Metrology Congress Metrological requirements The MID stipulates a system of control of various types of measuring instrument, including various routes to certification. Amongst others, it requires a definition in the technical documentation of the metrological characteristics of the instrument under assessment, that is, of those factors [4] (such as repeatability, stability, etc.) which contribute to measurement uncertainty.
-
-Specification with respect to metrological characteristics is in terms of instrument performance in different parts of the MID (see Figure 1). There is a progression from general towards more specific metrological requirements in going from Annex 1 through to the harmonized standards and normative documents. In addition to qualitative inspection and sampling, some routes to certification require quantitative testing of the performance of measuring instruments in terms of various metrological characteristics.
-
 17 12th Metrology Congress The MID and requirements on uncertainties Where quantitative testing of the metrological performance of an instrument is performed in accordance with the MID, uncertainties associated with measurement may need to be evaluated and accounted for when making decisions about conformity and assessment of risks and costs.
 
 The result of a measurement, y, of the reading of a particular measuring instrument subject to MID conformity assessment must be accompanied by its measurement uncertainty, usually a so-called ‘expanded’ uncertainty U [5].
+
+Requirements on measurement uncertainty are referred to in the MID through two separate channels:
 
 - quality assurance standards/norms when referred to in the various modules of conformity assessment in annexes A – H1,
 
 - harmonized standards & normative documents when referred to in the various instrument-specific annexes MI-001 to MI-010.
 
-Measurement uncertainty requirements and conformity assessment modules The MID follows the general structure of Directives in the framework of the EU Commission’s New and Global Approaches [6].
+## Measurement uncertainty requirements and conformity assessment modules
+
+The MID follows the general structure of Directives in the framework of the EU Commission’s New and Global Approaches [6].
 
 For notified bodies, the EN 45000 series of standards is relevant according to the so-called ‘blue guide’ [7]. Specifically for the MID type examination Module B, the relevant standards referred to – EN 45004 or EN 45011 (EN 45001 to be observed for testing required) – explicitly refer to measurement uncertainty in conformity assessment. More recently, it has become practice to refer to ISO/IEC 17025 [8] which also explicitly mentions measurement uncertainty as a technical requirement.
 
@@ -329,6 +335,8 @@ While not explicitly mentioning measurement uncertainty in these MID Modules, cu
 “One of the stated management principles in ISO 9000 addresses the process-oriented approach. Measurement processes should be considered as specific processes aiming to support the quality of the products produced by the organization.” .
 
 Further in ISO 10012 §7.3:
+
+“The measurement uncertainty shall be estimated for each measurement process covered by the measurement management system.”
 
 Measurement uncertainty and different types of instrument A second reference to measurement uncertainty requirements is found in harmonized standards & normative documents when referred to in the various instrumentspecific annexes MI-001 to MI-010. MID Module B. Type examination. Notified body For MID Type examination:
 
@@ -360,11 +368,13 @@ In deciding compliance, the test result, often expressed as an interval of measu
 
 Rules still need to be developed to handle measurement uncertainty in decision making in a consistent and meaningful way. A recent international standard ISO 10576-1 [19] states:
 
-and where specification limits are set without allowance for measurement uncertainty.
-
 “Conformity to requirements is assured if, and only if, the uncertainty interval of the measurement result is inside the region of permissible values”
 
-Treatment of uncertainty and risk close to a specification limit Sharing risks Recalling the central requirement for conformity to ISO 10576-1, which refers to how the uncertainty interval of the measurement result lies in relation to the region of permissible values, it is evident that clear rules for dealing with the “grey” zone where an uncertainty interval overlaps a limiting value are needed.
+and where specification limits are set without allowance for measurement uncertainty.
+
+## Treatment of uncertainty and risk close to a specification limit
+
+Sharing risks Recalling the central requirement for conformity to ISO 10576-1, which refers to how the uncertainty interval of the measurement result lies in relation to the region of permissible values, it is evident that clear rules for dealing with the “grey” zone where an uncertainty interval overlaps a limiting value are needed.
 
 A number of different approaches to handling the risk of making erroneous declarations of conformity in this case exist. The risk of making erroneous declarations of conformity can be “shared” [20]. One common interpretation in legal metrology of the shared risk principle is illustrated in Figure 2. Another proposal for allowing for risk is to err in favor of the interested party, either the supplier or customer. In the ISO GPS geometrical measurement standard, for instance, in considering a situation where no previous agreement has been made between the supplier and the customer, then the principle is the following:
 
@@ -394,8 +404,6 @@ This discussion of legal metrology in economic terms is in line with current tre
 
 (1) where measurement costs are D (per unit squared standard measurement uncertainty, u2 measure) and effective consequence costs, C, as determined by the cumulative distribution function, φ, which expresses the probability of rejection in terms of the difference between the actual measurement result, ymeasure, and the specification limit, SL, on instrument error. Costs rise from zero as the measurement uncertainty increases, following substantially the curve of the familiar ‘operating characteristic’ of acceptance sampling.
 
-“The measurement uncertainty shall be estimated for each measurement process covered by the measurement management system.”
-
 Consumer risks and costs by variables The overall testing costs, Enp of incorrectly accepting by variables a non-conforming instrument when the uncertainty interval of a test result partially (&lt; 50 %) lies outside the region of permissible values can be estimated as:
 
 (2) In the so-called “optimized uncertainty (OU) methodology” [27], an optimum cost can be evaluated by balancing measurement costs, D (per unit squared standard measurement uncertainty, u2 measure) against effective consequence costs, C, as determined by the cumulative distribution function, φ, which expresses the probability of rejection in terms of the difference between the actual measurement result, ymeasure, and the specification limit, SL, on instrument error.
@@ -408,17 +416,11 @@ Figure 3 Consumer risk costs (€/a) as a function of standard measurement uncer
 
 21 12th Metrology Congress
 
-[12] ISO 10012 Measurement management systems — Requirements for measurement processes and measuring equipment
-
-[13] MID 2004/22/EC Annex B. Type Examination
-
-[14] Review by Karlsson H. [2004] included in the Nordic Guide
-
-[15] Pendrill L R 2005 “Meeting future needs for Metrological Traceability – A physicist’s view”, Accred. Qual. Assur., 10, no 3, MSA 1998
-
 [28] is therefore developed in the present Guide in which costs of testing and sampling are balanced against the risks and consequence costs of exceeding a specification limit of fraction non-conforming measuring instruments in use in society. Examples of application of these methodologies to typical decision-making in the context of legal metrology are given covering all 10 categories of measuring instruments ranging from water meters, automatic weighing instruments, to exhaust gas analyzers [29] covered by the MID.
 
-Conclusion and future prospects The present Nordic Guide intends to give a clear and informative review of the treatment of measurement uncertainty in legal metrology. It is hoped that it may also stimulate a more harmonized approach to measurement uncertainty in future instrument standards and normative documents. A principal aim would be that decisions in legal metrology would be based on the same principles of treating uncertainty in conformity assessment for every category of instrument.
+## Conclusion and future prospects
+
+The present Nordic Guide intends to give a clear and informative review of the treatment of measurement uncertainty in legal metrology. It is hoped that it may also stimulate a more harmonized approach to measurement uncertainty in future instrument standards and normative documents. A principal aim would be that decisions in legal metrology would be based on the same principles of treating uncertainty in conformity assessment for every category of instrument.
 
 At least the following principles should be followed:
 
@@ -431,8 +433,6 @@ uncertainty (including the resolution and repeatability of the instrument);
 ## 3 Shared risk principle: While in the first case limited to
 
 the specific framework of the MID, much of the guidance provided also finds application in other parts of legal metrology (such as subsequent verification of instruments).
-
-20 12th Metrology Congress A similar harmonization would be desirable even in the broader conformity assessment area when providing confidence for the consumer and supplier alike that requirements on products and services are met, specifically in sectors where such confidence is essential, such as health, safety, environmental protection and fair trading.
 
 ## Acknowledgments
 
@@ -465,6 +465,14 @@ Fundamentals of product certification
 [10] ILAC G-17:2002 Introducing the concept of uncertainty of measurement in testing
 
 [11] MID 2004/22/EC Annex D optimized attribute sampling uncertainty methodology
+
+[12] ISO 10012 Measurement management systems — Requirements for measurement processes and measuring equipment
+
+[13] MID 2004/22/EC Annex B. Type Examination
+
+[14] Review by Karlsson H. [2004] included in the Nordic Guide
+
+[15] Pendrill L R 2005 “Meeting future needs for Metrological Traceability – A physicist’s view”, Accred. Qual. Assur., 10, no 3, MSA 1998
 
 [16] MID 2004/22/EC Annex 1 Requirements 1.1
 

@@ -48,15 +48,15 @@ source_pdf: oiml_bulletin_april_july_2014.pdf
 series_continuation: false
 ---
 
-WATER METERS Harmonization of OIML R 49, ISO 4064 and CEN EN 14154 (Water meters) standards and its impacts MR. MORAYO AWOSOLA (NMO), OIML TC 8/SC 5 Secretariat DR. MICHAEL READER-HARRIS (NEL), Convenor ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group
+EN 14154 Water meters;
+
+OIML TC 8/SC 5 Secretariat DR. MICHAEL READER-HARRIS (NEL), Convenor ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Joint Working Group
 
 The changing face of the global economy, international trade, health, safety, and environmental concerns have led to the requirement by national governments and manufacturers to have single, globally acceptable technical standards and conformance tests. Unharmonized national and regional standards increase the cost of doing business. In contrast, harmonized standards which cover the same product but which are approved by different standardizing bodies are increasingly becoming a means of promoting the free circulation of products, reducing repeated testing and ultimately eliminating regulatory barriers to trade.
 
 A harmonized standardization infrastructure is also a basic condition for the success of legal metrology policy in developing countries, which is essential for improving productivity, international competitiveness, trade and consumer protection.
 
 The ISO/TC 30/SC 7, OIML TC 8/SC 5, CEN/TC 92 Water Meters Joint Working Group On 21 November 2006 at a meeting at the British Standards Institution (BSI) in London, it was agreed to establish a joint working group (JWG) for the purpose of preparatory work on a textual harmonization of the International Organization of Legal Metrology (OIML), International Organization for Standardization (ISO) and European Committee for Standardization (CEN) standards for Water meters for cold potable and hot water. The main rationale for a joint OIML/ISO/CEN water meters working group was to finalize a harmonized standard for water meters to help reduce the costs to manufacturers of obtaining water meter certification across the world and to simplify the standardization process. Currently, water meters have various international standards including:
-
-EN 14154 Water meters;
 
 ISO 4064 Measurement of water flow in fully charged closed conduits - Meters for cold potable water and hot water; and OIML R 49 Water meters intended for the metering of cold potable water and hot water.
 
@@ -68,6 +68,8 @@ The JWG activity was undertaken by the appropriate technical committees of the s
 
 During the harmonization activity several joint meetings were held:
 
+British Standards Institution, London, 20–21 November 2006;
+
 Swiss Association for Standardization, Switzerland, 18–21 February 2008;
 
 40 Meeting of the Joint ISO/CEN/OIML Water meters Joint Working Group at the National Institute of Standards and Technology (NIST) in Gaithersburg, Maryland, USA on 8–10 November 2011 Meeting of the OIML TC 8/SC 5 - ISO/TC 30/SC 7 Joint Working Group Water meters for cold potable and hot water at the BSI, Chiswick, London, on 22–23 October 2012 Measurement Canada, Ottawa, Canada, 12–15 May 2009;
@@ -75,8 +77,6 @@ Swiss Association for Standardization, Switzerland, 18–21 February 2008;
 AFNOR, Paris, 19–21 April 2010. A notable feature of this meeting was the lack of participation of most of the intercontinental members of the JWG because of cancellation of flights due to the recent eruptions from the Eyjafjallajökull volcano;
 
 National Institute of Standards and Technology, Gaithersburg, 8–9 November 2011;
-
-British Standards Institution, London, 20–21 November 2006;
 
 British Standards Institution, London, 22–23 October 2012.
 
@@ -110,7 +110,9 @@ If a Member State wants an important change in a part of the document it is best
 
 Joint maintenance of the documents after publication will require further commitments, possibly in the form of a dedicated working group.
 
-Moving forward Effective liaison and coordination between the editors of the standardization bodies during and in the final stages of the project work has helped to reduce the time taken to edit and finalize the documents. A considerable amount of editing work was required to ensure that the standards were ready for final publication. This process will be reviewed with a view to streamlining it even further during future reviews.
+## Moving forward
+
+Effective liaison and coordination between the editors of the standardization bodies during and in the final stages of the project work has helped to reduce the time taken to edit and finalize the documents. A considerable amount of editing work was required to ensure that the standards were ready for final publication. This process will be reviewed with a view to streamlining it even further during future reviews.
 
 Setting and adhering to agreed clear targets and deadlines will help to avoid any potential misunderstandings, reduce project timeline, and instil an awareness of continuity and progress.
 

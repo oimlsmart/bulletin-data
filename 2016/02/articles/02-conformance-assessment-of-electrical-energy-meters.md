@@ -235,7 +235,8 @@ source_pdf: oiml_bulletin_april_2016.pdf
 series_continuation: false
 ---
 
-Abstract
+## Abstract
+
 This paper presents a case study of more effective decision rules for the conformance assessment of electrical energy
 meters in private households in Norway, and proposes how to use a specific risk analysis in order to set the time for
 the next meter test. The MID regulation today prescribes conformance assessment of electrical energy meters based
@@ -270,9 +271,6 @@ individual units in batches involving anything from a few tens of instruments to
 of each batch for verification testing, and replacing the entire batch if a prescribed number of sampled units fail the
 test. Since it is exceedingly unlikely that every unit in a batch measures with the same large error, the batch average
 measurement error will almost always be smaller than the MPE even for rejected batches.
-CONFORMANCE ASSESSMENT
-Conformance assessment of electrical energy meters
-investigated by risk analysis – a case study
 HELGE KARLSSON, Justervesenet, Norway
 ÅGE ANDREAS FALNES OLSEN, Justervesenet, Norway
 LESLIE PENDRILL, SP, Sweden
@@ -360,7 +358,8 @@ Welmec recommendation results in many more rejections. The difference is particu
 devices, where the number of rejected batches is significantly higher than the corresponding numbers using the
 sampling parameters from the Norwegian regulation.
 
-3 Cost of measurement errors
+## 3 Cost of measurement errors
+
 The cost errors of two different decisions
 The cost of rejecting a batch and replacing the meters is the purchase of a new device, typically NOK 500, plus the
 cost of installation, typically NOK 1 500 (in 2011) multiplied by the number of items in the batch which are to be
@@ -424,7 +423,8 @@ replacement on the producer side and the accumulated cost of measurement errors 
 
 ![](../figures/fig-p010-03.png)
 
-4 Specific risk analysis
+## 4 Specific risk analysis
+
 The computed cost is an average whose value is based on the assumption that the observed measurement errors are
 representative of the actual performance of all units in the batch. We can relax this assumption by feeding the cost
 of measurement errors into a calculation of a specific consumer risk given the observations. A similar calculation of
@@ -663,7 +663,8 @@ with much more diligent analysis than the press release indicated.
 
 ![](../figures/fig-p017-01.png)
 
-6 Conclusion
+## 6 Conclusion
+
 We propose to make accept/reject decisions for each individual batch after legal metrological testing is completed
 according to simple statistical rules described by the sampling plans in Welmec Guide 8.10 or similar plans modified
 in order to also provide better protection against false rejection (producer side risk). The Norwegian sampling plans

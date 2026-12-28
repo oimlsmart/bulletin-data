@@ -35,8 +35,9 @@ articles:
   pubid: OIML Bulletin 2021-04-03
   slug: pandemic-response-in-austria-establishing-a-full-testing-and
   title: 'Pandemic response in Austria: establishing a full testing and certification
-    infrastructure for particle filtering half masks - Mag. Anna Wonaschütz'
-  authors: []
+    infrastructure for particle filtering half masks'
+  authors:
+  - Mag. Anna Wonaschütz
   lang: en
   section: technique
   kind: article
@@ -51,9 +52,10 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2021-04-04
   slug: a-sound-basis-for-mid-acceptance-sampling-executive
-  title: 'A sound basis for MID acceptance sampling: executive summary - Cord A. Müller
-    and Katy Klauenberg'
-  authors: []
+  title: 'A sound basis for MID acceptance sampling: executive summary'
+  authors:
+  - Cord A. Müller
+  - Katy Klauenberg
   lang: en
   section: technique
   kind: article
@@ -68,8 +70,9 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2021-04-05
   slug: proposal-for-improving-metrological-control-in-health-rafael
-  title: Proposal for improving Metrological Control in health - Rafael F. Farias
-  authors: []
+  title: Proposal for improving Metrological Control in health
+  authors:
+  - Rafael F. Farias
   lang: en
   section: technique
   kind: article
@@ -140,7 +143,8 @@ articles:
   pubid: OIML Bulletin 2021-04-11
   slug: report-on-the-meeting-of-the-oiml-task-group-on-medical
   title: Report on the meeting of the OIML Task Group on Medical devices
-  authors: []
+  authors:
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

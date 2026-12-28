@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2005-03-08
 issue: 2005/03
 seq: 8
 title: OIML TC 8/SC 1 Meeting
-authors: []
+authors:
+- Gep Engler
+- Verispect B.V
+- The Netherlands
 lang: en
 section: update
 kind: news
@@ -57,6 +60,6 @@ In particular with respect to the revision of all three Recommendations (R 71, R
 
 The fourth Project of TC 8/SC 1 (p5 revision of R 95 Ships’ tanks - General requirements) was not discussed in this meeting.
 
-The participants were not sure whether it would be necessary to discuss the three drafts again in a future meeting, but a provisional date of 9–10 March 2005 in Vienna or 11–12 May in Vienna or in The Netherlands was decided on. K TC/SC NEWS OIML TC 8/SC 1 Meeting Vienna, Austria 21–22 April 2005 GEP ENGLER, Verispect B.V., The Netherlands
+The participants were not sure whether it would be necessary to discuss the three drafts again in a future meeting, but a provisional date of 9–10 March 2005 in Vienna or 11–12 May in Vienna or in The Netherlands was decided on. K
 
 ![](../figures/fig-p036-01.png)

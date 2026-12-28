@@ -31,6 +31,8 @@ series_continuation: true
 
 e v o l u ti o n s Technology moving into the future:
 
+Time to say goodbye!
+
 Wolfgang Euler
 
 WOLFGANG EULER, Hennef (Sieg), Germany
@@ -66,8 +68,6 @@ Consumer protection with and for fair competition;
 and The era (from around 1955 on) of load cells in conjunction with force measurements in the digital era. We should all devote special attention to this newest technology, as it not only offers advantages but also causes difficulties and problems now and then.
 
 This is simply how things are – and how they will remain, for the time being, in the digital world.
-
-Time to say goodbye!
 
 On behalf of the entire editorial team and all of the authors and contributors, thank you for your interest in our work.
 

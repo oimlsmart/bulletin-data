@@ -50,9 +50,9 @@ Weighing is always carried out as substitution weighing, i.e. single weights or 
 
 If “y” is the new corrected difference, this gives:
 
-y = ∆m + (ρa – ρo)(V1 – V2) (1) where:
-
 y is the corrected indication;
+
+y = ∆m + (ρa – ρo)(V1 – V2) (1) where:
 
 ∆m is the difference in balance readings calculated from one weighing cycle (RTTR, where R is the reference standard and T is the test weight);
 
@@ -87,6 +87,10 @@ xij = 1, –1 or 0;
 (500 + 200 + 200* + 100) – 1000 = y1 If (XT ⋅ X) is the matrix of the normal equations, this gives:
 
 (XT ⋅ X) ⋅ β = XT ⋅ Y (2) where XT is a transpose of X:
+
+–1 –1 0 0 0 0 0 0 0 0 0 0 0 11 1 1 0 0 0 00 000 0 1 1 –1 –1 1 1 1 1 1 1 0 0 0 1 1 –1 –1 –1 –1 –1 –1 0 0 1 1 0 1 0 –1 0 1 1 –1 –1 –1 –1 –1 –1 0 0 1 0 –1 –1 –1 1 1 –1 –1 –1 –1 0 00 0 0 0 0 0 00 000 1 XT = 00 0 0 0 0 1 0 1/4 0 0 0 0 1/2 0 0 1/10 0 0 0 1/5 0 0 0 1/10 0 0 1/5 0 0 0 0 1/10 0 1/10 0 0 0 0 0 1/10 1/10 1 1/2 1/5 1/5 1/10 1/10 0 (XT ⋅ X)-1= β1 β2 β3 β4 β5 β6 λ β = 3.780 3.3911
+
+- 0.04
 
 The next step introduces two matrices: (XT ⋅ X)-1 is termed the inverse of (XT ⋅ X) and the product (XT ⋅ X)-1XT.
 
@@ -128,13 +132,9 @@ The 1 kg reference standard is used as the known mass for the calibration, where
 
 The observed mass differences read:
 
-The vector 〈β〉 with the unknown masses, according to equation (3) above, gives:
-
-–1 –1 0 0 0 0 0 0 0 0 0 0 0 11 1 1 0 0 0 00 000 0 1 1 –1 –1 1 1 1 1 1 1 0 0 0 1 1 –1 –1 –1 –1 –1 –1 0 0 1 1 0 1 0 –1 0 1 1 –1 –1 –1 –1 –1 –1 0 0 1 0 –1 –1 –1 1 1 –1 –1 –1 –1 0 00 0 0 0 0 0 00 000 1 XT = 00 0 0 0 0 1 0 1/4 0 0 0 0 1/2 0 0 1/10 0 0 0 1/5 0 0 0 1/10 0 0 1/5 0 0 0 0 1/10 0 1/10 0 0 0 0 0 1/10 1/10 1 1/2 1/5 1/5 1/10 1/10 0 (XT ⋅ X)-1= β1 β2 β3 β4 β5 β6 λ β = 3.780 3.3911
-
-- 0.04
-
 - 0.05 0.01 0.01 0.025 0.028 0.017 0.017 0.020 0.022
+
+The vector 〈β〉 with the unknown masses, according to equation (3) above, gives:
 
 - 3.109 Y = 1000 g – 3.109 mg 500 g + 0.115 mg 200 g + 0.075 mg 200 g + 0.061 mg 100 g + 0.020 mg Σ 100 g + 0.029 mg 〈β〉 = The inverse of XT ⋅ X will be:
 
@@ -147,6 +147,12 @@ The value assigned to the summation Σ 100 g by the first decade constitutes the
 If the adjusted mass difference of the weighing equations is 〈Y〉 = X ⋅〈β〉, the residual for each equation is calculated as follows:
 
 〈e〉 = Y – 〈Y〉 (4) The calculation of 〈e〉 for the example gives the results:
+
+- 2 ⋅10-3 2.1 ⋅ 10-3 10 ⋅ 10-4 0 5 ⋅ 10-3 5 ⋅ 10-3 2 ⋅ 10-3 5 ⋅ 10-3
+
+- 9 ⋅ 10-3
+
+- 9 ⋅ 10-3 8 ⋅ 10-3 8 ⋅ 10-3 〈e〉 = 0 0.0035 0.0022 0.0022 0.0022 0.0022 u mg A(βj) = s cij ABB = 0.0220 0.0110 0.0044 0.0044 0.0022 0.0022 u mg (7) r(βj)= hj ⋅ umcr = 00 0 0 0 0 1 0 1/4 0 0 0 0 1/2 0 0 1/10 0 0 0 1/5 0 0 0 1/10 0 0 1/5 0 0 0 0 1/10 0 1/10 0 0 0 0 0 1/10 1/10 1 1/2 1/5 1/5 1/10 1/10 0 Vβ = ⋅ 0.000049 res2 A i BBBB n i=1 Σ1 ν s = (5)
 
 The standard deviation “s” of the observations is calculated by:
 
@@ -165,12 +171,6 @@ The components of type B uncertainties are:
 ### 4.2.1 Uncertainty associated with the reference
 
 standard where hj is described above.
-
-- 2 ⋅10-3 2.1 ⋅ 10-3 10 ⋅ 10-4 0 5 ⋅ 10-3 5 ⋅ 10-3 2 ⋅ 10-3 5 ⋅ 10-3
-
-- 9 ⋅ 10-3
-
-- 9 ⋅ 10-3 8 ⋅ 10-3 8 ⋅ 10-3 〈e〉 = 0 0.0035 0.0022 0.0022 0.0022 0.0022 u mg A(βj) = s cij ABB = 0.0220 0.0110 0.0044 0.0044 0.0022 0.0022 u mg (7) r(βj)= hj ⋅ umcr = 00 0 0 0 0 1 0 1/4 0 0 0 0 1/2 0 0 1/10 0 0 0 1/5 0 0 0 1/10 0 0 1/5 0 0 0 0 1/10 0 1/10 0 0 0 0 0 1/10 1/10 1 1/2 1/5 1/5 1/10 1/10 0 Vβ = ⋅ 0.000049 res2 A i BBBB n i=1 Σ1 ν s = (5)
 
 ### 4.2.2 Uncertainty associated with the air buoyancy
 

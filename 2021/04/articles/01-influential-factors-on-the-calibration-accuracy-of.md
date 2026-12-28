@@ -66,12 +66,6 @@ source_pdf: oiml_bulletin_october_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-HEALTH Influential factors on the calibration accuracy of ventilators JIE SUN, XIANG DING, WENLI LIU Center for Medical Metrology, National Institute of Metrology, P.R. China 5 Figure 1: NIM-HC-03 ventilator tester
-
-![](../figures/fig-p006-01.png)
-
 Ventilators are important life supporting machines and they are widely used in the treatment of COVID-19.
 
 Inaccurate output of ventilators may be fatal to patients. It is necessary and useful to periodically calibrate ventilators to ensure their accuracy and reduce the medical risk. The principle of the flow sensor and the oxygen sensor is introduced, and the influential factors on the calibration accuracy are analyzed. Experimental results show that the correction mode and the gas type should be strictly set when calibrating the tidal volume of a ventilator. It is also important to select a test lung with the appropriate compliance parameter and a filter with adequate ventilation performance. It is necessary to pay close attention to a possible performance change of the oxygen sensor and calibrate it with standard gases if necessary.
@@ -82,8 +76,6 @@ Key words: ventilator; ventilator tester; tidal volume; oxygen concentration
 
 A ventilator is a mechanical ventilation machine used to treat respiratory insufficiency or failure in emergency treatment, surgery and rehabilitation [1]. Since the COVID-19 pandemic broke out, ventilators have been widely used in the treatment of severely ill patients. The clinical risk of ventilators is determined by the application scenario, the disease type, the severity level (whether there is autonomous respiration), the ventilation modes (invasive or non-invasive), etc. According to the international standard ISO 14971:2007 Medical devices - Application of risk management to medical devices [2], the risk index of the ventilator can reach 12, indicating a high medical risk. The accuracy of many parameters such as the tidal volume and the oxygen concentration has a strong impact on the therapeutic effect and even life safety [3,4]. Due to the diversity of ventilators and their different application scenario, it is not possible to use the same criterion to evaluate each type. In China, there are calibration guidelines for different types of ventilators. They are calibrated according to guidelines and users’ requirements rather than verified compulsively. It has been a consensus that periodical calibration is necessary to ensure the accuracy of ventilators and reduce the medical risk, especially when they are massively used in the global COVID-19 pandemic.
 
-[2] ISO 14971: 2007 Medical devices - Application of risk management to medical devices[S].
-
 Many factors influence the calibration accuracy of ventilators: the ventilator tester, the test lung, and the filter are all possible error sources. Their influences on the tidal volume and the oxygen concentration are investigated by experiments. Conclusions and suggestions are given to guide the calibration practice of ventilators.
 
 ## 2 Influence of the ventilator tester
@@ -92,7 +84,9 @@ Many factors influence the calibration accuracy of ventilators: the ventilator t
 
 Ventilator testers are used to test the metrological performance of ventilators by manufacturers, hospitals and metrological laboratories. There are a number of commercial options, such as the Fluke VT-PLUS, or the Imtmedical PF-300. The National Institute of Metrology of China has also developed a ventilator tester (NIM-HC-03), which is intended for the calibration of critical care ventilators, emergency and transport ventilators, and non-invasive ventilators, which are traceable to national measurement standards, shown in Figure 1.
 
-The pressure difference depends on the geometric structure of the restrictor, the value of the gas viscosity, the gas flow rate, and the gas density, while the gas viscosity coefficient and the gas density are determined by the gas type, the environmental temperature, and humidity. Thus, the gas type and the environmental parameters should be set and measured accurately to reduce the error while using a ventilator tester to calibrate the gas flow rate.
+## Abstract 5 Figure 1: NIM-HC-03 ventilator tester
+
+![](../figures/fig-p006-01.png)
 
 Figure 2: Principle of the differential pressure sensor
 
@@ -101,6 +95,8 @@ Figure 2: Principle of the differential pressure sensor
 Theoretically, the pressure difference Dp can be calculated as:
 
 (1) where c1 and c2 are constants determined by the geometric structure of the restrictor, η is the gas dynamic viscosity, Q, is the gas flow rate, and r is the gas density.
+
+The pressure difference depends on the geometric structure of the restrictor, the value of the gas viscosity, the gas flow rate, and the gas density, while the gas viscosity coefficient and the gas density are determined by the gas type, the environmental temperature, and humidity. Thus, the gas type and the environmental parameters should be set and measured accurately to reduce the error while using a ventilator tester to calibrate the gas flow rate.
 
 ### 2.2 Influence on the tidal volume
 
@@ -174,13 +170,15 @@ volume
 
 The testing conditions for calibrating the tidal volume of ventilators are recommended in IEC 60601.2.12:2009 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators [8]. The compliance and the airway resistance should be adjusted according to the requirements listed in Table 4. Vt denotes the tidal volume.
 
-[8] IEC 60601.2.12 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators[S].
-
 It should be noted that some test lungs do not allow the airway resistance to be adjusted and the compliance, or their specifications cannot meet the requirement for the testing conditions recommended in IEC 60601.2.12:2009.
 
 ### 3.2.2 Calibration results of the same ventilator at
 
 different compliances A PF-300 ventilator tester was used to calibrate a Fabius plus XL ventilator. A QuickLung was used as the load with adjustable compliance. The ventilator tester, the ventilator, and the test lung were connected in the way shown in Figure 5.
+
+The ventilator was set to work in the VCV (volumecontrolled ventilation) mode. The respiratory frequency is 20 per minute. I:E = 1:2; PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volumes of 400 mL, 500 mL, and 600 mL were calibrated. The results are shown in Table 5. In order to investigate the stability of the measurement results, the measurement was repeated over 4 successive weeks using the same instruments, methods, and conditions The calibration point of the tidal volume was fixed at 500 mL. The results are shown in Table 6. It can be observed from Table 5 and Table 6 that the measured values of the tidal volume increase with the Figure 5: Connection of the ventilator calibration system Table 5: Results of tidal volume of the same ventilator
+
+![](../figures/fig-p011-01.png)
 
 PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to be 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volume of 500 mL was calibrated and the results are shown in Table 7, from which it can be observed that the measurement result of the tidal volume increases with the compliance at the calibration point of 500 mL for all ventilators.
 
@@ -189,10 +187,6 @@ compliance at each calibration point. The larger the tidal volume is, the greate
 ### 3.2.2 Calibration results of different ventilators at
 
 different compliances A PF-300 ventilator tester was used to calibrate three ventilators, with a QuickLung used as the load. The ventilator was set to work in the VCV mode. The respiratory frequency was 20 per minute. I:E = 1:2;
-
-The ventilator was set to work in the VCV (volumecontrolled ventilation) mode. The respiratory frequency is 20 per minute. I:E = 1:2; PEEP = 0.2 kPa; FiO2 = 40 %. The ventilator tester was set to work in the BTPS mode, and the gas type was set as Ari/O2-Auto mode. The airway resistance of the test lung was 2 kPa/(L·s-1). The compliance was set to 100 mL/kPa, 200 mL/kPa, and 500 mL/kPa. The tidal volumes of 400 mL, 500 mL, and 600 mL were calibrated. The results are shown in Table 5. In order to investigate the stability of the measurement results, the measurement was repeated over 4 successive weeks using the same instruments, methods, and conditions The calibration point of the tidal volume was fixed at 500 mL. The results are shown in Table 6. It can be observed from Table 5 and Table 6 that the measured values of the tidal volume increase with the Figure 5: Connection of the ventilator calibration system Table 5: Results of tidal volume of the same ventilator
-
-![](../figures/fig-p011-01.png)
 
 ## 4 Filter
 
@@ -218,20 +212,19 @@ It is necessary to calibrate ventilators periodically to ensure the accuracy of 
 
 [1] Hajed Al-Otaibi, Khalid Ansari, Faraz Farooqi.
 
-Evaluation of mechanical ventilators’ accuracy in clinical settings: A quality control study.[J] Saudi Critical Care Journal, 2019, 3(4): p123-128
-
-International Organization for Standardization, 2007
+[2] ISO 14971: 2007 Medical devices - Application of risk management to medical devices[S].
 
 [3] Leonardo Govoni Raffaele L Dellaca Oscar Peñuelas, et al. Actual performance of mechanical ventilators in ICU: a multicentric quality control study.[J] Medical Devices: Evidence and Research, 2012, 2012: p111-119
 
-[4] Ottaviani Valeria; Veneroni Chiara; Dell’Orto Valentina. Accuracy of volume and pressure delivery by mechanical ventilators in use in neonatal intensive care units: A quality control study.[J] Pediatric Pulmonology, 2020, 55(8):
-
-p1955-1962
+[4] Ottaviani Valeria; Veneroni Chiara; Dell’Orto Valentina. Accuracy of volume and pressure delivery by mechanical ventilators in use in neonatal intensive care units: A quality control study.[J] Pediatric Pulmonology, 2020, 55(8): p1955-1962
 
 [5] Koichi Igarashi, Kenji Kawashima, Toshiharu Kagawa. Development of simultaneous measurement system for instantaneous density, viscosity and flow rate of gases.[J] Sensors and Actuators A: Physical, 2007, 140(1): p1-7
 
 [6] Hopster Klaus, Bertone Cristina, Driessen Bernd. Evaluation of the effects of gas volume and composition on accuracy of volume measurement by two flow sensors and delivery by a piston-driven large-animal ventilator.[J] American Journal of Veterinary Research, 2019, 80(2): p135-143
 
-[7] Dale R. Bergren. Modeling rapidly adapting pulmonary stretch receptor activity to step-wise and constant pressure inflation of the lungs.[J] Respiratory Physiology & Neurobiology, 2020, 276
+[7] Dale R. Bergren. Modeling rapidly adapting pulmonary stretch receptor activity to step-wise and constant pressure inflation of the lungs.[J] Respiratory Physiology & Neurobiology, 2020, 276 International Electrotechnical Commission, 2009.
 
-International Electrotechnical Commission, 2009.
+[8] IEC 60601.2.12 Medical Electrical Equipment - Part 2-12: Particular Requirements for the Safety of Lung Ventilators - Critical Care Ventilators[S].
+
+Evaluation of mechanical ventilators’ accuracy in clinical settings: A quality control study.[J] Saudi Critical Care Journal, 2019, 3(4): p123-128
+International Organization for Standardization, 2007

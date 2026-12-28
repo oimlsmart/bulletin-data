@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2020-03-03
 issue: 2020/03
 seq: 3
 title: Revision and CIML approval of OIML D 30
-authors: []
+authors:
+- Paul Dixon
 lang: en
 section: update
 kind: news
@@ -37,19 +38,23 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
-Background OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology was first published in 2008. It was developed by OIML Technical Subcommittee TC 3/SC 5 Conformity assessment with the aim of supporting accreditation assessments of testing laboratories, most notably those that were intending to participate in, or were already participating in the OIML Mutual Acceptance Arrangement (MAA). A project (TC 3/SC 5/p 12) had been established to revise D 30, with the aim of modifying the guidance in parallel with the revision of the requirements of OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations. However, the project was suspended as the International Organization for Standardization (ISO) started a project to revise ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories and work had commenced on developing the OIML Certification System (OIML-CS) to replace the MAA and Basic Certificate System.
+## Background
 
-Convenership of the project With the new edition of ISO/IEC 17025 published in November 2017 and the OIML-CS launched on 1 January 2018, the revision project was restarted with the aim of revising D 30 to align with the new edition of ISO/IEC 17025 and the requirements of the OIML-CS.
+OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology was first published in 2008. It was developed by OIML Technical Subcommittee TC 3/SC 5 Conformity assessment with the aim of supporting accreditation assessments of testing laboratories, most notably those that were intending to participate in, or were already participating in the OIML Mutual Acceptance Arrangement (MAA). A project (TC 3/SC 5/p 12) had been established to revise D 30, with the aim of modifying the guidance in parallel with the revision of the requirements of OIML B 3 OIML Basic Certificate System for OIML Type Evaluation of Measuring Instruments and OIML B 10 Framework for a Mutual Acceptance Arrangement on OIML Type Evaluations. However, the project was suspended as the International Organization for Standardization (ISO) started a project to revise ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories and work had commenced on developing the OIML Certification System (OIML-CS) to replace the MAA and Basic Certificate System.
+
+## Convenership of the project
+
+With the new edition of ISO/IEC 17025 published in November 2017 and the OIML-CS launched on 1 January 2018, the revision project was restarted with the aim of revising D 30 to align with the new edition of ISO/IEC 17025 and the requirements of the OIML-CS.
 
 At the first OIML-CS Management Committee (MC) meeting in March 2018, the MC considered a proposal to transfer the convenership of the project from OIML TC 3/SC 5 to the OIML-CS MC. The proposal had been developed as it was felt that responsibility for the revision should fall under the MC rather than TC 3/SC 5 as D 30 is of direct relevance and importance to the operation of the OIML-CS. This proposal had already been discussed and supported by the Presidential Council, and it also had the support of the Secretariat of OIML TC 3/SC 5, Dr Charles Ehrlich and the then OIMLCS MC Chairperson, Mr Cock Oosterman. Following a consultation, there was support for the proposal from members of TC 3/SC 5/p 12.
 
 The MC made a recommendation to the 53rd CIML Meeting in October 2018 to approve the proposal to transfer the convenership of the project from OIML TC 3/SC 5 to the OIML-CS MC. The CIML approved the proposal under Resolution No 2018/20.
 
-Project roadmap and progress Project OIML TC 3/SC 5/p 12 was closed and a new project (Working Group) was established under the MC. Members of OIML TC 3/SC 5 who were not represented on the MC were given the opportunity to participate in the new project.
+## Project roadmap and progress
 
-A project roadmap was developed which outlined the various stages and the intended timeline for the development of the revision of D 30. The project roadmap was developed to comply with the stages and timelines specified in OIML B 6-1 Directives for OIML technical work, with the intention of submitting a Final Draft revision of D 30 for approval at the 55th CIML meeting in October 2020.
+Project OIML TC 3/SC 5/p 12 was closed and a new project (Working Group) was established under the MC. Members of OIML TC 3/SC 5 who were not represented on the MC were given the opportunity to participate in the new project.
 
-D 30 – ISO/IEC 17025 Revision and CIML approval of OIML D 30 PAUL DIXON, BIML 24 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology Guide pour l'application de la Norme ISO/CEI 17025 à l'évaluation des Laboratoires d'Essais intervenant en métrologie légale OIML D 30 Edition 2020 (E) OIML D 30 Edition 2020 (E) ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY INTERNATIONAL DOCUMENT OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology was approved for publication by the CIML in July 2020
+A project roadmap was developed which outlined the various stages and the intended timeline for the development of the revision of D 30. The project roadmap was developed to comply with the stages and timelines specified in OIML B 6-1 Directives for OIML technical work, with the intention of submitting a Final Draft revision of D 30 for approval at the 55th CIML meeting in October 2020. 24 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology Guide pour l'application de la Norme ISO/CEI 17025 à l'évaluation des Laboratoires d'Essais intervenant en métrologie légale OIML D 30 Edition 2020 (E) OIML D 30 Edition 2020 (E) ORGANISATION INTERNATIONALE DE MÉTROLOGIE LÉGALE INTERNATIONAL ORGANIZATION OF LEGAL METROLOGY INTERNATIONAL DOCUMENT OIML D 30 Guide for the application of ISO/IEC 17025 to the assessment of Testing Laboratories involved in legal metrology was approved for publication by the CIML in July 2020
 
 ![](../figures/fig-p025-01.png)
 

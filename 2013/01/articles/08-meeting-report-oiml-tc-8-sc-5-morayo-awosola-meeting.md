@@ -112,7 +112,9 @@ Next steps in the harmonisation process Mr. Luis Mussio (BIML) briefed the JWG o
 
 The JWG participants thanked BSI for hosting the meeting and NMO for sponsoring the buffet lunch. - TC/SC NEWS OIML TC 8/SC 5 - ISO TC 30/SC 7 - CEN/TC 92 Joint Working Group “Water meters for cold potable and hot water”
 
-22–23 October 2012 British Standards Institution (BSI), London, UK MORAYO AWOSOLA, OIML TC 8/SC 5 Secretariat 30
+## 22–23 October 2012
+
+British Standards Institution (BSI), London, UK MORAYO AWOSOLA, OIML TC 8/SC 5 Secretariat 30
 
 ![](../figures/fig-p031-01.png)
 
@@ -222,7 +224,9 @@ A meeting of OIML TC 8/SC 3 Dynamic volume and mass measurement for liquids othe
 
 The main purpose of the meeting was to discuss in detail several critical issues involved in the development of the OIML R 117 Measuring systems for liquids other than water series of documents.
 
-Some TC 8/SC 3 and R 117 history Several years ago, the decision was made to combine both R 86, concerning drum meters for alcohol, and R 105, concerning direct mass flow measuring systems for quantities of liquids, into a revised R 117 Recommendation. The decision was also made to merge TC 8/SC 3 and TC 8/SC 4 (then responsible for R 105) into a single subcommittee with Dr. Michael Rinker of PTB in Germany and Mr. Ralph Richter of NIST in the USA serving as co-secretariats.
+## Some TC 8/SC 3 and R 117 history
+
+Several years ago, the decision was made to combine both R 86, concerning drum meters for alcohol, and R 105, concerning direct mass flow measuring systems for quantities of liquids, into a revised R 117 Recommendation. The decision was also made to merge TC 8/SC 3 and TC 8/SC 4 (then responsible for R 105) into a single subcommittee with Dr. Michael Rinker of PTB in Germany and Mr. Ralph Richter of NIST in the USA serving as co-secretariats.
 
 After publication of OIML R 117-1 in 2008, an international project group (PG) was formed to develop a new R 117-2 Dynamic measuring systems for liquids other than water, Part 2: Metrological controls and performance tests. The United States serves as the convener of this PG.
 

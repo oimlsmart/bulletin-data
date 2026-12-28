@@ -3,7 +3,10 @@ pubid: OIML Bulletin 2001-04-03
 issue: 2001/04
 seq: 3
 title: OIML
-authors: []
+authors:
+- José Brenes André
+- Escuela de Fı´sica
+- University of Costa Rica
 lang: en
 kind: article
 era: digital-pdf
@@ -22,15 +25,15 @@ In metrology, a very important case of a linear fit appears in the equipment cal
 
 In other words, rather than using the standard method known as Ordinary Least Square (OLS), and its result mxy = r2 / myx (where r = the Pearson correlation coefficient), the Least Normal Squares (LNS) method should be used from the outset since it naturally leads to inversion, giving as a result mxy = 1 / myx. (Caution: this is by no means to be taken as the special case r = 1.) This approach allows the user to solve the inversion problem without having to resort to the standard techniques of calculating uncertainties.
 
-Ordinary least square (OLS) fit The standard technique of the ordinary least square fit can be found in any introductory text, but for the sake of being comprehensive and to allow the reader to compare methods, it is outlined here.
+## Ordinary least square (OLS) fit
+
+The standard technique of the ordinary least square fit can be found in any introductory text, but for the sake of being comprehensive and to allow the reader to compare methods, it is outlined here.
 
 Let (xi ,yi ) be a set of N ordered pairs, obtained experimentally. The values on the x-axis are supposed to have a negligible uncertainty. The best fit line will be characterized by that (m,b) which makes S(m,b) = Σ (yi – mxi – b)2 a minimum, which leads to:
 
 where yi and xi denote the readings on the equipment needing corrections and those of the reference equipment, respectively. X and Y are the centroid of such a set of data points.
 
 The suffix xy denotes that the variable x is considered to have been measured with negligible error, whereas the y variable not. For the case when all the errors have been lumped in the x variable the labels are inverted, and the following equations result:
-
-UNCERTAINTY Uncertainty of measurements made by calibrated equipment JOSÉ BRENES ANDRÉ, Escuela de Fı´sica, University of Costa Rica
 
 measurements made by calibrated equipment, OIML Bulletin No. 39 (1998) 18–23
 

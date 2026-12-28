@@ -47,6 +47,8 @@ source_pdf: oiml_bulletin_july_2020.pdf
 series_continuation: false
 ---
 
+In the following chapters, I will explain the tasks involved in moving towards hydrogen as a fuel and the necessity to revise OIML R 139:2014. Then I will present my personal view concerning the reasons and “secrets” of why I was able to complete the revision in such a short period of time. Each “secret” is summarized by a “Component”, of which there are eight in total. I hope that this article will be helpful to those who propose a new or revised Recommendations in the future.
+
 ## 1 Introduction
 
 Environmental protection and optimization of energy resources are urgent issues for humankind, hence individuals should make every contribution they can to resolve them. Metrologists can improve the reliability of those metrological elements that are relevant to the environment and the use of energy. Additionally, legal metrologists should implement these outcomes in the legal metrology framework and execute them as effective measures.
@@ -54,8 +56,6 @@ Environmental protection and optimization of energy resources are urgent issues 
 One potential technological innovation to ensure environmental protection and energy conservation is the use of hydrogen as an energy source. Once the use of hydrogen becomes more widespread, it will be bought and sold in a similar way to conventional fossil fuels such as gasoline and natural gas, and then the need for legal metrology in the field of hydrogen will arise. However, the measurement of hydrogen is considerably more difficult than that of conventional fossil fuels. The lack of a viable legal metrology framework for commercial transactions is another issue to be overcome. Although the 2014 edition of OIML Recommendation R 139 Compressed gaseous fuel measuring systems for vehicles could be applied to the measurement of hydrogen fuel, its practical application was not so easy for several reasons.
 
 The OIML Technical Committee 8/Subcommittee 7 proposed the revision of R 139 to the CIML at its 51st meeting in 2016. It subsequently took two years to produce the Final Draft Document, which was approved by the CIML at its 53rd meeting in 2018. A lead-time of only two years to revise a Recommendation is extremely short compared to the time normally required, and in recognition of this achievement I was awarded a Letter of Appreciation by the CIML President at the 2018 CIML meeting.
-
-In the following chapters, I will explain the tasks involved in moving towards hydrogen as a fuel and the necessity to revise OIML R 139:2014. Then I will present my personal view concerning the reasons and “secrets” of why I was able to complete the revision in such a short period of time. Each “secret” is summarized by a “Component”, of which there are eight in total. I hope that this article will be helpful to those who propose a new or revised Recommendations in the future.
 
 ## 2 Real-world challenges in moving towards
 
@@ -69,7 +69,7 @@ The most accurate method to test the measurement capability of hydrogen dispense
 
 The second reason is a depressurization loss.
 
-In order to extend the driving distance of hydrogen vehicles, hydrogen should be filled at as high a pressure as possible. Compared to the pressure of the filling for OIML R 139 Enabling legal control of fuel dispensers for hydrogen – Fast and efficient revision of OIML R 139:2014 DR TOSHIYUKI TAKATSUJI Supervisory Innovation Coordinator Research Promotion Division National Metrology Institute of Japan (NMIJ), AIST
+In order to extend the driving distance of hydrogen vehicles, hydrogen should be filled at as high a pressure as possible. Compared to the pressure of the filling for Enabling legal control of fuel dispensers for hydrogen – Fast and efficient revision of OIML R 139:2014 DR TOSHIYUKI TAKATSUJI Supervisory Innovation Coordinator Research Promotion Division National Metrology Institute of Japan (NMIJ), AIST
 
 Due to the numerous technical difficulties, the achievable measurement accuracy for hydrogen dispensers is limited to a few percent which is much larger than for other fuel measuring instruments. For example, the maximum permissible error (MPE) of fuel dispensers defined in OIML R 117 is 0.5 %. This MPE value is considerably large and is unacceptable for the customer, and therefore this was the most controversial issue when the accuracy class was defined.
 
@@ -80,6 +80,8 @@ Each issue was examined from both technological and economic points of views, an
 ## 4 Revision of the OIML Recommendation
 
 ### 4.1 Commonality in making document standards
+
+OIML R 139:2018 was published in a very short period of time following the proposal to revise it. The key factor leading to this success was the cooperation of the many people involved – and also good fortune! In addition to that, I kept some “secrets” in mind throughout the revision process and I also learned some lessons. Let me explain them.
 
 To be honest, this was my first experience of playing the PG convener role and producing an OIML publication. Indeed, I had not been involved in this role before; instead, I had played the role of project leader in developing a number of ISO standards. Although the e v o l u ti o n s Figure 1 Dr. Morioka (right) and Dr. Takatsuji (left) with the Toyota MIRAI hydrogen fuel cell vehicle Figure 2 Explanation of depressurization loss – the hydrogen between the valve and the filling port is vented after filling
 
@@ -160,5 +162,3 @@ We determined that a revision of OIML R 139:2014 was required to achieve this ob
 There are many remaining issues concerning hydrogen measurement. For example, research and development to improve the measurement uncertainty is urgent. Although only the weighing method is defined in the current R 139, a master meter method which enables verification to be carried out more efficiently should be developed.
 
 We would appreciate receiving as much cooperation and assistance as possible from the international community for this long-term task. -
-
-OIML R 139:2018 was published in a very short period of time following the proposal to revise it. The key factor leading to this success was the cooperation of the many people involved – and also good fortune! In addition to that, I kept some “secrets” in mind throughout the revision process and I also learned some lessons. Let me explain them.

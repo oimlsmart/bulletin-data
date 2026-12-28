@@ -253,11 +253,11 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-35TH CIML MEETING Opening Address - Mr. Gerard Faber PRESIDENT, CIML
+PRESIDENT, CIML
 
 ![](../figures/fig-p029-01.png)
 
-35TH CIML MEETING Opening Address - Dr. Seton Bennett CHIEF EXECUTIVE, NWML – CIML MEMBER FOR THE UK
+CHIEF EXECUTIVE, NWML – CIML MEMBER FOR THE UK
 
 ![](../figures/fig-p030-01.png)
 
@@ -288,10 +288,6 @@ The Presidential Council met twice in 2000; its main responsibilities are firstl
 This report is printed in full later in this issue of the Bulletin. Mr. Athané pointed out that the report showed a significant increase in certain BIML activities connected, for example, with participating in OIML technical work, representing the OIML in meetings of other international and regional bodies, acting as secretariat Westminster Abbey of the Development Council, issuing publications and
 
 ![](../figures/fig-p031-02.png)
-
-London 2000 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 2 3 7 4 5 6 1 Conference and CIML Meeting:
-
-Appointments • Elections • Nominations
 
 ## 1 Gerard Faber (Netherlands)
 
@@ -337,6 +333,10 @@ Appointed CIML Honorary Member )
 
 ![](../figures/fig-p032-18.png)
 
+## Appointments • Elections • Nominations
+
+London 2000 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 2 3 7 4 5 6 1 Conference and CIML Meeting:
+
 London 2000 Tower of London developing communication means, etc. Mr. Athané said he was convinced that the future BIML Director, with the assistance of the current BIML Staff, will be able to pursue its progression and development in terms of quality and quantity of BIML work.
 
 ## 6 Technical activities
@@ -356,6 +356,14 @@ The two Candidates, Dr. Bennett from the United Kingdom and Mr. Faber from The N
 Following two consecutive secret ballots, the CIML elected (with the required majority) Mr. Faber as its President for the next three years.
 
 The three Candidates for CIML Second VicePresident, Dr. Imai (Japan), Dr. Issaev (Russian Federation) and Mr. Johnston (Canada) introduced themselves and presented their views concerning the future of the OIML.
+
+Dr. Issaev (Russia) reminded participants that self declaration had already been discussed several times and accepted as a necessary option. Further, he stressed the need for the OIML MAA and the necessity to enable developing countries to participate in the Arrangement. Dr. Bennett (UK) explained that an agreement shall pass four tests: (i) confidence; (ii) transparency; (iii) accessibility for all those interested; and (iv) benefit for interested parties. The OIML MAA in its present form does not pass these tests, and much has to be done to improve its transparency and accessibility.
+
+As regards the proposed OIML IQ mark Dr. Bennett expressed doubts on its possible acceptance, and concern over the additional burden that such a mark can cause for small packers.
+
+Mr. Andersson (USA) said that the USA is interested in the MAA and would apply the OIML Certificate System. He mentioned the US experience in raising mutual confidence at national level without obligatory accreditation. He drew attention to the importance of market surveillance and of regular conformity control of measuring instruments in production.
+
+Mr. Faber (The Netherlands) said he believed in the establishment of a Global Measurement System. He felt London 2000 ROUND TABLE Mutual recognition ATTILA SZILVÁSSY
 
 Following three consecutive secret ballots the CIML elected (with the required majority) Dr. Issaev as its Second Vice-President for the next six years.
 
@@ -389,13 +397,53 @@ Closure Mr. Faber expressed his satisfaction with the output of the 35th CIML Me
 
 ![](../figures/fig-p034-02.png)
 
+London 2000 DEVELOPMENT COUNCIL Report IAN DUNMILL &CHRIS PULHAM Agenda
+
 The Development Council meeting was held on 11 October 2000, chaired by Mrs. Ghaïet-El-Mouna Annabi. Also present at the presiding table were Messrs. Faber, Kochsiek, Athané and Dunmill. 37 Member States and nine Corresponding Members attended and Representatives from eight Regional Legal Metrology Organizations (RLMOs) as well as from CECIP, CECOD and the BIML were also present.
+
+## 0 Election of the Chairperson
 
 ## 0 Election of the Chairperson
 
 Mrs. Annabi had indicated her willingness to continue as Chair, and despite a call for other nominations, no other candidacies had been put forward. Many comments had been made to Mr. Faber expressing appreciation for the way in which Mrs. Annabi had chaired the Council for the last two years, and so she was unanimously re-elected for another period of office. She indicated her hope that ongoing actions would continue throughout the next two years.
 
 ## 1 Report and discussion on activities since
+
+## 1 Report and discussion on activities since the
+
+1999 Council meeting in Tunisia
+
+## 2 Working Groups
+
+## 2 Working Groups
+
+## 3 Reports by representatives of RLMOs
+
+## 3 Reports by representatives of RLMOs
+
+## 4 Proposal for the 2001–2002 work program
+
+## 4 Proposal for the 2001–2002 work program
+
+## 5 Information on project proposals
+
+## 5 Information on project proposals
+
+## 6 Information on special activities of Members
+
+## 6 Information on special activities
+
+of Members
+
+## 7 Other matters
+
+## 7 Other matters
+
+## 8 Next meeting
+
+## 8 Next meeting
+
+## 9 Conclusion and closure
 
 the 1999 Council meeting in Tunisia Mrs. Annabi explained that three out of five OIML Members are considered by the OECD as developing countries: this therefore indicates the importance of the Council and its work, particularly in the areas of training and technical assistance. OIML interest in the problems of developing countries had continued to grow over the years and new actions on publications, seminars / training courses and information must be instigated. Mrs. Annabi then gave a brief report on the past year’s activities:
 
@@ -408,30 +456,6 @@ External liaisons Mrs. Annabi reported that this action, which is the responsibi
 Regulation The revision of OIML D 1 Law on Metrology had begun this year and an initial proposal has been prepared for further action by the appropriate TC/SC.
 
 Work of TC’s and SC’s The Council would try to participate in those TC’s/SC’s which were of direct interest to developing countries. This year, it had been represented at meetings of TC 3/SC 5 Conformity assessment and TC 6 Prepackages, though other TC’s/SC’s may be equally relevant.
-
-London 2000 DEVELOPMENT COUNCIL Report IAN DUNMILL &CHRIS PULHAM Agenda
-
-## 0 Election of the Chairperson
-
-## 1 Report and discussion on activities since the
-
-1999 Council meeting in Tunisia
-
-## 2 Working Groups
-
-## 3 Reports by representatives of RLMOs
-
-## 4 Proposal for the 2001–2002 work program
-
-## 5 Information on project proposals
-
-## 6 Information on special activities of Members
-
-## 7 Other matters
-
-## 8 Next meeting
-
-## 9 Conclusion and closure
 
 Development Council web site and lists of experts / training courses The Council site is now operational, accessible via the main OIML site. It is intended to be available in three languages, English, French and Spanish. A list of some fifty experts (sorted by subject, region and language spoken) and forty training courses have now been established and published, though they are still open for any CIML Member to propose additions. It was important for them to be kept up to date. “Validation” of the training courses was still under consideration.
 
@@ -446,8 +470,6 @@ Mr. Imai reported that a developing countries working group had been set up with
 Mr. Boudissa confirmed the need to benefit from the experience of developed countries and stressed that Council activities should be costed and timed.
 
 Mr. Athané commented that one reason why the OIML was promoting regional cooperation was to make it possible for non OIML Members which are able to join regional cooperations, to benefit indirectly from the work of the OIML.
-
-## 2 Working Groups
 
 Mr. Dunmill reported that it had been decided to reestablish the membership for each of the working groups.
 
@@ -474,8 +496,6 @@ logical authorities was the most important aspect in improving the operation of 
 ### 2.3 WG 3 – Equipment
 
 Mr. Mardin reported that it was planned to develop a classification of equipment and he hoped that developing countries would be able to provide information on their needs in this respect. Any assistance in providing equipment will be subject to funding being located.
-
-## 3 Reports by representatives of RLMOs
 
 ### 3.1 Asia-Pacific Legal Metrology Forum (APLMF)
 
@@ -527,8 +547,6 @@ In 1997, SIM and the OIML signed a memorandum of cooperation which aims to impro
 
 - Market surveillance is also an important subject for WELMEC, as it is for developing countries, so as to ensure the quality of the instruments placed on their markets.
 
-## 4 Proposal for the 2001–2002 work program
-
 Mr. Dunmill reminded delegates of the work conducted this year, in particular the re-establishment of the working groups and the setting up of the Council web site. He felt that this existing program should be maintained for the coming year to enable the working groups to proceed with the programs which they have established this year.
 
 Technical work The Development Council should continue to participate actively in the revision of D 1 Law on Metrology and to maintain and increase its interest in certain important TC’s and SC’s so as to ensure that the interests of developing countries are taken into account.
@@ -541,25 +559,15 @@ Mr. Birch suggested that the establishment of a Development Council working grou
 
 Mr. Yankine said that Burkina Faso was already heavily involved with WTO activities in connection with which they have established a consultative committee; he felt that it was very important for the OIML to continue its close involvement with the WTO. London 2000
 
-## 5 Information on project proposals
-
 ### 5.1 UNIDO - OIML - PTB
 
 Mr. Kochsiek reported that the Presidential Council had decided to launch this joint project during its meeting in February 2000. A work plan had been established for the following 18 months and UNIDO had recently indicated that the funds were now available. Certain least developed countries in Africa had been contacted and it was intended that experts would begin to work in these countries in December. The aim of the project was to demonstrate how legal metrology contributes to the state income through taxes and royalties based on correct measurements, fair trade and consumer protection. The chosen countries had been selected due to their lack of legal metrology infrastructure. UNIDO have also indicated that if this project is successful, more funding may be available in 2001–2002 for similar projects in other regions.
-
-## 6 Information on special activities
-
-of Members
 
 ### 6.1 PTB
 
 Mr. Kochsiek reported that the PTB carries out work for developing countries in the areas of advisory services, basic and/or advanced training, supply of materials and equipment, accreditation or certification. Detailed information is given in the “Update” Section.
 
-## 7 Other matters
-
 Mr. Magana suggested that promoting the use of the Internet amongst members could save a lot of money and therefore enable more developing countries to participate actively in the work. The problem is that some do not yet have easy access to the Internet. He felt that the CIML should draw these governments’ attention to this need.
-
-## 8 Next meeting
 
 The next meeting could be held in conjunction with the 36th CIML Meeting, lasting perhaps last half a day, plus at least a further half day dedicated to a working group, or to several working groups holding sessions in parallel. The specific program would depend upon the state of progress of the working groups’ activities and upon the possible creation of additional working groups as mentioned.
 
@@ -584,11 +592,3 @@ Mr. Lagauterie (France) drew attention to ambiguities in the draft OIML MAA docu
 Mr. Johansen (Denmark) said that many points needed to be clarified in the recent MAA draft. He expressed concerns about the real necessity of this document. He explained that the OIML Certificate System was functioning well and there had already been a number of cases of voluntary acceptance. For confidence building, he emphasized, accreditation is needed.
 
 Mr. Stoichitoiu (Romania) reminded delegates of the conclusions to the Round Table on accreditation held in Vancouver in 1996 and said that only accreditation can serve as a basis for mutual confidence and for agreements on mutual recognition. Mr. Birch (Australia) reminded the participants of the need for a Global Measurement System. Unfortunately for the time being there is no international legal metrology system that can provide support for the Global System. Mr. Birch said that self assessment as proposed by the MAA would not provide the transparency and consistency necessary for international acceptance.
-
-Dr. Issaev (Russia) reminded participants that self declaration had already been discussed several times and accepted as a necessary option. Further, he stressed the need for the OIML MAA and the necessity to enable developing countries to participate in the Arrangement. Dr. Bennett (UK) explained that an agreement shall pass four tests: (i) confidence; (ii) transparency; (iii) accessibility for all those interested; and (iv) benefit for interested parties. The OIML MAA in its present form does not pass these tests, and much has to be done to improve its transparency and accessibility.
-
-As regards the proposed OIML IQ mark Dr. Bennett expressed doubts on its possible acceptance, and concern over the additional burden that such a mark can cause for small packers.
-
-Mr. Andersson (USA) said that the USA is interested in the MAA and would apply the OIML Certificate System. He mentioned the US experience in raising mutual confidence at national level without obligatory accreditation. He drew attention to the importance of market surveillance and of regular conformity control of measuring instruments in production.
-
-Mr. Faber (The Netherlands) said he believed in the establishment of a Global Measurement System. He felt London 2000 ROUND TABLE Mutual recognition ATTILA SZILVÁSSY

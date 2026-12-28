@@ -57,13 +57,13 @@ series_continuation: false
 
 ![](../figures/fig-p045-01.png)
 
+**The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.**
+
 OIML Bulletin — Volume LXIV • Number 1 • January 2023
 
 ![](../figures/fig-p045-02.png)
 
 OIML Bulletin — Volume LXIII • Number 2 • April 2022
-
-**The OIML Bulletin is one, if not the only, international publication dedicated to legal metrology topics.**
 
 In accordance with CIML Resolutions 2019/30 and 2020/21, there is a clear desire for the Bulletin to be an attractive publication for legal metrology worldwide, and for it to be an excellent advertisement for our Organisation.
 
@@ -76,10 +76,6 @@ In order to identify key topics of significant interest and **“Mentors”** to
 The table on the following page is intended to be “dynamic”, i.e. proposed key topics may be moved to other editions depending on available **“Mentors”** and authors for technical articles. The table can also be found at www.oiml.org/en/publications/bulletin/future-editions.
 
 All CIML Members and Corresponding Member Representatives are encouraged to support the OIML Bulletin, to share their legal metrology experiences with the legal metrology community worldwide, and to take responsibility either as a **“Mentor”** for one of the next editions of the Bulletin, or by promoting it at TC/SC/Project Group meetings, RLMO meetings, CEEMS AG meetings, and other opportunities.
-
-CIML Members and Corresponding Member Representatives who would like to be a **“Mentor”** for a specific edition / key topic, or who would like to suggest that a new key topic be added to the list, are asked to contact the BIML (chris.pulham@oiml.org).
-
-![](../figures/fig-p045-03.png)
 
 OIML Bulletin — Volume LXIII • Number 4 • October 2022
 
@@ -97,3 +93,7 @@ OIML Bulletin — Volume LXIII • Number 3 • July 2022
 | | Intellectual property | | - Role of patents in legal metrology |
 
 2022-12-01
+
+CIML Members and Corresponding Member Representatives who would like to be a **“Mentor”** for a specific edition / key topic, or who would like to suggest that a new key topic be added to the list, are asked to contact the BIML (chris.pulham@oiml.org).
+
+![](../figures/fig-p045-03.png)

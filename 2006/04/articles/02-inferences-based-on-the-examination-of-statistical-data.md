@@ -47,21 +47,17 @@ series_continuation: false
 
 ## Summary
 
-STATISTICS Inferences based on the examination of statistical data TEUVO LAMMI, The Finnish Association of Technology for Weighing, Helsinki, Finland
-
 Statistical data may consist, for instance, of repeated observations of the value of a certain physical quantity. The number of these observations will be small compared with all the conceivable observations that might have been made under the given conditions. From the observations on hand, sample parameters are evaluated with the aid of which inferences can be drawn about the value of the quantity. An uncertainty is associated with this value.
+
+The sample parameters can be given either as a specific value or as an interval. How both forms can be used as a basis for inferences about the value of the quantity and its uncertainty is considered in this paper.
 
 ## 1 Introduction
 
 The data to be dealt with may consist, for example, of 1) repeated observations of the value of a certain physical quantity or 2) results of testing similar discrete units of a lot of an industrial product for the purpose of quality control. In real situations the number of observations in
 
-quality control
-
 1) and 2) is quite small compared with the number of all the conceivable observations that might have been made under the given conditions. The observations on hand are the statistical data. Their treatment results in values which include uncertainties.
 
 Frequently, the so-called sample parameters, e.g. the well-known arithmetic mean and standard deviation, are used to treat the statistical data. Necessarily uncertainties exist in their values so inferences based on them are made under conditions of partial ignorance.
-
-1) and 2).
 
 Examples of this are given in Sections 3 and 4. Section 2 presents some concepts together with examples of some special inferences.
 
@@ -74,6 +70,8 @@ References are made to publications on the application of statistical methods, b
 interpretations
 
 ### 2.1 Population
+
+In order to discuss the meaning of the statistical data the concepts of population and sample (2.2) are considered. The population comprises all the conceivable observations/results (realizations of the random variable to be inspected) that could be made under the given conditions. If they were actually known, then the values of the population parameters, i.e. the “true” values of the corresponding sample parameters without uncertainties, could be determined and with their aid the population would be fully known. But this rarely occurs because the number of all the conceivable results is usually very large and may even be infinite if a physical quantity is being considered. The data in the population are not statistical.
 
 If a lot comprising a large number of similar discrete units of an industrial product is considered, then the population containing all the conceivable results of testing these units is quite often regarded as indefinitely large. This is an approximation that simplifies the treatment of the values of the units. The treatment is frequently based on the population distribution which is a model. In many applications it is the normal distribution (Note in 4.2 and Section 5) defined within −∞ to + ∞.
 
@@ -90,8 +88,6 @@ This means, e.g. that the selection of an individual result for the sample must 
 ### 2.2.2 Nature of samples and estimators/estimates
 
 Imagine that several samples are drawn from the same population containing an infinite number of possible results - realizations x1, x2, x3, … of a random variable x. If the values of the sample parameters, say, the arithmetic mean x_ and the standard deviation s, are evaluated for each sample, then their values would vary from one sample to another, i.e. x_ and s are respectively realizations of the random variables x _ and s. The uncertainties of x_ and s can be summarized by suitable distributions induced by the population distribution of the random variable x.
-
-The sample parameters can be given either as a specific value or as an interval. How both forms can be used as a basis for inferences about the value of the quantity and its uncertainty is considered in this paper.
 
 The sample parameters are estimators of the corresponding population parameters, and their numerical values are estimates. The difference between the estimator and the estimate can be described respectively by the formula and the numerical value of the corresponding sample parameter [3].
 
@@ -122,8 +118,6 @@ An established empirical fact is that no regularity can be found if only a small
 If this “true” value of the effect of the medicine in the above example is unknown, then the final result of the experiment could be only a report on what has been done and the supplement of 2.3.1 an explanation of the previous empirical fact.
 
 ### 2.4.2 Samples of different sizes
-
-In order to discuss the meaning of the statistical data the concepts of population and sample (2.2) are considered. The population comprises all the conceivable observations/results (realizations of the random variable to be inspected) that could be made under the given conditions. If they were actually known, then the values of the population parameters, i.e. the “true” values of the corresponding sample parameters without uncertainties, could be determined and with their aid the population would be fully known. But this rarely occurs because the number of all the conceivable results is usually very large and may even be infinite if a physical quantity is being considered. The data in the population are not statistical.
 
 In order to acquire more exact knowledge of the effect of the sample size, consider the length of a confidence interval (2.3.2).
 
@@ -168,6 +162,8 @@ With the aid of the following analogy an important feature of the results obtain
 Analogy Statistical methods can be compared with a street lamp. Leaning against it is easy but it does not shed light very far.
 
 ### 3.2 An application of statistical methods to
+
+quality control
 
 ### 3.2.1 Example problem
 
@@ -247,11 +243,11 @@ Consider the symmetrical limits μ± kσ in Figure l.
 
 Let k assume values from 0.95 to 3.23. The correspondence between k and the area under the normal curve between the limits is given in Table 1. This area equals the probability P that the results in the population are within these limits. P approaches 1 as k increases, say, k &gt; 3.23.
 
+under the normal curve N(μ, σ) between the limits (μ + Δ) ± kσ (k = 2.80 or 1.12). This is applied in 1o) and 2o) below.
+
 The ideal solution to Problem A) is L’ = μ – 1.96σ (below it the area of the tail of the normal curve, the probability is 0.025).
 
 The ideal solution to Problem B) is 95 % (this equals the area 0.95 under the normal curve between μ± 1.96σ).
-
-under the normal curve N(μ, σ) between the limits (μ + Δ) ± kσ (k = 2.80 or 1.12). This is applied in 1o) and 2o) below.
 
 Figure 1 The normal curve N(μ, σ) and the limits μ ±kσ. The area under the curve between the limits equals the probability P that the results in the population are within the limits.
 
@@ -267,6 +263,8 @@ by means of simplified methods
 
 L’ = μ – 1.96σ The point estimator is:
 
+x _ – 1.96s (2) It is arrived at by replacing the parameters μ and σ of the normal population in L’ = μ – 1.96σ with x_ and s (n = 11) respectively.
+
 In order to obtain the interval estimator a confidence interval of σ (2.4.2) is employed. It is determined by means of s and the Chi squared (χ2) distribution [3]. Some notes on χ2 are given in Note A).
 
 Note A) χ2 = (n – 1)s2/σ2 and σ2 = (n – 1)s2/χ2 and the confidence interval of σ is obtained from √n–1 s/χP2 ≤ σ ≤ √n–1 s/χP1 (χ2 P is the P-fractile of χ2). Here P1and P2 are selected so that P1 = 0.025 and P2 = 0.975. Thus P2 – P1 = 0.95 = 95 %.
@@ -275,19 +273,31 @@ Examples of the confidence interval of σ (confidence level P2 – P1 = 95 %) fo
 
 from 0.62 s to 2.45 s (n = 6 ) (3) from 0.70 s to 1.75 s (n = 11) (4) from 0.80 s to 1.34 s (n = 31) (5) Consider the confidence interval (4) with the limits 0.70s and 1.75s. Rewrite μ – 1.96σ replacing μ with x_ and σ with 0.70s and 1.75s so that x_ – 1.96 × 0.70s = x_ – 1.37s and x_
 
+with σ = 0.70s between the limits I) = μ± 2.80σ (4.4.1) and those under the curves with σ = 1.75s between the limits II) = μ± 1.12σ should be determined. Because of the symmetry of the normal curves the areas under the curves with σ = 0.70s between the limits I) are the same irrespective of the mean μ + Δ or μ – Δ. The same is met for the areas under the curves with σ = 1.75s and between the limits II). Thus, it is sufficient to deal e.g. only with μ + Δ and the curves to be dealt with are: a) N(μ + Δ, σ = 0.70s) and b) N(μ + Δ, σ = 1.75s).
+
+1o) Consider the normal curve N(μ, σ = 0.70s) and the limits (μ + Δ) ± kσ (k = 2.80). Because s = σ/0.70 the displacement Δ = 0.3s ≈ 0.43σ. With its aid the limits can be written in the form (μ + 0.43σ) ± 2.80σ or μ – 2.37σ and μ + 3.23σ (2.37 and 3.23, see Table 1). The area under this normal curve between the limits μ – 2.37σ and μ + 3.23σ is 0.9905 ≈ 99 %. This is the upper limit of (8) corrected for Δ = 0.3s.
+
+Write the above limits in the form μ± kσ (k = 2.80 or 1.12). The areas under both the curves a) and b) between the appropriate limits μ± kσ is now denoted by PΔ&gt;0. Part A) in Figure 2 illustrates PΔ&gt;0. If PΔ&gt;0 is determined using the curve a) between the limits with k = 2.80, then an upper limit of PΔ&gt;0 is obtained (it corresponds to PI (Δ = 0) in 4.4.2). If PΔ&gt;0 is determined using the curve b) between the limits with k = 1.12, then the question is of a lower limit of PΔ&gt;0 (it corresponds to PII (Δ = 0) in 4.4.2). They are the corrected limits of (8).
+
+2o) Consider the normal curve N(μ, σ = 1.75s) and the limits (μ + Δ) ± kσ (k = 2.12). Because s = σ/1.75 the displacement Δ = 0.3s ≈ 0.17σ. With its aid the limits can be written in the form (μ + 0.17σ) ± 1.12σ or μ – 0.95σ and μ + 1.29σ (0.95 and 1.29, see Table 1). The area under this normal curve between the limits μ – 0.95σ and μ + 1.29σ is 0.73 = 73 %. This is the lower limit of (8) corrected for Δ = 0.3s.
+
+As will be clear from Part B) in Figure 2 the above area PΔ&gt;0 can also be obtained considering the area Figure 2 Part A). Let the location of the normal curve N(μ, σ) change from μ to μ + Δ. Thus, the normal curve N(μ + Δ, σ) is achieved. The area under this curve between the limits μ± kσ is PΔ&gt;0. Part B). The previous area PΔ&gt;0 can also be obtained under the curve N(μ, σ) between the limits (μ + Δ) ± kσ. Normal curve N(μ, σ) Normal curve N(μ + Δ, σ) μ –kσ (μ + Δ)–kσμ μ + Δμ + kσ (μ + Δ) + kσ
+
+![](../figures/fig-p014-01.png)
+
 - 1.96 × 1.75s = x_
 
 - 3.43s are obtained. Use them to form the interval from (x_ – 3.43s) to (x_ – 1.37s) (6) This is an interval estimator for L’ = μ – 1.96σ and a solution for Problem A) although a deficient one. More about this is in the following notes B), C) and D).
 
-_ – 3.43s) to (x _ –1.37s) and the quantitative part Qp At first sight it might be thought that the interval (x _ – 3.43s) to (x_ – 1.37s) (6) indicates the qualities such as inaccuracy, ambiguity or uncertainty of the solution of Problem A). This is due to the length of (6). The quantitative part of the solution - a single value which should sometimes be accessible for further treatment and calculation - can be found only if special steps are taken. For example, the steps can be as follows.
+A confidence level can also be introduced into (6). In this case it is approximately the same as the confidence level of the confidence interval of σ and thus, it is approximately 95 %.
 
 Notes B), C) and D) Note B) explains a reason why the solution (x_ – 3.43s) to (x_ – 1.37s) is deficient. Note C) outlines a method with the aid of which the solution of Problem A) is obtained without simplifications. Therefore, a special distribution is used. Note D) gives an example of the distribution of the combination of x_ and s. It is a special case of the distribution in Note C). Both are induced by the normal population distribution with the (unknown) parameters μ and σ.
-
-A confidence level can also be introduced into (6). In this case it is approximately the same as the confidence level of the confidence interval of σ and thus, it is approximately 95 %.
 
 B) In (x_ – 3.43s) to (x_ – 1.37s) the variations of x_ from one sample to another (2.2.2) are not taken into account. This is the reason why (6) is deficient and the confidence level of (6) is only approximately known. C) Consider the difference between x_ and a parameter (related to μ – 1.96σ) divided by s/√n. It is a random variable the distribution of which is the non-central t-distribution [4]. With its aid a confidence interval of μ – 1.96σ can be determined. The 95 % confidence interval of μ –1.96σ, without giving details of how it is obtained, is from (x_ – 3.67s) to (x_ – 1.18s) (6’) It is the correct solution for problem A). If (6’) is compared with (6), then one can conclude that the mean error s/√n ≈ 0.3s (n = 11) of x_ reduced by 0.1s is possible to use to correct (6) approximately. This is done adding 0.2s to – 1.37s (of (6)) and subtracting 0.2s from – 3.43s. Nevertheless, the uncorrected value of (6) is used in the following discussions. D) Let the random variable be the difference between x_ and the mean μ divided by s/√n. Its distribution is the central t-distribution or Students’ t-distribution [3]. Frequently, it is used to obtain a confidence interval for μ. For example, let x_ ± t s/√n (t is a coefficient of Students’ t-distribution) be the 95 % confidence interval of μ. x _ – ts/√n is the lower limit of the interval in which μ lies. This does not answer the question: which is the estimator of μ – 1.96σ?
 
 ### 4.3.2 Length of (x
+
+_ – 3.43s) to (x _ –1.37s) and the quantitative part Qp At first sight it might be thought that the interval (x _ – 3.43s) to (x_ – 1.37s) (6) indicates the qualities such as inaccuracy, ambiguity or uncertainty of the solution of Problem A). This is due to the length of (6). The quantitative part of the solution - a single value which should sometimes be accessible for further treatment and calculation - can be found only if special steps are taken. For example, the steps can be as follows.
 
 If n &gt; 3, then the probable value of χ2 (Note A), 4.3.1) or the abscissa of the maximum of the density curve of the χ2 - distribution is n – 3. Use σ2 = (n – 1) s2/χ2 and replace χ2 with n – 3. This leads to σ2 = [(n – 1)/(n – 3)] s2 and σ = √(n – 1)/(n – 3) s. Insert this σ and μ = x_ (which is a rough approximation) in μ – 1.96σ. The quantitative part Qp of (6) can be defined as:
 
@@ -298,6 +308,8 @@ Note that an interval estimator with a positive confidence level always has a ce
 ### 4.3.3 Uncertainty of Qp
 
 The uncertainty of Qp is the interval (6) covering Qp with the confidence level associated with (6). Qp should be presented together with the limits of the uncertainty interval. They could be, e.g. Qp + Δ1 and Qp – Δ2 where Δ1 + Δ2 is the length of (6). When n = 11 and Qp = x – 2.19s (7) Δ1 and Δ2 assume the values Δ1 = 0.82s and Δ2 = 1.24s.
+
+1) and 2).
 
 ### 4.3.4 Consequences of deterministic interpretation
 
@@ -337,6 +349,8 @@ So two values PI = 99.5 % and PII = 74 % corresponding respectively to the lower
 
 Let us deal with an error Δ of x_ . With its aid μ of the normal curves in 4.4.1 could be found within x_ ±Δ.
 
+Suppose the error Δ of x_ is the mean error s/√n ≈ 0.3s (n = 11) of x_ (see the end of Note C) in 4.3.1) and also the error caused by the use of μ = x_ . The limits of (8) should be corrected for this error Δ = 0.3s. The corrected limits are 73 % and 99 %. How they are obtained is explained in the Annex.
+
 ### 4.4.4 Consequences of deterministic interpretation
 
 If a single confidence level from (8), say, 95 % (the ideal solution of Problem B) in 4.2) were used, then 95 % which can be obtained regarding x_ and s as deterministic (4.1.1) would very likely include errors. They could equal the differences between 95 % and the limits of (8). They are approximately from 4 % to 21 %;
@@ -346,8 +360,6 @@ If a single confidence level from (8), say, 95 % (the ideal solution of Problem 
 ### 4.5 Conclusions
 
 ### 4.5.1 Point and interval estimators for Problem A)
-
-x _ – 1.96s (2) It is arrived at by replacing the parameters μ and σ of the normal population in L’ = μ – 1.96σ with x_ and s (n = 11) respectively.
 
 and B) If x_ and s are interpreted deterministic (4.1.1), the solution of Problem A) would be the point estimator x _ – 1.96s (2) and the confidence level of Problem B) would be 95 %. However, these solutions are very likely misleading due to the fact that:
 
@@ -389,22 +401,10 @@ Sometimes the correctness of the model is confirmed on the basis of a graphical 
 
 ## ANNEX
 
-Corrected limits of (8) According to 4.4.3 the error caused by the use of μ =x_ (assumption 2) in 4.4.1) equals the mean error s/√n ≈ 0.3s (n = 11) of x_ . How it influences the limits of
+## Corrected limits of (8)
 
-Suppose the error Δ of x_ is the mean error s/√n ≈ 0.3s (n = 11) of x_ (see the end of Note C) in 4.3.1) and also the error caused by the use of μ = x_ . The limits of (8) should be corrected for this error Δ = 0.3s. The corrected limits are 73 % and 99 %. How they are obtained is explained in the Annex.
+According to 4.4.3 the error caused by the use of μ =x_ (assumption 2) in 4.4.1) equals the mean error s/√n ≈ 0.3s (n = 11) of x_ . How it influences the limits of
 
 (8) in 4.4.2 is dealt with as follows.
 
 The error 0.3s is regarded as the displacement Δ = 0.3s of the mean μ of the normal curves N(μ, σ = 0.70s) and N(μ, σ = 1.75s) (4.4.1). As a result of the displacement Δ both μ + Δ and μ – Δ should be used instead of μ in the curves. The areas under the curves A pertinent way to express the solutions is in the form of interval estimators, i.e. the interval (6) or the value in (7) together with its uncertainty for Problem A) and (8) for Problem B).
-
-with σ = 0.70s between the limits I) = μ± 2.80σ (4.4.1) and those under the curves with σ = 1.75s between the limits II) = μ± 1.12σ should be determined. Because of the symmetry of the normal curves the areas under the curves with σ = 0.70s between the limits I) are the same irrespective of the mean μ + Δ or μ – Δ. The same is met for the areas under the curves with σ = 1.75s and between the limits II). Thus, it is sufficient to deal e.g. only with μ + Δ and the curves to be dealt with are: a) N(μ + Δ, σ = 0.70s) and b) N(μ + Δ, σ = 1.75s).
-
-1o) Consider the normal curve N(μ, σ = 0.70s) and the limits (μ + Δ) ± kσ (k = 2.80). Because s = σ/0.70 the displacement Δ = 0.3s ≈ 0.43σ. With its aid the limits can be written in the form (μ + 0.43σ) ± 2.80σ or μ – 2.37σ and μ + 3.23σ (2.37 and 3.23, see Table 1). The area under this normal curve between the limits μ – 2.37σ and μ + 3.23σ is 0.9905 ≈ 99 %. This is the upper limit of (8) corrected for Δ = 0.3s.
-
-Write the above limits in the form μ± kσ (k = 2.80 or 1.12). The areas under both the curves a) and b) between the appropriate limits μ± kσ is now denoted by PΔ&gt;0. Part A) in Figure 2 illustrates PΔ&gt;0. If PΔ&gt;0 is determined using the curve a) between the limits with k = 2.80, then an upper limit of PΔ&gt;0 is obtained (it corresponds to PI (Δ = 0) in 4.4.2). If PΔ&gt;0 is determined using the curve b) between the limits with k = 1.12, then the question is of a lower limit of PΔ&gt;0 (it corresponds to PII (Δ = 0) in 4.4.2). They are the corrected limits of (8).
-
-2o) Consider the normal curve N(μ, σ = 1.75s) and the limits (μ + Δ) ± kσ (k = 2.12). Because s = σ/1.75 the displacement Δ = 0.3s ≈ 0.17σ. With its aid the limits can be written in the form (μ + 0.17σ) ± 1.12σ or μ – 0.95σ and μ + 1.29σ (0.95 and 1.29, see Table 1). The area under this normal curve between the limits μ – 0.95σ and μ + 1.29σ is 0.73 = 73 %. This is the lower limit of (8) corrected for Δ = 0.3s.
-
-As will be clear from Part B) in Figure 2 the above area PΔ&gt;0 can also be obtained considering the area Figure 2 Part A). Let the location of the normal curve N(μ, σ) change from μ to μ + Δ. Thus, the normal curve N(μ + Δ, σ) is achieved. The area under this curve between the limits μ± kσ is PΔ&gt;0. Part B). The previous area PΔ&gt;0 can also be obtained under the curve N(μ, σ) between the limits (μ + Δ) ± kσ. Normal curve N(μ, σ) Normal curve N(μ + Δ, σ) μ –kσ (μ + Δ)–kσμ μ + Δμ + kσ (μ + Δ) + kσ
-
-![](../figures/fig-p014-01.png)

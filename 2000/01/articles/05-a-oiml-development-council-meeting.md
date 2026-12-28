@@ -172,6 +172,10 @@ I equally wish all the participants a pleasant and agreeable stay in our country
 
 ![](../figures/fig-p014-02.png)
 
+Thank you for your attention. K
+
+![](../figures/fig-p016-02.png)
+
 yesterday, a meeting of the OIML Development Council was held under Mrs. Annabi’s chairmanship, and we eagerly await the Council’s report and proposals for future work.
 
 Also on the agenda are the traditional items dealing with conformity assessment, mutual recognition of test results, certification, technical activities, and so on. Concerning cooperation between the OIML and other international and regional bodies, as already mentioned, we will be having discussions concerning legal metrology activities at regional level. We will also have discussions concerning liaisons between the OIML and the WTO, with the participation of a representative of this Organization, Mrs. Liu, from the WTO Technical Barriers to Trade Committee, who will join us this afternoon or tomorrow morning at the latest.
@@ -216,10 +220,6 @@ Juntilla has left her legal metrology functions but we have not yet received any
 
 Ladies and Gentlemen, I would like to reiterate my thanks to our Tunisian hosts and to congratulate them for the excellent preparations for our meetings. I also would like to express my wish to all participants that, thanks to their active contribution, this CIML Meeting will be as fruitful as possible for the future of the OIML.
 
-Thank you for your attention. K
-
-![](../figures/fig-p016-02.png)
-
 ARound Table on Euro-Mediterranean Cooperation in Legal Metrology was held in Tunisia on Monday 4th October 1999 in conjunction with the OIML Development Council and 34th CIML Meetings. The Round Table was chaired by Mr. Jean-François Magana (France) and Mrs. Ghaïet-El-Mouna Annabi (Tunisia).
 
 The economic and social development of countries within the Mediterranean Region requires the development of a legal metrology structure and policy in each country: it is clearly important for the countries within this Region to organize cooperation that is specific to the Region and which would extend and deepen OIML work at regional level.
@@ -258,11 +258,15 @@ The Douai Higher School of Metrology used to train engineers specializing in leg
 
 In concluding the day’s Round Table discussions, Mr. Magana drew up a series of resolutions (see below).
 
-Meeting of Representatives of Regional Legal Metrology Organizations: Tunis, 5 October 1999 Dr. Bennett, Chair of WELMEC, took the opportunity of the Tunis meetings to organize a meeting of representatives of eight RLMO’s: the Conveners of the Euro-Mediterranean Cooperation, SADCMEL, WELMEC, APLMF, IOLMF, SIM, COOMET and COLAMEL attended. It was concluded that in addition to the worldwide role of the OIML, coordination between RLMO’s based on mutual information and sharing of certain resources is definitely of value; further collaboration should therefore be initiated. Dr. Bennett agreed to arrange a further meeting in London in October 2000 to discuss these important issues in more depth. K The participants in the Euro-Mediterranean Legal Metrology Cooperation: 1 Draw the CIML’s attention to the necessity to rapidly revise International Document D 1 Law on Metrology, taking into account both the nature of each country’s administrative set-up and also the use of quality tools such as accreditation and certification of quality systems. 2 Draw the CIML’s attention to the need to update documents related to the means that legal metrology services should have at their disposal. 3 Thank Mr. Wallerus (Germany) and Mr. Boudissa (Algeria) for volunteering to study together the terms of reference and the work program of a working group on training, which would be set up at the next Cooperation meeting. 4 Thank Mr. Laamoumri (Morocco) and Mr. Birdseye (UK) for volunteering to study together questions raised by recognition of pattern approval, especially for countries that do not have an extensive range of approval means, and to present their conclusions, in time for the next Cooperation meeting.
-
 5 Thank Mrs. Dori (Israel) and Mr. Ben Hassine (Tunisia) for volunteering to study, put forward ideas for an action plan and suggest a work program for evaluating needs in technical assistance, in time for the next Cooperation meeting. 6 Thank Mr. Magana (France) for volunteering to study, together with Mrs. Annabi (Tunisia), actions that could be tabled at the next Cooperation meeting on the subject of mutual information.
 
 7 Ask Mrs. Annabi and Mr. Magana to express the wish to those countries that had been unable to attend this meeting that they become involved in Cooperation activities, and send them information relating to the results of this meeting. 8 Ask Mrs. Annabi to ensure that liaisons are created between this Cooperation and other regional cooperations, notably with MENAMET, with a view to jointly resolving problems of traceability. 9 Ask Mrs. Annabi and Mr. Magana to continue to make contacts with development aid organizations (European Commission, African Development Bank, Islamic Development Bank, etc.) with a view to their participation in the next meeting. 10 Agree to organize the next meeting of this Cooperation in conjunction with the OIML 2000 Conference. K
+
+## Meeting of Representatives of Regional Legal Metrology Organizations: Tunis, 5 October 1999
+
+Dr. Bennett, Chair of WELMEC, took the opportunity of the Tunis meetings to organize a meeting of representatives of eight RLMO’s: the Conveners of the Euro-Mediterranean Cooperation, SADCMEL, WELMEC, APLMF, IOLMF, SIM, COOMET and COLAMEL attended. It was concluded that in addition to the worldwide role of the OIML, coordination between RLMO’s based on mutual information and sharing of certain resources is definitely of value; further collaboration should therefore be initiated. Dr. Bennett agreed to arrange a further meeting in London in October 2000 to discuss these important issues in more depth. K The participants in the Euro-Mediterranean Legal Metrology Cooperation: 1 Draw the CIML’s attention to the necessity to rapidly revise International Document D 1 Law on Metrology, taking into account both the nature of each country’s administrative set-up and also the use of quality tools such as accreditation and certification of quality systems. 2 Draw the CIML’s attention to the need to update documents related to the means that legal metrology services should have at their disposal. 3 Thank Mr. Wallerus (Germany) and Mr. Boudissa (Algeria) for volunteering to study together the terms of reference and the work program of a working group on training, which would be set up at the next Cooperation meeting. 4 Thank Mr. Laamoumri (Morocco) and Mr. Birdseye (UK) for volunteering to study together questions raised by recognition of pattern approval, especially for countries that do not have an extensive range of approval means, and to present their conclusions, in time for the next Cooperation meeting.
+
+A OIML Development Council Meeting B Tuesday, 5 October 1999 Tunis 99
 
 time that the Development Council meeting was held over one full day.
 
@@ -291,8 +295,6 @@ between the Development Council and the BIML or the possible establishment of fu
 ## 3 Seminar on the modernization of legislation for legal
 
 metrology: this could be organized by the BIML in conjunction with the revision of Document D 1, possibly by the summer of 2000;
-
-A OIML Development Council Meeting B Tuesday, 5 October 1999 Tunis 99
 
 OIML Development Council Meeting The OIML Development Council:
 

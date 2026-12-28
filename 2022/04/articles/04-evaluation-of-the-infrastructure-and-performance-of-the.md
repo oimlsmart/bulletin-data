@@ -117,17 +117,15 @@ fourth, the influence of the management capabilities of the local verification o
 
 Fifth, most of the local verification offices across the Java Region are at Level III and Level II. Only a few still have basic metrological infrastructures, including management and technical capability to support their metrological service performance, such as verification and inspection.
 
+The outcome of this paper can be used for both central government and local government to formulate the strategies and policy based on the status of capability and performance of each institution. Keywords: Legal Metrology, Legal Metrological Infrastructure Index, Organizational Evaluation, Local Government
+
 ## 1 Introduction
 
 It is expected that any legal metrological infrastructure needs to be fully geared towards not only protecting society from measurement fraud but also enforcing trust in measurements. Much of the existing published research [2], [9], [33] has determined that legal metrological infrastructures benefit society and the economy when legal metrology can increase confidence in measuring instruments. The role of the legal metrological infrastructure in measurement control systems is irreplaceable [20], [26], [37]. Furthermore, the legal metrological infrastructure must be developed, maintained, and operated to provide better metrological services to consumers at the community, national, and international levels [4]. Therefore, assessing the capability and performance of the legal metrological infrastructure at national level is crucial in ensuring fair trade and protecting the consumer.
 
-In Indonesia, the legal metrology system is adapted to the new autonomy law of 2014 – The Law of Local Government No. 23 of 2014. The changing administration function in performing public service duties in legal metrology has impacted the legal metrological structure across the Regions in Indonesia [3]. After 2002 and again in 2014, legal metrological services such as verification and inspection are performed by City/ Regency Government. Currently, 432 local verification offices perform verification and inspection activities at the city/regency level. The increasing number of regional verification offices across the various Regions in Indonesia provides positive energy for legal metrology activities such as providing direct access for business to legal metrological service providers, since they are faced with a geographical condition, i.e. that Indonesia is an archipelago country, reducing costs (e.g., transportation) for business and other entities. The establishment of local verification offices across Indonesia has a new challenge in maintaining and monitoring the capability and performance in a certain period. Many seminal [1], [6], [10], [15], [22], [27], [28],
-
-INFRASTRUCTURE Evaluation of the infrastructure and performance of the local government Legal Metrology Unit in Indonesia RIFAN ARDIANTO and BONITA OKTRIANA Ministry of Trade, Indonesia 22
+In Indonesia, the legal metrology system is adapted to the new autonomy law of 2014 – The Law of Local Government No. 23 of 2014. The changing administration function in performing public service duties in legal metrology has impacted the legal metrological structure across the Regions in Indonesia [3]. After 2002 and again in 2014, legal metrological services such as verification and inspection are performed by City/ Regency Government. Currently, 432 local verification offices perform verification and inspection activities at the city/regency level. The increasing number of regional verification offices across the various Regions in Indonesia provides positive energy for legal metrology activities such as providing direct access for business to legal metrological service providers, since they are faced with a geographical condition, i.e. that Indonesia is an archipelago country, reducing costs (e.g., transportation) for business and other entities. The establishment of local verification offices across Indonesia has a new challenge in maintaining and monitoring the capability and performance in a certain period. Many seminal [1], [6], [10], [15], [22], [27], [28], 22
 
 This paper aims to explore the capability and performance of local verification offices in Indonesia using the LMI Index developed by the Indonesian Government. The Geographical Weighted Regression is also applied to analyze the spatial interaction between the variables that influenced the LMI Index. The outcome of this paper can be used for both central and local government, and also the OIML to formulate the strategies and policy based on the status of capability and performance of each institution.
-
-The outcome of this paper can be used for both central government and local government to formulate the strategies and policy based on the status of capability and performance of each institution. Keywords: Legal Metrology, Legal Metrological Infrastructure Index, Organizational Evaluation, Local Government
 
 This paper is split into three parts: First, it will present the literature review on legal metrological performance in Indonesia, particularly the local verification offices and authority delegation. Second, it describes the data and methodology used in the analysis. The discussion is drawn in the third part, concluding the paper.
 
@@ -143,13 +141,13 @@ The mechanism for implementing national development in Indonesia has been regula
 
 In 2004, Law No. 32 of 2004 was issued concerning regional government, which stipulated that legal metrology services are carried out by central government strata, provincial government, and district/city governments. However, since the administration of legal metrology is a matter of choice for the Provincial Government and the Regency/City Government, the principle of implementing autonomy as widely as possible is still based on the potential and priorities of each Region. Government Regulation No. 38 of 2007 concerning the Division of Government Affairs between the Central Government, Provincial Government, and Regency/City Governments was issued to detail the division of affairs among the three government strata. In 2014, Law No. 23 of 2014 concerning regional government was issued. Although it is still within the framework of regional autonomy, the implementation of metrological services is no longer carried out by the three strata of government. Still, it is only carried out by the Central and District/City regional governments. The Provincial Government providing metrological services is only the DKI Jakarta Provincial Government. The Central Government has the authority to administer, control, and evaluate legal metrology nationally and to administer legal metrology in the context of special handling. The Provincial Government of DKI Jakarta and the Regency/Municipal Governments conduct metrological services such as verification and inspection. To assess the performance of the local verification offices, Central Government conducts monitoring and evaluation. Regular evaluation is important to identify and investigate the problems, performance and status of each local verification office.
 
+Legal metrology infrastructure development is similar to PDCA, an iterative design and management tool used for control and continuous improvement of processes and product. The development process can be carried out in a circle, starting from planning, The Indonesian Government, through the Ministry of Trade, has also developed the evaluation tools to evaluate the infrastructure and performance of local verification offices. The evaluation uses the LMI Index, which consists of a legal and institutional framework, internal monitoring and evaluation, human resources management, service delivery, technical competency, and standard operational procedure aspects.
+
 Benefits Studies Reduced bureaucracy [7], [21], [35], [39] Improved service execution [14], [30], [32] Creation of more innovation [5], [8] Increased reaction speed to stakeholder needs [8], [32] Cost-saving [11], [19], [29], [38] Creation of better relationships with stakeholders [8], [38] Improved quality of systems [14], [30], [32], [38] Greater stakeholder satisfaction [8], [32] Table 1 Some benefits of evaluating an organization
 
 There are many assessment tools for evaluating the capability and performance of such an infrastructure One such tool is the Quality Infrastructure (QI) diagnostic and reform toolkit, developed by The World Bank Group and the PTB. The toolkit is designed to assess the QI infrastructure such that government and its development partners can formulate a coherent strategy to underpin QI capacity development [25]. If necessary, they can learn more about the QI or parts thereof from the toolkit, and reform it.
 
 One of the components of the toolkit is legal metrology. There are four pillars to assess legal metrology infrastructure in the toolkit:
-
-Legal metrology infrastructure development is similar to PDCA, an iterative design and management tool used for control and continuous improvement of processes and product. The development process can be carried out in a circle, starting from planning, The Indonesian Government, through the Ministry of Trade, has also developed the evaluation tools to evaluate the infrastructure and performance of local verification offices. The evaluation uses the LMI Index, which consists of a legal and institutional framework, internal monitoring and evaluation, human resources management, service delivery, technical competency, and standard operational procedure aspects.
 
 the first pillar is a legal and institutional framework that consists of four elements: legal metrology strategy, legal entity, governance, and financial sustainability;
 
@@ -199,11 +197,11 @@ It is important to differentiate between the capability of local verification of
 
 Table 2 The maturity level of Local Verification Offices
 
+- The number of human resources meets the requirement
+
+- The number of human resources meets the requirement
+
 Characteristics Basic Developing Defined Managed Legal and institutional framework Responsibility line directly from the head of technical unit/laboratory Responsibility line directly from the head of technical unit/laboratory Strong responsibility line directly from the head of the department Strong responsibility line directly from the head of the department Internal monitoring and evaluation Have regular audit but not frequent Regular audit activities Regular audit activities Demand survey Regular audit activities Demand survey Human resources management Minimum number of human resources The number of human resources meets the requirement
-
-- The number of human resources meets the requirement
-
-- The number of human resources meets the requirement
 
 - Regular training plan
 
@@ -213,27 +211,13 @@ Characteristics Basic Developing Defined Managed Legal and institutional framewo
 
 - Verification and inspector as a professional profile Service delivery Basic services Level I (Market and fuel station) Level II service’s scope Level III service’s scope Level III service’s scope Technical competency Traceability of standard Traceability of standard
 
-- Proficiency test
-
-Mapping the parameters of 𝛽i , helps to understand the spatial association between the dependent and independent variables.
-
 The GWR has the advantage that it captures variations at the local level due to the fact that this method produces a set of parameters for each location across the study area, see [12], [16], [17], [18].
-
-## 4 Result
-
-26 and independent variables across the study area.
-
-Each local verification office was assessed using the questionnaire based on the six pillars and the 21 components described in Table 2. The result is shown in Table 2, which presents the mean of the LMI Index of 91 local verification offices in the Java region. The legal and institutional framework pillar has a greater mean score across the local verification offices (3.800). This is due to the main requirement in establishing and performing legal metrological services such as verification and inspection under national regulations. The second3.3 Geographical Weighted Regression (GWR) The Geographically Weighted Regression (GWR) is an extended ordinary least square which is an addressed locality effect of the relationship between dependent and independent variables [18].
 
 In general, the GWR can be formulated as follows:
 
 $$y(s) = \beta_0(s) + \sum_{i=1}^{k} \beta_i(s) x_i(s) + \varepsilon(s) \tag{1}$$
 
 where $y(s)$ is LMI Index at location $s$, $x_i(s)$ represents the value of the $i$th parameter at location $s$. The parameters of $\beta_i$, can thus be mapped to obtain a map of spatial variations in the relationship between the dependent
-
-Table 3 LMI Index and average scoring of each element of the LMI Index in the Java region in 2020 Figure 1 Radar chart of the six pillars of the legal metrological infrastructures of the 91 local verification offices across the Java Island region in 2020 largest mean score is the service delivery pillar of 2.057, followed by technical competency (1.893).
-
-Pillar/Component Variable Score Min Max Mean Standard deviation Legal and institutional framework P1 2.700 6.000 3.800 2.270 Organization C1 1.800 3.600 2.224 1.360 Hierarchy of management C2 0.900 1.200 0.808 0.481 Responsibility line C3 0.000 1.200 0.767 0.525 Internal monitoring and evaluation P2 0.110 2.500 1.324 0.901 Document record and control C4 0.050 0.500 0.270 0.186 Internal audit C5 0.000 0.500 0.257 0.225 Partnership and cooperation C6 0.000 0.500 0.238 0.170 Annual evaluation scheme C7 0.000 0.500 0.277 0.202 Feedback response C8 0.000 0.500 0.280 0.190 Human resources management P3 0.110 1.300 0.437 0.336 Working weight analysis C9 0.000 0.150 0.093 0.072 Verification officer needs C10 0.110 0.230 0.129 0.091 Competency of verifications officer C11 0.000 0.230 0.066 0.089 Inspector needs C12 0.000 0.190 0.049 0.056 Competency of inspector C13 0.000 0.190 0.015 0.037 Law enforcement officer needs C14 0.000 0.150 0.022 0.052 Service delivery P4 1.190 3.510 2.057 1.263 Control of human resource and environment at prior, during, and post delivering service C15 0.000 1.580 0.883 0.589 Service delivering C16 0.090 1.230 0.728 0.453 Reporting test result C17 0.350 0.700 0.446 0.269 Technical competency P5 1.040 3.400 1.893 1.169 Working standard availability C18 0.520 1.400 0.869 0.539 Traceability of standard C19 0.000 1.050 0.533 0.369 Verification seal management C20 0.000 0.950 0.491 0.339 Standard operational procedure P6 0.320 3.000 1.329 0.954 Availability of standard operational procedure C21 0.080 0.750 0.332 0.239 LMI Index 2.780 6.650 3.786 2.262
 
 - Traceability of standard
 
@@ -244,6 +228,20 @@ Pillar/Component Variable Score Min Max Mean Standard deviation Legal and instit
 - Intercomparisons Proficiency tests
 
 - Metrological consultancy Standard operational procedure Availability of standard operational procedure Availability of standard operational procedure Certification/ accreditation Certification/ accreditation
+
+- Proficiency test
+
+26 and independent variables across the study area.
+
+Mapping the parameters of 𝛽i , helps to understand the spatial association between the dependent and independent variables.
+
+## 4 Result
+
+Each local verification office was assessed using the questionnaire based on the six pillars and the 21 components described in Table 2. The result is shown in Table 2, which presents the mean of the LMI Index of 91 local verification offices in the Java region. The legal and institutional framework pillar has a greater mean score across the local verification offices (3.800). This is due to the main requirement in establishing and performing legal metrological services such as verification and inspection under national regulations. The second3.3 Geographical Weighted Regression (GWR) The Geographically Weighted Regression (GWR) is an extended ordinary least square which is an addressed locality effect of the relationship between dependent and independent variables [18].
+
+Table 3 LMI Index and average scoring of each element of the LMI Index in the Java region in 2020 Figure 1 Radar chart of the six pillars of the legal metrological infrastructures of the 91 local verification offices across the Java Island region in 2020 largest mean score is the service delivery pillar of 2.057, followed by technical competency (1.893).
+
+Pillar/Component Variable Score Min Max Mean Standard deviation Legal and institutional framework P1 2.700 6.000 3.800 2.270 Organization C1 1.800 3.600 2.224 1.360 Hierarchy of management C2 0.900 1.200 0.808 0.481 Responsibility line C3 0.000 1.200 0.767 0.525 Internal monitoring and evaluation P2 0.110 2.500 1.324 0.901 Document record and control C4 0.050 0.500 0.270 0.186 Internal audit C5 0.000 0.500 0.257 0.225 Partnership and cooperation C6 0.000 0.500 0.238 0.170 Annual evaluation scheme C7 0.000 0.500 0.277 0.202 Feedback response C8 0.000 0.500 0.280 0.190 Human resources management P3 0.110 1.300 0.437 0.336 Working weight analysis C9 0.000 0.150 0.093 0.072 Verification officer needs C10 0.110 0.230 0.129 0.091 Competency of verifications officer C11 0.000 0.230 0.066 0.089 Inspector needs C12 0.000 0.190 0.049 0.056 Competency of inspector C13 0.000 0.190 0.015 0.037 Law enforcement officer needs C14 0.000 0.150 0.022 0.052 Service delivery P4 1.190 3.510 2.057 1.263 Control of human resource and environment at prior, during, and post delivering service C15 0.000 1.580 0.883 0.589 Service delivering C16 0.090 1.230 0.728 0.453 Reporting test result C17 0.350 0.700 0.446 0.269 Technical competency P5 1.040 3.400 1.893 1.169 Working standard availability C18 0.520 1.400 0.869 0.539 Traceability of standard C19 0.000 1.050 0.533 0.369 Verification seal management C20 0.000 0.950 0.491 0.339 Standard operational procedure P6 0.320 3.000 1.329 0.954 Availability of standard operational procedure C21 0.080 0.750 0.332 0.239 LMI Index 2.780 6.650 3.786 2.262
 
 In contrast, the lowest mean score is human resources management (0.437). Most local verification offices have similar issues about human resources, such as lack of several inspectors, a quick mutation or rotation period of verification officers, and others. Figure 1 shows the radar chart of the six pillars in the mean score of the legal metrological infrastructure. The average strengths and weakness of the infrastructure are shown.
 
@@ -267,15 +265,13 @@ The standard residual of the GWR model in the LMI index
 
 ![](../figures/fig-p031-02.png)
 
-31 Overall, Figure 9 shows the map of the LMI Index of local verification officers across Java. There are 46 local verification offices (38.02 %) at level III (Defined) and 45 37.19 % at level II (Developing). The remaining 24.79 % have basic metrological infrastructures, including management and technical capability to support their metrological service performance such as verification and inspection.
-
 Index is well predicted, under-predicted, or overpredicted is shown. Most LMI Index values are well predicted with a standard deviation of between –0.5 to 0.5 times the standard deviation, which is very low. Only a few areas are over-predicted with greater than the 2.5 standard deviations of the mean.
+
+Figure 5 and Figure 6 show further discussion using local analysis to assess the magnitude and direction of the influence of specific explanatory variables such as management and technical aspects. In the management aspect, Figure 5 shows the influence of management in the local verification offices in conducting legal metrological services. The positive influence is shown for all the local verification offices across Java Island. The direction of the influence of management capability of the local verification offices to the LMI Index is from east to west. The influence of the management capability of the local verification offices in the West Region is stronger than in the East Region to contribute to increasing the LMI Index. It can be inferred that if management capability in the local verification offices in the East Region increases, it can significantly increase Figure 5 The magnitude and direction of the influence of management capability to the LMI Index Figure 6 The magnitude and direction of the influence of technical capability to the LMI Index
 
 the LMI Index, while in the West Region, the management capability is likely to have a weaker influence on the LMI Index.
 
 Figure 6 shows the influence of technical aspects in the local verification offices in conducting legal metrological services. The magnitude of the influence of the technical aspect is positive to the LMI Index of the local verification offices across Java Island. The influence moves from east to west, where the technical aspect in the local verification offices is likely to have a strong positive influence on increasing the LMI Index. While in the East Region, the influence is weaker than in the West Region, which is in contrast to management capability. The technical capability of the local verification offices in the West Region can increase their LMI Index and vice versa. From Figure 5 and Figure 6, it can be seen that there are two different strategies to increase the performance of the local verification offices across Java Island. Local verification offices in the West Region can focus on management capability, and on technical capability in the East Region.
-
-Figure 5 and Figure 6 show further discussion using local analysis to assess the magnitude and direction of the influence of specific explanatory variables such as management and technical aspects. In the management aspect, Figure 5 shows the influence of management in the local verification offices in conducting legal metrological services. The positive influence is shown for all the local verification offices across Java Island. The direction of the influence of management capability of the local verification offices to the LMI Index is from east to west. The influence of the management capability of the local verification offices in the West Region is stronger than in the East Region to contribute to increasing the LMI Index. It can be inferred that if management capability in the local verification offices in the East Region increases, it can significantly increase Figure 5 The magnitude and direction of the influence of management capability to the LMI Index Figure 6 The magnitude and direction of the influence of technical capability to the LMI Index
 
 Figure 7 The score of management capability of the local verification officers across the Java Region Figure 8 The score of technical capability of the local verification officers across the Java Region
 
@@ -284,6 +280,8 @@ Figure 7 The score of management capability of the local verification officers a
 ![](../figures/fig-p032-02.png)
 
 Unlike the management capability aspects, most local verification offices are still developing their technical capability (Figure 8). 61.16 % are developing their capability underpinning better service performance, and 33.06 % are still at a basic level in their technical aspect. Most local verification offices across the Java Region were only established in the last two years.
+
+31 Overall, Figure 9 shows the map of the LMI Index of local verification officers across Java. There are 46 local verification offices (38.02 %) at level III (Defined) and 45 37.19 % at level II (Developing). The remaining 24.79 % have basic metrological infrastructures, including management and technical capability to support their metrological service performance such as verification and inspection.
 
 ## 5 Discussion
 
@@ -301,13 +299,13 @@ An effective LMI Index might identify the indicator factors that best represent 
 
 This paper has explored a tool that can be used to monitor the capability and performance of local verification offices in Indonesia through the Legal Metrological Infrastructure (LMI) Index. There are several key findings from the study.
 
-This paper has explored a recent study that specifically prioritizes legal metrology’s approaches to a sustainability infrastructure in a broader metrological performance context. The most substantive outcome of this research is explicit confirmation that legal metrology authorities believe that developing an appropriate infrastructure for strengthening services is the main critical factor for successfully sustaining the infrastructure. Such regulatory measures have proven ineffective in the infrastructure, and this is the primary concern for the government, especially local governments engaged in legal metrology planning. Therefore, future research should seek to improve the effectiveness and efficiency of evaluating the implementation of legal metrological regulations underpinning the development of local government in legal metrology.
-
 First, the legal and institutional framework pillar has a greater mean score across local verification offices, followed by the service delivery and technical competency pillars. The lowest mean score is human resources management. Most local verification offices have similar issues concerning human resources, such as a lack of several inspectors and a quick mutation or rotation period of verification officers.
 
 Second, the largest legal and institutional framework pillar score was in the Western Region, while the middle scores are distributed across the center of the Java Region. Conversely, the highest scores of the internal monitoring and evaluation pillars are distributed among the local verification offices in the center of the Java Region.
 
 ## 7 Recommendation
+
+This paper has explored a recent study that specifically prioritizes legal metrology’s approaches to a sustainability infrastructure in a broader metrological performance context. The most substantive outcome of this research is explicit confirmation that legal metrology authorities believe that developing an appropriate infrastructure for strengthening services is the main critical factor for successfully sustaining the infrastructure. Such regulatory measures have proven ineffective in the infrastructure, and this is the primary concern for the government, especially local governments engaged in legal metrology planning. Therefore, future research should seek to improve the effectiveness and efficiency of evaluating the implementation of legal metrological regulations underpinning the development of local government in legal metrology.
 
 A further benefit of the results of this study is that the different levels of infrastructure on local verification offices can be used to initiate and formulate different strategies to improve and develop the infrastructure. Funding agencies can utilize the value of the LMI Index in prioritizing the allocation of resources to local government. The result of this study will provide information to legal metrology authorities, planners, engineers, architectures, and economists as they develop more quantitative indicators and standards for the development of legal metrology infrastructure, set targets, and make improvements over time. -
 

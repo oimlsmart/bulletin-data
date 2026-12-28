@@ -4,7 +4,9 @@ issue: 2000/01
 seq: 11
 title: REPORT 6th Meeting of the Asia-Pacific Legal Metrology Forum Nusa Dua, Bali,
   Indonesia (7–9 September 1999), Loon Hooi, APLMF Secretariat
-authors: []
+authors:
+- Loon Hooi
+- Aplmf Secretariat
 lang: en
 kind: article
 era: digital-pdf
@@ -111,21 +113,15 @@ series_continuation: false
 
 The Sixth meeting of the Asia-Pacific Legal Metrology Forum (APLMF) was held at the Hotel Putri Bali, Nusa Dua, in Bali (Indonesia) from 7–9 September 1999. Forum Working Groups on mutual acceptance arrangements, training, goods packed by measure, utility meters and rice moisture measurement were held prior to the Forum meetings.
 
-- take part in the in-service inspection of a weighbridge using substitution materials (see Fig. 2); and
-
-Delegates attending the 6th Meeting of the Asia-Pacific Legal Metrology Forum J. Birch, APLMF President is pictured sixth from the left and B. Hardiwiardjo, Chairman of Meeting, seventh from the left
-
-![](../figures/fig-p052-01.png)
+The Forum meeting was hosted by the Indonesian Directorate of Metrology and chaired by Mr. Bambang Hadiwiardjo, Deputy Director General for Accreditation and International Cooperation, National Standardization Agency of Indonesia - BSN. The Forum and Working Group meetings were attended by over forty delegates and observers from Australia, Canada, People’s Republic of China, Hong Kong China, Indonesia, Japan, Republic of Korea, Malaysia, Mongolia, New Zealand, Papua New Guinea, Philippines, Russian Federation, Chinese Taipei, Thailand, USA and Vietnam. In addition Mr. Bernard Athané, BIML Director and Dr. Knut Birkeland, CIML Immediate Past President, attended the Forum meetings.
 
 Mr. Athané informed participants that the APLMF had been accepted as an associate member of the International Committee of Legal Metrology (CIML) and had been invited to attend the Tunis OIML Development Council and CIML meetings in October this year.
 
 The Forum adopted a Memorandum of Understanding and fee structure for 2000 and the Foundation Convenor, Mr. John Birch, will continue as President of the Forum.
 
-The Forum meeting was hosted by the Indonesian Directorate of Metrology and chaired by Mr. Bambang Hadiwiardjo, Deputy Director General for Accreditation and International Cooperation, National Standardization Agency of Indonesia - BSN. The Forum and Working Group meetings were attended by over forty delegates and observers from Australia, Canada, People’s Republic of China, Hong Kong China, Indonesia, Japan, Republic of Korea, Malaysia, Mongolia, New Zealand, Papua New Guinea, Philippines, Russian Federation, Chinese Taipei, Thailand, USA and Vietnam. In addition Mr. Bernard Athané, BIML Director and Dr. Knut Birkeland, CIML Immediate Past President, attended the Forum meetings.
-
 Mr. Hari Prawoko of the Directorate of Metrology, Indonesia, presented a paper on Measuring Bulk Materials in Trade by Draft Survey, Problems and Implementation and this stimulated a lively discussion on this important topic.
 
-Prior to the Sixth Forum meeting a competencybased Train-the-trainer course on verification and in service inspection of nonautomatic weighing instruments REPORT 6th Meeting of the Asia-Pacific Legal Metrology Forum Nusa Dua, Bali, Indonesia (7–9 September 1999) Loon Hooi, APLMF Secretariat L to R: B. Hardiwiardjo, National Standardization Agency, Indonesia – J. Birch, APLMF President – Dr. K. Birkeland, Consultant – R. Simanullang, Directorate Metrology, Indonesia – B. Athané, BIML Director – H. Ruba’i, Directorate Metrology
+Prior to the Sixth Forum meeting a competencybased Train-the-trainer course on verification and in service inspection of nonautomatic weighing instruments L to R: B. Hardiwiardjo, National Standardization Agency, Indonesia – J. Birch, APLMF President – Dr. K. Birkeland, Consultant – R. Simanullang, Directorate Metrology, Indonesia – B. Athané, BIML Director – H. Ruba’i, Directorate Metrology
 
 ![](../figures/fig-p051-01.png)
 
@@ -137,7 +133,7 @@ The Forum agreed that the Seventh Forum meeting would be hosted by Chinese Taipe
 
 Arising out of the discussion at the Working Groups and Forum meeting, the 1999–2000 Work Program below was adopted.
 
-1999–2000 Work Program
+## 1999–2000 Work Program
 
 - Establish a Working Group on Medical Measurements with a project on Sphygmomanometers (blood pressure meters).
 
@@ -165,6 +161,10 @@ Arising out of the discussion at the Working Groups and Forum meeting, the 1999�
 
 - APLMF to continue to discuss with OIML the development of an international system of marking of labeled measurement to facilitate international trade in prepacked goods (an extension of the European e-mark system).
 
+Delegates attending the 6th Meeting of the Asia-Pacific Legal Metrology Forum J. Birch, APLMF President is pictured sixth from the left and B. Hardiwiardjo, Chairman of Meeting, seventh from the left
+
+![](../figures/fig-p052-01.png)
+
 - The secretariat to survey Member Economies to provide the contact details of the organization/s within each Member Economy who have responsibility for administration of their economy’s legal provisions in relation to Goods Packed by Measure.
 
 - Following the adoption by the CIML of a Recommendation on water meters (OIML R 49), survey the application of this Recommendation by Member Economies.
@@ -172,6 +172,8 @@ Arising out of the discussion at the Working Groups and Forum meeting, the 1999�
 - Support OIML Technical Committees on:
 
 (a) electricity meters; and (b) statistical sampling.
+
+- The Train-the-trainer modules for the pattern approval and for the verification and in-service inspection of nonautomatic weighing instruments to be promoted and presented as required.
 
 - Train-the-trainer modules for the pattern approval and verification of petroleum and LPG dispensers to be developed and training courses presented before the end of 2000.
 
@@ -201,10 +203,6 @@ Forum contact information J. Birch, APLMF President National Standards Commissio
 
 (a) variation in the measurement results using different instruments with the same sample. This is probably due to the lack of a program of pattern approval of the prototype, and then regular verification and inservice inspection of instruments used in the field to maintain an acceptable level of consistency;
 
-- practise and discuss the test procedures for verification and in-service inspection (see Fig. 1);
-
-- practise and discuss suitable training techniques to be used when the participants conduct their own training courses;
-
 (b) poor quality of the instruments being used and their inability to stay in calibration for a reasonable period of time. This is related to the lack of pattern approval;
 
 (c) variation in the samples used. This could be due to the way in which the samples are taken from the bulk grain, how it is stored and handled after being taken;
@@ -227,7 +225,11 @@ Forum contact information J. Birch, APLMF President National Standards Commissio
 
 APLMF Training Activities in 1999 During 1999, the second APLMF Train-the-trainer module covering the Verification and In-service Inspection of Nonautomatic Weighing Instruments based on OIML R 76 was completed. This module complements the first Train-the-trainer module on the Pattern Approval of Nonautomatic Weighing Instruments according to OIML R 76 completed in 1998. Each of these training modules consists of a procedure manual, trainer’s manual, training video and student’s workbook. The training videos are available in a number of different languages used within the Asia-Pacific region. The first Train-the-trainer workshop for verification and in-service inspection was hosted by the Indonesian Directorate of Metrology in Bandung from 24 August to 1 September; twenty-one participants from Indonesia, Chinese Taipei, Japan and Vietnam attended. During the workshop each participant was given the opportunity to:
 
-- The Train-the-trainer modules for the pattern approval and for the verification and in-service inspection of nonautomatic weighing instruments to be promoted and presented as required.
+- practise and discuss the test procedures for verification and in-service inspection (see Fig. 1);
+
+- practise and discuss suitable training techniques to be used when the participants conduct their own training courses;
+
+- take part in the in-service inspection of a weighbridge using substitution materials (see Fig. 2); and
 
 - visit the Directorate of Metrology’s facilities in Bandung (see Fig. 3) The APLMF was also invited to conduct a workshop for the US Weighing Industry, NIST, US State Weights and Measures Authorities and Measurement Canada on the OIML R 76 requirements for pattern approval. Some twenty participants took part in the workshop hosted by Measurement Canada in Ottawa from 6–8 October following a Weighing Sector meeting of NCWM.
 

@@ -35,11 +35,11 @@ series_continuation: false
 
 Currently, legal metrology control generally includes type evaluation and approval, and initial and subsequent verification. In the future, one can envision legal metrology control to also include:
 
-- manufacturer’s declaration K Subsequent verification:
-
 K quality management systems for the production of instruments and the manufacturer’s declaration of conformance of the individual instruments to the requirements of initial verification, K subsequent verification of measuring instruments carried out in a manner to provide ‘market surveillance’, and K exchange of field test information among nations that have established mutual acceptance arrangements with regard to ‘type evaluation’. This future will require oversight by ‘national responsible officials’ - legal metrology services - to ensure the competence of instrument manufacturers as well as that of participants and partners in the mutual acceptance arrangements. For maximum effectiveness, these processes should be implemented on a global basis. Thus, the OIML is expected to lead and play an important, essential role.
 
-Legal metrological control procedures For measuring instruments, the following procedures apply:
+## Legal metrological control procedures
+
+For measuring instruments, the following procedures apply:
 
 K Type evaluation and approval:
 
@@ -53,6 +53,8 @@ K Type evaluation and approval:
 
 - field officials
 
+- manufacturer’s declaration K Subsequent verification:
+
 - readjustment (calibration)
 
 - maintenance and repair K Market surveillance:
@@ -63,9 +65,15 @@ K Type evaluation and approval:
 
 - requires manufacturers to implement adjustments in the field or in production Current and past practices A view of the future reflects what is happening currently and what has happened in the recent past. The principles of determining the competence of calibration and testing bodies were beginning to be discussed about two decades ago and have been implemented at least during the last decade along with determining the competence of certifying bodies. These principles are being applied broadly. Out of these developments, the OIML Certificate System for Measuring Instruments was developed. The OIML Certificate System has been a huge success since it was initiated in 1991. The challenge will now be to complete and initiate the MAA and to revise OIML D 19 on type evaluation and approval and D 20 on initial and subsequent verification, along with developing an OIML program for certifying individual instruments. The basic tools necessary for accomplishing these tasks are in place. An OIML Technical Subcommittee TC 3/SC 5 on ‘Conformity assessment’ was established in 1999 under TC 3 ‘Metrological control’ that has responsibility for the project for developing the framework for a mutual acceptance arrangement on OIML type evaluation (MAA).
 
-The output from the various OIML Technical Committees on specific Recommendations and the guidance documents on metrological control are Opportunities and future trends in legal metrology control of measuring instruments SAM CHAPPELL CIML Honorary Member, USA
+The output from the various OIML Technical Committees on specific Recommendations and the guidance documents on metrological control are
 
 ![](../figures/fig-p026-01.png)
+
+expected to provide a firm basis for global implementation and harmonization of national regulations. Recommendations pertain mainly to type evaluation1 and incorporate the following principles providing a means for type approval and certification:
+
+a) Metrological requirements:
+
+K Accuracy class K Maximum permissible errors
 
 - rated operating conditions, reference conditions
 
@@ -104,12 +112,6 @@ Openness – participation open on a non-discriminatory basis. Impartiality and 
 Effectiveness and relevance – respond to needs and performance rather than design based to promote development.
 
 Coherence – avoid duplication and establish cooperation with relevant work of others. Development dimension – consider the needs of developing countries.
-
-expected to provide a firm basis for global implementation and harmonization of national regulations. Recommendations pertain mainly to type evaluation1 and incorporate the following principles providing a means for type approval and certification:
-
-a) Metrological requirements:
-
-K Accuracy class K Maximum permissible errors
 
 seminar 2020 Future trends The principles of a ‘Framework for mutual acceptance arrangement on OIML type evaluation’ (MAA) are in the process of being finalized. Much has yet to be learned after the approval and implementation of the MAA. Based on the experience gained in its implementation, the MAA will require continued development and maintenance.
 

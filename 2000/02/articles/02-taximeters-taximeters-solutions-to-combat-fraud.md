@@ -270,9 +270,21 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
+## 30 Sept –1 Oct 1999
+
+![](../figures/fig-p005-01.png)
+
+![](../figures/fig-p005-02.png)
+
 ## Introduction
 
 Claude Ricard Gleike Inc.
+
+Michel Le Faou ATA (Automatismes et Techniques Avancées) Route de Trets 13710 La Barque France Tel.: +33 (0)4 42 58 53 53 Fax: +33 (0)4 42 58 62 82 E-mail: mlf@gleike.com USA Area Contact:
+
+1206, Fairfield Road Glencoe, IL 60022 Tel.: +1 847 835 7055 Fax.: +1 847 835 7063 E-mail: cr@gleike.com
+
+- the smart zapper watches the line (in high impedance), counts n pulses and injects an additional pulse, (of very low impedance);
 
 In any major city, the words “taxi” and “taximeter”
 
@@ -282,13 +294,29 @@ The fight against taximeter fraud is an international concern and both domestic 
 
 In the field, two kinds of fraud flourish:
 
+in the field (ATA has been working on this issue since 1991 and 15 000 anti-zapper systems operate in cabs daily).
+
+But for a manufacturer, this is not a normal concern. The company will tend to satisfy the minimum requirements to pass the type approval tests, but not more. Otherwise the market will reject the product. So the rules must be defined by standards.
+
+Several specialists are working to prevent fraud and at the same time, thousands of drivers are conducting tests to find the flaws in the system. When such flaws are detected, drivers take advantage of them and once they find a way to cheat, many do not hesitate to do so.
+
+Metrology Organizations and States have been dealing with the problem of fraud for a long time.
+
+Several Weights and Measurement Boards are working to include security directives in standards and regulations, and especially directives based more on the global result than on imposed solutions. K HE sensor versus smart zapper (high level) ATA (S.A.) is a private company located near Marseilles in the South of France. The company has been working on taximeters since 1977 and more than 200 000 instruments have been sold around the world. ISO 9002 certified, ATA is recognized for its excellence in fraud fighting: 15 000 anti-zapper systems are working daily. Gleike Inc is an ATA subsidiary in charge of the American market, managed by the ATA founder and located in Chicago.
+
+For further information:
+
+Europe Area Contact:
+
 - visible fraud (for example the application of a higher tariff), against which the domestic consumer can be on his guard; and
 
 - invisible fraud (for example injection of extra distance pulses), which first appeared with the advent of electronic taximeters and the most recent generations of vehicles. Here, the consumer is defenseless. This second type is in fact impossible to detect and any omission in the applicable standard, regulation or type approval may have severe consequences since it is difficult (if not impossible) to remedy this kind of situation in the aftermath.
 
 In this paper, the authors describe various types of fraud observed in the field (thousands of inaccurate taximeters are already in use on the market), especially those that concern the injection of abnormal signals. They will show that efficient solutions do exist to detect this problem.
 
-The electronic taximeter The taximeter is an instrument installed on public hire vehicles (taxis) which calculates and indicates the fare to be paid on the basis of distance traveled and journey duration.
+## The electronic taximeter
+
+The taximeter is an instrument installed on public hire vehicles (taxis) which calculates and indicates the fare to be paid on the basis of distance traveled and journey duration.
 
 A sensor (either one installed by the vehicle manufacturer for other purposes, or one especially installed for the taximeter) provides distance pulses and an internal clock gives time information.
 
@@ -296,19 +324,15 @@ In some countries, the meter also controls an illuminated unit mounted on the ve
 
 The meter casing is generally mechanically sealed but neither the sensor nor the cable feeding the meter are protected, which is an issue for concern.
 
-Main types of fraud that can be found in the field The traditional targets for taximeter fraud are firstly the domestic customer who is not aware of local regulations and secondly the foreigner who is unfamiliar with the fares typically applied in the country he is visiting. The following can be noted:
+## Main types of fraud that can be found in the field
+
+The traditional targets for taximeter fraud are firstly the domestic customer who is not aware of local regulations and secondly the foreigner who is unfamiliar with the fares typically applied in the country he is visiting. The following can be noted:
 
 - use of a higher tariff: particularly frequent in those countries in which the driver can manually modify the tariff position;
 
 - the meter starts counting before the journey begins: it is not easy to differentiate between the official initial fare and another amount displayed; and
 
 - display of wrong data: for instance a totalizer is displayed instead of the fare. Table 1 gives an idea of the extent of each kind of fraud and the difficulty in detecting them. The solutions (generally) instigated to combat them are also presented. But there is a more insidious and more serious form of fraud which concerns the taximeter system (taximeter device, sensor, peripherals, wiring) and the customer may not even imagine that a sealed instrument can be a TAXIMETERS Taximeters - solutions to combat fraud CLAUDE RICARD, Gleike Inc. (USA) and MICHEL LE FAOU, ATA (France) SEMINAR ON SOFTWARE Paris,
-
-## 30 Sept –1 Oct 1999
-
-![](../figures/fig-p005-01.png)
-
-![](../figures/fig-p005-02.png)
 
 - Consumer information Table 1 Fraud detectable by the customer
 
@@ -324,13 +348,13 @@ potential source of cheating. This form of fraud consists in modifying the taxim
 
 Due to the large variety of sensors that exist on the market, many of which differ in impedance and in signal shape, the most widely-used anti-zapper may or may not function efficiently depending on the model of car and on the distance sensor installed in the vehicle. The authors have observed that defrauders tend to buy and use those models of cars on which it is easy to commit fraud.
 
-- Tariff simplification and automatic changes;
-
 - Printed receipt mandatory Use of a higher tariff High Easy • Display of the applied tariff on roof for police control;
 
-- Printed receipt mandatory;
-
 - Printed receipt mandatory Internal modification Low Not very easy • Mechanical and of the taximeter electronic sealing;
+
+- Tariff simplification and automatic changes;
+
+- Printed receipt mandatory;
 
 To better understand how it is possible to “mislead” a taximeter, it is important to understand what kinds of signals the sensors and zappers generate.
 
@@ -390,10 +414,6 @@ The first security devices designed only verified whether the distance signal se
 
 power-up. This kind of zapper is difficult to detect using rudimentary techniques.
 
-- speed of the car.
-
-A practical way is to check all the possible combinations of sensor and zapper families, for three speeds:
-
 This zapper (type 5 - see page 11) comes into action either when the speed of the car is low or when the car has stopped. Generally equipped with an amplifier output, it generates pulses at a frequency that increases until a fixed or adjustable medium speed is reached, at which time the frequency is stabilized at a predetermined speed or decreased slowly. The latest techniques designed by ATA are able to detect such zappers.
 
 Anti-zapper solutions available:
@@ -434,6 +454,10 @@ Note: The solutions presented here can be applied to other classes of instrument
 
 - diversity of zapper technologies (grouped into 5 families - today at least!); and
 
+- speed of the car.
+
+A practical way is to check all the possible combinations of sensor and zapper families, for three speeds:
+
 - vehicle has stopped;
 
 - low speed (the speed must be increased slowly from 0 to 20 km/h); and
@@ -450,7 +474,7 @@ It is important to note that during the test the speed must be increased smoothl
 
 Speed = Zapper 1 Zapper 2 Zapper 3 Zapper 4 Zapper 5 Coil ××××× HE/opc ××××× HE/amp ××××× Sensor Consequently 4 × 15 tests have to be performed. For each square, the result is “OK” if the zapper has been detected after less than the target time (24 s for the Gleike Mini Generation) (see Annex: Examples of sensor line disturbances, pages 13 and 14).
 
-Examples of legal clauses relative to fraud protection
+## Examples of legal clauses relative to fraud protection
 
 - France: Decree of 17 February 1988 - art. 11 (extract and translation):
 
@@ -476,18 +500,6 @@ Only security devices integrated within the instrument are able to effectively f
 
 - similar phenomena can be observed with sine pulses. HE/AMP sensor versus zapper type 2 OR 5
 
-- similar phenomena can be observed with sine pulses.
-
-![](../figures/fig-p009-01.png)
-
-![](../figures/fig-p009-02.png)
-
-- the fraudulent signal is injected through a low impedance. Then the zapper dominates the sensor;
-
-- injection also generates an amplitude modulation; and
-
-- for instance, if n = 5, the distance is up 20 %; and
-
 - similar phenomena can be observed with sine pulses. HE sensor versus smart zapper (low level)
 
 ![](../figures/fig-p010-01.png)
@@ -496,22 +508,14 @@ Only security devices integrated within the instrument are able to effectively f
 
 ![](../figures/fig-p010-03.png)
 
-in the field (ATA has been working on this issue since 1991 and 15 000 anti-zapper systems operate in cabs daily).
+- the fraudulent signal is injected through a low impedance. Then the zapper dominates the sensor;
 
-But for a manufacturer, this is not a normal concern. The company will tend to satisfy the minimum requirements to pass the type approval tests, but not more. Otherwise the market will reject the product. So the rules must be defined by standards.
+- injection also generates an amplitude modulation; and
 
-Several specialists are working to prevent fraud and at the same time, thousands of drivers are conducting tests to find the flaws in the system. When such flaws are detected, drivers take advantage of them and once they find a way to cheat, many do not hesitate to do so.
+- for instance, if n = 5, the distance is up 20 %; and
 
-Metrology Organizations and States have been dealing with the problem of fraud for a long time.
+- similar phenomena can be observed with sine pulses.
 
-Several Weights and Measurement Boards are working to include security directives in standards and regulations, and especially directives based more on the global result than on imposed solutions. K HE sensor versus smart zapper (high level) ATA (S.A.) is a private company located near Marseilles in the South of France. The company has been working on taximeters since 1977 and more than 200 000 instruments have been sold around the world. ISO 9002 certified, ATA is recognized for its excellence in fraud fighting: 15 000 anti-zapper systems are working daily. Gleike Inc is an ATA subsidiary in charge of the American market, managed by the ATA founder and located in Chicago.
+![](../figures/fig-p009-01.png)
 
-For further information:
-
-Europe Area Contact:
-
-Michel Le Faou ATA (Automatismes et Techniques Avancées) Route de Trets 13710 La Barque France Tel.: +33 (0)4 42 58 53 53 Fax: +33 (0)4 42 58 62 82 E-mail: mlf@gleike.com USA Area Contact:
-
-1206, Fairfield Road Glencoe, IL 60022 Tel.: +1 847 835 7055 Fax.: +1 847 835 7063 E-mail: cr@gleike.com
-
-- the smart zapper watches the line (in high impedance), counts n pulses and injects an additional pulse, (of very low impedance);
+![](../figures/fig-p009-02.png)

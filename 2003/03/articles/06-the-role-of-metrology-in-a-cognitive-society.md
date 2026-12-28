@@ -71,14 +71,6 @@ So the lead time for concrete technical changes to happen in this example was ov
 
 Transformations in technical systems do take this long, and when you examine patterns of progression in the past, this was also the case even 12 or 6 centuries B.C. During the industrial revolution (which started around 1750) there were four major technical poles:
 
-materials, energy, time scale and the “man-biosphere” relationship. Industry began to evolve: combustion was used to generate energy, the second or 1/10 second could be measured and Pasteur developed microbiology techniques at the end of the XIX century.
-
-But this industrial revolution is not yet over on a planetary scale and there are signs of a new technical system revolution which we call the “cognitive revolution”. The four poles are changing: for example the time scale is now the nanosecond and will become the femto-second in some ten or twenty years’ time. And biotechnology is delving deeper and deeper into the exploration of living matter.
-
-So this is a global change - which is a change not only in technology but also in civilization itself, and which is evolving from a materialistic mentality (a remnant from the industrial age dominated by the belief in science) to a cognitive civilization which is a relationship between subjects and also the recognition process, not merely the knowledge system. It is not an information society, it will be a recognition society, which is quite different. Of course this leads to the emergence of very small enterprises with values based on autonomy and recognition, and of course the infrastructure is geared around telecommunications.
-
-Networking this civilization requires a much greater quantity of information than the former one. Spoken language normally consists of some 60 000 words. But to describe modern science and technology, some 6 million references are required, which is one hundred times a language. So no expert can totally dominate modern science and technology. Intelligence at all levels is necessary and of course there is also the phenomenon of the Tower of Babel. We are not living in an information society but in a disinformation society, because no one brain can handle all the knowledge and so everyone is a victim of the disinformation processes! The role of metrology in a cognitive society THIERRY GAUDIN* PRESIDENT OF THE ASSOCIATION “PROSPECTIVE 2100”
-
 * To contact the Author: http://gaudin.org/
 
 ![](../figures/fig-p018-01.png)
@@ -86,6 +78,14 @@ Networking this civilization requires a much greater quantity of information tha
 ![](../figures/fig-p018-02.png)
 
 ![](../figures/fig-p018-03.png)
+
+materials, energy, time scale and the “man-biosphere” relationship. Industry began to evolve: combustion was used to generate energy, the second or 1/10 second could be measured and Pasteur developed microbiology techniques at the end of the XIX century.
+
+But this industrial revolution is not yet over on a planetary scale and there are signs of a new technical system revolution which we call the “cognitive revolution”. The four poles are changing: for example the time scale is now the nanosecond and will become the femto-second in some ten or twenty years’ time. And biotechnology is delving deeper and deeper into the exploration of living matter.
+
+So this is a global change - which is a change not only in technology but also in civilization itself, and which is evolving from a materialistic mentality (a remnant from the industrial age dominated by the belief in science) to a cognitive civilization which is a relationship between subjects and also the recognition process, not merely the knowledge system. It is not an information society, it will be a recognition society, which is quite different. Of course this leads to the emergence of very small enterprises with values based on autonomy and recognition, and of course the infrastructure is geared around telecommunications.
+
+Networking this civilization requires a much greater quantity of information than the former one. Spoken language normally consists of some 60 000 words. But to describe modern science and technology, some 6 million references are required, which is one hundred times a language. So no expert can totally dominate modern science and technology. Intelligence at all levels is necessary and of course there is also the phenomenon of the Tower of Babel. We are not living in an information society but in a disinformation society, because no one brain can handle all the knowledge and so everyone is a victim of the disinformation processes! PRESIDENT OF THE ASSOCIATION “PROSPECTIVE 2100”
 
 seminar 2020 The classical economic theory is no longer valid because this theory assumes that there is a need for perfect information and, in this ocean of information, information is mostly imperfect. The basis affects day to day life; this is of course a characteristic.
 

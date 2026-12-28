@@ -2,9 +2,13 @@
 pubid: OIML Bulletin 2021-03-07
 issue: 2021/03
 seq: 6
-title: New generation of system for the metrological control of fuel dispensers -
-  Jaromír Markovič, Jozef Živčák, Milan Sága, Tomáš Kliment, Štefan Král
-authors: []
+title: New generation of system for the metrological control of fuel dispensers
+authors:
+- Jaromír Markovič
+- Jozef Živčák
+- Milan Sága
+- Tomáš Kliment
+- Štefan Král
 lang: en
 section: technique
 kind: article
@@ -155,27 +159,13 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-calibration certificate;
-
 This article presents the new generation of the system for the metrological control of fuel dispensers. The new system is the result of research and development and subsequent practical implementation in the Slovak Legal Metrology Institute. The new generation of the system uses a high degree of automation, intelligent image processing, elements of artificial intelligence, and the application of innovative construction materials. The system enables metrological control of a wide range of measuring systems with a focus on the credibility and reliability of measurement results, measurement accuracy, and reducing the dispensers’ shutdown time during their metrological control. The added value is the ease use of the system and the short training time needed for metrological staff to use it.
-
-Intelligent image processing is also used for reading the indicated value from the dispenser indicating device. Digitizing of results using optical character recognition Fig. 7 Reading of the volume of liquid in standard vessels by means of intelligent image processing Fig. 8 Illustration of OCR digitization of the indicated value displayed by the indicating device
-
-![](../figures/fig-p043-01.png)
-
-![](../figures/fig-p043-02.png)
 
 ## 1 Introduction
 
 Fuel dispensers that are used to measure the volume of liquids sold at fuel stations are included in the category of measuring systems for the continuous and dynamic measurement of quantities of liquids other than water. The metrological and technical requirements applicable to measuring systems for the continuous and dynamic measurement of quantities of liquids other than water, which are subject to legal metrological control, are set out in OIML R 117-1 [1], which is also used as a normative document in the conformity assessment of dispensers placed on the EU market in accordance with Directive 2014/32/EU for measuring instruments [3].
 
 OIML R 117-1 includes metrological and technical requirements for dispensers for diesel, petrol (gasoline), LPG, AdBlue, washer fluids, etc.
-
-washer fluids;
-
-AdBlue – uric acid.
 
 Industrial practice is increasingly taking advantage of automation. Its benefits also extend to the field of metrology, in the form of streamlining frequently repetitive processes, and contribute to checking the reliability of the measurement results. Trends in the field of automation enter into all fields of industry, including metrology.
 
@@ -185,7 +175,7 @@ The aim of the research project was to create a measuring system that is capable
 
 ## 2 Mechanical part of the MCoFD system
 
-The design of the MCoFD system takes into consideration the weight of the total system, as well as whether it is sufficiently strong and rigid. The weight of the total system was designed to not exceed 3.5 T including the weight of the driver and the vehicle, as the maximum load capacity of a commercial vehicle. In addition, it FUEL DISPENSERS New generation of system for the metrological control of fuel dispensers JAROMÍR MARKOVIč1, JOZEF ŽIVčÁK2, MILAN SÁGA3, TOMÁŠ KLIMENT1, ŠTEFAN KRÁL1 1 Slovak Legal Metrology, Hviezdoslavova, 31, 97401, Banská Bystrica, Slovakia 2 Faculty of Mechanical Engineering, Technical University of Košice, Letná 9/B, 042 00 Košice, Slovakia 3 Faculty of Mechanical Engineering, University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia 38
+The design of the MCoFD system takes into consideration the weight of the total system, as well as whether it is sufficiently strong and rigid. The weight of the total system was designed to not exceed 3.5 T including the weight of the driver and the vehicle, as the maximum load capacity of a commercial vehicle. In addition, it 1 Slovak Legal Metrology, Hviezdoslavova, 31, 97401, Banská Bystrica, Slovakia 2 Faculty of Mechanical Engineering, Technical University of Košice, Letná 9/B, 042 00 Košice, Slovakia 3 Faculty of Mechanical Engineering, University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia 38
 
 Fig. 1 MCoFD system as a part of the vehicle for verification Fig. 2 Simulation of the static loading of the main frame Fig. 3 Compact MCoFD system (3D model)
 
@@ -247,27 +237,25 @@ The MCoFD system is a complex measuring device suitable for the verification of 
 
 the volume measurement of a liquid using standard vessels at atmospheric pressure (diesel, petrol, AdBlue and washer fluid), the volume measurement of a liquid using a standard mass flow meter in a closed loop (LPG).
 
-vessels at atmospheric pressure The measurement is performed by the volumetric method with a fixed start. The system allows to choose from four standard vessels in order to ensure the verification of the dispenser in its full measuring range. The configuration of the standard vessels for the MCoFD system is shown in Fig. 6. The standard vessels LPG dispensers. Approximately 90 % filling of the collecting tanks is indicated by level indicators. For the purpose of verification of dispensers with a temperature compensation function, the temperature of the liquid in standard vessels is measured. A two-axis tilt sensor is used to put the standard vessels into the equilibrium position. For the purpose of verification of LPG dispensers, the MCoFD system uses a thermometer and a pressure gauge with a current 4 – 20 mA output.
-
 All measurements are highly automated. The volume of liquid in the standard vessels, as well as the reading of the volume indicated by the indicating device of the fuel dispenser, is done by means of intelligent image processing.
 
-the measurement of the temperature, pressure and humidity of the environment;
+Measurements that are not based on image processing but that directly affect the measurement of the volume of liquid are controlled by the PLC (see Fig. 4). These measurements include the following:
 
 the measurement of the titling of the standard vessels in two axes;
 
 the measurement of the temperature of the liquid (temperature compensated volume);
 
+the measurement of the temperature, pressure and humidity of the environment;
+
 the measurement of the volume of liquid by means of a mass flow meter in the closed-loop (LPG);
 
 the measurement of the temperature in the closedloop (LPG); the measurement of the pressure in the closed-loop (LPG).
-
-the measurement of the pressure in the compressed air tank - for correct operation of the air-operated valves;
 
 The measurements that are important in the automation process but that do not directly affect the measurement of the volume of liquid are following:
 
 the indication of the liquid level in the collecting tanks;
 
-Measurements that are not based on image processing but that directly affect the measurement of the volume of liquid are controlled by the PLC (see Fig. 4). These measurements include the following:
+the measurement of the pressure in the compressed air tank - for correct operation of the air-operated valves;
 
 the measurement of the voltage of batteries;
 
@@ -277,6 +265,8 @@ the reading of the barcode from the measuring instruments - for unambiguous iden
 
 ### 4.1 Measurement of liquid volume using standard
 
+vessels at atmospheric pressure The measurement is performed by the volumetric method with a fixed start. The system allows to choose from four standard vessels in order to ensure the verification of the dispenser in its full measuring range. The configuration of the standard vessels for the MCoFD system is shown in Fig. 6. The standard vessels LPG dispensers. Approximately 90 % filling of the collecting tanks is indicated by level indicators. For the purpose of verification of dispensers with a temperature compensation function, the temperature of the liquid in standard vessels is measured. A two-axis tilt sensor is used to put the standard vessels into the equilibrium position. For the purpose of verification of LPG dispensers, the MCoFD system uses a thermometer and a pressure gauge with a current 4 – 20 mA output.
+
 and their shape were designed to reduce the formation of foam on the surface of the liquid during the measurement process. This allows the time for reading the received volume of liquid to be reduced.
 
 Reading of the volume of liquid from standard vessels is performed by means of intelligent image processing (Fig. 7).
@@ -284,6 +274,12 @@ Reading of the volume of liquid from standard vessels is performed by means of i
 The camera scans the image of the level indicator (Fig. 7 - camera view), which is used as the input to the correlation-derivation algorithm (Fig. 7 - intelligent image processing). The algorithm determines the location of the line of the level indicator and based on the specified sensitivity performs the conversion to volume (Fig. 7 - level to volume calculation). The issue of edge detection and machine vision is discussed in general in [7]. In this way, the volume is measured continuously within the scale range. The metrology personnel only check the value recognized by the algorithm.
 
 Several measurement principles have been considered in the design process of volume measuring. The advantage of the chosen principle is significantly better measurement dynamics in comparison with other principles. For example, a radar level transmitter needs some time to stabilize the indicated value and its electronics are sensitive to the temperature influence. Measuring the volume of liquid by means of the optical principle (camera) has another significant advantage, namely the possibility of visual control of the measurement results.
+
+Intelligent image processing is also used for reading the indicated value from the dispenser indicating device. Digitizing of results using optical character recognition Fig. 7 Reading of the volume of liquid in standard vessels by means of intelligent image processing Fig. 8 Illustration of OCR digitization of the indicated value displayed by the indicating device
+
+![](../figures/fig-p043-01.png)
+
+![](../figures/fig-p043-02.png)
 
 42 (OCR) as part of the automation process is useful for their subsequent processing. Intelligent image processing is a powerful tool and a future trend in the field of legal metrology. Image recognition can be used in difficult conditions and the following three factors have the most influence on image recognition:
 
@@ -307,11 +303,9 @@ The technician enters the required flow rates and volumes at which the measureme
 
 The PC and PLC automatically control the verification process based on the steps as shown in Fig. 12.
 
-44 Fig. 11 Witness photography as the control of the credibility of measurement results Fig. 12 Fully automated verification process for LPG dispensers Fig. 13 Example of the regulation process of the required flow rate (the flow rate is regulated from 36 L/min to 5.25 L/min) receipt concerning the volume of liquid used during the metrological control;
-
-confirmation regarding the metrological control realization.
-
 Figure 13 shows an example of the regulation process of the required flow rate, which is achieved by means of an electro-pneumatic positioner and operated by the control algorithm implemented in the PLC.
+
+44 Fig. 11 Witness photography as the control of the credibility of measurement results Fig. 12 Fully automated verification process for LPG dispensers Fig. 13 Example of the regulation process of the required flow rate (the flow rate is regulated from 36 L/min to 5.25 L/min) receipt concerning the volume of liquid used during the metrological control;
 
 ## 5 Credibility of measurement results
 
@@ -329,8 +323,6 @@ A witness photography from the measurement is shown in Fig. 11.
 
 The MCoFD system is suitable for the verification of dispensers used on fuel stations with a flow rate of up to 200 L/min. It includes dispensers for the following liquids:
 
-standard hydrocarbon fuels (with temperature compensation);
-
 standard hydrocarbon fuels (without temperature compensation);
 
 Fig. 9 Standard measuring system for the continuous and dynamic measurement of quantities of LPG as a part of the MCoFD system Fig. 10 Software user interface for verification of the LPG dispenser
@@ -339,11 +331,23 @@ Fig. 9 Standard measuring system for the continuous and dynamic measurement of q
 
 ![](../figures/fig-p044-02.png)
 
+standard hydrocarbon fuels (with temperature compensation);
+
 liquefied petroleum gas (LPG);
+
+washer fluids;
+
+AdBlue – uric acid.
 
 The following documents can be issued as result of the metrological control of dispensers:
 
 verification certificate;
+
+## Abstract
+
+calibration certificate;
+
+confirmation regarding the metrological control realization.
 
 The MCoFD system has four standard vessels and the characteristics of the standard vessels and of the collection tanks are given in Table 1.
 

@@ -31,7 +31,9 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-Background The operation of a Legal Metrology System contributes significantly to economic and social development through the facilitation of fair trade and the protection of citizens from harmful effects of wrong measurements. The efficient operation of a Legal Metrology System is also proof of good government which is visible to the public.
+## Background
+
+The operation of a Legal Metrology System contributes significantly to economic and social development through the facilitation of fair trade and the protection of citizens from harmful effects of wrong measurements. The efficient operation of a Legal Metrology System is also proof of good government which is visible to the public.
 
 However, many Developing Countries suffer from a lack of resources for the operation of such a system. Although these resources cannot be provided by the OIML, the Organization is willing to support initiatives for the development of legal metrology.
 
@@ -43,7 +45,7 @@ The Award intends:
 
 “to acknowledge and honor new and outstanding activities achieved by individuals, national services or regional legal metrology organizations contributing significantly to legal metrology objectives on national or regional levels.”
 
-How can candidates be proposed?
+## How can candidates be proposed?
 
 The aim is for the nomination procedure to be as open as possible. Proposals should be sent to the OIML Facilitator on Developing Country Matters and may be made by:
 
@@ -57,9 +59,13 @@ The BIML.
 
 Proposals may be made by the individual or organization seeking the Award and should contain facts, documents and arguments why the candidate deserves the Award. As they are received, the Facilitator will record these nominations and forward them to the BIML. The closing date is 1 July of each year.
 
-Selection procedure Each year, The Facilitator on developing country matters will validate the nominations received and prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the following CIML Meeting.
+## Selection procedure
 
-Selection criteria The criteria which will be used to assess the Award candidates will include:
+Each year, The Facilitator on developing country matters will validate the nominations received and prepare a list of candidates highlighting the importance of the achievements, and will rank the applications. The Award winner will be selected by the CIML President and announced at the following CIML Meeting.
+
+## Selection criteria
+
+The criteria which will be used to assess the Award candidates will include:
 
 The significance and importance of the contribution or achievement;
 
@@ -71,9 +77,17 @@ A Certificate of Appreciation signed by the CIML President;
 
 A token of appreciation, e.g. an invitation to present the Award winning achievement at the next CIML Meeting or OIML Conference at the OIML’s expense.
 
-Further information For more details, or to present candidacies for the Award, please contact:
+## Further information
 
-Eberhard Seiler Ian Dunmill OIML Facilitator on BIML Assistant Director Developing Country Matters ian.dunmill@oiml.org eberhardseiler@msn.com DEVELOPING COUNTRIES Announcing the OIML Award for Excellent contributions from Developing Countries to legal metrology EBERHARD SEILER AND IAN DUNMILL
+For more details, or to present candidacies for the Award, please contact:
+
+Eberhard Seiler Ian Dunmill OIML Facilitator on BIML Assistant Director Developing Country Matters ian.dunmill@oiml.org eberhardseiler@msn.com
+
+## TC/SC NEWS OIML TC 9 SC 2 Meeting 4–5 February 2009 NWML, Teddington, UK
+
+IAN DUNMILL Assistant Director, BIML
+
+![](../figures/fig-p048-01.png)
 
 The Secretariat of OIML TC 9/SC 2 Automatic weighing instruments hosted a meeting of this Subcommittee on 4 and 5 February 2009 at the NWML, Teddington, UK.
 
@@ -100,7 +114,3 @@ Families/modules of instruments The USA wanted to add these concept to the Recom
 Terminology and references The Secretariat will attempt to update and harmonize references to standards and severity levels for EMC tests, etc. It will also correct references to the International vocabulary of basic and general terms in metrology (VIM), the use of symbols, etc. and add an index of terms defined in the Recommendations (as already exists in OIML R 76).
 
 The Second Committee Draft will be circulated later this year.
-
-TC/SC NEWS OIML TC 9 SC 2 Meeting 4–5 February 2009 NWML, Teddington, UK IAN DUNMILL Assistant Director, BIML
-
-![](../figures/fig-p048-01.png)

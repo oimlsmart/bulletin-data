@@ -266,7 +266,9 @@ articles:
   pubid: OIML Bulletin 2009-01-16
   slug: new-ciml-member-calendar-of-oiml-meetings
   title: New CIML Member, Calendar of OIML meetings
-  authors: []
+  authors:
+  - Republic of Korea
+  - Sekwang Lee
   lang: en
   section: update
   kind: news

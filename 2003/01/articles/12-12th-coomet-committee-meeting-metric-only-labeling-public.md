@@ -28,17 +28,15 @@ source_pdf: oiml_bulletin_jan_2003.pdf
 series_continuation: false
 ---
 
-Report of the COOMET President On behalf of COOMET President Dr. N. Zhagora, Vicepresident Dr. V. Belotserkovsky reported on the general situation concerning COOMET activities in the period between Committee meetings. The following important points were noted:
-
-## 7 November, 2002 (USA)
-
 ## 2 Participation
 
 The 12th COOMET Committee meeting was held on 25–26 May, 2002 in Habana (Republic of Cuba) and was attended by representatives from Belarus, Cuba, Germany, Romania, Russia, Slovakia and Ukraine.
 
 Participants also welcomed Mr. J.F. Magaña from the BIML and thanked him for his valuable contribution to the meeting.
 
-Main discussion topics J Associate membership of DPR of Korea in COOMET;
+## Main discussion topics
+
+J Associate membership of DPR of Korea in COOMET;
 
 J Election of new COOMET Vice-presidents;
 
@@ -50,6 +48,10 @@ J Adoption of a new organizational structure and the appointment of heads of str
 
 J Changes and additions to the COOMET Memorandum of Understanding (MoU) and Rules of Procedure; J Results of the first meeting of the COOMET Quality Forum and tasks for further cooperation in establishing QMS of NMIs; and J International activity of COOMET member countries and participation in the Mutual Recognition Arrangement of national measurement standards.
 
+## Report of the COOMET President
+
+On behalf of COOMET President Dr. N. Zhagora, Vicepresident Dr. V. Belotserkovsky reported on the general situation concerning COOMET activities in the period between Committee meetings. The following important points were noted:
+
 J COOMET activities over the reported period were strictly dedicated to producing the COOMET Working Program;
 
 J COOMET noticeably increased activity in reviewing CMC tables prepared by the member countries and other regional metrology organizations;
@@ -58,7 +60,9 @@ J COOMET continued to encourage member countries’ cooperation with various reg
 
 J COOMET continued to find ways to disseminate information about its organizational structure and activities on the international level thorough mass media and via its global network. Work was continuing to constantly improve the COOMET web site; J COOMET member countries have been paying much attention to the problem of training experts in the field of metrology.
 
-Main resolutions J To grant associate COOMET membership to the Central Institute of Metrology, DPR of Korea;
+## Main resolutions
+
+J To grant associate COOMET membership to the Central Institute of Metrology, DPR of Korea;
 
 J To adopt the new organizational structure of COOMET and accept the appointment of heads of technical committees (the organizational layout can be found at www.coomet.org);
 
@@ -68,15 +72,17 @@ J To give priority to the preparation of CMCs and review the process, as well as
 
 J To encourage the establishment of quality management systems of NMIs. This should be achieved by sharing experience and providing consultations through workshops or visits.
 
-It was decided to hold the 13th COOMET Committee meeting in April, 2003 in the Ukraine. K COOMET 12th COOMET Committee Meeting Habana (Cuba) 25–26 May, 2002
+It was decided to hold the 13th COOMET Committee meeting in April, 2003 in the Ukraine. K
 
 ![](../figures/fig-p054-01.png)
+
+NIST proposal to update the Fair Packaging and Labeling Act (FPLA) to permit metric-only labeling
+
+## 7 November, 2002 (USA)
 
 ## 1 Summary
 
 On November 7, 2002, NIST’s Weights and Measures Division and the National Conference on Weights and Measures (NCWM), (an organization the NIST participates in to develop model legal metrology regulations for adoption by states and local weights and measures officials) sponsored a public forum on metric labeling. The purpose of the forum was to initiate support for a Congressional Amendment of the Fair Packaging and Labeling Act (FPLA) to permit manufacturers the option of using metric-only labeling on all packages. (Currently FPLA requires manufacturers to mark packages with both metric and inchpound units, called “dual-units declaration”.) The forum included several presentations that explained how changes in the global labeling environment, and retail marketplace, have substantially increased consumer familiarity and acceptance of metric units in connection with retail packages. Several speakers highlighted the successful use of metric units on consumer packages to provide net quantity, nutrition and health related information, and its use with prescription and over the counter medicines, vitamins and mineral supplements, and other consumer products.
-
-NIST proposal to update the Fair Packaging and Labeling Act (FPLA) to permit metric-only labeling
 
 The forum provided an extensive public comment period and succeeded in identifying potential problems that may arise if metric-only labeling were permitted (see below for details). The forum presentations and public comments provided the opportunity to counter some opposition to the proposal by explaining why the metric-only labeling option is needed and how it can be implemented so that it has a positive impact in the marketplace. A collaborative partnership among the government, industry and other interested forum attendees was established at the forum’s conclusion to work for Congressional action to permit metric-only labeling through the amendment to the FPLA. This effort will be coordinated through a working group on labeling which will be sponsored by NIST and the NCWM. Participation is open to any interested party. The group will develop support for the amendment and responses to any objections that arise. The group will ultimately assist stakeholders in implementing metric-only labeling in a manner that will be both cost effective for industry and will ensure that consumers can easily make value comparisons.
 
@@ -91,6 +97,8 @@ Comments and key lessons of the forum
 Representatives of several consumer product companies reported that if FPLA were not amended their firms would be burdened with increases in their production, warehousing and other costs in order to maintain two different sets of packaging materials (i.e. metric-only for the EU and all other countries and “dual units” for the U.S. market) for the same product.
 
 - Industry representatives (e.g. Proctor and Gamble, a multinational paper company, Crayola and other members of the Art and Creative Materials Industry) expressed strong support for changing FPLA to allow them the option to label the net contents in metric-only units. The intent of the amendment is to let the marketplace determine when consumer packages should be changed to have metric-only units.
+
+Others The National Conference on Weights and Measures and the United States Metric Association. Representatives of the States of Maryland and Michigan also attended. K when undertaking any packaging change and they would take the same level of care when a change to metric-only units is contemplated. The company also said that industry has no incentive to conduct consumer studies at this time, as they do not have the option of labeling net contents in metric-only units.
 
 - Proctor and Gamble’s representative stated that in order to avoid negative customer reactions, the company must consider the concerns of both retailers and consumers SUMMARY REPORT Public Forum:
 
@@ -109,5 +117,3 @@ The following groups were represented:
 International Canada, and the European Union / Delegation of the European Commission. Federal Agencies Food and Drug Administration, Federal Trade Commission, the U.S. Department of Transportation, and the U.S. Department of Commerce.
 
 Trade Associations American Meat Institute, The Arts and Creative Materials Institute, The Food Marketing Institute, Grocery Manufacturers of America, International Dairy Foods Association, National Food Processors Association and the Small Business Legislative Council.
-
-Others The National Conference on Weights and Measures and the United States Metric Association. Representatives of the States of Maryland and Michigan also attended. K when undertaking any packaging change and they would take the same level of care when a change to metric-only units is contemplated. The company also said that industry has no incentive to conduct consumer studies at this time, as they do not have the option of labeling net contents in metric-only units.

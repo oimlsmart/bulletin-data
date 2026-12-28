@@ -100,7 +100,9 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-- OIML meetings 20-21 April 2021 TC 9/SC 2/p 11: Revision of R 134:2006
+## - OIML meetings
+
+20-21 April 2021 TC 9/SC 2/p 11: Revision of R 134:2006
 
 ## 5 May 2021
 
@@ -114,35 +116,37 @@ CEEMS AG meeting
 
 RLMO Round Table meeting 18-22 October 2021 16th International Conference on Legal Metrology and 56th CIML Meeting
 
-- Bulgaria:
+## - Bulgaria:
 
-Mrs. Snezhana Spasova
+## Mrs. Snezhana Spasova
 
-- Kazakhstan:
+## - Kazakhstan:
 
-Mr. Arman Abenov
+## Mr. Arman Abenov
 
-- Kenya:
+## - Kenya:
 
-Mr. John Ngugi Mwaura
+## Mr. John Ngugi Mwaura
 
-- Israel:
+## - Israel:
 
-Eng. Tomy Glantz
+## Eng. Tomy Glantz
 
-- Pakistan:
+## - Pakistan:
 
-Dr. Abdul Aleem Memon
+## Dr. Abdul Aleem Memon
 
-- Gabon:
+## - Gabon:
 
-Readmission
+## Readmission
 
-- Guyana:
+## - Guyana:
 
-New Corresponding Member
+## New Corresponding Member
 
-- Committee Draft Received by the BIML, 2021.02 – 2021.04 New Document: Traceability of electrolytic conductivity 1 CD TC 17/SC 4/p1 RU 2021-02-16 measurement results Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website The OIML is pleased to welcome the following new
+## - Committee Draft
+
+Received by the BIML, 2021.02 – 2021.04 New Document: Traceability of electrolytic conductivity 1 CD TC 17/SC 4/p1 RU 2021-02-16 measurement results Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website The OIML is pleased to welcome the following new
 
 - CIML Members - Corresponding Members:
 
@@ -150,7 +154,7 @@ New Corresponding Member
 
 Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 

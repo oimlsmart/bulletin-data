@@ -55,7 +55,10 @@ articles:
   pubid: OIML Bulletin 2001-04-03
   slug: oiml
   title: OIML
-  authors: []
+  authors:
+  - José Brenes André
+  - Escuela de Fı´sica
+  - University of Costa Rica
   lang: en
   section: null
   kind: article
@@ -73,9 +76,10 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2001-04-04
   slug: the-history-of-the-international-organization-of-legal
-  title: The history of the International Organization of Legal Metrology - BERNARD
-    ATHANÉ, Director of the International Bureau of Legal Metrology, 1974–2001
-  authors: []
+  title: OIML - OVERVIEW The history of the International Organization of Legal Metrology
+  authors:
+  - Bernard Athané
+  - Bureau of Legal Metrology
   lang: en
   section: null
   kind: article

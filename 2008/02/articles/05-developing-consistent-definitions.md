@@ -141,7 +141,9 @@ Only the essential ones shall be included, leaving aside the non-essential ones.
 
 ## 3 Structuring ‘units of knowledge’;
 
-relational diagrams ‘Units of knowledge’ are not independent. They always relate to others. In terminology work, the analysis of their relations is a prerequisite for the successful drafting of definitions.
+## relational diagrams
+
+‘Units of knowledge’ are not independent. They always relate to others. In terminology work, the analysis of their relations is a prerequisite for the successful drafting of definitions.
 
 By structuring the ‘units of knowledge’ into appropriate systems, the relationships between those ‘units of knowledge’ are clarified. This provides a cohesive terminology structure that facilitates the drafting of definitions that are intelligible and transparent with linguistic brevity.
 
@@ -155,13 +157,13 @@ There are three basic types of relations:
 
 The relations in a terminology system typically are a mixture of the basic types.
 
-TERMINOLOGY Developing consistent definitions CAROLINA POPP, Terminologist President, TermAr - Grupo Argentino de Terminología
-
 ## 1 Among terminologists, the ‘unit of knowledge’ is called ‘concept’
 
 and the graphical representation of the relations between concepts is called ‘concept diagram’.
 
 ### 3.1 Generic relation
+
+A generic relation exists when one ‘unit of knowledge’ is subordinate to another, sharing an identical set of characteristics, but where the subordinate one has at least one additional distinguishing characteristic.
 
 In diagrams, generic relationships are shown as ‘tree’ diagrams (Figure 1).
 
@@ -183,23 +185,19 @@ Example (Figure 2):
 
 ### 3.2 Partitive relation
 
+A partitive relation exists when the superordinate term designates the definition of an object2 as a whole, while the subordinate term relates to a part of that whole. In diagrams, partitive relationships are shown as ‘rake’ diagrams (Figure 3).
+
+## 2 An ‘object’ can be anything that is perceivable or conceivable. It
+
 may be material (e.g. an engine, a sheet of paper, a diamond), immaterial (e.g. a conversion rate, a project plan) or imagined (e.g. a unicorn).
 
 Figure 1 Graphical representation of a generic relation Figure 2 Example of generic relationships from ISO 12794:2000
 
-## 2 An ‘object’ can be anything that is perceivable or conceivable. It
-
-A generic relation exists when one ‘unit of knowledge’ is subordinate to another, sharing an identical set of characteristics, but where the subordinate one has at least one additional distinguishing characteristic.
-
 Figure 3 Graphical representation of a partitive relation 3.4.1 extremity dosemeter 3.4.2 eye dosemeter
-
-A partitive relation exists when the superordinate term designates the definition of an object2 as a whole, while the subordinate term relates to a part of that whole. In diagrams, partitive relationships are shown as ‘rake’ diagrams (Figure 3).
 
 Example (Figure 4):
 
 3.7 exposure container shield, in the form of a container, designed to allow the controlled use of gamma radiation and employing a source assembly 3.7.1 exposure head device which locates the sealed source included in the source assembly, in the selected working position, and prevents the source assembly from projecting out of the projection sheath
-
-2) Express the relationships between definitions, in terms of generic, partitive or associative relationships, in the form of a diagram.
 
 3.7.2 lock mechanical device with a key used to lock or unlock the exposure container 3.7.3 control cable cable or other mechanical means used to project and retract the source assembly out from and into the exposure container by means of remote control
 
@@ -226,8 +224,6 @@ Figure 5 Graphical representation of an associative relation Figure 6 Example of
 ![](../figures/fig-p020-01.png)
 
 ![](../figures/fig-p020-02.png)
-
-- appropriateness (adhering to established and familiar patterns of meaning),
 
 2.2 measuring method use of a linear-scale analogue ratemeter for pulserate measurements under specified conditions 2.10 guideline value value which corresponds to scientific, legal or other requirements for which the measuring procedure is intended to assess, for example, as activity, specific activity, surface activity, or dose rate 2.3 decision threshold critical value of a statistical test for the decision between the null hypothesis ρs – ρ0 and the alternative hypothesis ρs &gt; ρ0
 
@@ -265,7 +261,7 @@ Selected terms should comply with following principles:
 
 ![](../figures/fig-p021-01.png)
 
-Step 4: Draft the definition
+- appropriateness (adhering to established and familiar patterns of meaning),
 
 - linguistic economy (short, brief),
 
@@ -331,6 +327,8 @@ Step 3: Identify characteristics
 
 ![](../figures/fig-p022-01.png)
 
+Step 4: Draft the definition
+
 ## ANNEX
 
 1) Describe only a single object (‘unit of knowledge’) within a particular definition.
@@ -352,6 +350,8 @@ For example: &lt;radiation protection&gt;.
 Step 5: Check and validate
 
 1) Check the internal logic of the definitions.
+
+2) Express the relationships between definitions, in terms of generic, partitive or associative relationships, in the form of a diagram.
 
 3) Use the substitution rule to review the logical relationship of definitions. To achieve this replace specific terms by their definition. If the result shows that the logic is sustained the definitions are sound in this respect.
 

@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2005-03-10
 issue: 2005/03
 seq: 10
 title: 17th SADCMEL Meeting
-authors: []
+authors:
+- Stuart Carstens
+- South Africa
 lang: en
 kind: article
 era: digital-pdf
@@ -12,17 +14,17 @@ source_pdf: oiml_bulletin_july_2005.pdf
 series_continuation: false
 ---
 
-## Introduction
+RLMO MEETING 17th SADCMEL Meeting Maputo, Mozambique
 
-J OIML Mutual Acceptance Arrangement (MAA);
-
-STUART CARSTENS SABS, SOUTH AFRICA
+## 3 May 2005
 
 The SADCMEL meeting was attended by all member states except Zambia who unfortunately could not attend. Representatives from the following international bodies and donor organisations also attended:
 
 J Mr Dunmill (BIML) J Dr Stoll-Malke (PTB) J Mr Kaiser (PTB Consultant) J Dr Otto Loesener (UNIDO) There were also members of the SADC Secretariat and observers from Egypt, Madagascar, Nigeria and the other SADC structures.
 
-Annual report The Chairperson highlighted several items from his annual report, namely:
+## Annual report
+
+The Chairperson highlighted several items from his annual report, namely:
 
 J Study visit to Berlin, Germany at the same time as the CIML Meeting;
 
@@ -42,6 +44,10 @@ J The SADCMEL harmonised documents on beam and counter scales have been publishe
 
 OIML report Mr Ian Dunmill, BIML Assistant Director, presented an update on important OIML activities. The various issues highlighted are indicated below:
 
+## Introduction
+
+J OIML Mutual Acceptance Arrangement (MAA);
+
 J Permanent Working Group on Developing Countries;
 
 J Expert Reports;
@@ -56,13 +62,11 @@ J General developments and information;
 
 J Liaison with the WTO/TBT Committee.
 
-Reports from Technical Committees The chairpersons of the various technical committees gave a report on the developments over the last six months as well as the decisions taken in the meetings held on 1 May 2005.
+## Reports from Technical Committees
+
+The chairpersons of the various technical committees gave a report on the developments over the last six months as well as the decisions taken in the meetings held on 1 May 2005.
 
 J TC 1 Sale of goods The SADCMEL document 4 entitled “Tolerances permitted for the accuracy of measurements made in terms of legal metrology legislation including the measurement of goods when prepackaged or when measured at the time of sale or in pursuance of a sale, and requirements for the inspection of prepackages” was finalised by confirming the inclusion of the amendments that were identified in Walvis Bay in November 2004. It was decided to submit the document to SADCSTAN for adoption as a Regional Standard.
-
-RLMO MEETING 17th SADCMEL Meeting Maputo, Mozambique
-
-## 3 May 2005
 
 J TC 2 Instruments Mr Zulu, TC 2 chairperson, was tasked at the meeting in Walvis Bay to identify instruments for which there were no international requirements and for which SADCMEL would need to draft requirements. He evaluated various OIML and other national documents dealing with length measures and liquor dispensing measures.
 
@@ -78,7 +82,9 @@ J That each country having legislation dealing with liquor dispensing measures s
 
 J TC 4 Training A list of short courses offered by the National Laboratory Association and the National Weights and Measures Laboratory (NWML) had been distributed to members so that those with the necessary resources could take the opportunity and train their staff.
 
-PTB funding project Dr Stoll-Malke of the PTB gave a short report on the status of the funding project. A list of courses required has been prepared and the PTB would be willing to assist with translation into Portuguese and French if necessary.
+## PTB funding project
+
+Dr Stoll-Malke of the PTB gave a short report on the status of the funding project. A list of courses required has been prepared and the PTB would be willing to assist with translation into Portuguese and French if necessary.
 
 The plan of operation agreed to with the PTB and which contains the capacity building that will be funded was then discussed to set dates for actions:
 
@@ -86,9 +92,9 @@ The plan of operation agreed to with the PTB and which contains the capacity bui
 
 - Training on verification/calibration of instruments Courses on presentation skills, on verification of selfindicating weighing instruments, non self-indicating counter scales and beam scales would run back to back for 13 days in Pretoria starting on 27 June 2005. All course costs would be funded by the PTB. Countries sending delegates would need to commit to presenting a similar course in their countries in order to fulfil the success criteria of the PTB/German government funded project.
 
-It was agreed to convert the courses on verification of volume measures to a calibration course with requirements in each of the selected documents being dealt with briefly. This will be arranged in South Africa after consulting with SADCMET. A similar course for calibration of verification standards of length will also be arranged by the regional coordinator, possibly early in 2006.
-
 A course on liquid fuel dispensers is not yet available in the region and it was agreed to determine if DAM (Germany) could provide such a course. If the PTB cannot fund all trainers nominated for this course, selected trainers will attend and present a course locally thereafter.
+
+It was agreed to convert the courses on verification of volume measures to a calibration course with requirements in each of the selected documents being dealt with briefly. This will be arranged in South Africa after consulting with SADCMET. A similar course for calibration of verification standards of length will also be arranged by the regional coordinator, possibly early in 2006.
 
 Only selected countries had identified the need for training on automatic weighing instruments of which there are four discrete types excluding in-motion weighbridges. A questionnaire will be circulated for members to indicate the types of instruments they had in their countries and nominate trainers. Once training had been completed, a training course using these instruments for practical experience would need to be given to other members. The initial training would most probably be given by DAM.
 
@@ -100,11 +106,15 @@ As storage tank calibration would require the supply of equipment before practic
 
 Tanzania agreed to request the Tanzanian College of Business Education to develop a short course of about a week on general inspection methodology including dealing with the public, investigation of complaints and giving evidence in court.
 
-Topic for the 18th SADCMEL meeting It was decided that the November 2005 workshop should deal with “Effective management of a legal metrology service.” It should cover important aspects from the following documents:
+## Topic for the 18th SADCMEL meeting
+
+It was decided that the November 2005 workshop should deal with “Effective management of a legal metrology service.” It should cover important aspects from the following documents:
 
 J OIML D 9 Principles of metrological supervision J OIML D 20 Initial and subsequent verification of measuring instruments J OIML D 27 Initial verification of measuring instruments utilising the manufacturers quality system Angola undertook to host the meeting.
 
-SADCMEL Project Management Committee ToR Tanzania distributed draft terms of reference for the proposed SADCMEL management committee and members were requested to consider these and forward comments to the regional coordinator by 30 June 2005. The matter will be finalised at the next meeting of SADCMEL.
+## SADCMEL Project Management
+
+Committee ToR Tanzania distributed draft terms of reference for the proposed SADCMEL management committee and members were requested to consider these and forward comments to the regional coordinator by 30 June 2005. The matter will be finalised at the next meeting of SADCMEL.
 
 ## Conclusion
 

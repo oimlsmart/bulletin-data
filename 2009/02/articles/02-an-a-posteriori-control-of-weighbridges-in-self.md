@@ -67,7 +67,9 @@ With the Round Robin (RR) approach described below several weighbridges (up to 4
 
 ## Introduction
 
-The Round Robin (RR) approach In order to enforce the surveillance on certified laboratories, a Round Robin approach has been conceived and tested by the Local Metrology Authority (LMA) of Naples [4] [5].
+## The Round Robin (RR) approach
+
+In order to enforce the surveillance on certified laboratories, a Round Robin approach has been conceived and tested by the Local Metrology Authority (LMA) of Naples [4] [5].
 
 In most European countries the tendency to allocate self-certification (or self-verification) activities to manufacturers of Non Automatic Weighing Instruments (NAWI) is increasing rapidly. In fact the New Approach on NAWI in the EC Directive 90/384 [1] allows manufacturers (with an adequate quality management system, also approved by a European Union Notified Body) to “self-certify” their own products as conforming to the essential requirements set out by the Directive itself.
 
@@ -143,7 +145,9 @@ The a-factor (span factor) can be estimated by means of the least squares method
 
 (6) This situation is clearly shown in Figure 1, in which both the effective results and the linear fitting obtained by the least squares method application are plotted (see also Table 4).
 
-Mobile test load uncertainty The mobile test load standard uncertainty can be evaluated applying the rules of uncertainty estimation
+## Mobile test load uncertainty
+
+The mobile test load standard uncertainty can be evaluated applying the rules of uncertainty estimation
 
 [11] to the linear model described above. Thus, the standard uncertainty of the mobile test load, u(L), will be estimated as follows:
 

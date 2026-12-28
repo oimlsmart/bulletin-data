@@ -215,17 +215,9 @@ The most important actions required to ensure the correct indication of measurin
 
 in legal metrology
 
-In legal metrology, working standards are the standards that are used routinely to verify measuring instruments. In several economies, some of the working standards used in legal metrology must be tested or verified according to special regulations. The MPEs of such working standards depend on their intended use. In general, they should be significantly lower than the expanded uncertainties that are required by equation (3).
-
 Historically, however, these actions have been established with separate rules and metrological infrastructures and activities. Verification has become a principal part of legal metrology systems and calibration is widely used in quality assurance and industrial metrology - accreditation bodies prefer calibration as a primary action to provide proof of the correctness of the indication of measuring instruments.
 
 This paper, therefore, addresses the differences, common bases and the relationship between calibration and verification. In particular, the relationships between legally prescribed error limits and uncertainty and the uncertainty contribution of verified measuring instruments are discussed.
-
-## Introduction
-
-In particular, the following evaluation of the uncertainty contribution of verified instruments seems to be appropriate:
-
-error limits and uncertainty
 
 The correctness of measurements and measuring instruments is one of the most important prerequisites for the assurance of the quality and quantity of products and services, and the accuracy of the instruments must be consistent with their intended use.
 
@@ -251,8 +243,6 @@ The uncertainty of measurement is a parameter, associated with the result of mea
 
 Photo of the calibration setup and block diagram of the calibration procedure.
 
-E : measurement deviation E[E] : best estimate of the measurement deviation xIND : indication of the instrument tested xS : conventional true value u(E) : standard uncertainty that may be associated with the measurement deviation u(xIND) : standard uncertainty that may be associated with the value xIND u(xS) : standard uncertainty that may be associated with the value xS Fig. 2 Example of voltage calibration of a multimeter by comparison of the voltage provided by a calibrator, and the corresponding indication of the multimeter.
-
 VC : voltage provided by the calibrator VT : input voltage of the instrument tested δV : unknown voltage deviation due to imperfections in the measuring procedure IC, IT : indications reasonably be attributed to the measurand [1]. In other words, uncertainty is a measure of the incompleteness of knowledge about the measurand. It is determined according to unified rules [2, 3] and is usually stated for a coverage probability of 95 %. Its value, together with
 
 ![](../figures/fig-p002-01.png)
@@ -261,13 +251,7 @@ VC : voltage provided by the calibrator VT : input voltage of the instrument tes
 
 ![](../figures/fig-p002-03.png)
 
-xS : conventional true value y : best estimate of the measurement deviation, E MPE– : lower maximum permissible error MPE+ : upper maximum permissible error I(y) : acceptance interval with respect to the measurement deviation, y Fig. 5 Typical test sequence over the lifetime of a measuring instrument that is subjected to legal regulations Fig. 6 Elements of verification [5]
-
-![](../figures/fig-p003-01.png)
-
-![](../figures/fig-p003-02.png)
-
-![](../figures/fig-p003-03.png)
+E : measurement deviation E[E] : best estimate of the measurement deviation xIND : indication of the instrument tested xS : conventional true value u(E) : standard uncertainty that may be associated with the measurement deviation u(xIND) : standard uncertainty that may be associated with the value xIND u(xS) : standard uncertainty that may be associated with the value xS Fig. 2 Example of voltage calibration of a multimeter by comparison of the voltage provided by a calibrator, and the corresponding indication of the multimeter.
 
 the determined measurement error, is valid at the moment of calibration and under the relevant calibration conditions. If a recently calibrated measuring instrument is used under the same conditions as during the calibration, the measurand Y may be reduced to the following parts:
 
@@ -282,6 +266,14 @@ Figure 4 illustrates this approach.
 ### 2.1 Verification
 
 Verification of the conformity of measuring instruments is a method of testing covered by legal regulations. It is a part of a process of legal metrological control that in many economies requires type evaluation and approval Fig. 4 Relationship between maximum permissible errors and measurement uncertainty upon conformity evaluation in calibration [4] and testing of working standards.
+
+xS : conventional true value y : best estimate of the measurement deviation, E MPE– : lower maximum permissible error MPE+ : upper maximum permissible error I(y) : acceptance interval with respect to the measurement deviation, y Fig. 5 Typical test sequence over the lifetime of a measuring instrument that is subjected to legal regulations Fig. 6 Elements of verification [5]
+
+![](../figures/fig-p003-01.png)
+
+![](../figures/fig-p003-02.png)
+
+![](../figures/fig-p003-03.png)
 
 Table 1 Comparison of the primary goals and of the actions in calibration and verification Calibration K Determination of the relationship between the measured values and the corresponding values realized by standards:
 
@@ -325,11 +317,11 @@ The values of the error limits are related to the intended use of the respective
 
 ## 3 Relationship between legally prescribed
 
+error limits and uncertainty
+
 ### 3.1 General
 
 If a measuring instrument is tested for conformity with a given specification or with a requirement with regard to the error limits, this test consists of comparisons of measurements with those resulting from use of a physical standard or calibrated standard instrument. The uncertainty of measurement inherent in the measurement process then inevitably leads to an uncertainty of decision of conformity. Figure 7 (taken from the standard ISO 14253-1) [6] makes this problem quite clear: between the conformance zones and the upper and lower non-conformance zones there is in each case an uncertainty zone whose width corresponds approximately to twice the expanded uncertainty of measurement at the 95 % probability level. The uncertainty comprises contributions of the standard(s) used and the instrument under test as well as contributions that are related to the measuring procedure and to the incomplete knowledge about the existing environmental conditions (cf. 3).
-
-Consequently, the MPE on verification of a newly verified measuring instrument will in the worst case be exceeded by 33 %. However, as the legally prescribed Fig. 8 Illustration of the criteria for the assessment of compliance in legal metrology and of the bandwidth of measurement deviations I(E) of verified instruments that could be expected when taking the uncertainty Umax into account.
 
 MPEV : absolute value of the maximum permissible error on verification MPEV– : lower maximum permissible error on verification MPEV+ : upper maximum permissible error on verification MPES– : lower maximum permissible error in service MPES+ : upper maximum permissible error in service Umax : upper permissible limit of the expanded uncertainty of measurement according to equation (3) y : best estimate of measurement deviation, E I(y) : acceptance interval with respect to the measurement deviation, y
 
@@ -349,6 +341,8 @@ U0.95 ≤ 1– 3 ⋅ MPEV (3) where MPEV is the absolute value of the MPE on ver
 
 The criteria for the assessment of compliance are illustrated in Fig. 8 (cf.[5]): cases a, b, c and d comply with the requirements of the verification regulations, whereas cases e and f will be rejected. Values in all cases, including their uncertainty of measurement, lie within the tolerances fixed by the MPEs in service.
 
+Consequently, the MPE on verification of a newly verified measuring instrument will in the worst case be exceeded by 33 %. However, as the legally prescribed Fig. 8 Illustration of the criteria for the assessment of compliance in legal metrology and of the bandwidth of measurement deviations I(E) of verified instruments that could be expected when taking the uncertainty Umax into account.
+
 MPEs in service are valid for the instrument users, there is, therefore, negligible risk in the sense that no measured value under verification - even if the measurement uncertainty is taken into account - will be outside this tolerance band.
 
 So far, the MPEs on verification may be seen as supporting the conclusion that an instrument would be in conformity with required MPEs in service (MPES) taking into consideration the above-mentioned influences. The advantages of this verification system are that it is practical in terms of legal enforcement, and - due to the widened tolerance band in service [MPES– ; MPES+]
@@ -357,11 +351,7 @@ So far, the MPEs on verification may be seen as supporting the conclusion that a
 
 ### 3.3 Relationship upon testing of working standards
 
-a : immediately after verification b : after prolonged use MPEV : absolute value of the maximum permissible error on verification MPES : absolute value of the maximum permissible error in service xI,M : indication of the verified instrument when using for measurements
-
-![](../figures/fig-p006-01.png)
-
-a) Immediately after verification, the trapezoidal probability distribution of the errors according to plot (a) of Fig. 9 can be taken as a basis for the determination of the uncertainty contribution of the instruments.
+In legal metrology, working standards are the standards that are used routinely to verify measuring instruments. In several economies, some of the working standards used in legal metrology must be tested or verified according to special regulations. The MPEs of such working standards depend on their intended use. In general, they should be significantly lower than the expanded uncertainties that are required by equation (3).
 
 Usually, a working standard, e.g. mass (weight) [7], is considered to comply with the respective requirements for legal error limits if the difference between its indication, or measured value, and the corresponding value realized by a reference standard is equal to or less than the difference between the prescribed error limits, MPEws, and the expanded uncertainty of measurement, U0.95:
 
@@ -389,13 +379,19 @@ K Immediately after verification, the indications of measuring instruments may e
 
 K After prolonged use and under varying environmental conditions, it can be assumed that the expanded measurement uncertainty, compared with its initial value, may have increased significantly.
 
-## 5 System comparison
+## Introduction
+
+In particular, the following evaluation of the uncertainty contribution of verified instruments seems to be appropriate:
+
+a : immediately after verification b : after prolonged use MPEV : absolute value of the maximum permissible error on verification MPES : absolute value of the maximum permissible error in service xI,M : indication of the verified instrument when using for measurements
+
+![](../figures/fig-p006-01.png)
+
+a) Immediately after verification, the trapezoidal probability distribution of the errors according to plot (a) of Fig. 9 can be taken as a basis for the determination of the uncertainty contribution of the instruments.
 
 The following may, therefore, be assumed for this standard uncertainty contribution uINSTR [2]:
 
 uINSTR = a ⋅ (1 + β2) / 6 ≈ 0.7 ⋅ MPEV (5) where a = 1.33– ⋅ MPEV and β = 3 / 4.
-
-Table 2 shows a comparison between verification and calibration, which is partially based on Volkmann [8]. In conclusion, verification offers assurance of correct measurements by a measuring instrument according to its intended use especially for those instruments that Table 2 System comparison of calibration and verification (MPEV - maximum permissible errors on verification, MPES - maximum permissible errors in service) Characteristics Verification Calibration J Legal requirements J Guarantee of indications within MPE in service range during the validity period J Admissibility for use in the regulated area J Admissibility for verification directly or with type approval if required J Within the period fixed for subsequent verification (as regards MPE in service) J By the verifying body J Regulated by the procedure J U ≤ 1/3 ⋅ MPEV Bases Objective Prerequisite Validity of the results Evaluation of the results Traceability Uncertainty of measurement J Technical rules, norms, demands of customers J Relation between indication and conventional true value (at nominated defined accuracy level) J Broad recognition of calibration results J Instrument should be able to be calibrated J At the moment of calibration under specific calibration conditions J By the user of the measuring instruments J Calibration laboratory to provide evidence J Depending on the technical competence of the laboratory and of the instrument performance ABBBBBB ABBBBBB
 
 MPEV is the absolute value of the MPEs on verification. b) After prolonged use and under varying environmental conditions, it can be assumed that, in the worst case, the measurement error extended by the measurement uncertainty will reach the values of the MPEs in service. The resulting trapezoidal distribution could more or less be represented by plot (b) of Fig. 9. In this case, the following may be assumed for the standard uncertainty contribution [2]:
 
@@ -408,6 +404,10 @@ Verification, therefore, may be considered a strong tool in both legal metrology
 MANFRED KOCHSIEK SAM CHAPPELL KLAUS-DIETER SOMMER One disadvantage in verification is that the influence of uncertainty on a decision of conformity of a measuring instrument to specific requirements is not completely clear. In comparison, traditional calibration is considered an important basic procedure for legal metrology activities and also for fundamental measurement applications in scientific and industrial metrology. It is practically not limited as far as the measurement task is concerned, but does require sound expert knowledge on the part of the instrument’s user in carrying out and evaluating measurements. K
 
 a = 2 ⋅MPEV and β = 1 / 2
+
+## 5 System comparison
+
+Table 2 shows a comparison between verification and calibration, which is partially based on Volkmann [8]. In conclusion, verification offers assurance of correct measurements by a measuring instrument according to its intended use especially for those instruments that Table 2 System comparison of calibration and verification (MPEV - maximum permissible errors on verification, MPES - maximum permissible errors in service) Characteristics Verification Calibration J Legal requirements J Guarantee of indications within MPE in service range during the validity period J Admissibility for use in the regulated area J Admissibility for verification directly or with type approval if required J Within the period fixed for subsequent verification (as regards MPE in service) J By the verifying body J Regulated by the procedure J U ≤ 1/3 ⋅ MPEV Bases Objective Prerequisite Validity of the results Evaluation of the results Traceability Uncertainty of measurement J Technical rules, norms, demands of customers J Relation between indication and conventional true value (at nominated defined accuracy level) J Broad recognition of calibration results J Instrument should be able to be calibrated J At the moment of calibration under specific calibration conditions J By the user of the measuring instruments J Calibration laboratory to provide evidence J Depending on the technical competence of the laboratory and of the instrument performance ABBBBBB ABBBBBB
 
 ## References
 

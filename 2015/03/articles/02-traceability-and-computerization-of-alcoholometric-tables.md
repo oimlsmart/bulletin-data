@@ -65,13 +65,7 @@ source_pdf: oiml_bulletin_july_2015.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-OIML R 22 Traceability and computerization of alcoholometric tables EVELYNE CHANSON, EC Consulting, France 5 Cet article est également disponible sur simple demande dans sa langue d’origine, le Français (écrire à bulletin@oiml.org).
-
 The alcoholometric tables are still used around the world by wine and spirits professionals, and were originally published by the OIML in 1973 under the reference OIML R 22, which included a mathematical model and a specification. The Recommendation was followed by a European Directive in 1976. However, both the original OIML document and other official documents, models and specifications are reproduced with inaccuracies, or even errors.
-
-The original OIML publication, in French, reproduced the equation leaving some ambiguities in the formula. This work was the object of a European Directive of 1976 (76/766/EEC) [4], in which the equation was deferred, but left some ambiguity about the formula. In addition, a constant is different from that published in OIML R 22.
 
 The computerization of these tables has therefore become a necessity for wines and spirits professionals. To develop a program that meets OIML R 22 and its specifications for reliable and legitimate computerized tables, research was conducted on the traceability of the proposed model and its validation to ensure that the model was effectively leading to the first tables published by the OIML.
 
@@ -81,6 +75,8 @@ The results of this work and particularly the dedicated program can be used as a
 
 Key Words: Alcoholometric tables, Computerization, Wines, Spirits, OIML R 22 Traçabilité et informatisation des tables d’alcoométrie Les tables d’alcoométrie, encore très utilisées par les professionnels de vins et spiritueux du monde entier, sont issues d’une Recommandation de l’OIML datant de 1973 qui a publié un modèle mathématique et un cahier des charges, dont découlent ces tables. La Recommandation a été suivie d’une Directive européenne en 1976. Cependant, aussi bien dans le document original de l’OIML que dans les autres documents officiels, le modèle et le cahier des charges sont reproduits avec des imprécisions, voire des erreurs.
 
+## Abstract 5 Cet article est également disponible sur simple demande dans sa langue d’origine, le Français (écrire à bulletin@oiml.org).
+
 L’informatisation de ces tables est donc devenue une nécessité pour les professionnels des vins et spiritueux. Afin de développer un programme respectant la R 22 et son cahier des charges pour disposer de tables informatisées fiables et légitimes, il a été entrepris une recherche sur la traçabilité du modèle proposé et sa validation pour s’assurer que le modèle conduisait bien aux premières tables publiées par l’OIML. Les travaux décrits dans cet article ont permis de confirmer le modèle mathématique et le cahier des charges permettant de générer les tables d’alcoométrie. Il a été développé un programme informatique spécifique permettant de générer des tables informatisées fiables et conformes à la réglementation. Ce programme permet de faire varier aussi bien le modèle mathématique que certaines constantes utilisées dans le cahier des charges original, afin d’en vérifier l’impact sur les données des tables. Il fait aussi apparaître les imprécisions liées à l’utilisation de méthodes d’interpolation indûment recommandées dans certains guides, ou à la prise en compte incorrecte du coefficient de dilatation du verre de l’alcoomètre. Les résultats de ces travaux et en particulier le programme développé peuvent servir de base à des fins de révision de la réglementation et des documents officiels qui en découlent. Mots clés : Tables d’alcoométrie, Informatisation, Vins, Spiritueux, OIML R 22
 
 ## 1 Introduction
@@ -89,15 +85,13 @@ L’informatisation de ces tables est donc devenue une nécessité pour les prof
 
 For over a hundred years professionals in the field of spirits and other alcoholic drinks around the world have needed tables to perform the necessary conversion calculations for certain production activities or production quality controls: conversion of density, alcohol and volume depending on the temperature, measurement of the volume of barrels, measurement of the liquid volume in barrels, etc.
 
-Among all the existing tables for use in the field of beverages, the alcoholometry tables allow the conversion of the measurement of the density, alcohol and volume, depending on the temperature.
-
 These tables are also used for all commercial transactions and alcohol statements. Therefore, they are essential not only for wine and spirits professionals but also for regulators (e.g. Customs) or agencies that authenticate the volume of pure alcohol content before shipping containers of alcohol sold in bulk.
 
 ### 1.2 Origin of alcoholometric tables
 
-All the alcoholometric tables result from OIML R 22 [1]. This Recommendation originates from work described and summarized by Wagenbreth in two OIML Bulletins in 1973 [2], [3]. It selected a mathematical model, which is called here “Wagenbreth’s model”, to generate these tables. This model is based on an Table 1 Summary of parameters used in OIML R 22 Table 2 Summary of the synthesis functions of the alcoholometric tables of OIML R 22
+Among all the existing tables for use in the field of beverages, the alcoholometry tables allow the conversion of the measurement of the density, alcohol and volume, depending on the temperature.
 
-OIML R 22 This program generated tables up to VIIIb (the conversion table of the alcoholic strength by volume measured at a given temperature, to report it at 20 °C). Comparing the overall results of the first five tables with those published by the OIML has allowed the original equation to be corrected, to confirm the values
+All the alcoholometric tables result from OIML R 22 [1]. This Recommendation originates from work described and summarized by Wagenbreth in two OIML Bulletins in 1973 [2], [3]. It selected a mathematical model, which is called here “Wagenbreth’s model”, to generate these tables. This model is based on an Table 1 Summary of parameters used in OIML R 22 Table 2 Summary of the synthesis functions of the alcoholometric tables of OIML R 22
 
 equation which contains 60 constants. From this model, it is possible to calculate 20 tables of various conversions, described in Annex I of the Recommendation, as well as the methodology for reconstructing these tables. The parameters found in these tables are summarized in Table 1. A summary of the functions of these tables is given in Table 2.
 
@@ -113,7 +107,7 @@ OIML R 22 is associated with the publication of Tables I, II, IIIa, IIIb, IVa, I
 
 ### 1.3 Mathematical model published by the OIML
 
-It also presents some additional work that was done Directive 2011/17/EU [5], although repealing Directive 76/766/EEC, does not include the equation and constants, but surprisingly, maintains the reference to the equation in the 1976 Directive repealed.
+The original OIML publication, in French, reproduced the equation leaving some ambiguities in the formula. This work was the object of a European Directive of 1976 (76/766/EEC) [4], in which the equation was deferred, but left some ambiguity about the formula. In addition, a constant is different from that published in OIML R 22.
 
 Moreover, neither of the two Directives considers a formula for the density conversion, involving the conventional value of the cubic expansion coefficient of sodalime glass specific to alcohol hydrometers and recommended by the OIML. This formula is needed to calculate some of the alcoholometric tables including Table VIIIb: conversion of volumetric alcoholic strength at 20 °C.
 
@@ -157,7 +151,7 @@ Moreover, according to the accuracy of the tables, it is sometimes necessary to 
 
 ## 2 Objectives of the work - methodology
 
-and results
+## and results
 
 ### 2.1 Objectives
 
@@ -166,6 +160,8 @@ The main objective is to develop a specific program to generate the alcoholometr
 To establish the specifications of the program, given the elements set out in 1.3, it was necessary to confirm the equation and associated constants, then check out some assumptions which were not specified in the original document (such as rounding rules).
 
 This article presents the results of the initial research and the methodology for developing such a program.
+
+It also presents some additional work that was done Directive 2011/17/EU [5], although repealing Directive 76/766/EEC, does not include the equation and constants, but surprisingly, maintains the reference to the equation in the 1976 Directive repealed.
 
 after development of the computer program, such as the impact assessment of certain assumptions used in the Recommendation, the test of a newer mathematical model, as well as recommendations for proper use of the tables.
 
@@ -187,11 +183,15 @@ The program was designed so that a number of factors could be varied, in order t
 
 ### 2.3.1 Validation of the model proposed in
 
+OIML R 22 This program generated tables up to VIIIb (the conversion table of the alcoholic strength by volume measured at a given temperature, to report it at 20 °C). Comparing the overall results of the first five tables with those published by the OIML has allowed the original equation to be corrected, to confirm the values
+
 8 of the constants involved and to clarify the methodology to follow up.
 
 Good writing of the equation and associated constants, which led to the publication of tables published in OIML R 22, is given in Figure 1 (see opposite).
 
 It could be inferred that the rounding rule used by the OIML and especially for Table VIIIb, is to round the decimal from the 2nd decimal place, as does a default spreadsheet, when no other rule is imposed.
+
+Thanks to the computerized recording of 98000 data of Table VIIIb from the Practical Guide of alcoholometry [8], the comparison of these values with those of Table VIIIb generated by the program showed that 192 values presented a deviation of +/– 0.1 % vol.
 
 In fact, these differences are absolute values between 0.049 and 0.051 % vol. In the table published by Luxembourg, the differences are almost all the same. However, compared to the Swiss official table, only four differences remain among the 19 values which can be compared. An extract from the comparative is given in Table 3.
 
@@ -204,6 +204,8 @@ model with that of H. Bettin & Al.
 The mathematical model proposed in OIML R 22 uses an international standard temperature IPTS-68, which was replaced in 1990 by the ITS-90 standard. It justified the work undertaken by Bettin H. & Spieweck F. [13] in 1990 to propose another equation and the associated constants. Based on this work, the maximum difference found for the values of table Ia, which is obtained directly from the equation, would be only 12 × 10-6 kg/m3.
 
 In 2006 at a conference in Brazil on metrology, Rezende Zucchini R. & de Souza Themudo [14] presented a comparison of these two models. Since this publication includes transcription errors of the constants in the equation, it is best to refer to the original document of Bettin H. & Al.
+
+The program developed in our work has tested this model and compared the results, especially for Tables Ia and VIIIb.
 
 For Table Ia, the differences are greater than those announced by Bettin & Al. Many values exceed
 
@@ -243,8 +245,6 @@ coefficient of glass The cubic expansion coefficient of glass chosen in OIML R 2
 
 ![](../figures/fig-p011-02.png)
 
-and –20 °C at –17.5 °C, for which the accuracy is between 0.01 and 0.025 % vol.
-
 obtained from Tables IIIa or IVa to generate respectively Tables VIIIa and VIIIb.
 
 As stipulated in NF B 35-512 [15], depending on the hydrometer’s type of glass used for measuring, its volumetric expansion coefficient may differ. In this case, it is necessary to recalculate the value indicated by the aerometer R’ using the following equation: R = R’ [1 + (0.000025 – g) (q – t), for which q is the measured temperature in °C and g is the cubic expansion coefficient at a given temperature t (generally 20 °C). When looking to determine the volumetric alcoholic strength and in the case of a density measurement with an aerometer R’ at temperature q, after calculation of R, Table VII allows the conversion in volumetric alcoholic strength at temperature q, and then Table VIIIb allows the volumetric alcoholic strength at 20 °C to be obtained.
@@ -264,6 +264,8 @@ In the case where the cubic expansion coefficient of the glass used to make the 
 When measuring the volume of a hydro-alcoholic solution at a given temperature, it is necessary to apply a correction to know the volume at 20 °C.
 
 These correction factors are partly reported in Table VIIIb of the Practical Guide of alcoholometry, only for integer values of alcoholic strength by volume and temperature.
+
+The Guide provides a method of interpolation (page 25 of the 6th edition) to calculate the volume of corrections for intermediate values. Indeed, the method proposed in the Guide works with the example, but this is not the case with all values, as will be demonstrated here.
 
 Table II of OIML R 22 allows the density (r) of a hydro-alcoholic solution to be determined, after measurement of the alcoholic strength by volume (q) and temperature (t). The volume correction factor can therefore be calculated by the ratio of (r) at measured temperature (t) and (r) at 20 °C.
 
@@ -291,25 +293,23 @@ It was also shown that OIML R 22, European regulations resulting from it and oth
 
 Table 4 Comparison of the calculated factor volume correction using Table II of alcoholometry and the method proposed in the Practice Guide of alcoholometry
 
-The Guide provides a method of interpolation (page 25 of the 6th edition) to calculate the volume of corrections for intermediate values. Indeed, the method proposed in the Guide works with the example, but this is not the case with all values, as will be demonstrated here.
-
 The work undertaken has helped redefine the formal mathematical model: equations and values of the constants used by the OIML and rounding rules.
 
 This work can serve as the basis for a revision of OIML R 22 and an update of the resulting documents.
 
 The design of the program developed for this work allowed a number of factors to be varied and to study the impact on the values of the tables.
 
-The program developed in our work has tested this model and compared the results, especially for Tables Ia and VIIIb.
-
-The program developed in this work can be used, should the mathematical model be re-examined or come into question, as suggested in the report of the CIML in 2003 [16].
-
 Factor changes studied during this work led to the following:
 
 1) The model proposed by Bettin H. [13], simpler and more recent than the one proposed in OIML R 22, given the generally necessary accuracy, can be considered as achieving the same results. For Table Ia, the density differences are below 10-2 kg/m3. For Table VIIIIb, the differences are less than 0.01 % vol., with the exception of a very small temperature and volume fraction range between 16.2 and 17 % vol.
 
+and –20 °C at –17.5 °C, for which the accuracy is between 0.01 and 0.025 % vol.
+
 2) Tests of the change in the cubic expansion coefficient of soda-lime glass showed that it is important to check that the cubic expansion factor of hydrometers and alcoholmeters used for the measurement is really 0.000025. Otherwise, the use of Table VIIIb may become inadequate.
 
 Comparison of the tables generated by the computer program, developed specifically for this work, with the first tables published by the OIV and Table VIIIb published in paper guides, demonstrated that the program was reliable and that the tables obtained with it comply with the regulation, as they result from the specifications of OIML R 22.
+
+The program developed in this work can be used, should the mathematical model be re-examined or come into question, as suggested in the report of the CIML in 2003 [16].
 
 These tables can therefore be used as computerized databases in software for wine and spirits professionals (producers, traders, brokers, laboratories, computerized management providers of production, customs, etc.).
 
@@ -318,8 +318,6 @@ They are currently used in LABOX®, a software program dedicated to alcohol and 
 It is also possible with the program, which served as the basis for this work, to increase the accuracy of the values obtained with the use of the tables with a reduced interval. For example in Table VIIIb, we can change the 0.1 % vol. into 0.01 or 0.05 % vol. and replace the temperature interval of 0.5 °C by 0.1 °C.
 
 However, the tables generated will be larger. An interval of 0.1 °C will lead to the number of values of the table to be multiplied by 5 (500 000 values, versus about 100 000 currently in the Practical Guide of alcoholometry). If the interval of (q) changes to 0.05 % vol., the multiplication factor will be 5 and 10 with an interval of 0.01 % vol. This amount of data would make the use of paper tables extremely tedious. Access to this level of accuracy is easy with the use of the computer program. This practical difference is an ultimate justification of the need to computerize the alcoholometric tables for wine and spirits professionals.
-
-Thanks to the computerized recording of 98000 data of Table VIIIb from the Practical Guide of alcoholometry [8], the comparison of these values with those of Table VIIIb generated by the program showed that 192 values presented a deviation of +/– 0.1 % vol.
 
 13 Thanks Thanks to the two software engineers who developed the computer program needed for this work: Chanson P. et Salgado R.
 

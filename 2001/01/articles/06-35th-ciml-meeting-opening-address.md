@@ -309,7 +309,7 @@ This report is printed in full later in this issue of the Bulletin. Mr. Athané 
 
 London 2000 22 00 00 L NDON L NDON ELEVENTH INTERNATIONAL CONFERENCE OF LEGAL METROLOGY LONDON, UK 9–13 OCTOBER 2000 2 3 7 4 5 6 1 Conference and CIML Meeting:
 
-Appointments • Elections • Nominations
+## Appointments • Elections • Nominations
 
 ## 1 Gerard Faber (Netherlands)
 

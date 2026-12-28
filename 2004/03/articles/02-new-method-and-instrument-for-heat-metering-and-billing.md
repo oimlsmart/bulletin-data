@@ -114,9 +114,7 @@ This paper contains some results of studies carried out by the author over five 
 
 ## Introduction
 
-The energetic efficiency of a heating system much depends on the quality of the building insulation. The relative position of the rooms within the building is very important, too. The example in Fig. 1 shows that in a block of apartments significant differences could appear between energy consumptions, even if a similar thermal comfort level is assumed [1,2,7,12,13].
-
-HEAT METERING New method and instrument for heat metering and billing PAUL DÂRVARIU Romanian Bureau of Legal Metrology (BRML) Fig. 1 Heat consumption per square meter, depending on the apartment exposition Fig. 2 Heat energy billing based on the floor area (Method A) Fig. 3 Basic principle of a classical heat cost allocator (HCA) P = PN = (DT0)n = CH(DT0)n (DT0) (DT0N) n PN (DT0N) n
+The energetic efficiency of a heating system much depends on the quality of the building insulation. The relative position of the rooms within the building is very important, too. The example in Fig. 1 shows that in a block of apartments significant differences could appear between energy consumptions, even if a similar thermal comfort level is assumed [1,2,7,12,13]. Fig. 1 Heat consumption per square meter, depending on the apartment exposition Fig. 2 Heat energy billing based on the floor area (Method A) Fig. 3 Basic principle of a classical heat cost allocator (HCA) P = PN = (DT0)n = CH(DT0)n (DT0) (DT0N) n PN (DT0N) n
 
 ![](../figures/fig-p005-01.png)
 
@@ -124,19 +122,21 @@ Until 1989 in Romania, as in other Eastern European countries, the owner of an a
 
 usually the authorities imposed this choice. On the other hand, the quality of the thermal insulation of a given apartment (roof, ceiling, basement, external walls, windows, etc.) concerns the building as a whole, not only individual households. An individual consumer does not have any influence over heat losses that occur simply because an apartment has more outer wall area than another, or because it is located on the northern side of the building rather than on the southern side [12]. That is why it is always difficult to explain to a Romanian living in one apartment that he should pay much more for heat than his neighbor living in a betterprotected apartment, although they have similar comfort levels.
 
-Three methods for heat billing The most common method for heat billing in Romania is based on the floor area (Method A). Romanian legislation applies a compensation allowance for exposition (see Fig. 2) where for all the apartments in a block a similar thermal comfort level (20 °C) is assumed and the cost of heating per square meter is the same, irrespective of thermal insulation and orientation [3,4]. In many Western European countries (such as Germany, Switzerland or Denmark) heat energy billing is based on the use of heat cost allocators (HCAs). In addition to metering the heat consumption of the entire building, the heat emission of each radiator is “measured” with an HCA (see Fig. 3).
+## Three methods for heat billing
+
+The most common method for heat billing in Romania is based on the floor area (Method A). Romanian legislation applies a compensation allowance for exposition (see Fig. 2) where for all the apartments in a block a similar thermal comfort level (20 °C) is assumed and the cost of heating per square meter is the same, irrespective of thermal insulation and orientation [3,4]. In many Western European countries (such as Germany, Switzerland or Denmark) heat energy billing is based on the use of heat cost allocators (HCAs). In addition to metering the heat consumption of the entire building, the heat emission of each radiator is “measured” with an HCA (see Fig. 3).
+
+Billing based on actual values of consumption (Method B) is shown in Fig. 4a. For a particular period and for each apartment, these consumptions give average temperatures from 11.8 °C to 22.0 °C. It is assumed that these sensitive differences between levels of consumption and comfort are caused not only by the energetic behavior of the inhabitants but also by the specific location of each room in the building.
 
 Unfortunately, by using contemporary methods it is difficult to ascertain the specific contributions of each factor. However, by correcting the consumption indices given in Fig. 4a with the compensation factors provided as examples in Fig. 1, the indices given in Fig. 4b are obtained. These last indices, which fully describe the inhabitants’ behavior, are considered in several countries (such as Denmark, Switzerland and Poland) as rational data available for heat billing (Method C). This method is based on the principle of equal costs for an equal floor area heated with an equal energetic behavior [1,12].
 
 Practically, Method C allocates heat cost by performing accurate metering with classical HCAs and by carrying out a very specialized and sophisticated Fig. 4b Heat billing based on metering: Consumptions compensated with exposition factors (Method C) Fig. 4a Heat billing based on metering: Billing based on actual values of consumption (Method B)
 
-Billing based on actual values of consumption (Method B) is shown in Fig. 4a. For a particular period and for each apartment, these consumptions give average temperatures from 11.8 °C to 22.0 °C. It is assumed that these sensitive differences between levels of consumption and comfort are caused not only by the energetic behavior of the inhabitants but also by the specific location of each room in the building.
-
 analysis, in order to determine the correction factors depending on the room’s situation in the building [1,5,6,8]. In Switzerland, the use of correction factors is very complex. Not only is the location impact on the bill taken into account, but also any additional heat source such as pipes passing through the apartment [1].
 
 According to many experts, the Swiss regulations have led to a billing system which is so complex that it defeats its purpose of providing consumers with information on their energy use and incentives to save energy [12]. A comparison between the three billing methods is shown in the chart in Fig. 5. The example of apartments 2.2 and 5.1 is quite relevant concerning the sensitive differences between Methods B and C (the allocation indices are completely inverted). That is why in many countries only combinations between Method A and Methods B or C are used. The total cost (billing cost included) of the heat consumption (measured with a building level heat meter) is allocated to the individual apartments partially according to the floor area and partially based on the readings of the HCAs [1,12].
 
-What is the “thermal comfort level”?
+## What is the “thermal comfort level”?
 
 The main disadvantage of Method C is that even if it is technically and socially quite correct, it is based on some unreliable and subjective compensation factors applied to the quite accurately measured heat emission of a radiator [1,5,6,7]. Using compensation factors to arrive at fair billing is justified only if large discrepancies in heat consumption are found between similar dwellings in different locations, excluding behavioral differences [12].
 
@@ -152,15 +152,13 @@ Practically, it is very difficult to measure the external temperature (Te ) avai
 
 ![](../figures/fig-p007-01.png)
 
-number of degrees-days is a consistent value, already officially used for evaluating the heat necessary. In fact, Equations (1), (2) and (3) confirm the generally known rule stating that a reduction of 1 °C induces an energy saving of 6 % [6]. The charts in Figs. 9a and 9b demonstrate this assertion, comparing the official value (N20
+the multi-annual average external temperature (Tem) and the number of degrees-days in the heating period (N20 12).
 
 In Table 1 some such statistical data is presented, together with the number of heating days (D) for Bucharest.
 
 According to the Romanian norm [9], the number of degrees-days in the heating period (N20
 
 12) is the addition of the differences between the reference temperature (20 °C) and the multi-annual average of daily external temperatures lower than 12 °C.
-
-the multi-annual average external temperature (Tem) and the number of degrees-days in the heating period (N20 12).
 
 By using these statistical data, we could calculate the indices of thermal comfort level in two different formats. The first one (Equation 2) is an “instantaneous” format (the average value of the thermal comfort level index is continually available):
 
@@ -174,7 +172,11 @@ Therefore, this value will always provide a comprehensive image of the energetic
 
 Considering the external average temperature Tem = – 2.4 °C (drawn from the Romanian Norm for Bucharest in January) and the same indoor temperatures as in Fig. 6, the thermal comfort level indices, calculated with Equations (2) or (3) are shown in Fig. 7. The chart in Fig. 8 confirms that the values calculated by Equations (2) or (3) are very similar to those calculated using Method C.
 
-Reliability Our studies concluded that taking as references the pair of values (N20 12 , Tem ) is a very reliable solution. The Month X XI XII I II III IV Tem(°C) 10.1 5.2 0.2 – 2.4 – 0.1 4.8 10.4 D 19.9 30 31 31 28.25 31 18.9 N20 12 197 444 613.8 694.4 567.8 471.2 205.8 Table 1 Multi-annual statistical data according to SR 4839:1997 Fig. 7b Thermal comfort level indices based on multi-annual statistical data: Relative values Fig. 7a Thermal comfort level indices based on multi-annual statistical data: Absolute values
+## Reliability
+
+Our studies concluded that taking as references the pair of values (N20 12 , Tem ) is a very reliable solution. The Month X XI XII I II III IV Tem(°C) 10.1 5.2 0.2 – 2.4 – 0.1 4.8 10.4 D 19.9 30 31 31 28.25 31 18.9 N20 12 197 444 613.8 694.4 567.8 471.2 205.8 Table 1 Multi-annual statistical data according to SR 4839:1997 Fig. 7b Thermal comfort level indices based on multi-annual statistical data: Relative values Fig. 7a Thermal comfort level indices based on multi-annual statistical data: Absolute values
+
+number of degrees-days is a consistent value, already officially used for evaluating the heat necessary. In fact, Equations (1), (2) and (3) confirm the generally known rule stating that a reduction of 1 °C induces an energy saving of 6 % [6]. The charts in Figs. 9a and 9b demonstrate this assertion, comparing the official value (N20
 
 12) with four particular heat consumptions in two kinds of buildings, for two different years. It is clear that there is a decreasing tendency towards consumption in individual houses when improvements are made to the thermal insulation and in the energetic behavior. On the contrary, in the block of flats the consumption remains constant, because of the lack of individual heat metering and billing.
 
@@ -192,13 +194,11 @@ The intention of the TCL Method is not to dispense with the classical methods, b
 
 ![](../figures/fig-p009-02.png)
 
-errors) [8,12].
-
-1. The HCA-TCL can be used not only for radiators, but also for other heat emission systems such as floor heating, ceiling radiation or convectors.
-
 conditioning systems. By applying correction factors “into reverse sense”, the method still provides actual consumption indices.
 
-The instrument An instrument using the “thermal comfort level” principle (HCA-TCL) requires only two measured quantities as inputs (the indoor temperature and the temperature of the flow pipe) and several memorized data (monthly temperatures / numbers of degrees-days, volumes / surfaces of heated rooms, time and date, etc.). For each month of the heating period, the measurement results are memorized in separate registers [10,11].
+## The instrument
+
+An instrument using the “thermal comfort level” principle (HCA-TCL) requires only two measured quantities as inputs (the indoor temperature and the temperature of the flow pipe) and several memorized data (monthly temperatures / numbers of degrees-days, volumes / surfaces of heated rooms, time and date, etc.). For each month of the heating period, the measurement results are memorized in separate registers [10,11].
 
 In its most simple form, the HCA-TCL is a specialized electronic circuit protected by a small box installed by means of a collar on the supply pipe (Fig. 12a). Pressing the two buttons displays the indices over the last twelve months and also other measurement data. A wall-mounted version of the instrument could be designed, although an electrical connection to the flow pipe would be necessary. A more complex configuration would be a combination with a thermostatic radiator valve (Fig. 12b). This instrument performs not only metering, but also individual heating control.
 
@@ -206,11 +206,15 @@ Since the instrument indication is easy to understand, the tenants themselves co
 
 However, in a more complex version the system could be equipped with a radio M-Bus or a remote reading.
 
-Metrological approaches Heat metering and billing is performed with two categories of devices: heat meters (according to OIML R 75 and EN 1434) and heat cost allocators. Even if the heat cost allocators do not measure in physical units (like heat meters), they are nevertheless sophisticated and sensitive measuring instruments. The classical allocators have to fulfill the minimum requirements of European Norms EN 834 and EN 835. The maximum permissible errors are ± 8 % during calibration tests in the laboratory (intrinsic errors) and ± 16 % (in use Fig. 9b Reliability of the TCL billing method: Monthly distribution of number of degrees-days vs. heat consumption Fig. 9c Reliability of the TCL billing method: Average daily gas consumption in an individual house
+## Metrological approaches
+
+Heat metering and billing is performed with two categories of devices: heat meters (according to OIML R 75 and EN 1434) and heat cost allocators. Even if the heat cost allocators do not measure in physical units (like heat meters), they are nevertheless sophisticated and sensitive measuring instruments. The classical allocators have to fulfill the minimum requirements of European Norms EN 834 and EN 835. The maximum permissible errors are ± 8 % during calibration tests in the laboratory (intrinsic errors) and ± 16 % (in use Fig. 9b Reliability of the TCL billing method: Monthly distribution of number of degrees-days vs. heat consumption Fig. 9c Reliability of the TCL billing method: Average daily gas consumption in an individual house
 
 ![](../figures/fig-p010-01.png)
 
 ![](../figures/fig-p010-02.png)
+
+errors) [8,12].
 
 Since the intrinsic errors depend on the construction type (evaporative or electronic, with one or two temperature sensors, etc.), the errors in practical applications of classical allocators depend on a number of factors, such as [5]:
 
@@ -236,9 +240,13 @@ c) possible fraudulent interventions.
 
 We can assume that, due to their simplicity, the TCL Method and instrument could have better intrinsic errors than classical allocators. On the other hand, since there is no correlation between radiators and HCATCLs, the errors in practical applications can be much lower. There are some influence factors, but most of these act in a similar manner for all consumers and therefore the fairness of the billing is not significantly affected. Special attention has been paid to opening of windows and to additional heat sources. In order to compensate for the effect of these influence factors, some simple solutions are available. Advantageously, the particular locations of the rooms are automatically compensated for by the TCL Method itself and the effect of possible fraudulent interventions can be easily minimized.
 
-Possible impact of the implementation The implementation of the TCL Method and use of the instrument in Romania could lead to energy savings of 30–35 %, if used in conjunction with thermostatic valves. Since the constructive solution of the HCA-TCL is simpler and the installation, use and billing do not require special skills, the estimated cost-effectiveness is much higher.
+## Possible impact of the implementation
+
+The implementation of the TCL Method and use of the instrument in Romania could lead to energy savings of 30–35 %, if used in conjunction with thermostatic valves. Since the constructive solution of the HCA-TCL is simpler and the installation, use and billing do not require special skills, the estimated cost-effectiveness is much higher.
 
 The advantages for customers result from the following essential differences between classical electronic allocators and the HCA-TCL:
+
+1. The HCA-TCL can be used not only for radiators, but also for other heat emission systems such as floor heating, ceiling radiation or convectors.
 
 2. Since classical allocators measure an “insensitive” quantity (proportional to the emitted heat), the HCATCL provides the thermal comfort level index that is a very “sensitive” quantity.
 

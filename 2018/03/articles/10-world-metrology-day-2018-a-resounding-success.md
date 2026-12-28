@@ -28,9 +28,7 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
-## *Another resounding success!*
-
-![](../figures/fig-p042-01.png)
+**www.worldmetrologyday.org**
 
 The theme for World Metrology Day 2018 is **Constant evolution of the International System of Units.** This theme was chosen because in November 2018, the General Conference on Weights and Measures is expected to agree one of the largest changes to the International System of Units (the SI) since its inception.
 
@@ -39,6 +37,10 @@ The proposed changes are based on the results of research into new measurement m
 Indeed more widely metrology, the science of measurement, plays a central role in scientific discovery and innovation, industrial manufacturing and international trade, in improving the quality of life and in protecting the global environment.
 
 World Metrology Day is an annual celebration of the signature of the Metre Convention on 20 May 1875 by representatives of seventeen nations. The Convention set the framework for global collaboration in the science of measurement and in its industrial, commercial and societal applications. The original aim of the Metre Convention - the world-wide uniformity of measurement - remains as important today as it was in 1875.
+
+## *Another resounding success!*
+
+![](../figures/fig-p042-01.png)
 
 This year’s celebration of World Metrology Day has been every bit as successful as previous years. 24 posters were submitted by National Metrology Institutes or Regional Metrology Organizations and there were almost 21 000 visits to the website in May - and about 70 000 visits since the beginning of the year. On May 20 itself, there were 3 300 visits and 5000 pages viewed.
 
@@ -75,5 +77,3 @@ This year’s celebration of World Metrology Day has been every bit as successfu
 We are already looking forward to the 2019 World Metrology Day celebrations in the light of this success. Stay tuned for the announcement of the 2019 theme!
 
 The World Metrology Day Team
-
-**www.worldmetrologyday.org**

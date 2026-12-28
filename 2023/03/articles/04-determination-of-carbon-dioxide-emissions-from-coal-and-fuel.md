@@ -2,10 +2,13 @@
 pubid: OIML Bulletin 2023-03-04
 issue: 2023/03
 seq: 4
-title: Determination of carbon dioxide emissions from coal and fuel oil in a stationary
-  combustion source using the fuel analysis approach Haifeng Wang, Xiaoping Song,
-  Jia Li
-authors: []
+title: CO2 EMISSIONS Determination of carbon dioxide emissions from coal and fuel
+  oil in a stationary combustion source using the fuel analysis approach
+authors:
+- Haifeng Wang
+- Xiaoping Song
+- Jia Li
+- National Institute of Metrology of China
 lang: en
 section: technique
 kind: article
@@ -21,8 +24,6 @@ source_pdf: 2023-03_oiml_bulletin_july_2023_part1.pdf
 series_continuation: false
 ---
 
-## 7 References
-
 ## 1 Abstract
 
 Accurate determination of the emission of greenhouse gases (GHGs) is fundamental in achieving the goal of reducing GHG emissions. Combustion of fossil fuels is the main source of GHGs. The emission of carbon dioxide (CO2) associated with the use of coal and fuel oil in a stationary combustion source (SCS) can be determined using the fuel analysis approach. In this approach, method 1 determines CO2 emissions using the calorific value and emission factors of the fuel; method 2 uses the carbon content of the fuel and an oxidation factor to calculate CO2 emissions. The procedure, analytical method, instrumentation, calibration, and uncertainty budget of methods 1 and 2 were examined in detail in relation to an SCS. The reference calorimeter, certified reference materials for calorific value and elemental contents, and calibration or verification regulations ensure the accuracy and consistency of estimations of CO2 emissions.
@@ -37,27 +38,17 @@ Achieving the goal of reducing GHG emissions depends largely on the accurate det
 
 In 2022, the global emission of GHGs associated with fossil fuels, including coal, natural gas, petroleum, and petroleum products, was 36.6 billion tons, accounting for approximately 90 % of total GHG emissions. Therefore, determination of GHG emissions from fossil fuels is both fundamental and important.
 
-The fuel analysis approach was employed in this study to determine the CO2 emissions of coal and fuel oil in an SCS. In method 1, CO2 emissions were calculated based on the calorific value (J/g) and the EF (kg CO2/TJ) of the fuel. The calorific value of the coal and that of the fuel oil was measured using a bomb calorimeter. The uncertainty in the estimation of CO2 emissions using method 1 (typically, 8.1 %) is mainly derived from that associated with the default EF.
-
 Two approaches are available for determining GHG emissions from the combustion of fossil fuels: the fuel analysis approach and the continuous emission monitoring system (CEMS). The CEMS measures the flowrate, GHG concentration, and moisture content of flue gas, and then determines the GHG emission rate continuously. The CEMS is only applicable to a stationary combustion source (SCS). Comparatively, the fuel analysis approach is used in the determination of CO2 emissions not only by SCSs, but also by industries that use fossil fuels as raw material. Because the analysis of coal employs the same principles, instrumentation, and a similar procedure to those used in the analysis of fuel oil, the CO2 emissions from both coal and fuel oil used in SCSs were examined in the present study.
 
 ## 3 Fuel analysis approach for determining
 
 the CO2 emissions from coal In the fuel analysis approach, two methods can be used to determine CO2 emissions. In method 1, CO2 emission (ECO2) is considered the product of coal consumption (m, ton), the calorific value (q, TJ/ton), and an emission factor (EF, mass of emitted CO2 per unit energy, kg CO2/TJ) (Eq. 1) [1].
 
-In the fuel analysis approach, method 2 based on the carbon content of fuel has better accuracy than method 1. Therefore, the latest guidance regarding the GHG emissions of the power industry in China recommends using method 2 instead of method 1 [10].
-
-In method 2, CO2 emission is considered to be the product of m, the carbon content of coal (cC, ton/ton), an oxidation factor (OF), and the ratio of the CO2 molecular weight to carbon atomic weight (44/12) (Eq. 2) [1].
-
-CO2 EMISSIONS Determination of carbon dioxide emissions from coal and fuel oil in a stationary combustion source using the fuel analysis approach HAIFENG WANG, XIAOPING SONG, JIA LI National Institute of Metrology of China (wanghf@nim.ac.cn) 20
-
-In method 2, CO2 emissions were calculated based on the carbon content (ton/ton) and the oxidation factor of the fuel. The carbon content of the fuel was measured using an EA. The uncertainty in the estimation of CO2 emission using method 2 (typically, 2.6 %) is mainly derived from that associated with the sampling and preparation of specimens. Metrology techniques including the reference calorimeter, CRMs for calorific value and elemental contents, calibration specification, and verification regulations ensure the accuracy and consistency of the determination of CO2 emissions.
+In method 2, CO2 emission is considered to be the product of m, the carbon content of coal (cC, ton/ton), an oxidation factor (OF), and the ratio of the CO2 molecular weight to carbon atomic weight (44/12) (Eq. 2) [1]. (wanghf@nim.ac.cn) 20
 
 ### 3.1 Weighing of coal
 
 In this study, the coal was weighed using an electronic truck scale, railway scale, or belt scale. The Chinese national standard GB 17167-2006 [3] specifies that the relative maximum permissible error (MPE) of the static scale and the dynamic scale should be no more than 0.1 % and 0.5 %, respectively. For example, the coal in a railway carriage was weighed using an electronic truck scale, and the relative MPE was 0.1 %. It is hypothesized that the error is distributed homogeneously; therefore, the relative uncertainty of the mass result (ur (m)) of coal is 0.06 %.
-
-For example, the CO2 emission (ECO2) of 1 gram coal of three coal samples were determined using methods 1 and 2, respectively. ECO2 of three samples determined using method 1 (ECO2, 1) were 2.167 g, 2.534 g, and 2.593 g, respectively (Table 4). On the other hand, ECO2 of three samples determined using method 2 (ECO2, 2) were 2.254 g, 2.516 g, and 2.525 g, respectively (Table 4). The relative bias of ECO2 between two methods of three samples were 3.88 %, 0.72 %, and 2.68 %, respectively (Table 4). This indicates that when the actual value of the emission factor of the sample is close to the default value specified by the IPCC, the error of ECO2 using method 1 is relatively small.
 
 ### 3.2 Sampling and preparation of a specimen
 
@@ -91,8 +82,6 @@ ensure consistency in the calorific value. The China Coal Research Institute (CC
 
 There are several different types of coal including anthracite, bituminous coal, and lignitous coal with diverse EFs, and the EF can vary even for coal of the same type. The IPCC summarized the EFs of various fossil fuels from published data and listed the mean value for every type of fuel as its default value together with lower and upper limits (Table 2). For method 1, the default EF specified by the IPCC is recommended (Table 2). It should be noted that there might be an obvious bias between the default EF and the actual EF, which could result in either an overestimation or an underestimation of the CO2 emission.
 
-the CO2 emission of fuel oil The fuel analysis approach can also be used to determine the CO2 emission of fuel oil. The volume of fuel oil can be measured via a volume tank or the flowrate of oil in a pipeline. The volume can then be multiplied by the density of oil to determine the mass of the oil. The caloric value of fuel oil can also be measured using the bomb calorimeter in accordance with the standard method (ASTM D4809-18) [11].
-
 ### 3.5 Measurement of the carbon content of coal
 
 The carbon content of coal can be measured using the organic EA in accordance with an international standard method (ISO 29541: 2010) [8]. In the EA, the certified reference material (CRM) of benzoic acid for calorific value. The additional heat of the combustion of the fuse, the ignition, the formation of nitric acid, and the formation of sulfuric acid were subtracted from the measured heat, and then qgr was acquired.
@@ -115,15 +104,19 @@ In method 1, the default OF is 1.0. In method 2, the OF can be determined using 
 
 ### 3.7 Calculation of ECO2
 
+For example, the CO2 emission (ECO2) of 1 gram coal of three coal samples were determined using methods 1 and 2, respectively. ECO2 of three samples determined using method 1 (ECO2, 1) were 2.167 g, 2.534 g, and 2.593 g, respectively (Table 4). On the other hand, ECO2 of three samples determined using method 2 (ECO2, 2) were 2.254 g, 2.516 g, and 2.525 g, respectively (Table 4). The relative bias of ECO2 between two methods of three samples were 3.88 %, 0.72 %, and 2.68 %, respectively (Table 4). This indicates that when the actual value of the emission factor of the sample is close to the default value specified by the IPCC, the error of ECO2 using method 1 is relatively small.
+
 ### 3.8 Uncertainty of the CO2 emission
+
+The uncertainty of ECO2 in method 1 was evaluated using the mathematical model based on Eq. 1. The ur of m, q, EF, and the sampling and sample preparation were 0.06 %, 0.29 %, 3.86 %, and 1.12 %, respectively (Table 5). All the uncertainty components were combined and Table 4: ECO2 results by using methods 1 and 2
 
 thus, the relative expanded uncertainty of ECO2 (Ur (ECO2), k = 2) was determined as 8.1 % (Table 5). The main source of uncertainty is attributed to the EF.
 
 The uncertainty of ECO2 in method 2 was evaluated using the mathematical model based on Eq. 2. The ur of m, cC, and the sampling were 0.06 %, 0.60 %, and 1.12 %, respectively (Table 5). The relative expanded uncertainty of ECO2 (Ur (ECO2), k = 2) was determined as 2.6 % (Table 5). The main source of uncertainty is attributed to the sampling and specimen preparation, which can be reduced by increasing the number of samples and increments. The accuracy of ECO2 in method 2 is obviously better than that in method 1. Therefore, method 2 is recommended for use by organizations and companies for the determination of CO2 emissions in SCSs.
 
-The uncertainty of ECO2 in method 1 was evaluated using the mathematical model based on Eq. 1. The ur of m, q, EF, and the sampling and sample preparation were 0.06 %, 0.29 %, 3.86 %, and 1.12 %, respectively (Table 5). All the uncertainty components were combined and Table 4: ECO2 results by using methods 1 and 2
-
 ## 4 Fuel analysis approach for determining
+
+the CO2 emission of fuel oil The fuel analysis approach can also be used to determine the CO2 emission of fuel oil. The volume of fuel oil can be measured via a volume tank or the flowrate of oil in a pipeline. The volume can then be multiplied by the density of oil to determine the mass of the oil. The caloric value of fuel oil can also be measured using the bomb calorimeter in accordance with the standard method (ASTM D4809-18) [11].
 
 Volatile fuel oil volatilizes during weighing and preparation, which results in error regarding determination of the sample mass and incompleteness of combustion. ASTM D4809 [11]recommends using pressure-sensitive tape to cover the vessel containing fuel oil to avoid volatilization. However, the seal made by such tape is prone to deterioration attributable to the oxygen in the bomb at a pressure of 3.0 MPa.
 
@@ -135,13 +128,15 @@ oil. The tip of a PE transfer pipette was cut, from which a PE ampoule was forme
 
 The ECO2 of fuel oil can be determined using method 1 and with reference to Eq. 1. The IPCC specifies the default EF of CO2 for several types of fuel oil (Table 2) [1].
 
-The guidance regarding GHG emissions by the power industry in China specifies that the default OF value of carbon for fuel oil is 0.98 [10]. Therefore, the ECO2 of fuel oil can be determined using method 2 and with reference to Eq. 2.
-
 The cC of fuel oil can also be measured using an EA. To avoid volatilization, the fuel oil was sealed in a tin (Sn) capsule (Fig. 3). The open end of this capsule was sealed by cold-welding (Fig. 3). The fuel oil combusts quickly in an EA and therefore a higher flowrate of oxygen was needed. A series of CRMs of normal alkanes from decane to hexadecane with the certified value of the contents of carbon and hydrogen are being developed at NIM of China for validation of the analytical method.
+
+The guidance regarding GHG emissions by the power industry in China specifies that the default OF value of carbon for fuel oil is 0.98 [10]. Therefore, the ECO2 of fuel oil can be determined using method 2 and with reference to Eq. 2.
 
 It should be noted that in a mobile combustion source such as a motor car, the OF value of carbon might deviate markedly from the default value above (0.98). Determination of the ECO2 associated with a mobile combustion source should be performed by a different method with reference to the IPCC guidance [1].
 
 ## 5 Discussion
+
+In the fuel analysis approach, method 2 based on the carbon content of fuel has better accuracy than method 1. Therefore, the latest guidance regarding the GHG emissions of the power industry in China recommends using method 2 instead of method 1 [10].
 
 Moreover, method 2 conforms both with the high-level method of the IPCC and with ISO 11064 [1, 2].
 
@@ -152,6 +147,12 @@ The GHG emission described above is contributed from the combustion of fossil fu
 As described above, in the fuel analysis approach, the instruments require calibration and verification using CRMs, while the analytical methods require validation using the CRMs of coal or fuel oil. The uncertainty arising from the sampling and preparation of specimens needs to be investigated. A new OIML Recommendation providing guidance on the verification of an EA for coal and fuel oil is urgently needed.
 
 ## 6 Conclusions
+
+The fuel analysis approach was employed in this study to determine the CO2 emissions of coal and fuel oil in an SCS. In method 1, CO2 emissions were calculated based on the calorific value (J/g) and the EF (kg CO2/TJ) of the fuel. The calorific value of the coal and that of the fuel oil was measured using a bomb calorimeter. The uncertainty in the estimation of CO2 emissions using method 1 (typically, 8.1 %) is mainly derived from that associated with the default EF.
+
+In method 2, CO2 emissions were calculated based on the carbon content (ton/ton) and the oxidation factor of the fuel. The carbon content of the fuel was measured using an EA. The uncertainty in the estimation of CO2 emission using method 2 (typically, 2.6 %) is mainly derived from that associated with the sampling and preparation of specimens. Metrology techniques including the reference calorimeter, CRMs for calorific value and elemental contents, calibration specification, and verification regulations ensure the accuracy and consistency of the determination of CO2 emissions.
+
+## 7 References
 
 [1] IPCC, 2006 IPCC guidelines for national greenhouse gas inventories.
 

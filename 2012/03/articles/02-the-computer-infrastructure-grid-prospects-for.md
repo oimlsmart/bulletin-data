@@ -93,11 +93,11 @@ source_pdf: oiml_bulletin_jul_2012.pdf
 series_continuation: false
 ---
 
+prospects for applications in metrology PAVEL NEYEZHMAKOV – PhD, First Deputy General Director of scientific work, National Scientific Center “Institute of Metrology” (Kharkov, Ukraine), Vice-President, COOMET Secretariat (Euro-Asian cooperation of national metrological institutions) SERGIY ZUB – Senior Scientist of the NSC “Institute of Metrology”, Kharkov, Ukraine STANISLAV ZUB – PhD, Doctoral candidate of Taras Shevchenko National University of Kiev, Kiev, Ukraine 5
+
 ## Abstract
 
 A global computer infrastructure system called the “grid”, created in response to challenges resulting from the increasing complexity of experimental physical assemblies and information systems, is presented in this paper as an optimal IT platform for metrology tasks, i.e. the assurance of metrological traceability (often in geographically remote regions) and measurement data protection in global networks.
-
-prospects for applications in metrology PAVEL NEYEZHMAKOV – PhD, First Deputy General Director of scientific work, National Scientific Center “Institute of Metrology” (Kharkov, Ukraine), Vice-President, COOMET Secretariat (Euro-Asian cooperation of national metrological institutions) SERGIY ZUB – Senior Scientist of the NSC “Institute of Metrology”, Kharkov, Ukraine STANISLAV ZUB – PhD, Doctoral candidate of Taras Shevchenko National University of Kiev, Kiev, Ukraine 5
 
 The emphasis is placed on the use of a new component of the grid, the instrument element (IE), which is intended to ensure secure, remote, joint team work when monitoring and managing instruments and data generated and stored on distributed scientific measuring equipment using conventional grid resources.
 
@@ -155,6 +155,8 @@ Figure 2 Interaction between the Instrument Element (IE) and other grid componen
 
 ![](../figures/fig-p008-02.png)
 
+## 3 Security in the grid
+
 Security is at the heart of the grid. Its components are both special secure file transfer protocols such as GSIFTP, Secure RFIO, Gsidcap, and an authorization system which, in turn, is layered and deeply separates the grid resource access rights.
 
 GSIFTP provides the functionality of the FTP protocol, but with the support of the Grid Security Infrastructure (GSI). GSI ensures the security in insecure public data networks by providing such services as authentication, file transfer confidentiality and unified grid logon. GSI uses X.509 digital certificates as user and resource identifiers. This protocol offers fast, safe and efficient file transfer and makes it possible to control file transfer between two storage elements separated from the user (third-party transfers), as well as to transfer data in several parallel flows.
@@ -191,11 +193,11 @@ An IE user can have one of the following roles shown in Figure 3 [17]:
 
 3 Administrator – can create an instrument configuration which then becomes accessible for 1 and 2.
 
-## 3 Security in the grid
-
 Table 1 Nonfunctional requirements Figure 4 Uniform model of instrument control Figure 5 Instrument integration within the grid Figure 5 shows a flowchart describing the instrument integration within the grid [17].
 
-## 5 The grid and some metrology tasks
+At any moment there may be many observers and administrators, but only one operator which uses (i.e. controls) the instrument.
+
+If the instrument is complex and has independent modules (as is the case for the LHC CMS detector [12,13]) then several operators may each use a separate module.
 
 The IE was developed based on the functional (see above) and technical requirements (see Table 1) [17]. An instrument or a set of instruments can be both very simple and very complex. Therefore, the following instrument categories were introduced when creating an abstract model of the instrument:
 
@@ -206,6 +208,8 @@ smart instrument;
 smart instrument in an ad hoc network.
 
 Figure 4 shows a uniform model of instrument control [17].
+
+## 5 The grid and some metrology tasks
 
 Those areas of metrology where the application of the grid could significantly improve the efficiency of the metrological activity are described below.
 
@@ -226,10 +230,6 @@ of measurement data The OIML specifies the legal metrology requirements for the 
 The grid has specifically been designed to solve similar tasks. It is known that the data hypothetically demonstrating the existence of the Higgs boson in the LHC experiments are a negligible part in the whole array (~ 1015 bytes per year of collision results [10,11]). Therefore, when developing the grid instrumentation, the objective was set to prevent any distortion or loss of experiment data.
 
 Thus, the use of the grid and its Instrument Element component automatically solve the legal metrology problems specified in OIML D 31.
-
-At any moment there may be many observers and administrators, but only one operator which uses (i.e. controls) the instrument.
-
-If the instrument is complex and has independent modules (as is the case for the LHC CMS detector [12,13]) then several operators may each use a separate module.
 
 ### 5.3 Remote comparisons of measurement
 

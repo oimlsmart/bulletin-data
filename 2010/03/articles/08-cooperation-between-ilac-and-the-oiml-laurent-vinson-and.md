@@ -2,8 +2,7 @@
 pubid: OIML Bulletin 2010-03-08
 issue: 2010/03
 seq: 8
-title: 'Cooperation between ILAC and the OIML - Laurent Vinson and Régine Gaucher
-  Press release: UNIDO celebrates World Metrology Day 2010 ISO CASCO WG 29 4th meeting'
+title: LIAISON ACTIVITIES Cooperation between ILAC and the OIML
 authors:
 - Régine Gaucher
 lang: en
@@ -211,9 +210,7 @@ How many laboratories have you accredited in the field of:
 
 If accreditation was delivered, which requirements were used?
 
-Fifteen ILAC Full Members replied – these replies are summarized in Figures 1, 2 and 3.
-
-LIAISON ACTIVITIES Cooperation between ILAC and the OIML RÉGINE GAUCHER, BIML OIML Liaison Officer with ILAC LAURENT VINSON, COFRAC ILAC Liaison Officer with the OIML No accreditation for testing according to OIML R 49 One accreditation for testing according to OIML R 49 More than one accreditation for testing according to OIML R 49 No accreditation for testing according to OIML R 60 One accreditation for testing according to OIML R 60 More than one accreditation for testing according to OIML R 60 No accreditation for testing according to OIML R 76 One accreditation for testing according to OIML R 76 More than one accreditation for testing according to OIML R 76 Fig. 1 Accreditation in testing water meters according to OIML R 49 Fig. 2 Accreditation in testing load cells according to OIML R 60 Fig. 3 Accreditation in testing non-automatic weighing instruments according to OIML R 76
+Fifteen ILAC Full Members replied – these replies are summarized in Figures 1, 2 and 3. No accreditation for testing according to OIML R 49 One accreditation for testing according to OIML R 49 More than one accreditation for testing according to OIML R 49 No accreditation for testing according to OIML R 60 One accreditation for testing according to OIML R 60 More than one accreditation for testing according to OIML R 60 No accreditation for testing according to OIML R 76 One accreditation for testing according to OIML R 76 More than one accreditation for testing according to OIML R 76 Fig. 1 Accreditation in testing water meters according to OIML R 49 Fig. 2 Accreditation in testing load cells according to OIML R 60 Fig. 3 Accreditation in testing non-automatic weighing instruments according to OIML R 76
 
 ![](../figures/fig-p026-01.png)
 
@@ -249,14 +246,6 @@ Yes No ISO/IEC 17025 (Manufacturer's test laboratory) ISO 9001 certification by 
 
 ![](../figures/fig-p028-04.png)
 
-Renewal of the R 60 and R 76 DoMCs BIML BIML Circular to be sent to Issuing Participants (with copy to CIML Members) before launching the renewal of the R 60 and R 76 DoMCs September 2010 Development of training material BIML Presentation to be used for the training December 2010 Training for lead assessors from Accreditation Bodies, ILAC full Members Training organization OIML One-day training sessions To be decided Training for technical and metrological experts To train technical and metrological experts on accreditation on the basis of ISO/IEC 17025 and related assessments ILAC One-day training sessions To be decided Procedure for assessment in the field of legal metrology Draft OIML/ILAC procedure to be prepared by a joint ILAC/OIML Working Group to be set up BIML/ILAC Joint ILAC/OIML Publication September 2010 Communication on the use of accreditation in legal metrology Article to be drawn up jointly by ILAC and the OIML to present the results of the two surveys conducted in 2009 BIML Article to be published in ILAC News, posted on the ILAC web site, published in the OIML Bulletin and posted on the OIML web site.
-
-BIML Circular to CIML Members and OIML Corresponding Members Mid-2010 Joint ILAC/OIML Working Program 2010–2011
-
-![](../figures/fig-p029-01.png)
-
-![](../figures/fig-p029-02.png)
-
 Among those national accreditation bodies that declared having accredited testing laboratories in these three domains of legal metrology, six indicated that the accreditations were delivered on the basis of ISO/IEC 17025 General requirements for the competence of testing and calibration laboratories. One mentioned the use of ISO/IEC 17020 General criteria for the operation of various types of bodies performing inspection. It should be highlighted that most of the time, legal metrology or even testing according to the relevant OIML Recommendations is not clearly indicated in the accreditation scope. This means that the current replies may not be representative of the real situation.
 
 In addition, if we consider the accreditation of notified bodies for the implementation of the Directive for Measuring Instruments (MID), notified bodies for module B (Type Examination) may be accredited as product certification bodies on the basis of EN 45011 (ISO/IEC Guide 65 General requirements for bodies operating product certification systems) and the accreditation of the associated laboratories may not be visible as an accreditation in the field of legal metrology. Survey conducted by the OIML The questionnaire sent out by the OIML requested answers to the following questions:
@@ -277,6 +266,14 @@ No formal conclusions may be drawn. Analysis of the figures may demonstrate a te
 
 The joint ILAC/OIML Working Program (which has just been revised for 2010–2011) is given below.
 
+BIML Circular to CIML Members and OIML Corresponding Members Mid-2010 Joint ILAC/OIML Working Program 2010–2011
+
+![](../figures/fig-p029-01.png)
+
+![](../figures/fig-p029-02.png)
+
+Renewal of the R 60 and R 76 DoMCs BIML BIML Circular to be sent to Issuing Participants (with copy to CIML Members) before launching the renewal of the R 60 and R 76 DoMCs September 2010 Development of training material BIML Presentation to be used for the training December 2010 Training for lead assessors from Accreditation Bodies, ILAC full Members Training organization OIML One-day training sessions To be decided Training for technical and metrological experts To train technical and metrological experts on accreditation on the basis of ISO/IEC 17025 and related assessments ILAC One-day training sessions To be decided Procedure for assessment in the field of legal metrology Draft OIML/ILAC procedure to be prepared by a joint ILAC/OIML Working Group to be set up BIML/ILAC Joint ILAC/OIML Publication September 2010 Communication on the use of accreditation in legal metrology Article to be drawn up jointly by ILAC and the OIML to present the results of the two surveys conducted in 2009 BIML Article to be published in ILAC News, posted on the ILAC web site, published in the OIML Bulletin and posted on the OIML web site.
+
 I n the framework of the strategic partnership with the International Bureau of Weights and Measures (BIPM) and the International Organization of Legal Metrology (OIML), the United Nations Industrial Development Organization (UNIDO) celebrated for the first time the World Metrology Day on May 20th through the organization of a conference called “Metrology for Sustainable Development”. The BIPM is an international standards organization, established to maintain the International System of Units (SI) under the terms of the Convention du Mètre (Metre Convention). Regarding the area of metrology, the BIPM is the main player as it carries out measurement-related research. It takes part in, and organizes, international comparisons of national measurement standards, and it carries out calibrations for its member states. Having the BIPM as a partner will enhance UNIDO implementation programmes in the field of metrology laboratories support among others. The OIML is an intergovernmental treaty organization; it promotes the global harmonization of legal metrology procedures. The OIML has developed a worldwide technical structure that provides its Members with metrological guidelines for the elaboration of national and regional requirements concerning the manufacture and use of measuring instruments for legal metrology applications. During the World Metrology Day, more than eighty States celebrate the impact of measurement on our daily life, no part of which is untouched by this essential and largely hidden aspect of modern society. Previous themes have included topics such as measurements in sport, environment, medicine, and trade. The 2010 theme concentrated on how measurement influences science and stimulates innovation. As the world strives to move on from its recent financial problems, and Governments work to regenerate economies, we shall find that science and technology are the engines of economic growth and prosperity. These, in turn, rely on being able to measure correctly and to refer measurements to the same international reference standards. A world without accurate measurement is a world where science, technology, trade and society cannot communicate/ interact and where error and uncertainty would reign supreme.
 
 Innovation and science have proven contributions to environment, trade, energy, industrialization and poverty reduction. All these areas are priorities for our organization, and, it is in this context that the Trade Capacity Building branch, together with BIPM and OIML organized this event. The speakers, Andy Henson from BIPM and Ian Dunmill from OIML presented an overview of the impact of measurement in the following fields: Environment. Effective mitigation of greenhouse gas-induced global warming requires precise and comparable measurements in order to: determine accurate emissions levels and baselines, monitor greenhouse gas levels, assess impact of mitigation strategies by addressing point emission source monitoring and standards, international comparability of greenhouse gas emission measurements, all these bearing huge economic implications. Energy. Biofuels require a comprehensive and effective policy framework to measure the quality and accurate content of biofuels. The policy-drivers for biofuels are: energy security/ political tensions, resource diversification, petroleum prices/volatility, climate change, air pollution, economic development, farm income. Additionally in order to effectively and accurately measure energy consumption (and efficiency) metrology is needed. Trade and economy. Metrology in trade serves to reduce the Technical Barriers to Trade by recognising measurements across countries. Metrology ensures goods are measured correctly and correct price is paid, governments collect correct taxes on exports, and national economies improve. Poverty reduction. The impact of legal metrology on poverty reduction is by making trade fairer, and protecting the poor income by receiving correct goods for their money, farmers receive correct payment for their produce, etc. Consumers have confidence on the control of pre-packed goods. Legal metrology also serves government-related institutions that deal with speed-meters, utility-meters, alcohol-content measurement devices, and other health-related measurement items (blood pressure, body temperature, cholesterol levels, etc.). UNIDO celebrates World Metrology Day 2010 Vienna Austria, 20 May 2010 Source: UNIDO press release
@@ -284,6 +281,8 @@ Innovation and science have proven contributions to environment, trade, energy, 
 ![](../figures/fig-p030-01.png)
 
 ![](../figures/fig-p030-02.png)
+
+## LIAISON ACTIVITIES ISO CASCO WG 29 4th meeting 7–9 April 2010 Geneva, Switzerland
 
 ## Introduction
 
@@ -319,13 +318,13 @@ Availability of a directory of certified products;
 
 Competence of the certification body personnel and of the scheme owner personnel.
 
-Comments from the OIML on the ISO/IEC CD 17065 The OIML sent in comments on the ISO/IEC CD 17065 through the BIML. These comments were a compilation of those received from several OIML TC 3/SC 5 members.
+## Comments from the OIML on the
+
+ISO/IEC CD 17065 The OIML sent in comments on the ISO/IEC CD 17065 through the BIML. These comments were a compilation of those received from several OIML TC 3/SC 5 members.
 
 The replies to these comments are available to TC 3/SC 5 members on the OIML TC 3/SC 5 internet Workgroup under the heading “work in liaison with TC 3/SC 5”.
 
 Next steps Considering the large number of comments and the number of changes agreed on at the meeting, ISO CASCO WG 29 decided to draw up a CD 2 instead of directly developing the DIS (Draft International Standard).
-
-LIAISON ACTIVITIES ISO CASCO WG 29 4th meeting 7–9 April 2010 Geneva, Switzerland RÉGINE GAUCHER, BIML
 
 Consequently, the revised time schedule should now be the following:
 
@@ -351,21 +350,33 @@ The ISO CASCO WG 29 meeting was held in Geneva (Switzerland)
 
 ![](../figures/fig-p032-01.png)
 
-LIAISON ACTIVITIES SADCMEL 24th Annual Meeting March 2010 Mbabane, Swaziland KATIMA TEMBA SADCMEL and AFRIMETS Regional Coordinator
+## LIAISON ACTIVITIES SADCMEL 24th Annual Meeting March 2010 Mbabane, Swaziland
 
-Current membership and office bearers SADCMEL consists of 14 member states that go to make up the Southern African Development Community.
+KATIMA TEMBA SADCMEL and AFRIMETS Regional Coordinator
+
+## Current membership and office bearers
+
+SADCMEL consists of 14 member states that go to make up the Southern African Development Community.
 
 Since SADCMEL is a member of AFRIMETS, the SADCMEL secretariat has extended its associate and corresponding membership to other sub-regional legal metrology organizations to also participate in its activities with the aim of strengthening legal metrology work in the region. As a result, the Ghana Standards Board was officially welcomed as a SADCMEL Associate member in March 2010.
 
-SADCMEL harmonized legislation In an effort to harmonize technical regulations in the region using OIML publications as basis, proposed amendments through the relevant Technical Committee were ratified by the 24th SADCMEL annual meeting in line with the SADC Trade Protocol which has been signed by member governments. These amendments were made to SADCMEL Document 1 Labelling requirements for prepackaged products and general requirements for the sale of goods (based on OIML R 79) and SADCMEL Document 4 Tolerances permitted for the accuracy of measurement made in terms of legal metrology legislation including the measurement of goods when prepacked or when measured at the time of sale in pursuance of sale, and requirements for inspection of prepackages. Other harmonized requirements include those for beam scales, mechanical non self-indicating counter scales and liquid measuring devices respectively. 2010 annual meeting SADCMEL held its 24th annual meeting in Mbabane, Swaziland in March 2010. It was attended by 12 member states, two associates and observers from the OIML, PTB and a SADC EU funding delegation.
+## SADCMEL harmonized legislation
+
+In an effort to harmonize technical regulations in the region using OIML publications as basis, proposed amendments through the relevant Technical Committee were ratified by the 24th SADCMEL annual meeting in line with the SADC Trade Protocol which has been signed by member governments. These amendments were made to SADCMEL Document 1 Labelling requirements for prepackaged products and general requirements for the sale of goods (based on OIML R 79) and SADCMEL Document 4 Tolerances permitted for the accuracy of measurement made in terms of legal metrology legislation including the measurement of goods when prepacked or when measured at the time of sale in pursuance of sale, and requirements for inspection of prepackages. Other harmonized requirements include those for beam scales, mechanical non self-indicating counter scales and liquid measuring devices respectively. 2010 annual meeting SADCMEL held its 24th annual meeting in Mbabane, Swaziland in March 2010. It was attended by 12 member states, two associates and observers from the OIML, PTB and a SADC EU funding delegation.
 
 SADCMEL resolved to support the nomination of Mr. Brian Beard (South Africa) for the OIML Award on Developing Countries for the distinctive contribution he has made to legal metrology activities in the region over the years.
 
-Report by the BIML Under the standing agenda item on OIML cooperation, SADCMEL expressed its appreciation for the support provided by the OIML and a motion of thanks to Mr. Ian Dunmill and to the OIML was passed. Mr. Dunmill reported on recent activities within the OIML and the BIML. The report included updates on Recommendations approved, documents under development, progress with the MAA on type approval test results and the OIML Certificate System, liaison with other organizations and assistance to developing countries. Mr. Dunmill further encouraged members to consider their membership status and joining the OIML. He did this by outlining some the benefits of participation in OIML activities, which ended up being a topic that drew a lot attention and participation from member states present at the meeting.
+## Report by the BIML
 
-Report by TC 1 (Packaging and sale of goods) TC 1 proposed amendments to SADCMEL Documents 1 and 4. These were accepted and the documents will be amended accordingly.
+Under the standing agenda item on OIML cooperation, SADCMEL expressed its appreciation for the support provided by the OIML and a motion of thanks to Mr. Ian Dunmill and to the OIML was passed. Mr. Dunmill reported on recent activities within the OIML and the BIML. The report included updates on Recommendations approved, documents under development, progress with the MAA on type approval test results and the OIML Certificate System, liaison with other organizations and assistance to developing countries. Mr. Dunmill further encouraged members to consider their membership status and joining the OIML. He did this by outlining some the benefits of participation in OIML activities, which ended up being a topic that drew a lot attention and participation from member states present at the meeting.
 
-Capacity building Funding for capacity building in the area of standardization, quality assurance, accreditation and metrology (SQAM) is approaching the end of its life span. This project is an initiative between SADC and the European Union, intended to run for a period of three years.
+## Report by TC 1 (Packaging and sale of goods)
+
+TC 1 proposed amendments to SADCMEL Documents 1 and 4. These were accepted and the documents will be amended accordingly.
+
+## Capacity building
+
+Funding for capacity building in the area of standardization, quality assurance, accreditation and metrology (SQAM) is approaching the end of its life span. This project is an initiative between SADC and the European Union, intended to run for a period of three years.
 
 Funding from the SADC/EU project for capacity building within the SADC SQAM structures is being provided in two phases (termed Project Estimates for budgetary purposes) of twelve months each with any funds left unspent after each phase being forfeited. Funds for Project Estimate 1 (PE1) were due to become available in June 2008 but due to delays they only became available in September 2008. This resulted in the need to condense the planned activities for PE1 into a period of 8 months. To provide time for suitable international trainers to be sourced the Legal Metrology Department of the NRCS of South Africa offered to provide trainers for the initial activities where competence and resources were available. Local expertise was also sourced from the National Measuring Institute of South Africa (NMISA) and the National Laboratory Association (NLA) for various activities. As secretariat for SADCMEL the Legal Metrology Department of the NRCS was also responsible for facilitating arrangements for the activities.
 
@@ -379,6 +390,8 @@ Activities were planned after circulating a needs analysis amongst members to up
 
 requested by each country could not be accommodated and the number of participants per country was restricted on a pro rata basis after also considering actual circumstances pertaining in member countries. After the allocation of participants per activity was complete, Seychelles became a member of SADC and therefore also of SADCMEL, and their requirements were addressed when rescheduling postponed activities and when planning activities under PE2.
 
-Elections Botswana was elected SADCMEL Chair for next two years in terms of the SADCMEL rules of procedure.
+## Elections
+
+Botswana was elected SADCMEL Chair for next two years in terms of the SADCMEL rules of procedure.
 
 SADCMEL also expressed its appreciation to the outgoing Chair from the Democratic Republic of Congo. Participation in AFRIMETS AFRIMETS held its General Assembly in July 2009 in Magaliesburg, South Africa. The General Assembly was represented by all five sub-Regional Metrology Organizations (legal and scientific), including its associates and observers from the OIML, EURAMET, PTB and IAEA. It was during this meeting that AFRIMETS elected its Chairperson, Dr. Wynand Louw, from South Africa.

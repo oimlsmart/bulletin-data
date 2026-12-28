@@ -45,7 +45,7 @@ Most importantly, the Conference approved the proposed budget for the period 202
 
 Another important Conference Resolution was the confirmation that online and in-person participation in all OIML meetings is considered equivalent. This ensures business continuity for our Organisation and makes it "future-proof", even under the ongoing pandemic conditions. For further details concerning all the Resolutions taken during the meetings, I refer you to the summary reports published in this edition of the Bulletin.
 
-Summary report
+## Summary report
 
 So what will the new year bring? Most importantly, it will bring the next steps towards the digital transformation
 

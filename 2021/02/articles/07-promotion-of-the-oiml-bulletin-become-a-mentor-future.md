@@ -75,10 +75,10 @@ This can be achieved through long-term planning of the future editions and ident
 
 In addition, support is sought from CIML Members and Corresponding Member Representatives who are ready to take on the responsibility of acting as “Mentors” for certain key topics / editions and technical articles. These are not necessarily expected to be written by the “Mentors” themselves, but by experts that a “Mentor” has identified and contacted.
 
-CIML Members and Corresponding Member Representatives who would like to be a “Mentor” for a specific edition / key topic, or who would like to suggest that a new key topic be added to the list, are asked to contact the BIML (chris.pulham@oiml.org). Promotion of the OIML Bulletin:
-
 In order to identify key topics of significant interest and “Mentors” to lead them, it was proposed by the CIML President that the BIML prepares, and makes publicly available on the OIML website, a plan for the upcoming eight to ten editions of the Bulletin.
 
 The table on the following page is intended to be “dynamic”, i.e. proposed key topics may be moved to other editions depending on available “Mentors” and authors for technical articles. The table can also be found at www.oiml.org/en/publications/bulletin/ future-editions.
 
 All CIML Members and Corresponding Member Representatives are encouraged to support the OIML Bulletin, to share their legal metrology experiences with the legal metrology community worldwide, and to take responsibility either as a “Mentor” for one of the next editions of the Bulletin, or by promoting it at TC/SC/Project Group meetings, RLMO meetings, CEEMS AG meetings, and other opportunities.
+
+CIML Members and Corresponding Member Representatives who would like to be a “Mentor” for a specific edition / key topic, or who would like to suggest that a new key topic be added to the list, are asked to contact the BIML (chris.pulham@oiml.org). Promotion of the OIML Bulletin:

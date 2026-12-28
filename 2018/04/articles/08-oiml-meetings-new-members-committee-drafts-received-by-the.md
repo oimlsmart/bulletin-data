@@ -65,7 +65,7 @@ source_pdf: oiml_bulletin_october_2018.pdf
 series_continuation: false
 ---
 
-The OIML is pleased to welcome the following new
+## The OIML is pleased to welcome the following new
 
 ## CIML Members
 
@@ -109,12 +109,12 @@ www.oiml.org/en/publications/bulletin
 
 ## Committee Drafts
 
-**Received by the BIML, 2018.07 – 2018.10**
-
 | Revision of OIML D 31:2008 General requirements for software controlled measuring instruments | 2 CD | TC 5/SC 2/p 3 | DE |
 | --- | --- | --- | --- |
 | Revision of OIML R 129 Multi-dimensional measuring instruments | 3 CD | TC 7/SC 5/p 1 | AU |
 | New Document: Premarket surveillance activities | 4 CD | TC 3/SC 6/p 1 | NZ+BIML |
+
+**Received by the BIML, 2018.07 – 2018.10**
 
 # Call for papers
 
@@ -127,15 +127,6 @@ www.oiml.org/en/publications/bulletin
 ![](../figures/fig-p043-01.png)
 
 ![](../figures/fig-p043-02.png)
-
-- Technical articles on legal metrology related subjects
-- Features on metrology in your country
-- Accounts of Seminars, Meetings, Conferences
-- Announcements of forthcoming events, etc.
-
-![](../figures/fig-p043-03.png)
-
-![](../figures/fig-p043-04.png)
 
 The **OIML Bulletin** is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -150,3 +141,12 @@ Technical articles selected for publication will be remunerated at the rate of 2
 The Editor, OIML Bulletin
 BIML, 11 Rue Turgot, F-75009 Paris, France
 (chris.pulham@oiml.org)
+
+- Technical articles on legal metrology related subjects
+- Features on metrology in your country
+- Accounts of Seminars, Meetings, Conferences
+- Announcements of forthcoming events, etc.
+
+![](../figures/fig-p043-03.png)
+
+![](../figures/fig-p043-04.png)

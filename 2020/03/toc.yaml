@@ -52,7 +52,8 @@ articles:
   pubid: OIML Bulletin 2020-03-03
   slug: revision-and-ciml-approval-of-oiml-d-30
   title: Revision and CIML approval of OIML D 30
-  authors: []
+  authors:
+  - Paul Dixon
   lang: en
   section: update
   kind: news
@@ -67,8 +68,9 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2020-03-04
   slug: oiml-certification-system-oiml-cs-management-committee
-  title: OIML Certification System (OIML-CS) Management Committee meetings
-  authors: []
+  title: OIML-CS OIML-CS Management Committee meetings
+  authors:
+  - Paul Dixon
   lang: en
   section: update
   kind: news

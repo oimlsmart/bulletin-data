@@ -62,6 +62,8 @@ source_pdf: oiml_bulletin_jan_2012.pdf
 series_continuation: false
 ---
 
+## European platform for Notified Bodies
+
 ## Introduction
 
 and Secretary NoBoMet, The Netherlands Paul Dixon Director, Certification Services at NMO, United Kingdom The Authors
@@ -76,7 +78,9 @@ With the extension of European notifications in the field of legal metrology, mo
 
 A consortium of Notified Bodies felt that with the running developments and new players in the MID and the NAWI, there is a need for a cooperation platform for Notified Bodies. At present this platform has established a code of conduct to develop and maintain a good quality level of services.
 
-European legal metrology Up to the nineties the European countries maintained their national legislation for measuring instruments used for trade. National approvals were issued by the national authority before the manufacturer could place its instruments on the national market. The European harmonization of conformity assessment for nonautomatic weighing instruments in 1992 marked a significant change. National Authorities designated competent bodies to perform conformity assessment on this type of instrument and to issue EC Type Approval Certificates after compliance was demonstrated. These certificates enable manufacturers to place their nonautomatic weighing instruments on the European market. In line with other directives, the competent bodies that are designated by their national authorities are also notified to the European Commission.
+## European legal metrology
+
+Up to the nineties the European countries maintained their national legislation for measuring instruments used for trade. National approvals were issued by the national authority before the manufacturer could place its instruments on the national market. The European harmonization of conformity assessment for nonautomatic weighing instruments in 1992 marked a significant change. National Authorities designated competent bodies to perform conformity assessment on this type of instrument and to issue EC Type Approval Certificates after compliance was demonstrated. These certificates enable manufacturers to place their nonautomatic weighing instruments on the European market. In line with other directives, the competent bodies that are designated by their national authorities are also notified to the European Commission.
 
 Every Notified Body receives a unique identification number. This number is affixed to the instrument to maintain tracking to the Notified Body that performed the unit verification. According to the Directives the manufacturer may also perform self verification after approval of its quality system by the Notified Body. In this case the manufacturer affixes the identification number of the Notified Body to the instrument.
 
@@ -96,15 +100,15 @@ In 2008 the European Parliament and Council decided on a common framework for th
 
 This organization of experience exchange is arranged by the EU working group Measuring Instruments, led by Mr. Daniel Hanekuyk, EC Directorate General for Enterprise and Industry. This working group meets approximately twice a year and is open for representatives of national authorities, CEN/CENELEC, CECIP, CECOD and Notified Bodies.
 
-European platform for Notified Bodies With the increasing number of notified bodies in the EU and in line with the EC decision to establish coordination between the Notified Bodies, NMi took the
+With the increasing number of notified bodies in the EU and in line with the EC decision to establish coordination between the Notified Bodies, NMi took the
 
 initiative to establish a European platform for Notified Bodies working in legal metrology.
 
 In April 2010 the Notified Bodies CMI (Czech Republic), LNE (France), NMO (UK), METAS (Switzerland) and NMi (The Netherlands) resolved to contact all Notified Bodies to establish a European platform on this issue. Initially the consortium started to invite the bodies designated for type approval and quality management system approval. On 18 February 2011, 44 participants representing 29 Notified Bodies from 18 EU/EFTA countries participated in the meeting. It was apparent from the participants that there was a need to exchange information and experience between Notified Bodies working in this field. Except for one abstention, all participants voted in favor of establishing this cooperation platform, called NoBoMet.
 
-NoBoMet platform NoBoMet is a European platform for Notified Bodies working in Legal Metrology and designated for conformity assessment activities on measuring instruments. On 6 October 2011 the participants agreed on the final amendments to the Memorandum of Understanding (MoU) so that formal membership can be obtained for bodies performing type evaluation, quality management system approval and verification. The purpose of the platform is to optimize the circumstances and conditions under which the Notified Bodies operate and to make this transparent for the manufacturers of measuring instruments for which conformity assessment is regulated. The platform encourages a uniform way of working for the Notified Bodies where this is necessary. The aim of the platform is to be recognized as the official representative of the Notified Bodies in Europe to strengthen a consistent legal metrology infrastructure. As such the platform strives to participate as a valuable interlocutor in internationally recognized committees such as the EU, WELMEC and the OIML. Notified Bodies apply OIML Recommendations as normative documents in the type examination of measuring instruments, e.g. R 49 for water meters or R 117 for fuel dispensers.
+## NoBoMet platform
 
-NOTIFIED BODIES NoBoMet: A European platform for Notified Bodies working in Legal Metrology COCK OOSTERMAN Head Certification Body at NMi Certin B.V. and Secretary NoBoMet, The Netherlands PAUL DIXON Director, Certification Services at NMO, United Kingdom
+NoBoMet is a European platform for Notified Bodies working in Legal Metrology and designated for conformity assessment activities on measuring instruments. On 6 October 2011 the participants agreed on the final amendments to the Memorandum of Understanding (MoU) so that formal membership can be obtained for bodies performing type evaluation, quality management system approval and verification. The purpose of the platform is to optimize the circumstances and conditions under which the Notified Bodies operate and to make this transparent for the manufacturers of measuring instruments for which conformity assessment is regulated. The platform encourages a uniform way of working for the Notified Bodies where this is necessary. The aim of the platform is to be recognized as the official representative of the Notified Bodies in Europe to strengthen a consistent legal metrology infrastructure. As such the platform strives to participate as a valuable interlocutor in internationally recognized committees such as the EU, WELMEC and the OIML. Notified Bodies apply OIML Recommendations as normative documents in the type examination of measuring instruments, e.g. R 49 for water meters or R 117 for fuel dispensers. Head Certification Body at NMi Certin B.V. and Secretary NoBoMet, The Netherlands PAUL DIXON Director, Certification Services at NMO, United Kingdom
 
 ![](../figures/fig-p012-01.png)
 

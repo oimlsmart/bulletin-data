@@ -19,9 +19,13 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-- OIML meeting 6-7 March 2024 Ninth OIML-CS Management Committee meeting New Delhi, India
+## - OIML meeting
 
-- CIML Members
+## - Member State
+
+6-7 March 2024 Ninth OIML-CS Management Committee meeting New Delhi, India
+
+## - CIML Members
 
 - Brazil: Mr Antonio Lourenço Pancieri - P.R. China: Mr Liu Hongbin
 
@@ -29,9 +33,9 @@ series_continuation: false
 
 - Republic of Korea: Dr Yonghyun Lee - South Africa: Mr Trevor Tshepo Modiba
 
-- Committee Drafts Received by the BIML, 2023.08 – 2023.11 Revision of OIML R 142:2008: Automated 2 CD TC 17/SC 2/p 4 IR 2023-09-18 refractometers - Parts 1 and 2 Revision of OIML R 91:1990: Radar equipment 2 CD TC 7/SC 4/p 3 SI + CH 2023-11-14 for the measurement of the speed of vehicles The OIML is pleased to welcome the following new
+## - Committee Drafts
 
-- Member State
+Received by the BIML, 2023.08 – 2023.11 Revision of OIML R 142:2008: Automated 2 CD TC 17/SC 2/p 4 IR 2023-09-18 refractometers - Parts 1 and 2 Revision of OIML R 91:1990: Radar equipment 2 CD TC 7/SC 4/p 3 SI + CH 2023-11-14 for the measurement of the speed of vehicles The OIML is pleased to welcome the following new
 
 - Montenegro (Previously an OIML Corresponding Member) In memory of Prof. Pavel Neyezhmakov (1961−2023) The BIML regrets to inform you of the sad passing on 16 October 2023 of Prof. Pavel Neyezhmakov, General Director of the NSC “Institute of Metrology” (Kharkiv, Ukraine), member of the International Committee of Weights and Measures (CIPM), Doctor of Technical Sciences, and Professor.
 

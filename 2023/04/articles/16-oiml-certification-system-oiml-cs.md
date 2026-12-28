@@ -51,8 +51,6 @@ source_pdf: 2023-04_oiml_bulletin_october_2023_part2.pdf
 series_continuation: false
 ---
 
-OIML Certification System (OIML-CS)
-
 ## Introduction
 
 The OIML-CS is a system for issuing, registering and using OIML Certificates and their associated OIML type evaluation reports for types of measuring instruments (including families of measuring instruments, modules, or families of modules), based on the requirements of OIML Recommendations.
@@ -79,35 +77,17 @@ More information For enquiries regarding the OIML-CS, please contact the OIML-CS
 
 ![](../figures/fig-p062-02.png)
 
+OIML Certification System (OIML-CS)
+
 ## List of OIML Issuing Authorities and their scopes
 
+*Updated: 2023-11-22*
+
+*Updated: 2023-11-22*
+
+*Updated: 2023-11-22*
+
 The list of OIML Issuing Authorities is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/oiml-issuing-authorities.
-
-*Updated: 2023-11-22*
-
-| Code | Issuing Authority | R 21:2007 | R 35:2007 | R 46:2012 | R 49:2006 | R 49:2013 | R 50:2014 | R 51:2006 | R 60:2000 | R 60:2017 | R 60:2021 | R 61:2004 | R 61:2017 | R 75:2002 | R 76:1992 | R 76:2006 | R 85:2008 | R 99:2008 | R 106:2011 | R 107:2007 | R 117:1995 | R 117:2007 | R 117:2019 | R 126:1998 | R 126:2021 | R 129:2000 | R 134:2006 | R 137:2012 | R 139:2014 | R 139:2018 |
-| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| AU1 | National Measurement Institute Australia (NMIA) |  |  |  |  |  | ✓ |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| CH1 | Federal Institute of Metrology (METAS) |  |  |  |  |  |  |  | ✓ |  |  |  |  |  |  | ✓ |  |  | ✓ |  |  |  |  |  |  |  | ✓ |  |  |  |
-| CN2 | National Institute of Metrology, China (NIM) |  |  |  |  |  |  | ✓ | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| CZ1 | Czech Metrology Institute (CMI) |  |  |  |  | ✓ |  | ✓ |  |  |  |  | ✓ |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ |  |  |  | ✓ | ✓ |  | ✓ |
-| DE1 | Physikalisch-Technische Bundesanstalt (PTB) |  |  |  |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| DK2 | FORCE Certification A/S |  |  |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |  |  | ✓ |  |  | ✓ | ✓ |  |  |  |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |
-| FR2 | Laboratoire National de Métrologie et d’Essais |  |  |  | ✓ | ✓ |  | ✓ | ✓ | ✓ |  |  |  |  |  | ✓ |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |
-| GB1 | O(foffrimceefrolyr NPMroOdu)ct Safety and Standards (OPSS) |  |  |  |  | ✓ |  | ✓ | ✓ | ✓ |  |  |  |  | ✓ | ✓ |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |
-| IN1 | Legal Metrology Division, Department of |  | ✓ |  | ✓ | ✓ |  |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
-| JP1 | NMIJ/AIST |  |  |  |  |  |  |  | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
-| NL1 | NMi Certin B.V. | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| SE1 | Research Institutes of Sweden (RISE) |  |  |  |  |  |  | ✓ | ✓ | ✓ |  | ✓ | ✓ |  |  | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
-| SK1 | Slovak Legal Metrology (SLM) |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-
-## List of Utilizers, Associates and their scopes
-
-The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates.
-
-*Updated: 2023-11-22*
-
-Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
 | Code | Utilizer / Associate | R 21:2007 | R 35:2007 | R 46:2012 | R 49:2006 | R 49:2013 | R 50:2014 | R 51:2006 | R 58:1998 | R 59:2016 | R 60:2000 | R 60:2017 | R 60:2021 | R 61:2004 | R 61:2017 | R 75:2002 | R 76:1992 | R 76:2006 | R 81:1998 | R 85:2008 | R 88:1998 | R 93:1999 | R 99:2008 | R 102:1992 | R 104:1993 |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -148,9 +128,27 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 | ZA | NRCS: Legal Metrology |  |  |  | 3 | 3 |  | 3 |  |  | 1 |  |  |  |  |  | 1 | 1 |  | 3 |  |  |  |  |  |
 | ZM | Zambia Metrology Agency | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |  |  |  | 3 |  | 3 |  |  | 3 |  | 3 |  |  |  |  |  |
 
-## List of Utilizers, Associates and their scopes (Cont’d)
+| Code | Issuing Authority | R 21:2007 | R 35:2007 | R 46:2012 | R 49:2006 | R 49:2013 | R 50:2014 | R 51:2006 | R 60:2000 | R 60:2017 | R 60:2021 | R 61:2004 | R 61:2017 | R 75:2002 | R 76:1992 | R 76:2006 | R 85:2008 | R 99:2008 | R 106:2011 | R 107:2007 | R 117:1995 | R 117:2007 | R 117:2019 | R 126:1998 | R 126:2021 | R 129:2000 | R 134:2006 | R 137:2012 | R 139:2014 | R 139:2018 |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| AU1 | National Measurement Institute Australia (NMIA) |  |  |  |  |  | ✓ |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| CH1 | Federal Institute of Metrology (METAS) |  |  |  |  |  |  |  | ✓ |  |  |  |  |  |  | ✓ |  |  | ✓ |  |  |  |  |  |  |  | ✓ |  |  |  |
+| CN2 | National Institute of Metrology, China (NIM) |  |  |  |  |  |  | ✓ | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| CZ1 | Czech Metrology Institute (CMI) |  |  |  |  | ✓ |  | ✓ |  |  |  |  | ✓ |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ |  |  |  | ✓ | ✓ |  | ✓ |
+| DE1 | Physikalisch-Technische Bundesanstalt (PTB) |  |  |  |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| DK2 | FORCE Certification A/S |  |  |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |  |  | ✓ |  |  | ✓ | ✓ |  |  |  |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |
+| FR2 | Laboratoire National de Métrologie et d’Essais |  |  |  | ✓ | ✓ |  | ✓ | ✓ | ✓ |  |  |  |  |  | ✓ |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |
+| GB1 | O(foffrimceefrolyr NPMroOdu)ct Safety and Standards (OPSS) |  |  |  |  | ✓ |  | ✓ | ✓ | ✓ |  |  |  |  | ✓ | ✓ |  |  |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |
+| IN1 | Legal Metrology Division, Department of |  | ✓ |  | ✓ | ✓ |  |  |  |  |  |  |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
+| JP1 | NMIJ/AIST |  |  |  |  |  |  |  | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ |  |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
+| NL1 | NMi Certin B.V. | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| SE1 | Research Institutes of Sweden (RISE) |  |  |  |  |  |  | ✓ | ✓ | ✓ |  | ✓ | ✓ |  |  | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  |  |
+| SK1 | Slovak Legal Metrology (SLM) |  |  |  | ✓ | ✓ |  |  |  |  |  |  |  |  |  | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-*Updated: 2023-11-22*
+## List of Utilizers, Associates and their scopes
+
+The list of Utilizer and Associate scopes is published in each issue of the OIML Bulletin and can be downloaded at www.oiml.org/oiml-cs/utilizers-and-associates.
+
+Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
 Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B · **4** = Scheme A, B and MAA · **5** = Scheme B only
 
@@ -192,3 +190,5 @@ Key: **1** = Scheme A only · **2** = Scheme A and MAA · **3** = Scheme A and B
 | US | National Conference on Weights and Measures (NCWM) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ZA | NRCS: Legal Metrology | 3 | 3 |  | 3 | 3 |  |  | 3 |  |  | 3 |  |  | 3 |  | 3 | 3 |  |  |  |  |  |  |  |  |
 | ZM | Zambia Metrology Agency | 3 | 3 |  |  |  | 3 |  |  | 3 |  |  | 3 | 3 | 3 |  | 3 |  | 3 |  |  |  |  | 3 | 3 | 3 |
+
+## List of Utilizers, Associates and their scopes (Cont’d)

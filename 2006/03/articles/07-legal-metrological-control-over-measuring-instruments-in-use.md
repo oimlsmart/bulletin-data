@@ -38,8 +38,6 @@ It has therefore become a matter of public interest and it has been up to corres
 
 This was basically achieved by the Metre Convention in 1875 and the subsequent efforts to create more or less universal systems of measurement units (SI, Imperial). A uniform system of traceability of measurements was born, enabling the problem of accuracy to be solved as well. Apart from these technical developments Governments have had to take measures in their legislations and administrations to secure confidence in trade-related measurements in a transparent and impartial way. Originally, they were concentrated on consumer protection in trade; in the course of technological development other public interests have been added (health, safety and environment protection, fair law enforcement). This paper deals predominantly with measuring instruments used in trade and concentrates on metrological properties of measuring instruments - it has to be pointed out here that the way those instruments are used by their users (zero adjustment, leveling, “cold buying” and “warm selling”, etc.) is important as well. A set of procedures to achieve the above mentioned goal was introduced which has gradually evolved into what is now called legal metrological control defined in the VIML [1] as follows: legal metrological control (VIML 2.1): the whole of legal metrology activities which contribute to metrological assurance. Note Legal metrological control includes:
 
-It has to be pointed out that this arrangement does not have the relatively comfortable character of “natural monopolies” such as in the energy sector - the activity can easily be passed on to private licensed bodies so that these authorities have to do their best to serve all the customers properly, and are under constant pressure. The situation with existing frauds at the end of the last century seemed to support the idea of dropping periodic verification completely out of the system with a number of benefits for the largest interest group in this business, i.e. the users of legally controlled measuring instruments.
-
 - legal control of measuring instruments,
 
 - metrological supervision,
@@ -48,11 +46,11 @@ It has to be pointed out that this arrangement does not have the relatively comf
 
 In the above, legal control of measuring instruments is a generic term to designate legal mandatory operations to which measuring instruments as such may be subjected - historically, these activities were limited to so called assizing (Eichung in German - practically the same as what we now call “verification”), later they developed into what we now call type approval, initial and subsequent verification (for the definitions of these terms, see the Annex).
 
+Type evaluation and initial verification are operations associated with putting instruments on the market PAVEL KLENOVSKY´ Director General Czech Metrology Institute (CMI)
+
 The other major source of non-conformities are the EMC tests with quite remote direct influence on metrological characteristics of those instruments in practice. As a result, regarding pattern approvals, there is a constant change of emphasis from third-party testing to a recognition of tests made by manufacturers on the basis of their quality management system. Initial verification can influence only the initial phase of the operational life of measuring instruments - therefore, it can be argued that operations associated with putting instruments on the market have a very limited, ever decreasing direct impact on the protection of public interests in legal metrology.
 
 The important aspect here is that when introducing regulation covering measuring instruments Governments in the majority of countries have decided to charge an administrative fee for these operations: for type evaluation and initial verification to the manufacturers or their representatives, for subsequent verification to the users. This is by no means a natural move to make (with a dire consequences for the whole system
-
-Type evaluation and initial verification are operations associated with putting instruments on the market REACTIONS Legal metrological control over measuring instruments in use: current situation PAVEL KLENOVSKY´ Director General Czech Metrology Institute (CMI)
 
 - see below) even if the bodies concerned have to apply for them by law. There is a legitimate grudge against this on the part of the bodies concerned (expressed especially by users) who see no reason why they, as private bodies, should subsidize protection of public interests (consumer protection) in favor of and on behalf of the Government (the costs should be borne by taxpayers).
 
@@ -82,8 +80,6 @@ a) verification after repair is applicable to any measuring instruments under re
 
 b) mandatory periodic reverification: mandatory verification in periods fixed by legislation.
 
-- verification after repair.
-
 Whereas the first form of subsequent verification is always present when instruments are regulated and has to be dealt with, the situation concerning the second form is more tricky. Various combinations of activities of legal metrological control to tackle effectively the protection of public interest apart from verification after repair are imaginable, currently basically three approaches (models) are used in practice worldwide in trade-related measurements:
 
 1. Mandatory periodic verification of legally controlled measuring instruments charged to their users complemented by actions of metrological supervision (further referred to as the German model) At the same time, all the activities are normally carried out by a single Government body (authority) in any given constituency. The fee to be charged for verification was originally an administrative fee1 being an income of the Government budget;
@@ -107,8 +103,6 @@ provide this guarantee but in the course of development the amount of testing ha
 3. Metrological supervision only (further referred to as the Dutch model) It is a variation of the previous one where a Government authority (but it could be an executive agency or even a Government owned private body) would make a supervision over measuring instruments specified by the regulation (normally W&M) based on its own plan of inspections in the field.
 
 There is no fixed period of time to make an inspection, normally every measuring instrument is inspected once in four or five years. No mandatory periodic verifications are made, verification after repair being licensed to technically competent private bodies. Users are solely responsible for compliance of their instruments with the regulations in place and free to take any measures to achieve that. Such a system was constituted in The Netherlands in the last decade of the last century.
-
-- mandatory periodic verification;
 
 Again, being financially dependant solely on public funding, the stability of this system is questionable under the current circumstances when public funds are under a severe squeeze almost everywhere.
 
@@ -222,6 +216,8 @@ A number of conclusions can be drawn from the above. Firstly, the fact if that t
 
 If the outlined transformation into, at least, an executive agency type of organization with a global budget is not made, then the justified needs of the stakeholders (users, servicing organizations) cannot arguably be satisfied in the long term. Justified criticism (especially on the part of servicing organizations) will grow, resulting in pressures to “privatize” subsequent verification. Anyhow, this transformation is an absolutely necessary (but still not sufficient) condition for traditional authorities to survive. On the other hand, after such a transformation, to “privatize” subsequent verification would be an extremely unwise and unfortunate irreversible decision to make, due to a number of reasons outlined above, on the part of any responsible Government.
 
+It has to be pointed out that this arrangement does not have the relatively comfortable character of “natural monopolies” such as in the energy sector - the activity can easily be passed on to private licensed bodies so that these authorities have to do their best to serve all the customers properly, and are under constant pressure. The situation with existing frauds at the end of the last century seemed to support the idea of dropping periodic verification completely out of the system with a number of benefits for the largest interest group in this business, i.e. the users of legally controlled measuring instruments.
+
 Actually, periodic verification with its associated lower intensity of metrological supervision was not able to cope with existing frauds (turbo) and was an unsubstantiated burden to users - it seemed more and more obsolete accompanied by a sloppy performance of traditional verification authorities such as Government bodies, making life difficult for servicing organizations. As demonstrated above, however, the right liberalization step to make in this situation was to drop periodic verification (the Dutch model), and to pass it over to private bodies, especially servicing organizations (led by manufacturers in some cases), who are the most heard and connected out of all the interest groups.
 
 With the advent of soft frauds (manipulation of errors within mpe’s) the situation has changed: at the moment there is no other more effective, if not the only one, way to tackle it (naturally, if supported by legislation) than by way of subsequent verification, i.e. by an immediate independent check of the correct adjustment of the measuring instrument under maintenance or repair. Any subsequent findings in this respect by way of metrological supervision are simply legally irrelevant due to objective changes of the metrological characteristics of those measuring instruments caused by normal wear and tear over time in operation. The system of unannounced inspections (the Dutch model) is not able to cope with this type of soft frauds for the following reasons:
@@ -232,6 +228,8 @@ b) This type of fraud can only be prevented when an impartial authority either d
 
 There is a renaissance of subsequent verification carried out by independent bodies and in those countries in which it has survived, the Governments should not get rid of this useful tool at this moment. It
 
+therefore appears that the transformed German model of legal metrological control over instruments in use in the area of W&M is, after all, the most economical solution for Governments covering all the necessary angles, especially an effective protection of public interests. Naturally, along with technological progress, ways to replace human intervention by electronic surveillance should be explored. In this time of ever-increasing energy prices the current state of affaires in legal metrology characterized by guaranteeing superficially laid-down mpe’s (especially those in-service) with instrumentation sometimes of a low quality as a result of globalization, will not be tenable in the long term. Users and customers, after awakening to all the implications of low quality measurements, will ask for a better service, including some guarantees of correct measurement results within the mpe’s. Another breakthrough can be expected in the
+
 maintenance (servicing) area: hardware functions of measuring instruments are being quickly replaced by software functions which can be serviced remotely by way of modern communication networks.
 
 The amount of traditional on-site servicing is therefore bound to drop significantly, reflecting the fact that it is nowadays rarely done for strictly technical reasons.
@@ -239,8 +237,6 @@ The amount of traditional on-site servicing is therefore bound to drop significa
 ## Acknowledgements
 
 The author would like to express his gratitude to Mr. C.J. van Mullem and to Mr. G.H. Engler of NMi (The Netherlands) for their much appreciated comments on this paper.
-
-therefore appears that the transformed German model of legal metrological control over instruments in use in the area of W&M is, after all, the most economical solution for Governments covering all the necessary angles, especially an effective protection of public interests. Naturally, along with technological progress, ways to replace human intervention by electronic surveillance should be explored. In this time of ever-increasing energy prices the current state of affaires in legal metrology characterized by guaranteeing superficially laid-down mpe’s (especially those in-service) with instrumentation sometimes of a low quality as a result of globalization, will not be tenable in the long term. Users and customers, after awakening to all the implications of low quality measurements, will ask for a better service, including some guarantees of correct measurement results within the mpe’s. Another breakthrough can be expected in the
 
 ## References
 
@@ -265,6 +261,10 @@ This new definition of CA is absolutely correct and clearly contradicts the defi
 - no assessment whatsoever is made during the process. As a result, calibration is not a CAA. Pure testing labs confined to issuing a test report only and not involved in any decisions should not be a CA activity either - see the definitions: testing, test, testing laboratory (ISO Guide 2, par. 13): “testing is an action of carrying out one or more tests” “test - technical operation that consists of the determination of one or more characteristics of a given product, process or service according to a specified procedure” “testing lab - laboratory that performs tests”
 
 As a matter of course, activities of legal control over measuring instruments as defined in VIML: type approval (VIML 2.6): decision of legal relevance, based on the evaluation report, that the type of measuring instrument complies with the respective statutory requirements and is suitable for use in the regulated area in such a way that it is expected to provide reliable measurement results over a defined period of time. verification of a measuring instrument (VIML 2.13): a procedure (other than type approval) which includes the examination and marking and/or issuing of a verification certificate, that ascertains and confirms that the measuring instrument complies with the statutory requirements. initial verification (VIML 2.15): verification of a measuring instrument which has not been verified previously. subsequent verification (VIML 2.16): any verification of a measuring instrument after a previous verification and including:
+
+- mandatory periodic verification;
+
+- verification after repair.
 
 Note Subsequent verification of a measuring instrument may be carried out before expiry of the period of validity of a previous verification either at the request of the user (owner) or when its verification is declared to be no longer valid. are conformity assessment activities.
 

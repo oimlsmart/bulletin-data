@@ -48,7 +48,9 @@ series_continuation: false
 
 - t e c h n i q u e 5 Performance based method for determining the calibration frequency of upright cylindrical tanks in custody/royalty service James Clyde Hassell and Luiz Gustavo do Val 13 Controlling the quantity of prepackages using OIML R 87:2016 – Statistical outline of sampling plans Hans-Peter Vaterlaus, Tsuyoshi Matsumoto and Hideyuki Tanaka
 
-- Editorial OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
+## - Editorial
+
+OIML technical work I n recent years, the OIML has made extensive efforts to improve the procedures used in its technical work. This has meant significant changes to the Directives for OIML technical work (OIML B 6), resulting in revisions in 2012,
 
 2013. A further revision, based on the experience gained over the last three years of operation, will be proposed for approval by the CIML in October this year.
 

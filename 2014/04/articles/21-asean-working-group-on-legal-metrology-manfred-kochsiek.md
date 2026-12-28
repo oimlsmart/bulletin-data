@@ -2,8 +2,10 @@
 pubid: OIML Bulletin 2014-04-21
 issue: 2014/04
 seq: 21
-title: ASEAN Working Group on Legal Metrology - Manfred Kochsiek and C. Sanetra
-authors: []
+title: ASEAN Working Group on Legal Metrology
+authors:
+- Manfred Kochsiek
+- C. Sanetra
 lang: en
 section: update
 kind: news
@@ -84,7 +86,7 @@ Nowadays, legal metrology responsibilities are extended into various fields such
 
 - legal metrology is not an isolated issue but part of the national metrological infrastructure together with the NMI and a national coordination for metrology at government level;
 
-- although tasks of legal metrology are a national issue, nowadays challenges through global trade require REGIONAL NEWS ASEAN Working Group on Legal Metrology meeting M. KOCHSIEK, CIML-Past President and PTB Consultant C. SANETRA, PTB Consultant
+- although tasks of legal metrology are a national issue, nowadays challenges through global trade require M. KOCHSIEK, CIML-Past President and PTB Consultant C. SANETRA, PTB Consultant
 
 more and more harmonization of criteria and implementation in the field of legal metrology;
 

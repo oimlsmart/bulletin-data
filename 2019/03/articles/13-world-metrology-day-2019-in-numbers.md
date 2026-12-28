@@ -34,8 +34,10 @@ series_continuation: false
 
 - 84 Gb total bandwidth
 
-- 32 Poster versions
+## - 32 Poster versions
 
-- 43 International Events published On behalf of the BIPM/OIML WMD Team, thank you for your support!
+## - 43 International Events published
+
+On behalf of the BIPM/OIML WMD Team, thank you for your support!
 
 ![](../figures/fig-p038-01.png)

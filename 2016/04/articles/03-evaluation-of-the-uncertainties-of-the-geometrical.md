@@ -22,7 +22,7 @@ source_pdf: oiml_bulletin_october_2016.pdf
 series_continuation: false
 ---
 
-SPHERICAL TANKS Evaluation of the uncertainties of the geometrical parameters and capacity of spherical tanks OLEKSANDR SAMOYLENKO and VOLODYMYR ZAETS Institute of Geometrical, Mechanical and Vibraacoustical Measurements, Kiev, Ukraine 10
+OLEKSANDR SAMOYLENKO and VOLODYMYR ZAETS Institute of Geometrical, Mechanical and Vibraacoustical Measurements, Kiev, Ukraine 10
 
 ## 1 Introduction
 

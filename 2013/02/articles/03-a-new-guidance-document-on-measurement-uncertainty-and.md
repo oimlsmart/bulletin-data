@@ -3,8 +3,9 @@ pubid: OIML Bulletin 2013-02-03
 issue: 2013/02
 seq: 3
 title: A new guidance document on measurement uncertainty and conformity assessment
-  - W. Tyler Estler and D. Brynn Hibbert
-authors: []
+authors:
+- W. Tyler Estler
+- D. Brynn Hibbert
 lang: en
 section: technique
 kind: article
@@ -202,6 +203,8 @@ series_continuation: false
 
 I n 1997 a Joint Committee for Guides in Metrology (JCGM) was formed, chaired by the Director of the BIPM – the International Bureau of Weights and Measures. The JCGM has two Working Groups: WG1 is focussed on maintenance and support of the GUM (Evaluation of measurement data - Guide to the expression of uncertainty in measurement [1]); WG2 supports the VIM (International vocabulary of metrology
 
+- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
+
 In 2012, the JGGM member organizations approved JCGM 106:2012 “Evaluation of measurement data – The role of measurement uncertainty in conformity assessment “ [3], which has since been published by the OIML as OIML G 1-106:2012. The new guide assumes that a GUM-compliant measurement has been made and addresses the question of deciding conformance of the measured quantity with a specified requirement, typically defined by a range of permissible values.
 
 Some measurements, including many of those performed by standards laboratories, do not involve conformance decisions. In calibrating a gauge block, for example, the metrologist is interested in a best estimate of the length of the block, with a minimum associated standard uncertainty for a given level of cost and effort. Once the length has been measured and the calibration certificate is complete, the measurement is finished. Other measurements, by contrast, often involve comparison of the measurement result with another result, a standard value, a specified requirement or legal limit, or perhaps a value written in a contract. A digital voltmeter, for example, might be legally required to have an error of indication of no greater than 10 µV when measuring a 10 V reference voltage standard. JCGM 106 provides guidance on how to take measurement uncertainty into account when deciding whether such comparisons are satisfactory – that is, whether the measured property conforms with a specified requirement. It was fashionable at one time, particularly in legal matters, to assert that there was no uncertainty of measurement and that a prescribed limit had already taken into account any concerns of measurement error (as it was then known). Apart from the faulty logic, such an approach does not encourage changes in methods that may lead to a lowering of uncertainty and the approach also raises the risk of costly decision mistakes.
@@ -210,7 +213,7 @@ With the first publication of ISO/IEC 17025 [4], evaluation of measurement uncer
 
 The pdf encodes and conveys belief in the possible values of a measured quantity. Strategies for obtaining relevant information used in assigning a pdf for the measurand depend on the measurement problem and the data available, but the package of approaches is generally called ‘Bayesian’, after the 18th century English cleric who is credited with providing the first description of the inductive probabilistic reasoning that later led Laplace to write down what is now known as Bayes’ Theorem.
 
-Comparing a measurement result with a specified limit provides a good example of this probabilistic approach, as one of the often-asked questions is, “what is the probability that I will make a mistake if I accept/ JCGM 106:2012 A new guidance document on measurement uncertainty and conformity assessment W. TYLER ESTLER, National Institute of Standards and Technology (retired), Gaithersburg, MD USA D. BRYNN HIBBERT, School of Chemistry, University of New South Wales, Sydney, Australia 14
+Comparing a measurement result with a specified limit provides a good example of this probabilistic approach, as one of the often-asked questions is, “what is the probability that I will make a mistake if I accept/ 14
 
 ![](../figures/fig-p015-01.png)
 
@@ -244,27 +247,31 @@ http://www.oiml.org/publications.
 
 ![](../figures/fig-p016-03.png)
 
-3. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data – The role of measurement uncertainty in conformity assessment, JCGM 106:2012. (Published by the OIML as OIML G 1-106:2012).
-
 ## References
 
 1. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data - Guide to the expression of uncertainty in measurement, JCGM 100:2008. (Published by the OIML as OIML G 1-100:2008).
 
-4. ISO and IEC. General requirements for the competence of calibration and testing laboratories, ISO/IEC 17025:1999 (currently: ISO/IEC 17025:2005) International Organization for Standardization, Geneva.
-
 2. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. International vocabulary of metrology – Basic and general concepts and associated terms VIM, JCGM 200:2012. (Published by the OIML as OIML V 2-200:2012).
 
-- Basic and general concepts and associated terms [2]). Activities of the WGs include the production of associated guidance documents, necessary revisions and supplemental materials to promote the broad use of the GUM and the VIM.
+3. BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP and OIML. Evaluation of measurement data – The role of measurement uncertainty in conformity assessment, JCGM 106:2012. (Published by the OIML as OIML G 1-106:2012).
+
+4. ISO and IEC. General requirements for the competence of calibration and testing laboratories, ISO/IEC 17025:1999 (currently: ISO/IEC 17025:2005) International Organization for Standardization, Geneva.
 
 5. D. B. Hibbert, A. Stenhouse, C. Murphy, M. Jarrett, R. Osborne, J. H. Vine, L. Glowacki, C. Russo. Accred. Qual. Assur. 13 (2008).
 
-The Authors W. TYLER ESTLER D. BRYNN HIBBERT BIML Note: OIML TC 3/SC 5 Conformity assessment has a project (p2) to develop an OIML Document on the expression of uncertainty in measurement in legal metrology applications. A first committee draft (1CD) had been circulated in 2009, but work on the project was suspended in view of the development of JCGM 106. A second committee draft (2CD) utilizing JCGM 106 is expected this year.
+## The Authors
+
+W. TYLER ESTLER D. BRYNN HIBBERT BIML Note: OIML TC 3/SC 5 Conformity assessment has a project (p2) to develop an OIML Document on the expression of uncertainty in measurement in legal metrology applications. A first committee draft (1CD) had been circulated in 2009, but work on the project was suspended in view of the development of JCGM 106. A second committee draft (2CD) utilizing JCGM 106 is expected this year.
 
 ![](../figures/fig-p017-01.png)
 
-The next two parts of the series “Weights, scales and weighing through the ages”, Parts 7 and 8, deal with load cells and strain-gauge technology (SGT).
+## HISTORY OF SCALES Part 7: The world of load cells in the technology of scales and weighing
 
-HISTORY OF SCALES Part 8: Load cells and measuring with strain gauges ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN
+ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN Figure 1: Mass measurement and force measurement Mass measurement for mechanical beam balances Force measurement with the strain-gauge load cell as a bending beam LOAD CELL- Bending Beam Z6 Electromechanical scales Load/force transmission Load cell fastening
+
+![](../figures/fig-p018-01.png)
+
+The next two parts of the series “Weights, scales and weighing through the ages”, Parts 7 and 8, deal with load cells and strain-gauge technology (SGT).
 
 Following that, electronic weighing technology will be covered.
 
@@ -287,12 +294,6 @@ Since 1955 Hottinger Baldwin Messtechnik GmbH (HBM) in Darmstadt – as the firs
 - scales regulated and controlled the flow of money and goods in the past as they do today, and
 
 - without scales, no orderly economic cycle would be possible.
-
-HISTORY OF SCALES Part 7: The world of load cells in the technology of scales and weighing ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN Figure 1: Mass measurement and force measurement Mass measurement for mechanical beam balances Force measurement with the strain-gauge load cell as a bending beam LOAD CELL- Bending Beam Z6 Electromechanical scales Load/force transmission Load cell fastening
-
-![](../figures/fig-p018-01.png)
-
-## 4 × strain gauges Auxiliary energy
 
 Figure 2: Strain-gauge load cell as a flexible link Bizerba Figure 3: Schematic drawing of the deformation of the load cell metal body 4 strain gauges as a Wheatstone bridge in the unloaded state Analogue signal Digital signal Analogue-digital converter Strain of the strain gauge Compression of the strain gauge
 
@@ -318,6 +319,10 @@ The third link in the measuring chain is formed by the display. It transforms th
 
 Instead of the display units, it is also possible to connect up the usual data processing systems and to use the various options they provide.
 
+## 4 × strain gauges Auxiliary energy
+
+Figure 4: Analogue/digital conversion Gross weigher (without discharge device) Net weigher (with discharge device) Load cell cable Strain-gauge load cells Figure 5: Comparison of a gross with a net weigher with and without discharge device. Basic set-up of automatic scales with mass measurement in the case of mechanical beam balances (No. 5.3) or in the case of electromechanical scales with strain-gauge load cells (No. 5.4.1). The other numerical terms will be explained at a later point, when the corresponding scales will also be dealt with and described. Strain gauge Wheatstone bridge with
+
 Amplification A/D converter Analogue display Digital display Electronic weighing module
 
 ![](../figures/fig-p020-01.png)
@@ -326,7 +331,9 @@ Amplification A/D converter Analogue display Digital display Electronic weighing
 
 ![](../figures/fig-p020-03.png)
 
-Figure 4: Analogue/digital conversion Gross weigher (without discharge device) Net weigher (with discharge device) Load cell cable Strain-gauge load cells Figure 5: Comparison of a gross with a net weigher with and without discharge device. Basic set-up of automatic scales with mass measurement in the case of mechanical beam balances (No. 5.3) or in the case of electromechanical scales with strain-gauge load cells (No. 5.4.1). The other numerical terms will be explained at a later point, when the corresponding scales will also be dealt with and described. Strain gauge Wheatstone bridge with
+## HISTORY OF SCALES Part 8: Load cells and measuring with strain gauges
+
+ING. WOLFGANG EULER, HENNEF/SIEG, and HEINZ WEISSER, BALINGEN
 
 I n August 2001, WELMEC (European Cooperation in Legal Metrology) issued guidelines for the mounting and application of load cells. If the mounting guidelines correspond to the WELMEC requirements, no further drawings of constructions for the mounting of the load cells are necessary. If the internal fittings of the load cells are, however, not in line with the WELMEC guidelines, then corresponding drawings must be created for the individual cases of application. The following information does not comprise all the pages of the Guide (WELMEC 2.4, Issue 2/2001).
 
@@ -358,11 +365,11 @@ With this series of articles the authors would like to pass on their knowledge a
 
 The authors would apreciate receiving any tips and suggestions, especially from manufacturers of scales and millwrights, based on their experience.
 
-- rope wire,
-
 - flexure strips Tens. modif. 2 side joints Pendulum (kit) Original pendulum construction Ring type pendulum applications Load transmissions shown for canister type, also possible for S-type and ring type Canister type (co, te) S-type (co, te) Ring type (co) Needs a stiff base plate e.g. PTFE
 
 ![](../figures/fig-p022-01.png)
+
+- rope wire,
 
 Figure 1: Schematic drawings of compression and tension LCs (Source: WELMEC Guide 2.4:2001) Load cell construction and load transmission Basic construction principles for compression and tension load cells (LCs) LC = load cell Compression LCs (co) Half pendulum (“joint”) Multiple ball bearing Ball support Low friction surfaces Low horizontal spring rate, e.g. elastomer Tens. modif. 1 side joint Tension LCs (te) Shown for canister type, also suitable for S-type 1 side joint 2 side joints Further elements for all tension constructions for joints:
 

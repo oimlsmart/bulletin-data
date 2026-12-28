@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2023-01-19
 issue: 2023/01
 seq: 17
 title: OIML meetings, New Members, Committee Drafts received by the BIML
-authors: []
+authors:
+- "\x01Republic of Korea"
+- Jinseok Bae
 lang: en
 section: update
 kind: news
@@ -68,10 +70,11 @@ The OIML is pleased to welcome the following new
 
 ## CIML Members
 
-- **Republic of Korea:** Dr Jinseok Bae
 - **Morocco:** Mr Rachid Sarrakh
 - **Zambia:** Mr Humphrey Nkobeni
 - **India:** Mr Ashutosh Agarwal
+
+## Committee Drafts
 
 ## OIML meetings
 
@@ -82,8 +85,6 @@ The OIML is pleased to welcome the following new
 **15-19 October 2023**
 **58th CIML Meeting**
 *Chiang Mai, Thailand*
-
-## Committee Drafts
 
 **Received by the BIML, 2022.11 – 2023.01**
 
@@ -117,13 +118,6 @@ OIML
 - **Manufacturers’ Associations**
 - **Consumers’ & Users’ Groups, etc.**
 
-- Technical articles on legal metrology related subjects
-- Features on metrology in your country
-- Accounts of Seminars, Meetings, Conferences
-- Announcements of forthcoming events, etc.
-
-![](../figures/fig-p048-01.png)
-
 OIML Bulletin — Volume LXIV • Number 1 • January 2023
 
 ![](../figures/fig-p048-02.png)
@@ -131,12 +125,6 @@ OIML Bulletin — Volume LXIV • Number 1 • January 2023
 OIML Bulletin — Volume LXIII • Number 4 • October 2022
 
 ![](../figures/fig-p048-03.png)
-
-OIML Bulletin — Volume LXIII • Number 3 • July 2022
-
-![](../figures/fig-p048-04.png)
-
-OIML Bulletin — Volume LXIII • Number 2 • April 2022
 
 The **OIML Bulletin** is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -151,3 +139,16 @@ Technical articles selected for publication will be remunerated at the rate of 2
 The Editor, OIML Bulletin
 BIML, 11 Rue Turgot, F-75009 Paris, France
 (chris.pulham@oiml.org)
+
+- Technical articles on legal metrology related subjects
+- Features on metrology in your country
+- Accounts of Seminars, Meetings, Conferences
+- Announcements of forthcoming events, etc.
+
+![](../figures/fig-p048-01.png)
+
+OIML Bulletin — Volume LXIII • Number 3 • July 2022
+
+![](../figures/fig-p048-04.png)
+
+OIML Bulletin — Volume LXIII • Number 2 • April 2022

@@ -34,6 +34,12 @@ The International Congress of Metrology, held every two years, is to date the on
 
 6 industrial round table sessions, and about 180 presentations, 90 exhibition booths of equipment and services, technical visits to companies. The aim of the Congress is to contribute to the improvement of measurement in industry and research.
 
+## Call for
+
+Papers measurement 22-25 June 2009 Paris, France www.cfmetrologie.com
+
+![](../figures/fig-p064-01.png)
+
 The audience of the Congress: 800 to 1 000 participants from 50 different countries.
 
 The Congress is organized by the CFM in partnership with:
@@ -47,7 +53,3 @@ the following national Institutes of Metrology:
 LNE (FR), NPL (UK);
 
 representatives from universities; and key European and international metrology organizations: EA, Euramet, BIPM, OIML.
-
-Call for Papers 14TH INTERNATIONAL CONGRESS OF METROLOGY Added value through better measurement 22-25 June 2009 Paris, France www.cfmetrologie.com
-
-![](../figures/fig-p064-01.png)

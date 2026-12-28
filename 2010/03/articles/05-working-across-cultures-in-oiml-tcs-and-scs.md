@@ -42,21 +42,13 @@ series_continuation: false
 
 According to the 2007 World Bank figures, OIML Members cover in total 86 % of the world’s population and 96 % of its economy.
 
-INTERNATIONAL Working across cultures in OIML TCs and SCs MORAYO AWOSOLA International Legal Metrology National Measurement Office, United Kingdom
-
-Morayo Awosola International Legal Metrology National Measurement Office Teddington, United Kingdom TW11 0JZ Member States Corresponding Members
-
-![](../figures/fig-p020-01.png)
-
-![](../figures/fig-p020-02.png)
-
 This OIML membership includes 57 Member States and 58 Corresponding Members, (see map below) and OIML technical activity currently consisting of 65 active OIML Technical Committees and 128 work projects.
 
 Achieving international consensus in OIML Technical Committees, the composition of which includes representatives from countries or economies, international standardization and technical organizations, manufacturers’ associations and regional regulatory bodies, requires a diverse skill set and can present unexpected challenges for the OIML Secretariats and stakeholders.
 
 This article discusses the issues associated with working with multi-cultural OIML stakeholders and how to overcome them.
 
-What is culture?
+## What is culture?
 
 Culture comes from the Latin word “colere”, meaning to build on, to cultivate, to foster, and defines a set of accepted behaviour patterns, values, assumptions, shared common experiences, social structure, decisionmaking practices, and communication styles. Applying this to the legal metrology field implies that the OIML community and its multi-cultural stakeholders are working together with shared decisionmaking practices and rules in the development of a worldwide legal metrology technical structure.
 
@@ -70,15 +62,17 @@ For example, we can create a simple glossary of terms at the outset of any proje
 
 Also building trust through sensitivity and understanding over time can help break down the multicultural communication barriers. Being sure that we have reached an agreement can be a major challenge across international cultures. The reason for this is that the word ‘yes’ can have multiple meanings. In many languages, it does not mean unambiguous agreement. It can often signify no more than “I heard you”.
 
-Working relationships Coordinating the work of a multi-cultural technical committee involves processing a lot of information which will require heightened observation skills.
+## Working relationships
+
+Coordinating the work of a multi-cultural technical committee involves processing a lot of information which will require heightened observation skills.
 
 Working with experts from cultures that place high importance on relationships and face-to-face contact is important at the initial stages of negotiation, and takes more time than some cultures normally allow for. In most cases, at the beginning a relationship must be nurtured - formality and professionalism are often preceded by small talk, personal detail and the inclusion of a social agenda. Notice how people act, dress and treat each other. Being able to read a situation will reduce cultural barriers and contribute towards a successful meeting or project.
 
 At the same time it is important to understand that each country’s culture will need an individual approach. A ‘direct’ culture can withstand direct communications. Blunt, to-the-point emails with a minimum of courtesy, introduction, niceness and small-talk are often acceptable and accepted conventions in day-to-day business. In other cultures, however, this approach - in the absence of a strong relationship - would not be appropriate.
 
-In the absence of face-to-face meetings, video conferencing, or webcam have the advantage of giving more information due to the visual images they convey. However, what is still missing is the opportunity to read body-language, interpret gestures as well as the human social gestures.
-
 In the international metrology field today, relationships increasingly need to be managed remotely. This creates difficulty as so many cultures expect face-to-face meetings. It often requires the establishment of a common ground, trust and a personal bond. This normally involves holding and participating in technical meetings at home and abroad, and visiting OIML stakeholders to further strengthen ties.
+
+In the absence of face-to-face meetings, video conferencing, or webcam have the advantage of giving more information due to the visual images they convey. However, what is still missing is the opportunity to read body-language, interpret gestures as well as the human social gestures.
 
 Take, for example, email correspondence - a form of communication that is widely taken for granted.
 
@@ -92,13 +86,23 @@ However, we do need to consider cultural differences in this context. Whereas co
 
 Cultural differences should also be addressed and viewed as what they are: potentially different values, assumptions, expectations and behaviour as a result of differing collective experiences. It should be understood that members of a committee are not there to represent a culture or particular ethnic group: they represent themselves. However, their cultural background will influence behaviour. An understanding of cultural differences encourages the tolerance and flexibility required for the team to work well together.
 
-Time differences Working across cultures takes more time. Different attitudes towards time can also reveal different values, which need to be recognised and adapted to. Communication may be slowed and logistics may be different. Expect most things to take longer than they would when dealing with a business from your same culture or country. For example, in some cultures time is not generally a driver. In other cultures this simply is not the case and relationships and interaction are the keys to getting the job done. In this way the same goals will ultimately be achieved, but they are approached in a different way. Also OIML stakeholders need to give themselves more time to process all the information before making decisions.
+## Time differences
 
-Interacting across cultures Interacting well across cultures can make the difference between any project’s success and failure. For engineers, scientists and metrologists who work with process, rules, logic, consistency, spreadsheets and project plans, a degree of adaptation will be required to work successfully with other cultures. Those who focus more on human relationships, place importance on the informal, often favouring social and personal interaction, will require a different approach from those that are more process-driven.
+Working across cultures takes more time. Different attitudes towards time can also reveal different values, which need to be recognised and adapted to. Communication may be slowed and logistics may be different. Expect most things to take longer than they would when dealing with a business from your same culture or country. For example, in some cultures time is not generally a driver. In other cultures this simply is not the case and relationships and interaction are the keys to getting the job done. In this way the same goals will ultimately be achieved, but they are approached in a different way. Also OIML stakeholders need to give themselves more time to process all the information before making decisions.
+
+## Interacting across cultures
+
+Interacting well across cultures can make the difference between any project’s success and failure. For engineers, scientists and metrologists who work with process, rules, logic, consistency, spreadsheets and project plans, a degree of adaptation will be required to work successfully with other cultures. Those who focus more on human relationships, place importance on the informal, often favouring social and personal interaction, will require a different approach from those that are more process-driven.
 
 As a result, understanding and being able to adapt to the other culture will make the work more enjoyable and less frustrating. From an international perspective, we can accelerate our process of learning by attending meetings, reading about the country, learning a little of the language, making a reconnaissance visit to find out more about the local culture. Rather than remaining baffled, ask: “What is really happening here?” We may discover other benefits that go beyond conventional work success in learning to work with rather than against different cultures.
 
 The Author:
+
+Morayo Awosola International Legal Metrology National Measurement Office Teddington, United Kingdom TW11 0JZ Member States Corresponding Members
+
+![](../figures/fig-p020-01.png)
+
+![](../figures/fig-p020-02.png)
 
 To become successful in the intercultural context that makes up the international legal metrology environment, scientists, engineers, metrologists and legal metrology stakeholders first need to recognise that not everyone thinks in such a measured and logical way.
 

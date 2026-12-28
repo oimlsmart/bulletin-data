@@ -194,8 +194,9 @@ articles:
 - seq: 10
   pubid: OIML Bulletin 2014-02-10
   slug: world-metrology-day-2014-press-release
-  title: World Metrology Day 2014 - Press Release
-  authors: []
+  title: World Metrology Day 2014
+  authors:
+  - Press Release
   lang: en
   section: update
   kind: news

@@ -150,7 +150,9 @@ articles:
   slug: r-60-and-r-76-declarations-of-mutual-confidence-domc-third-r
   title: 'R 60 and R 76 Declarations of Mutual Confidence (DoMC): Third R 60/R 76
     CPR Meeting Régine Gaucher'
-  authors: []
+  authors:
+  - Régine Gaucher
+  - Maa Project Leader
   lang: en
   section: update
   kind: news

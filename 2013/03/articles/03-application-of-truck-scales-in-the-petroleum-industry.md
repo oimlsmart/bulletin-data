@@ -222,23 +222,13 @@ series_continuation: false
 
 In the petroleum industry, “products” are measured by two principles classified as dynamic and static measurements. Dynamic measurement involves quantities measured by means of a flowmeter. Static measurement involves quantities measured by means of a tank or weighing scales, here denominated as “truck scales.”
 
-in the petroleum industry The design, operation, calculation and calibration of hydrocarbon measurement systems (meters and tanks) are well established by the petroleum industry, through The load cell system, consisting of the load cells, cables and connections, and possibly junction boxes, presents the most opportunities for a malfunction in a truck scale. Choosing the right load cell system can prevent these malfunctions.
-
-TRUCK SCALES Application of truck scales in the petroleum industry LUIZ GUSTAVO DO VAL Metering Engineer Saudi Aramco, P&CSD/ PASD/CMU 12
-
 The design, operation, calculation and calibration of dynamic measurement and tank gauging systems are well established by the petroleum industry, through the standardization performed by the American Petroleum Institute (API) and the International Organization for Standardization (ISO). Both organizations present specific chapters or standards for these subjects that are normally used in a contract between buyer and seller. API and ISO have no standards for truck scales.
 
 Standards and guidance documents for truck scales are available from the International Organization of Legal Metrology (OIML), the Gas Processors Association (GPA) and from the Energy Institute in the UK.
 
 Truck scales are often used for weight accounting when loading certain products into road and rail tankers, such as liquefied petroleum gases (LPG), heated residual fuels, heated asphalt (bitumen), lubricating oils and special products such as petroleum coke and molten sulfur. Many operations are performed daily around the world, often involving large amounts of money – in custody transfer operations or for loss control of a company. This shows us the importance of this subject. This paper will discuss and present an overview of the use of truck scales in the petroleum industry through the experience gained by the author during the specification development for truck scales. This includes: the type of weighbridge, type of load cell and the interface cables to the calculator/indicator device, accuracy class, mass calculation of the product, standards for type approval and design requirements. The paper will also present an estimate of the uncertainty of the measured values during the weighing operation of a product, as well as good practices to ensure scale operation is within the required error limits.
 
-This paper has discussed a number of issues associated with the application of truck scales in the petroleum industry, including:
-
-The calculator/indicator device should receive digital information from the load cells.
-
 The calculator/indicator device should communicate with each individual load cell and should display an error code immediately in the event of a load cell failure. The failed load cell should be identified by the calculator/indicator device.
-
-The calculator/indicator device should be equipped with a manual or semi-automatic zerosetting mechanism. The manual or semi-automatic zero-setting mechanism should be operable only when the indication is stable within plus or minus one scale division, and should not be operated during a weighing operation.
 
 ## 1 Introduction
 
@@ -247,8 +237,6 @@ Truck scales are used all over the world. In the petroleum industry these device
 They are used in the operation of custody transfer or for loss control of a company when a product is moved from one facility to another.
 
 Truck scales are devices that weigh a volume of a matter. They are not affected by temperature profile variations, density profile variations or vapor/liquid phase separation in the volume of matter being weighed. When a volume of matter is weighed in an open vessel, such as a road tanker or railcar at atmospheric pressure, the result is the “weight in air.” For petroleum products this weight is less than the “weight in vacuum” (mass) value of the product owing to the buoyancy effect of air on the object being weighed. In some countries weight should be reported as “weight in vacuum,” which may be obtained by applying a factor from API Table 56 to convert “weight in air” to “weight in vacuum” [1]. When a volume of matter, such as LPG, is weighed in a pressurized vessel with no venting, the result is approximately the “weight in vacuum”. This is because in a closed vessel, the weight of air displaced by the container is effectively the same both before and after filling [2]. Therefore, the buoyancy effect is almost cancelled out when the tare weight is subtracted from the gross weight. A factor of 0.999 85 is applied to convert “weight in air” to “weight in vacuum”.
-
-In some countries weight should be reported as “weight in vacuum” (or mass), which may be obtained by applying a factor from API Table 56 to convert “weight in air” to “weight in vacuum” [1, 2].
 
 ## 2 Components of a truck scale
 
@@ -284,11 +272,11 @@ Other – Pits have a tendency to collect debris, trash, spilled product and mud
 
 Also known as the scale deck, this is the structure that creates the driving surface for the trucks. The weighbridge is typically composed of modular sections that are placed together in a length long enough to accommodate the entire truck. This is the most common type of truck scale, because most “legal for trade”
 
+requirements specify that the entire truck must be weighed at once. Modules can be made entirely of steel with a steel tread plate as the driving surface. They also can be designed to be filled with concrete, creating a concrete driving surface.
+
 Steel and concrete decks should provide equal weighing performance because both are built to the same design specifications. There are some differences that could make one deck type more advantageous for a site or application as presented below.
 
 Steel deck Steel decks are built in factories and are usually welded to an internal system of beams or structural components. Steel deck scales are ready for operation as soon as installation is complete (see Figure 3). Because they are fully built in factories, there are few variables to performance. Most steel decks use a diamond-pattern tread plate as the driving surface. This plate assists with traction when the scale is oily/wet. Some users prefer the traction of concrete in oily/wet/snowy environments, but in most cases driving traction with a patterned tread plate is comparable to concrete. Pedestrian traffic may experience better wet traction with a concrete deck as opposed to steel.
-
-requirements specify that the entire truck must be weighed at once. Modules can be made entirely of steel with a steel tread plate as the driving surface. They also can be designed to be filled with concrete, creating a concrete driving surface.
 
 Concrete deck Concrete deck scales are steel structures into which concrete is poured during installation to create the driving surface (see Figure 4). The scale supplier builds in all the structural components and reinforcement needed, and the concrete is then typically poured by a third party contractor based on the scale supplier’s specifications. The concrete requires up to 30 days to fully cure before trucks can drive on the scale.
 
@@ -350,6 +338,8 @@ Peripheral devices are additional devices which repeat or further process the we
 
 truck scales standardization in the petroleum industry;
 
+in the petroleum industry The design, operation, calculation and calibration of hydrocarbon measurement systems (meters and tanks) are well established by the petroleum industry, through The load cell system, consisting of the load cells, cables and connections, and possibly junction boxes, presents the most opportunities for a malfunction in a truck scale. Choosing the right load cell system can prevent these malfunctions. 12
+
 In many countries around the word, truck scales to be used in commercial transactions need to be “legal for trade”. Normally, these “legal for trade” truck scales need to have a “type approval” for trade use.
 
 In the European Union, type approval for truck scales is given by designated bodies (notified bodies) according to requirements in a European Directive (Non-automtaic weighing instruments Directive, or NAWI Directive). The technical and metrological requirements in the NAWI Directive are taken from Recommendations published by the OIML that provide mpe For loads, m, expressed in verification scale intervals, e ±0.5 e 0 ≤_ m ≤_ 500 e ±1.0 e 500 e &lt; m ≤_ 2 000 e ±1.5 e 2 000 e &lt; m ≤_ 10 000 e Table 1 – OIML maximum permissible error (mpe) - Class III Table 2 – NIST maximum permissible error (mpe) - Class III mpe For loads, m, expressed in verification scale intervals, e ±0.5 e 0 ≤_ m ≤_ 500 e ±1.0 e 500e &lt; m ≤_ 2 000 e ±1.5 e 2 000e &lt; m ≤_ 4 000 e ±2.5 e m &gt; 4000 e
@@ -359,8 +349,6 @@ the standards that the truck scales must meet for commercial applications. That 
 The OIML is an independent international organization that develops standards for adoption by individual countries. Its main task is harmonizing the regulations and metrological controls applied by the national metrological services in the countries that are OIML members. There are two main types of OIML publications:
 
 International Recommendations (OIML R) are model regulations that establish the metrological requirements for a measurement device, as well as requirements for specifying methods and equipment used to check measurement device’s conformity.
-
-OIML Member States are responsible for implementing the Recommendations.
 
 International Documents (OIML D) provide information to help improve the work of the national metrological services.
 
@@ -374,11 +362,11 @@ GPA [4] specifies an accuracy of ±0.1 % of applied load. Also, it establishes a
 
 OIML and NIST define the accuracy of a scale based on the accuracy classes presented in References [5, 9]. For trade use, the accuracy class “III” is normally used. Tables 1 and 2 show, respectively, the maximum permissible error (mpe) defined by the OIML and NIST, as a function of the verification scale interval, “e”. the standardization performed by the American Petroleum Institute (API) and the International Organization for Standardization (ISO). Both organizations present specific chapters or standards for these subjects that are normally used in a contract between buyer and seller. This greatly facilitates the management of discrepancies between parties in custody transfer and loss control. Next to nothing is mentioned in respect to truck scales by these institutions. The exceptions in the petroleum industry are the Gas Processors Association (GPA) standard [4] and the Energy Institute in the UK [2].
 
-The verification scale interval “e” is a value expressed in units of mass used for classification and verification of a scale. Normally, for truck scales this value is equal to the scale division “d”.
-
 Figure 5 OIML/NIST/GPA accuracy comparison
 
 ![](../figures/fig-p018-01.png)
+
+The verification scale interval “e” is a value expressed in units of mass used for classification and verification of a scale. Normally, for truck scales this value is equal to the scale division “d”.
 
 Figure 5 presents the comparison between GPA, OIML and NIST maximum permissible errors for a truck scale with a capacity of 80 000 kg, “Class III” and resolution “d” equal to 10 kg.
 
@@ -388,13 +376,9 @@ Finally, OIML and NIST specify that each scale must perform within the mpe over 
 
 ## 5 Truck scale specification
 
-a proposed a truck scale specification;
-
 This section presents the most important requirements to be considered in the specification development for truck scales to be used in the petroleum industry.
 
 Based on the author’s experience, the GPA standard, reference [4], has been used by the petroleum industry over the past few years because it is the only standard published by an institution belonging to the same sector. Despite it being an old document (1986), the GPA standard still contains relevant technical aspects which should be considered in a truck scale specification. To correct this delay and add metrological confidence for the weighing results, OIML R 76-1 [5] and NIST Handbook 44 [9] should be added to form the desired specification.
-
-OIML R 76:1976 Nonautomatic weighing instruments (NAWI).
 
 The minimum requirements to be considered for a specification are described below.
 
@@ -418,8 +402,6 @@ Weighbridge should be fully supported by at least 6 load cells.
 
 Load cells should be supported by a rigid structure.
 
-Load cells should be of stainless steel construction, hermetically sealed and operating continuously under the environmental conditions specified by the buyer.
-
 The foundation and supports of a scale installed in a fixed location should be such as to provide strength, rigidity and permanence of all components.
 
 Clearance should be provided around all moving parts to the extent that no interference may result when the load-receiving element is unloaded, and throughout the weighing range of the scale.
@@ -438,11 +420,15 @@ c) Electrical requirements The truck scale should present protection for:
 
 surge, short circuit, lightning, RFI and EMI.
 
+Weighbridge type: concrete deck.
+
 Load cells Load cells should be of the compression type.
 
 Load cells with full temperature compensation should be used.
 
 Load cells should output only digital information to the calculator/indicator device.
+
+Load cells should be of stainless steel construction, hermetically sealed and operating continuously under the environmental conditions specified by the buyer.
 
 Load cells should have a positive lock quick connector integral to its housing for connecting and disconnecting the load cell with its interface cable. The connector should maintain a hermetic seal.
 
@@ -450,7 +436,9 @@ Interface cables The interface cables should be sheathed with braided cords made
 
 Calculator/indicator device The calculator/indicator device should have password protection.
 
-The calculator/indicator device should have ports to communicate with peripheral devices such as the printer and a personal computer (PC).
+The calculator/indicator device should receive digital information from the load cells.
+
+The calculator/indicator device should be equipped with a manual or semi-automatic zerosetting mechanism. The manual or semi-automatic zero-setting mechanism should be operable only when the indication is stable within plus or minus one scale division, and should not be operated during a weighing operation.
 
 The value of the scale division should be conspicuously marked adjacent to the calculator/indicator device display.
 
@@ -458,7 +446,11 @@ The nominal capacity should be conspicuously marked adjacent to the calculator/i
 
 18 Any printed ticket issued by the calculator/ indicator device should have the following information: place, date, time, ticket number, I.D number, product, gross weight, tare weight, and net weight.
 
+The calculator/indicator device should have ports to communicate with peripheral devices such as the printer and a personal computer (PC).
+
 ## 6 Mass calculation of hydrocarbon product
+
+In some countries weight should be reported as “weight in vacuum” (or mass), which may be obtained by applying a factor from API Table 56 to convert “weight in air” to “weight in vacuum” [1, 2].
 
 ### 6.1 Products loaded in opened containers
 
@@ -466,15 +458,13 @@ For products loaded into containers that are open to the atmosphere, the calcula
 
 a) Determine the tare weight (TW) in kg. The tare weight is here defined as the weight of the vehicle without a load.
 
-a) Determine the tare weight (TW) in kg.
+b) Determine the gross weight (GW) in kg. The gross weight is here defined as the total weight of the vehicle loaded.
+
+c) Calculate the net weight in air (NW) in kg by Eq. (1). NW = GW – TW (1) d) Obtain the product standard density (rps ) in kg/m3 at 15 °C and atmospheric pressure from the laboratory analysis report.
 
 e) Obtain the air buoyancy correction factor (CBW) from Table 3 [1].
 
-Air buoyancy correction factor The standard uncertainty for the “air buoyancy correction factor” (CBW), uCBW, was assumed to be insignificant when compared with the other sources of uncertainty. A value of zero was used for the uncertainty of this factor.
-
 f) Calculate the net weight in vacuum (NWV) in kg by Eq. (2).
-
-weight in vacuum (NWV) The final results of the “net weight in vacuum” and their uncertainties are presented in Table 4 and Table 5 for the first and second scenarios, respectively. These results characterize a fuel oil truck loading operation with a density of 965.1 kg/m3 at 15 °C. The uncertainty considers a coverage interval of 95 %, approximately. Two scenarios with two cases are considered:
 
 NWV = NW × CBW (2)
 
@@ -482,15 +472,11 @@ NWV = NW × CBW (2)
 
 containers For LPG or other products that are loaded in closed containers, the calculation procedures include:
 
-b) Determine the gross weight (GW) in kg. The gross weight is here defined as the total weight of the vehicle loaded.
-
-c) Calculate the net weight in air (NW) in kg by Eq. (1). NW = GW – TW (1) d) Obtain the product standard density (rps ) in kg/m3 at 15 °C and atmospheric pressure from the laboratory analysis report.
+a) Determine the tare weight (TW) in kg.
 
 b) Determine the gross weight (GW) in kg.
 
 c) Calculate net weight in air (NW) in kg by Eq. (1). d) Equipment requirements Foundation/weighbridge Foundation type: pit or pitless.
-
-Weighbridge type: concrete deck.
 
 Table 3 − Air buoyancy correction factor table Density (rps) at 15 °C (kg/m3) Air buoyancy factor (CBW) 500.0 to 520.1 1.00225 520.2 to 543.2 1.00215 543.3 to 568.4 1.00205 568.5 to 596.0 1.00195 596.1 to 626.5 1.00185 626.6 to 660.3 1.00175 660.4 to 698.0 1.00165 698.1 to 740.2 1.00155 740.3 to 787.9 1.00145 788.0 to 842.1 1.00135 842.2 to 904.4 1.00125 904.5 to 976.6 1.00115 976.7 to 1061.4 1.00105 1061.5 to 1100.0 1.00095 Note: This table shall be entered with the product density at 15 °C
 
@@ -526,9 +512,9 @@ The indication of the truck scale is set to be zero before measurement and then 
 
 (16) (17) (7) (8) Calibration of the standard weights Normally, the standard weights used to calibrate the scale comply with the specification of OIML R 111 [13]. The truck scale is calibrated with a group of standard weights, each one with 2 000 kg, classified as class M1. The standard uncertainty of standard weights, uref , is obtained by Eq. (9) and Eq. (10) when a rectangular distribution is used for the maximum permissible error (MPE) defined by Reference [13].
 
-Combined standard uncertainty associated with the determination of the indication error (E) The basic formula for the truck scale calibration is defined by Eq. (11):
+(9) (10) Temperature effect on truck scale Some manufactures produce load cells with temperature compensation as presented by Reference [3]. In this case, the uncertainty of the temperature effect, (uT), is considered insignificant when compared with the other sources.
 
-Combined standard uncertainty associated with the measurement of gross weight (GW) and tare weight (TW) When corrections are applied to the indication of the truck scale, the combined standard uncertainty, uc, for GW and TW, is defined by Eq. (18) and Eq. (19):
+Combined standard uncertainty associated with the determination of the indication error (E) The basic formula for the truck scale calibration is defined by Eq. (11):
 
 E = I – mref (11) where E is the error or scale non-linearity found during the calibration for a given load, represented by the standard weights, mref , and I is the indication of the truck scale for the given load.
 
@@ -554,11 +540,15 @@ When no correction is applied to the truck scale’s indication, the standard un
 
 The standard uncertainty due to the effect of eccentric loading (uDecc) is obtained by Eq. (16) and Eq. (17) when a rectangular distribution in the half width is used for the eccentricity value.
 
-(9) (10) Temperature effect on truck scale Some manufactures produce load cells with temperature compensation as presented by Reference [3]. In this case, the uncertainty of the temperature effect, (uT), is considered insignificant when compared with the other sources.
+Air buoyancy correction factor The standard uncertainty for the “air buoyancy correction factor” (CBW), uCBW, was assumed to be insignificant when compared with the other sources of uncertainty. A value of zero was used for the uncertainty of this factor.
+
+Combined standard uncertainty associated with the measurement of gross weight (GW) and tare weight (TW) When corrections are applied to the indication of the truck scale, the combined standard uncertainty, uc, for GW and TW, is defined by Eq. (18) and Eq. (19):
 
 (18) (19) When no corrections are applied to the indication of the truck scale, the combined standard uncertainty, uc, for GW and TW, is defined by Eq. (20) and Eq. (21), [14]: (20) (21) Expanded uncertainty associated with the measurement of net weight in vacuum (NWV) The expanded uncertainty associated with the measurement of net weight in vacuum (NWV), U(NWV), is determined by applying Eq. (4) onto Eq. (2), Eq. (5), Eq. (18) or Eq. (20), Eq. (19) or Eq. (21) and Eq. (6).
 
 ### 7.4 Expanded uncertainty results for the net
+
+weight in vacuum (NWV) The final results of the “net weight in vacuum” and their uncertainties are presented in Table 4 and Table 5 for the first and second scenarios, respectively. These results characterize a fuel oil truck loading operation with a density of 965.1 kg/m3 at 15 °C. The uncertainty considers a coverage interval of 95 %, approximately. Two scenarios with two cases are considered:
 
 Table 4 – Net weight in vacuum uncertainty – first scenario Cases CBW TW (kg) GW (kg) NWV (kg) U (kg) U (%) Case 1 1.00115 20 000 40 000 20 023 12 0.06 Case 2 1.0115 20 000 40 000 20 023 17 0.08 Table 5 – Net weight in vacuum uncertainty – second scenario Cases CBW TW (kg) GW (kg) NWV (kg) U (kg) U (%) Case 1 1.00115 20 000 40 000 20 023 17 0.08 Case 2 1.0115 20 000 40 000 20 023 21 0.10
 
@@ -580,10 +570,6 @@ Although its uncertainty is insignificant when compared with other uncertainty s
 
 Resuming, the truck scale’s user should correct the readings of the scale with the calibration result, E, use the same truck scale whenever possible and correct the weighing result with the air buoyancy correction factor (CBW).
 
-a) Correct the readings of the scale with the calibration result, E.
-
-c) Correct the net weight result with the air buoyancy correction factor (CBW).
-
 ## 8 Truck scale operation within tolerance
 
 After truck scale calibration, the second requirement in assuring the quality of the weighing results is in-service checks between calibrations. Normally, the companies define the time between calibrations based on their internal policies or on national regulations applicable where the truck scale is installed. GPA 8186 [4] defines a minimum frequency of six months.
@@ -596,9 +582,13 @@ given load at least monthly. The cross-check should agree with the tolerance (To
 
 ## 9 Conclusions and recommendations
 
+This paper has discussed a number of issues associated with the application of truck scales in the petroleum industry, including:
+
 a description and comparison of truck scale components;
 
 a comparison of truck scale accuracy with different standards;
+
+a proposed a truck scale specification;
 
 how to correct the truck scale reading due the air buoyancy effect;
 
@@ -610,15 +600,19 @@ Section 6 outlined the procedure to obtain the “weight in vacuum” (mass of p
 
 23 Section 7 also outlined the procedures to calculate the expanded uncertainty of the net weight in vacuum (mass). It presented the expanded uncertainty results that characterize a fuel oil truck loading operation. The uncertainty results showed that truck scale user should operate truck scales in the following manner:
 
-Finally, section 8 outlined a procedure to assure the quality of weighing results during the truck scale operation. The simplest way is to cross-check different scales at the same facility for a given load at least monthly. The cross-check should agree with the tolerance defined by Eq. (22) and Eq. (23) of this work. - atmosphere, the mass of product can be obtained through the use of the air buoyancy correction factor (CBW) defined by Table 56, Reference [1], which is a petroleum industry standard that was superseded by the 2004 edition, Reference [15]. The 2004 edition no longer consider Table 56 in its content.
-
 Section 7 outlined the extreme importance of the use of CBW, the non-use of which can represent a loss of around +0.12 % for each truck loaded. For light hydrocarbon products with a density around of 500 kg/m3, this value increases to +0.23 %. These values are higher than the uncertainty calculated in this work for the oil fuel mass loaded in a truck. It is known that this factor can be obtained by equations deducted from principles of physics. So, it is of extreme importance that the use of this factor through the equations or tables, such as Table 3, be standardized via the organizations belonging to the petroleum industry. The standardization will guide truck scale users and their clients in a contract of purchase and sale. From the scales manufacturers’ side, they should provide to the oil market specific models for the indicator/calculator device. These models should have the capability to correct the net weight in air (NW) with the air buoyancy factor (CBW) in the same manner as presented in section 6. Also, this factor should be printed together with tare weight (TW), gross weight (GW) and net weight in vacuum (NWV) on the invoice ticket for auditing purposes.
 
+a) Correct the readings of the scale with the calibration result, E.
+
 b) Use the same truck scale to measure the tare weight (TW) and the gross weight (GW), whenever possible.
+
+c) Correct the net weight result with the air buoyancy correction factor (CBW).
 
 Applying these procedures, the user will obtain the lowest measurement uncertainty when operating a truck scale.
 
 Again, scale manufacturers should offer to the oil companies specific indicator/calculator devices that allow the scale operator to upload on it the calibration result, E, to automatically correct the scale’s readings. This thought follows the same principle adopted by the flow computers to correct the meter’s reading (by the meter factor) used for dynamic measurement system.
+
+Finally, section 8 outlined a procedure to assure the quality of weighing results during the truck scale operation. The simplest way is to cross-check different scales at the same facility for a given load at least monthly. The cross-check should agree with the tolerance defined by Eq. (22) and Eq. (23) of this work. - atmosphere, the mass of product can be obtained through the use of the air buoyancy correction factor (CBW) defined by Table 56, Reference [1], which is a petroleum industry standard that was superseded by the 2004 edition, Reference [15]. The 2004 edition no longer consider Table 56 in its content.
 
 ## 10 References
 
@@ -630,13 +624,7 @@ Again, scale manufacturers should offer to the oil companies specific indicator/
 
 [4] GPA 8186, Measurement of Liquid Hydrocarbon by Truck Scales, 1986.
 
-Non-automatic weighing instruments (NAWI) EN 45501 Specification for metrological aspects of non-automatic weighing instruments:
-
-Non-automatic weighing instruments (NAWI) are tested according to “A”
-
 [5] OIML R 76-1, Non-automatic weighing instruments. Part 1: Metrological and technical requirements – Tests, 2006 (E).
-
-Part 1: Metrological and technical requirements – Tests Part 2: Test report format A NAWI is an instrument that requires the intervention of an operator during the weighing process in order to decide whether the weighing result is acceptable (OIML R 76 T.1.2). The decision as to whether a weighing result is acceptable includes any intelligent action by the operator that affects the result. This may be an action (e.g. printing, taring or zeroing the weighing instrument) or it may also be the adjusting of the load of the product to be weighed and observing the indication at the same time. OIML R 76 and EN 45501 are identical in substance.
 
 [6] OIML R 76-2, Non-automatic weighing instruments. Part 2: Test report format, 2007 (E).
 
@@ -670,13 +658,11 @@ The development from mass weighing (weight standards) to force measurement (stra
 
 In the OIML Bulletin, the development and the design for the application of strain-gauge load cells in weighing technology has been described in detail. The authors would therefore be very pleased if readers of this article would take the time to think about the pros and cons the two entirely different measurement methods have. There are some very big differences.
 
+One essential question is: Are all scales with load cells, bending beams, glued-on resistors and a working range from –10 °C to +40 °C, really realistic and – in the long term – still suitable “scales” in this actual sense? An advantage of load cells (which have become indispensable in many fields of life) is without doubt that their manufacture is more reasonably priced and the weighing performance is considerably higher than before (in certain fields of application this can, however, lead to weighing errors/conversion from mechanical to electronic scales). Nowadays, the consumer often hardly has a realistic chance of following the weighing process HISTORY OF SCALES Part 9: Further details on strain-gauge load cells in the technology of scales and weighing ING. WOLFGANG EULER, HENNEF/SIEG and HEINZ WEISSER, BALINGEN Fig. 1: Mass and force details On the left the weights can be seen (1.1) – shown as weight standards: from the top to the bottom we can see: old German weight (1.2), new uniform EU weight (1.3, the adjustment cavity is at the top), old Finnish weight (1.4, the adjustment cavity is at the front), old Belgian weight (1.5) etc. On the right strain-gauge load cells as bending beams as well as pressure load cells can be seen (2.2). In the case of the bending beams you can see the deformation areas of a piece of metal with ohmic resistors attached as a Wheatstone bridge as well as the bellows as protection, the load cell fastening and the force transmission “F”. Mass (1.1) Old German weight (1.2) Old Finnish weight (1.4) Old Belgian weight (1.5) New uniform EU weight (1.3) Pressure load cell Wheatstone bridge Strain-gauge load cell as a bending beam with bellows (2.2) Force transmission “F”
+
 Deformation area Load cell fastening
 
 ![](../figures/fig-p025-01.png)
-
-researchers of the future – for the protection of consumers all over the world as well as for handling food and other goods in ports – should invent still better, safer as well as more progressive measuring equipment and put it on the market.
-
-One essential question is: Are all scales with load cells, bending beams, glued-on resistors and a working range from –10 °C to +40 °C, really realistic and – in the long term – still suitable “scales” in this actual sense? An advantage of load cells (which have become indispensable in many fields of life) is without doubt that their manufacture is more reasonably priced and the weighing performance is considerably higher than before (in certain fields of application this can, however, lead to weighing errors/conversion from mechanical to electronic scales). Nowadays, the consumer often hardly has a realistic chance of following the weighing process HISTORY OF SCALES Part 9: Further details on strain-gauge load cells in the technology of scales and weighing ING. WOLFGANG EULER, HENNEF/SIEG and HEINZ WEISSER, BALINGEN Fig. 1: Mass and force details On the left the weights can be seen (1.1) – shown as weight standards: from the top to the bottom we can see: old German weight (1.2), new uniform EU weight (1.3, the adjustment cavity is at the top), old Finnish weight (1.4, the adjustment cavity is at the front), old Belgian weight (1.5) etc. On the right strain-gauge load cells as bending beams as well as pressure load cells can be seen (2.2). In the case of the bending beams you can see the deformation areas of a piece of metal with ohmic resistors attached as a Wheatstone bridge as well as the bellows as protection, the load cell fastening and the force transmission “F”. Mass (1.1) Old German weight (1.2) Old Finnish weight (1.4) Old Belgian weight (1.5) New uniform EU weight (1.3) Pressure load cell Wheatstone bridge Strain-gauge load cell as a bending beam with bellows (2.2) Force transmission “F”
 
 Who still knows and can recognize today that verified scales are integrated under the barcode scanner in a supermarket? In about three seconds – that is how long the weighing and price display cycle at the supermarket checkout takes today (the scales themselves cannot be seen) – not even an expert can see the weight and the price on the display of a weighing instrument that quickly. In the past every non-automatic weighing instrument (NAWI) had to display the weight for at least ten seconds.
 
@@ -685,6 +671,8 @@ This provision of display safety for the consumer was purely and simply reduced 
 Although the author, Wolfgang Euler, has had dealings with weighing scales as well as with load cells (force) for many decades throughout the world, metal deformations with glued-on resistors in load cells do not represent a means of measurement for the rest of eternity for him – unlike weighing scales. He is of the opinion that the manufacturers, developers and Fig. 2: Load cell and strain-gauge details: bending beams load cells Bending beams from left to right: strain-gauge load cell as a bending beam with bellows as protection and load cell fastening as well as the load transmission “F”. Strain-gauge load cell as a bending beam. Nominal load Emax = 100 kg, the glued-on Wheatstone bridge can be seen (centre right). Strain-gauge load cell as a bending beam. Nominal load Emax = 500 kg. The load cells with Emax = 100 kg and Emax = 500 kg are practically identical. Only the deformation area, or respectively, the straining area differ through the larger (Emax = 100 kg), or respectively, smaller holes (Emax = 500 kg). Emax E = 500 kg max = 100 kg Overload protection, if applicable Larger holes Smaller holes Glued-on Wheatstone bridge
 
 ![](../figures/fig-p026-01.png)
+
+researchers of the future – for the protection of consumers all over the world as well as for handling food and other goods in ports – should invent still better, safer as well as more progressive measuring equipment and put it on the market.
 
 Figures 1 and 2 present further illustrations to explain the details and to improve the reader’s understanding. The most important technical data on strain-gauge load cells with bending beams or similar equipment is presented below.
 
@@ -712,6 +700,8 @@ As early as in the 1930’s, considerable effort was made to establish an intern
 
 The OIML elaborates and publishes international Recommendations on measuring instruments and their metrological and technical properties as well as their verification. After signing the agreement, the OIML Member States are morally bound to implement the Recommendations to the greatest extent possible when elaborating national provisions.
 
+OIML Member States are responsible for implementing the Recommendations.
+
 OIML Certificates of conformity are issued on request and upon examination, by national metrology and approval authorities. OIML Certificates are not approvals, however they make it considerably easier to obtain the corresponding national type approval certificates which are a precondition for national verifications of weighing instruments.
 
 For gravimetric determinations, the following OIML publications are relevant:
@@ -724,15 +714,19 @@ OIML R 50 Continuous totalizing automatic weighing instruments (belt weighers) O
 
 discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), in accordance with OIML R 107 – receiving/loading scales – bulk, automatic gravimetric filling instruments, in accordance with OIML R 61 – bagging, proportioning weighers for multiple ingredients, automatic catchweighers, in accordance with OIML R 51, and automatic checkweighers with price indication. - Y = the ratio Y = Emax/vmin (resolution of the load cell), Nominal (rated) sensitivity= 2 mV/V, Nominal range of supply voltage: 0.5 V – 12 V, Nominal temperature range: –10 °C to + 40 °C, Limit load: 150 % of Emax, Breaking load: &gt; 300 % of Emax Degree of protection (IP) as per EN 60529 (IEC 529), IP 68, Material: measuring body and bellows stainless steel, Cable inlet gland: stainless steel/viton, Cable sheath: PVC.
 
+OIML R 76:1976 Nonautomatic weighing instruments (NAWI).
+
+Part 1: Metrological and technical requirements – Tests Part 2: Test report format A NAWI is an instrument that requires the intervention of an operator during the weighing process in order to decide whether the weighing result is acceptable (OIML R 76 T.1.2). The decision as to whether a weighing result is acceptable includes any intelligent action by the operator that affects the result. This may be an action (e.g. printing, taring or zeroing the weighing instrument) or it may also be the adjusting of the load of the product to be weighed and observing the indication at the same time. OIML R 76 and EN 45501 are identical in substance.
+
 OIML R 76 is based on the former OIML Recommendations No. 3: Metrological Regulations and No. 28, Technical Regulations.
+
+Non-automatic weighing instruments (NAWI) EN 45501 Specification for metrological aspects of non-automatic weighing instruments:
 
 German version EN 45501:1992 Example of standards: BS EN 45501 for NAWI. All quoted technical regulations are compatible with each other.
 
 BS = British Standard, DIN = Deutsches Institut für Normung, EN = European standard HISTORY OF SCALES Part 10: The International Organization of Legal Metrology ING. WOLFGANG EULER, HENNEF/SIEG and HEINZ WEISSER, BALINGEN
 
 ![](../figures/fig-p028-01.png)
-
-Directive (MID) 2004/22/EC applies to automatic weighing instruments.
 
 OIML R 76 – National and international maximum permissible errors on verification for nonautomatic weighing instruments (NAWI) – Testing a weighing instrument submitted for verification The dynamic testing of automatic weighing instruments will be dealt with in detail later when the technique of the relevant weighing instrument is dealt with. Today, in the European Union, the Measuring Instruments Fig. 1: Equal-arm beam balance, around 7000 BC Fig. 3: Bizerba pendulum scales, approved for use in Germany for the first time in 1924 Fig. 2: Counter scales based on the principle of the equal-arm beam balance, around 1670 Fig. 4: Electronic commercial scales equipped with strain-gauge load cells, around 2002 Non-automatic weighing instruments through the ages (NAWI)
 
@@ -744,6 +738,8 @@ OIML R 76 – National and international maximum permissible errors on verificat
 
 ![](../figures/fig-p029-04.png)
 
+Directive (MID) 2004/22/EC applies to automatic weighing instruments.
+
 The testing of a weighing instrument submitted for verification includes testing for compliance with the constructional requirements, the Verification Ordinance, and the type-approval certificate. In addition, a variation test as well as a metrological test are carried out in which compliance with the maximum permissible errors on verification is checked.
 
 Fig. 6: Accuracy classes for NAWI Maximum permissible error on initial verification according to OIML R 76 or, respectively, EN 45501 Maximum For loads (m) expressed in verification permissible scale intervals (e) errors on Class I Class II Class III Class IV initial verification ± 0.5 e 0 ≤ m ≤ 50 000 0 ≤ m ≤ 5 000 0 ≤ m ≤ 500 0 ≤ m ≤ 50 ± 1.0 e 50 000 &lt; m ≤ 200 000 5 000 &lt; m ≤ 20 000 500 &lt; m ≤ 2 000 50 &lt; m ≤ 200 ± 1.5 e 200 000 &lt; m 20 000 &lt; m ≤ 100 000 2 000 &lt; m ≤ 10 000 200 &lt; m ≤ 1 000 e = verification scale interval/increment of the weighing instrument m = number of verification scale intervals of the weighing instrument Max. = 52 kg Verification scale interval: 1e = 1d = 0.02 kg Verification scale intervals e = d = 52 kg: 0.02 kg = 2600 n/digits Table 1: Practical example
@@ -751,6 +747,8 @@ Fig. 6: Accuracy classes for NAWI Maximum permissible error on initial verificat
 ![](../figures/fig-p030-01.png)
 
 ![](../figures/fig-p030-02.png)
+
+Non-automatic weighing instruments (NAWI) are tested according to “A”
 
 For initial verification, automatic weighing instruments are also tested in static operation. Categorically, both authors presume there are two tests. These should be carried out at each verification:
 
@@ -768,10 +766,6 @@ Germany’s oldest letter scales (top right), hand-made true to the 1851 origina
 
 In the case of automatic weighing instruments (AGFI) used to weigh loose bulk products such as, e.g., flour/cereals, etc., the following example is used, as in the case of NAWI for the determination of the static maximum permissible errors on initial verification.
 
-8. Load cells basically work like a spring balance. In this example, an HBM Hottinger bending beam of the type Z6FC3 – 100 kg was used. The spring effect of the load cell can be seen clearly. When applying the load, the verification error curve shows very good values, whereas when removing the load, a small return-stroke error (spring effect) of the load cell becomes clearly visible.
-
-In the previous example, the maximum permissible errors on verification are perfectly met. The weighing instrument is therefore considered as “having passed verification”.
-
 Figure 7 shows the static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals n, and the actual errors on verification with regard to the relevant load. The static verification error curve was recorded by PBI Cambridge/UK with a bagging weigher BW/SWA test for SpeedAC (Speed: fast, AC: Accuracy/accurate = “SpeedAC”) 7/E55 in order to obtain the OIML R 61 Certificate of conformity. (Paul Dixon (NWML) + Wolfgang Euler).
 
 The maximum permissible errors in service are twice the maximum permissible errors on verification.
@@ -780,33 +774,37 @@ Description of the maximum permissible errors (mpe) on verification:
 
 1. The scale towards Error+ is +10 g to +10 g.
 
-The next part deals with automatic weighing instruments. First, OIML R 107:2007 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), also called “receiving and shipping weighers”.
-
-Sources
-
 2. The scale towards Error– is –10 g to –10 g.
 
 3. Maximum permissible error on verification. Error+ or –10 g. Range up to 500 e × 0.02 g = 10 kg.
 
 4. In this example, the mpe on verification up to 500 e or 10 kg amounts to + or –0.5 e.
 
-## 1 Haeberle, K. H.: 10000 Jahre Waage
-
-## 2 Organisation Internationale de Métrologie Légale
-
 5. From 500 e or 10 kg onwards, the mpe on verification amounts to 2000 e × 0.02 g = 40 kg.
 
-(OIML) 3 Manfred Kochsiek: Handbuch des Wägens.
-
 6. In this case, the mpe on verification from 500 e or 10 kg up to 2000 e × 0.02 g = 40 kg + or –1.0 e.
-
-## 4 Roman Schwartz, Panagiotis Zervos u.a.:
-
-Wägelexikon
 
 7. From 2000 e or 40 kg onwards, the mpe on verification up to 2600 e × 0.02 g = 52 kg + or –1.5 e. from 0 to 500 e × 0.02 kg = 10 kg, maximum permissible error ± 0.5 e = ± 0.01 kg from &gt;500 e to 2000 e × 0.02 kg = 40 kg, maximum permissible error ± 1.0 e = ± 0.02 kg 2000 e, e.g.: 2600 e × 0.02 kg = 52 kg, maximum permissible error ± 1.5 e = ± 0.03 kg Table 2: Maximum permissible error on initial verification for Class III Fig. 7: Static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals n and the actual errors on verification with regard to the relevant load
 
 ![](../figures/fig-p031-01.png)
+
+8. Load cells basically work like a spring balance. In this example, an HBM Hottinger bending beam of the type Z6FC3 – 100 kg was used. The spring effect of the load cell can be seen clearly. When applying the load, the verification error curve shows very good values, whereas when removing the load, a small return-stroke error (spring effect) of the load cell becomes clearly visible.
+
+In the previous example, the maximum permissible errors on verification are perfectly met. The weighing instrument is therefore considered as “having passed verification”.
+
+The next part deals with automatic weighing instruments. First, OIML R 107:2007 Discontinuous totalizing automatic weighing instruments (totalizing hopper weighers), also called “receiving and shipping weighers”.
+
+Sources
+
+## 1 Haeberle, K. H.: 10000 Jahre Waage
+
+## 2 Organisation Internationale de Métrologie Légale
+
+(OIML) 3 Manfred Kochsiek: Handbuch des Wägens.
+
+## 4 Roman Schwartz, Panagiotis Zervos u.a.:
+
+Wägelexikon
 
 ## 5 Wikipedia (the free encyclopedia)
 

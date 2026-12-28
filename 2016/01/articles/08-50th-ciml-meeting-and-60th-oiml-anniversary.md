@@ -188,14 +188,6 @@ source_pdf: oiml_bulletin_jan_2016.pdf
 series_continuation: false
 ---
 
-- Magdalena Chuwa, Tanzania
-
-- Stephen O’Brien, New Zealand Session 3:
-
-PETER MASON, CIML President Seminar Agenda Welcome and introduction
-
-- Peter Mason, CIML President
-
 c i m l 2 0 1 5 The International Committee of Legal Metrology held its 50th meeting in Arcachon, France, from 20 to 22 October 2015.
 
 c i m l 2 0 1 5 The most important thing about French regulations, which cover 37 categories of measuring instruments and various transactional and legal uses, is that they are based on decrees and orders which largely make reference to the technical requirements developed by the OIML.
@@ -224,15 +216,21 @@ c i m l 2 0 1 5 be looked at, some possibly still involving collaboration betwee
 
 c i m l 2 0 1 5 second, it was emphasized on several occasions that in order to make an impact it was essential to reach beyond the legal metrology community, to touch the policy makers, whose decisions ultimately affected how legal metrology was practiced in each and every Member State in both the developed and the less developed world. This advocacy role should be seen as a core function of the BIPM as well as the OIML;
 
+PETER MASON, CIML President Seminar Agenda Welcome and introduction
+
+- Peter Mason, CIML President
+
+## ARCACHON 2015 50th CIML Meeting 60th OIML Anniversary
+
 In this article we publish the welcome speech by Mme Notter, Director of Regional Business, Competition, Consumer Affairs, Work and Employment Management and the general report by Mr. Peter Mason, CIML President.
 
 We also feature photos of the 2015 OIML Award Winners and other general photos and a brief account of the CEEMS Seminar.
 
-ARCACHON 2015 50th CIML Meeting 60th OIML Anniversary BIML Delegates enjoyed a cocktail cruise round Arcachon Bay aboard the Côte d’Argent Catamaran
+Unfortunately, due to space limitations we are only able to publish Mme Notter’s speech in English, however the French original will be published in the meeting minutes. - Welcome speech by Mme Notter Director of Regional Business, Competition, Consumer Affairs, Work and Employment Management The President of the International Committee of Legal Metrology, Vice-Presidents, Members of the Committee, Director of the International Bureau of Legal Metrology, and all the delegates, I n the name of the Minister for the Economy, Industry and Digital Affairs, and in the name of the Aquitaine region, I am pleased to welcome you to Arcachon for the Fiftieth Meeting of the International Committee of Legal Metrology.
+
+BIML Delegates enjoyed a cocktail cruise round Arcachon Bay aboard the Côte d’Argent Catamaran
 
 ![](../figures/fig-p021-01.png)
-
-Unfortunately, due to space limitations we are only able to publish Mme Notter’s speech in English, however the French original will be published in the meeting minutes. - Welcome speech by Mme Notter Director of Regional Business, Competition, Consumer Affairs, Work and Employment Management The President of the International Committee of Legal Metrology, Vice-Presidents, Members of the Committee, Director of the International Bureau of Legal Metrology, and all the delegates, I n the name of the Minister for the Economy, Industry and Digital Affairs, and in the name of the Aquitaine region, I am pleased to welcome you to Arcachon for the Fiftieth Meeting of the International Committee of Legal Metrology.
 
 The OIML, your organization, which was founded in October 1955 in Paris, is celebrating its sixtieth anniversary and I wanted to pay tribute to its vital role. Over the years, it has allowed technical Recommenda - tions, harmonized at a global level, to be set up. States refer to them to establish their regulations which must be compatible as part of the globalization of exchanges. To contribute to the fluidity of global markets, a certification system was also developed and its evolution after some years of experience will be the subject of your discussions this week.
 
@@ -280,6 +278,10 @@ As with the introduction of any new technology, we face a number of challenges i
 
 A second and more fundamental challenge, however, is to keep our rules and procedures in step with the new systems and new technology. There is both a long term and a short term aspect to this. The long term aspect requires us, in my view, to look again at the B 6 Directives for OIML technical work. A proposal will be made at our meeting, later this week, to begin a project to carry out a limited revision of B 6. I am sure that will generate a lot of debate, as this subject always does. The short term aspect concerns how we operate the existing provisions of B 6 in the light of the potential which already exists in a world where we can now do electronically what previously would have had to be done at a formal face-to-face meeting. We are developing some experience of this as more conveners become familiar with the ways of working that the “Project Group Workspace” offers. However, it remains very important, as I mentioned last year, that conveners and secretariats are prepared to work closely with Bureau staff so that experiences can be shared and ideas exchanged on how we can make the best and most imaginative use of the resources available.
 
+In the light of the report on the two Seminars and a set of proposals from the Advisory Group, the CIML adopted a comprehensive resolution on CEEMS matters which can be found in the “Structure – CIML” section of the OIML website. - The seminar was attended by almost one hundred delegates from OIML Member States and Corresponding Members An article analyzing what this resolution means and plans for acting upon it will appear in the next edition of the Bulletin.
+
+![](../figures/fig-p030-01.png)
+
 In all of this it is essential to keep in mind the fundamental objective of the changes we are making.
 
 This is to make sure our Recommendations and our Documents remain relevant in a rapidly changing world. Those publications are the foundation of everything else we do – from providing certificate schemes to giving support to members of the worldwide legal metrology community. Keeping them up to date requires both that our technical work is carried out more quickly than in the past and that we are more inclusive about who is involved in that work. As I also said last year, the best General report by Mr. Peter Mason CIML President We have a lot to celebrate this year as we commemorate the sixty years since the establish - ment of our Organisation and this, the fiftieth meeting of our Committee. We have a number of important issues to discuss during this meeting, and all of them illustrate, I believe, the continued vigour which CIML Members, staff from their administrations and the Director and his colleagues in the BIML bring to the world of legal metrology. It is also appropriate that we are meeting once again in France to celebrate these anniversaries, since it is here that, in many respects, it all began.
@@ -312,6 +314,10 @@ There are many others, however, beyond those on the Presidential Council and oth
 
 In addition to the staff in the Bureau, whom I have already mentioned, we should also acknowledge the many hundreds of experts who participate in our technical work, in particular those who act as secretaries and conveners. And we should also not forget the colleagues in their administrations whose support makes that participation possible. As we celebrate our 60th Anniversary, this is a good time to reflect on the fact that none of what this Organisation has achieved over those years would have been possible without a huge range of contributions from colleagues all over the world and we have every reason to be grateful for their efforts. - years are ones we can expect to debate in some detail at our meeting this week:
 
+ARCACHON 2015 Seminar on CEEMS
+
+## 19 October 2015
+
 Speakers from within the OIML and also repres enta - tives from international organizations (ACP EU TBT Programme, BIPM and UNIDO) gave presentations.
 
 It followed some of the outline devised for the workshop in Chengdu reported in the July 2015 OIML Bulletin, which had identified three broad areas for CEEMS work:
@@ -320,13 +326,19 @@ capacity building, that is the efforts made to assist CEEMS countries in develop
 
 what the OIML could do specifically to help countries in the CEEMS community improve the effectiveness and the efficiency of their market regulation; and new ideas in legal metrology, including the challenge of how to capture those ideas and to share best practice.
 
-Capacity building It was noted that most of the actions that the OIML could carry out in this area would involve working with others, as it was not feasible for the OIML to organize training courses and assistance programs on its own. On the other hand, it was clear that a number of organiza - tions that were active in this area (not least those making a presentation at the seminar – UNIDO, the EU through its ACP program, and the BIPM), as well as various bilateral programs were keen to work with the OIML. The main challenge facing the OIML in this area was to make sure that legal metrology featured in those programs, and at least in the case of the organizations present it appeared that we were “pushing at an open door”.
+## Capacity building
 
-ARCACHON 2015 Seminar on CEEMS
-
-## 19 October 2015
+It was noted that most of the actions that the OIML could carry out in this area would involve working with others, as it was not feasible for the OIML to organize training courses and assistance programs on its own. On the other hand, it was clear that a number of organiza - tions that were active in this area (not least those making a presentation at the seminar – UNIDO, the EU through its ACP program, and the BIPM), as well as various bilateral programs were keen to work with the OIML. The main challenge facing the OIML in this area was to make sure that legal metrology featured in those programs, and at least in the case of the organizations present it appeared that we were “pushing at an open door”.
 
 - Report on the outcome of the Chengdu seminar
+
+- Ian Dunmill, BIML Session 1:
+
+- Ian Dunmill, BIML Session 4:
+
+Capacity building Chair: Anna Cypionka Presentations by:
+
+- Anna Cypionka, PTB, Germany
 
 - Juan Pablo Davila, UNIDO
 
@@ -338,19 +350,15 @@ Helping CEEMS improve regulation in their markets Chair: Manfred Kochsiek Presen
 
 - Manfred Kochsiek, Germany
 
+- Magdalena Chuwa, Tanzania
+
+- Stephen O’Brien, New Zealand Session 3:
+
 New ideas - doing legal metrology differently Chair: Stuart Carstens, South Africa Presentations by:
 
 - Stuart Carstens, South Africa
 
 - Himba Cheelo, Zambia
-
-- Ian Dunmill, BIML Session 1:
-
-Capacity building Chair: Anna Cypionka Presentations by:
-
-- Anna Cypionka, PTB, Germany
-
-- Ian Dunmill, BIML Session 4:
 
 Panel discussion Chair: Peter Mason, CIML President
 
@@ -364,7 +372,9 @@ to improve the skills and experience of staff in CEEMS countries by providing th
 
 In addition, there were a number of actions that the individual Member States within the OIML could undertake. The bilateral programs organized by the PTB were one such example and the subsequent proposal for pilot training centers put forward by the Advisory Group was another.
 
-Improving “traditional” regulation Discussion concentrated on the contribution the OIML could make to improving the way traditional regulation operated, i.e. the making and enforcement of rules through recognized mechanisms such as type approvals, verification systems, inspection, etc. There was a strong Session 1 chaired by Anna Cypionka Session 2 chaired by Manfred Kochsiek Session 3 chaired by Stuart Carstens
+## Improving “traditional” regulation
+
+Discussion concentrated on the contribution the OIML could make to improving the way traditional regulation operated, i.e. the making and enforcement of rules through recognized mechanisms such as type approvals, verification systems, inspection, etc. There was a strong Session 1 chaired by Anna Cypionka Session 2 chaired by Manfred Kochsiek Session 3 chaired by Stuart Carstens
 
 ![](../figures/fig-p028-01.png)
 
@@ -382,7 +392,9 @@ Nevertheless, any new publications would require additional technical work, and 
 
 Beyond work in “traditional” regulation which could take place within the OIML, it was also suggested that countries might look at how market surveillance could be carried out not just nationally but in a coordinated way across borders. Examples were quoted both from the European Union and from parts of Africa. There was a consistent message that a lot of countries did not have the resources to carry out good market surveillance projects on their own, but, coordinated with similar nearby countries it would both be more affordable and yield a better result.
 
-New ideas on legal metrology Like the Chengdu workshop, the Arcachon seminar produced a wealth of new ideas. The question for the OIML was whether we should attempt to list, prioritize and schedule new ideas, or whether we should concentrate on providing the mechanisms for sharing and evaluating new ideas? On the latter it was pointed out that there were a number of avenues available:
+## New ideas on legal metrology
+
+Like the Chengdu workshop, the Arcachon seminar produced a wealth of new ideas. The question for the OIML was whether we should attempt to list, prioritize and schedule new ideas, or whether we should concentrate on providing the mechanisms for sharing and evaluating new ideas? On the latter it was pointed out that there were a number of avenues available:
 
 traditional OIML publications, such as Documents and Guides already discussed;
 
@@ -392,14 +404,12 @@ seminars such as the ones in Chengdu and Arcachon which had proved how they coul
 
 research, where the OIML had already recognized that it is not sufficient to simply share existing information, and there was potential for a role in actually generating some of that information.
 
-General themes In addition, there were some common themes which could be identified as running through all of the areas discussed at the seminar:
+## General themes
+
+In addition, there were some common themes which could be identified as running through all of the areas discussed at the seminar:
 
 one could be summarized as “the OIML has access to a small pot of money but a large pool of goodwill”.
 
 This was useful in steering the approach to what the OIML could contribute in this area;
 
 the third theme was the important role that research could play in capacity building, in improving regulation and in generating new ideas.
-
-In the light of the report on the two Seminars and a set of proposals from the Advisory Group, the CIML adopted a comprehensive resolution on CEEMS matters which can be found in the “Structure – CIML” section of the OIML website. - The seminar was attended by almost one hundred delegates from OIML Member States and Corresponding Members An article analyzing what this resolution means and plans for acting upon it will appear in the next edition of the Bulletin.
-
-![](../figures/fig-p030-01.png)

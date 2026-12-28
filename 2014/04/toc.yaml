@@ -337,8 +337,10 @@ articles:
 - seq: 21
   pubid: OIML Bulletin 2014-04-21
   slug: asean-working-group-on-legal-metrology-manfred-kochsiek
-  title: ASEAN Working Group on Legal Metrology - Manfred Kochsiek and C. Sanetra
-  authors: []
+  title: ASEAN Working Group on Legal Metrology
+  authors:
+  - Manfred Kochsiek
+  - C. Sanetra
   lang: en
   section: update
   kind: news
@@ -353,8 +355,7 @@ articles:
 - seq: 22
   pubid: OIML Bulletin 2014-04-22
   slug: oiml-systems-basic-and-maa-certificates-registered-by-the
-  title: 'OIML Systems: Basic and MAA Certificates registered by the BIML, 2014.06-2014.08
-    List of OIML Issuing Authorities'
+  title: OIML Systems Basic and MAA Certificates registered 2014.06–2014.08
   authors: []
   lang: en
   section: null

@@ -67,7 +67,7 @@ Sometimes the need to update metrological terminology is created by the advent o
 
 The wide range of application of metrological terminology – from simple measurement problems to complex scientific experiments – gives rise to an additional difficulty in compiling a vocabulary: those who make simple measurements generally wish the terminology to be simple, whereas those who perform subtle measurements requiring a high degree of accuracy often have a need for terminology that is more complex.
 
-All these circumstances render the elaboration of universal metrological terminology rather complicated. A systematic approach is needed which would ensure permanent monitoring of emerging concepts and new procedures, as well as providing an efficient procedure TERMINOLOGY Towards an electronic vocabulary for legal metrology JERZY BORZYMINSKI, GUM, Poland and WILLEM KOOL, BIML
+All these circumstances render the elaboration of universal metrological terminology rather complicated. A systematic approach is needed which would ensure permanent monitoring of emerging concepts and new procedures, as well as providing an efficient procedure JERZY BORZYMINSKI, GUM, Poland and WILLEM KOOL, BIML
 
 for drafting new definitions. In the case of legal metrology terminology, cooperation between the OIML technical committees is necessary in order to arrive at a common position.
 

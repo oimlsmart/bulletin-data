@@ -55,9 +55,10 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2005-04-03
   slug: main-factors-influencing-the-uncertainty-of-cereal
-  title: Main factors influencing the uncertainty of cereal moisture measurement -
-    George Victor Ionescu and Ion. M. Popescu
-  authors: []
+  title: Main factors influencing the uncertainty of cereal moisture measurement
+  authors:
+  - George Victor Ionescu
+  - Ion. M. Popescu
   lang: en
   section: null
   kind: article
@@ -75,7 +76,12 @@ articles:
   pubid: OIML Bulletin 2005-04-04
   slug: 12th-metrology-congress
   title: 12th Metrology Congress
-  authors: []
+  authors:
+  - George Victor Ionescu
+  - National Institute of Metrology
+  - Ion. M. Popescu
+  - Physics Department
+  - University “Politehnica”
   lang: en
   section: null
   kind: article
@@ -180,7 +186,10 @@ articles:
   pubid: OIML Bulletin 2005-04-10
   slug: oiml-tc-8-sc-8-meeting
   title: OIML TC 8/SC 8 Meeting
-  authors: []
+  authors:
+  - Jos G.M. van der Grinten
+  - Nmi Certin
+  - The Netherlands
   lang: en
   section: update
   kind: news
@@ -198,7 +207,9 @@ articles:
   pubid: OIML Bulletin 2005-04-11
   slug: application-of-iso-iec-17025-2005-to-peer-assessments
   title: Application of ISO/IEC 17025:2005 to peer assessments
-  authors: []
+  authors:
+  - Régine Gaucher
+  - Maa Project Leader
   lang: en
   section: update
   kind: news
@@ -216,7 +227,13 @@ articles:
   pubid: OIML Bulletin 2005-04-12
   slug: overview-of-the-present-status-of-the-standards-referred
   title: Overview of the present status of the standards referred to in OIML D 11
-  authors: []
+  authors:
+  - Giuseppe Ardimento
+  - Rosario Gaudiosi
+  - Silvana Iovieno
+  - Liliana Smeraldo
+  - Measures Officers – Camera di Commercio
+  - Industria Artigianato e Agricoltura di Napoli
   lang: en
   section: update
   kind: news
@@ -234,7 +251,13 @@ articles:
   pubid: OIML Bulletin 2005-04-13
   slug: general-requirements-for-electronic-measuring-instruments
   title: General requirements for electronic measuring instruments (2004)
-  authors: []
+  authors:
+  - Giuseppe Ardimento
+  - Rosario Gaudiosi
+  - Silvana Iovieno
+  - Liliana Smeraldo
+  - Measures Officers – Camera di Commercio
+  - Industria Artigianato e Agricoltura di Napoli
   lang: en
   section: null
   kind: article
@@ -251,8 +274,9 @@ articles:
 - seq: 14
   pubid: OIML Bulletin 2005-04-14
   slug: pattern-compliance-or-conformity-to-type
-  title: Pattern compliance - or conformity to type
-  authors: []
+  title: Pattern compliance
+  authors:
+  - or conformity to type
   lang: en
   section: update
   kind: news
@@ -271,7 +295,9 @@ articles:
   pubid: OIML Bulletin 2005-04-15
   slug: 55th-cecip-general-assembly
   title: 55th CECIP General Assembly
-  authors: []
+  authors:
+  - Michel Turpain
+  - Cecip Permanent Secretary
   lang: en
   section: null
   kind: article
@@ -289,7 +315,8 @@ articles:
   pubid: OIML Bulletin 2005-04-16
   slug: new-members-oiml-meetings-committee-drafts-received-by-the
   title: New Members; OIML Meetings; Committee Drafts received by the BIML
-  authors: []
+  authors:
+  - Volume Xlvi • Number
   lang: en
   section: update
   kind: news

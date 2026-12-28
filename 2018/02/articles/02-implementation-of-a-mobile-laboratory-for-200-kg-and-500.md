@@ -48,7 +48,7 @@ A verification truck transporting both 200 kg and 500 kg working mass standards 
 
 Consequently, those working mass standards require calibration in order to provide traceability to the agroindustrial sector in Brazil. The logistics costs as well as well as the period out of service of the verification trucks due to the long distances to be covered in order to calibrate the working standards are two significant aspects in the area, involving costs to meet the demand of verification issues.
 
-To overcome this difficulty, this study presents the implementation of a mobile laboratory of mass calibration (ML), which provides the necessary infrastructure demanded for calibration of the mass standards CALIBRATION VEHICLE Implementation of a mobile laboratory for 200 kg and 500 kg mass standards ALINE DE SOUZA PINTO M.SC., MAURICIO EVANGELISTA DA SILVA M.SC., BRUNO AMADO RODRIGUES FILHO D.SC.
+To overcome this difficulty, this study presents the implementation of a mobile laboratory of mass calibration (ML), which provides the necessary infrastructure demanded for calibration of the mass standards ALINE DE SOUZA PINTO M.SC., MAURICIO EVANGELISTA DA SILVA M.SC., BRUNO AMADO RODRIGUES FILHO D.SC.
 
 used to verify and inspect heavy load scales. We also present the financial benefits of the ML, when compared to calibrations conducted by accredited laboratories.
 

@@ -100,37 +100,39 @@ source_pdf: oiml_bulletin_october_2022.pdf
 series_continuation: false
 ---
 
-- OIML meeting 23-24 November 2022 TC 9/SC 2/p 10: Revision of R 51:2006 Automatic catchweighing instruments
-
-- Bulgaria:
-
-Mr Paun Ilchev
-
-- Canada:
-
-Mr Benoit Desforges
-
-- Kazakhstan:
-
-Mr Kuanysh Yelikbaev
-
-- South Africa:
-
-Mr Jaco Marneweck
-
-- Committee Draft Received by the BIML, 2022.08 – 2022.10 Revision of OIML D 31: General requirements for 2 CD TC 5/SC 2/p 4 DE 2022-07-25 software-controlled measuring instruments Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website 2022 Theme: Metrology in the Digital Era The OIML is pleased to welcome the following new
-
 - CIML Members
 
-- New Corresponding Member:
+## - Bulgaria:
 
-- Saint Lucia
+## Mr Paun Ilchev
+
+## - Canada:
+
+## Mr Benoit Desforges
+
+## - Kazakhstan:
+
+## Mr Kuanysh Yelikbaev
+
+## - South Africa:
+
+## Mr Jaco Marneweck
+
+## - Committee Draft
+
+## - New Corresponding Member:
+
+## - Saint Lucia
 
 ![](../figures/fig-p045-01.png)
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+## - OIML meeting
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+23-24 November 2022 TC 9/SC 2/p 10: Revision of R 51:2006 Automatic catchweighing instruments
+
+Received by the BIML, 2022.08 – 2022.10 Revision of OIML D 31: General requirements for 2 CD TC 5/SC 2/p 4 DE 2022-07-25 software-controlled measuring instruments Bulletin online Download the OIML Bulletin free of charge www.oiml.org/en/publications/bulletin www.worldmetrologyday.org World Metrology Day Website 2022 Theme: Metrology in the Digital Era The OIML is pleased to welcome the following new
+
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 
@@ -159,3 +161,5 @@ The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulh
 ![](../figures/fig-p046-07.png)
 
 ![](../figures/fig-p046-08.png)
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.

@@ -92,7 +92,7 @@ A further highlight of this event - and certainly a personal one for Prof. Kochs
 
 The PTB Vice Presidency will in the future be taken over by Prof. Dr. Manfred Peters, previously head of the PTB Mechanics and Acoustics Department. Prof. Peters is also an expert in German and international metrology. The day ended with a reception held at the PTB, during which the numerous guests had the occasion to say goodbye to Prof. Kochsiek and to congratulate him on his achievements during his outstanding career.
 
-The BIML, in turn, adds its most sincere thanks to Prof. Kochsiek for his advice, assistance, initiatives and leadership during the many years its Staff have known and worked with him, and wishes him well in his retirement - even though we are sure that Manfred will continue to help and advise whenever possible in his professional, friendly and efficient way for many years to come! K FAREWELL FROM THE PTB Retirement of Prof. Dr. Manfred Kochsiek ROMAN SCHWARTZ, PANAGIOTIS ZERVOS PTB, Germany Andrew Wallard (BIPM Director) speaking about “The global impact of the CIPM Mutual Recognition Arrangement”
+The BIML, in turn, adds its most sincere thanks to Prof. Kochsiek for his advice, assistance, initiatives and leadership during the many years its Staff have known and worked with him, and wishes him well in his retirement - even though we are sure that Manfred will continue to help and advise whenever possible in his professional, friendly and efficient way for many years to come! K PTB, Germany Andrew Wallard (BIPM Director) speaking about “The global impact of the CIPM Mutual Recognition Arrangement”
 
 Alan Johnston (CIML President) speaking about the “OIML Mutual Acceptance Arrangement (MAA)”
 

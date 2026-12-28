@@ -91,10 +91,6 @@ source_pdf: oiml_bulletin_april_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-3) Water meters in compliance with OIML R 49:2013;
-
 This article introduces the Legal Metrology System in Indonesia, which received the OIML CEEMS Award in
 
 2020. It also includes information on developments in the country, such as the roles of the central and local governments in strengthening and regulating the legal metrology infrastructure, the needs identified, future areas of focus, and current activities.
@@ -105,25 +101,11 @@ This article introduces the Legal Metrology System in Indonesia, which received 
 
 Indonesia is located in Southeast Asia across the Equator and is surrounded by Australia, the Pacific Ocean and the Indian Ocean (see Figure 1). Indonesia is as wide as the distance between San Francisco and New York, or London and Moscow. It is the largest archipelago country in the world consisting of 18 000 islands that cover a land area of 1.9 million km2 and territorial waters nearly four times the area of the land. Famous islands are Sumatra, Java, Bali, Kalimantan, Sulawesi, Maluku Islands and Papua. The islands are bordered by white sandy beaches, many of which are still uninhabited and some are not yet even named. Indonesia has a series of active volcanoes, as it sits on the edge of three tectonic plates: Eurasia, IndoAustralia and the Pacific. It has experienced many disasters including landslides, earthquakes, eruptions, tsunamis and cyclones. Therefore, the term “meteorology” is much better known than “metrology”! With a population of nearly 270 million in 2018, Indonesia is the most populous Muslim country and the fourth most populous country in the world.
 
-e v o l u ti o n s Figure 2: Structure of the central government in metrology
-
-e v o l u ti o n s Figure 4 (d): Building, vehicles of the district/city Legal Metrology Office supported by the central government, and verification activities of measuring instruments Figure 4 (c): One of the local Legal Metrology Offices (BSML Regional I, Medan) Figure 4 (b): A visit by the Deputy Minister of Trade to one of the DoM laboratories Figure 4 (a): Socialization of legal metrology to the public Figure 4: Current services in metrology in Indonesia
-
-![](../figures/fig-p048-01.png)
-
-![](../figures/fig-p048-02.png)
-
-![](../figures/fig-p048-03.png)
-
-![](../figures/fig-p048-04.png)
-
-e v o l u ti o n s 2020 recipient of the OIML CEEMS Award:
-
 ### 1.2 History
 
 The name “Indonesia” is relatively new, and was used for the first time during the Second Youth Congress in 1928. Long before that, Indonesia was known as “Nusantara”, meaning “outer islands”. Various kingdoms existed within this archipelago, although they were often colonized by foreign nations that sought abundant natural resources.
 
-In 1509, the Portuguese succeeded in controlling the Malacca, Ternate and Madura areas. A trading company, the Dutch East India Company, was formed in the early 17th century to control spices. After the Company was dissolved, Herman William Daendels was appointed as the Governor-general of the East Indies. After being 2020 CEEMS AWARD Key reforms in the Indonesian Legal Metrology System MR. HEROSOBROTO Senior Verification Officer Directorate of Metrology (DoM), Directorate General of Consumer Protection and Trade Compliance Ministry of Trade, Republic of Indonesia Figure 1: Map of Indonesia
+In 1509, the Portuguese succeeded in controlling the Malacca, Ternate and Madura areas. A trading company, the Dutch East India Company, was formed in the early 17th century to control spices. After the Company was dissolved, Herman William Daendels was appointed as the Governor-general of the East Indies. After being MR. HEROSOBROTO Senior Verification Officer Directorate of Metrology (DoM), Directorate General of Consumer Protection and Trade Compliance Ministry of Trade, Republic of Indonesia Figure 1: Map of Indonesia
 
 ![](../figures/fig-p044-01.png)
 
@@ -134,8 +116,6 @@ The World Bank and the International Monetary Fund (IMF) estimate that by 2024, 
 ## 2 History of the legislation system and
 
 of the metrology institute Although the term “metrology” might be less familiar, it plays an important role as the basis for scientific and technological development in the economy. Metrology originated in a small region of France in order to provide uniformity of “weights and measures” and later developed into the global system now used worldwide. Today, metrology contributes not only to the assurance of fair trade but also to the promotion of safety, security, health and preservation of the environment.
-
-In order to provide legal metrology services and to conduct metrological supervision, an infrastructure is necessary, which includes offices, laboratory buildings, working standards and supporting equipment, as well as transportation to cover the region including cars, e v o l u ti o n s
 
 In the 1920s, Indonesia issued first generation colonial regulations on metrology as Ordinances 1923 and 1928. At that time, a variety of traditional measurement units were used, and they were finally withdrawn in 1928 with the transition to the SI units. The metrology institute during this period was the Verification Bureau (Diesnt Van Het Ijkwesen).
 
@@ -181,6 +161,8 @@ a) Central Government (Figure 2) is the supervisor and controller of the nationa
 
 b) District/city Governments (Figure 3) carry out calibrations (recalibrations) / verifications (reverifications) of measuring instruments as well as metrological supervision in legal metrology. There is usually a Legal Metrology Office in each district/city. governed by The Netherlands for 350 years and by Japan for three years, Indonesia proclaimed its independence on 17 August 1945, which was finally accepted in 1949. After gaining independence, Indonesia ratified and stipulated its new Constitution of 1945.
 
+e v o l u ti o n s Figure 2: Structure of the central government in metrology
+
 * The coordinator is responsible for metrological analysis, measurement tools, standard measures, human resources, law enforcement, operational guidance and assessment of metrology institutes. Figure 3: Main structure of the district/city government in metrology
 
 ![](../figures/fig-p046-01.png)
@@ -191,19 +173,19 @@ b) District/city Governments (Figure 3) carry out calibrations (recalibrations) 
 
 Based on Law No. 23, the Central Government is responsible for legal metrology and prepares and manages:
 
+a) guidelines and directions for national metrology policies;
+
+b) regulations related to legal metrology;
+
+c) national legal metrology infrastructure for districts/cities;
+
 d) human resources;
 
 e) the establishment of local Legal Metrology Offices;
 
 f) the implementation of governance through assessments; and
 
-a) guidelines and directions for national metrology policies;
-
 g) the traceability of the standards used for legal metrology.
-
-b) regulations related to legal metrology;
-
-c) national legal metrology infrastructure for districts/cities;
 
 The role of the central government is implemented by the DoM.
 
@@ -225,6 +207,8 @@ The DoM, together with the Legal Metrology Offices, carries out supervision with
 
 ### 3.5 Special fund
 
+In order to provide legal metrology services and to conduct metrological supervision, an infrastructure is necessary, which includes offices, laboratory buildings, working standards and supporting equipment, as well as transportation to cover the region including cars, e v o l u ti o n s
+
 motorbikes and ships/boats. However, the budgets of city/district governments are limited. Therefore, in 2011 the central government established the Metrological Special Allocation Fund for the development of infrastructures within the districts/cities, and around USD 57 million was distributed up to 2019.
 
 ## 4 Identified needs
@@ -243,13 +227,9 @@ f) appointing suitable officials to each Legal Metrology Office; and
 
 g) ensuring that all team leaders in the Legal Metrology Offices have fulfilled the national requirements for competence in management.
 
-a) Formulation of joint regulations between the Ministry of Trade and the Ministry of Home Affairs for maintaining human resources will prevent stagnation in the Legal Metrology Offices. This regulation supports a scheme where the level of competence is maintained regardless of changes in human resources.
-
 ## 5 Future focuses
 
 Given the above needs to establish an orderly metrology system within Indonesia, the DoM will focus on the following objectives:
-
-To establish an orderly metrology system in Indonesia, the DoM is responsible for technical services, including the testing of measuring instruments. Current technical activities are as follows:
 
 a) provision of maximum support for establishing Legal Metrology Offices throughout the country;
 
@@ -267,6 +247,16 @@ a) Enhancement of social awareness towards metrology through various occasions a
 
 b) Facilitation of the understanding of the significance, duties and functions of metrology for stakeholders so that a comprehensive and holistic understanding grows within the nation. This activity intends that metrology affairs become an important priority in the regional development plan of the government.
 
+e v o l u ti o n s Figure 4 (d): Building, vehicles of the district/city Legal Metrology Office supported by the central government, and verification activities of measuring instruments Figure 4 (c): One of the local Legal Metrology Offices (BSML Regional I, Medan) Figure 4 (b): A visit by the Deputy Minister of Trade to one of the DoM laboratories Figure 4 (a): Socialization of legal metrology to the public Figure 4: Current services in metrology in Indonesia
+
+![](../figures/fig-p048-01.png)
+
+![](../figures/fig-p048-02.png)
+
+![](../figures/fig-p048-03.png)
+
+![](../figures/fig-p048-04.png)
+
 ### 6.2 Management
 
 a) Review of the structures and work procedures of the Legal Metrology Offices in districts/cities based on applicable regulations.
@@ -274,6 +264,8 @@ a) Review of the structures and work procedures of the Legal Metrology Offices i
 a) Implementation of the Regulation of the Minister of Home Affairs No. 90 enacted in 2019 so that the duties and functions of the Legal Metrology Offices are carried out optimally.
 
 ### 6.3 Human resources
+
+a) Formulation of joint regulations between the Ministry of Trade and the Ministry of Home Affairs for maintaining human resources will prevent stagnation in the Legal Metrology Offices. This regulation supports a scheme where the level of competence is maintained regardless of changes in human resources.
 
 b) Development of another scheme where a human resources transfer must obtain a recommendation or permission from the relevant ministry.
 
@@ -283,13 +275,9 @@ d) Assignment of a competent official as the director of a Legal Metrology Offic
 
 e) Introduction of a scheme that allows an official who has not passed the competency test to undertake an internship at a Legal Metrology Office. When the official is declared to be competent, she/he is authorized as a verifier to carry out the necessary tasks. f) Introduction of a scheme where an official participates in the training organized by the Metrological Resource Development Center of the Ministry of Trade. A certificate of completion is issued when the official successfully finishes and the DoM is also informed.
 
-d) The DoM provides measurement standards at the higher levels used by the districts/cities for legal metrological purposes.
-
 ### 6.4 Certified Measurers
 
 The DoM has developed various creative ways so that people in the community are involved in the movement to build a culture for orderly measurements. One of the activities is the creation of “Certified Measurers” who are members of the community including the employees or managers of business sectors and government agencies. The Measurers are trained to understand various types of measuring instruments in legal metrology and follow the requirements of the ministry e v o l u ti o n s
-
-## 7 Concluding remarks
 
 for carrying out the necessary examinations and observations. People in the community are encouraged to be a Measurer because the creation of a Certified Measurer is evaluated positively by local government. Current activities by the Measurers are as follows:
 
@@ -303,6 +291,8 @@ d) using innovative ideas proposed by the community is necessary because a Legal
 
 ### 6.5 Technical services provided by the DoM
 
+To establish an orderly metrology system in Indonesia, the DoM is responsible for technical services, including the testing of measuring instruments. Current technical activities are as follows:
+
 a) The DoM is responsible for testing measuring instruments for issuing national type approval certificates.
 
 b) The DoM is improving the testing capabilities with a view to becoming an OIML Issuing Authority for type approval in the framework of the OIML Certification System (OIML-CS). New or updated testing laboratories, including the facility for radiated EMC (Electromagnetic Compatibility) will be ready in
@@ -313,7 +303,19 @@ b) The DoM is improving the testing capabilities with a view to becoming an OIML
 
 2) Gas meters in compliance with OIML R 137:2012;
 
+## Abstract
+
+3) Water meters in compliance with OIML R 49:2013;
+
 4) Liquid hydrocarbon flow meter in compliance with OIML R 117:2019.
+
+c) The DoM accepts certificates issued under the OIML-CS. In 2021, the DoM will apply to be a Utilizer under the OIML-CS. In 2022, the DoM plans to apply to become an OIML Issuing Authority for NAWIs (R 76) and water meters (R 49), after discussion with the related parties in the DoM.
+
+d) The DoM provides measurement standards at the higher levels used by the districts/cities for legal metrological purposes.
+
+e) Some testing capabilities will be also utilized for initial and subsequent verifications conducted by the DoM.
+
+## 7 Concluding remarks
 
 Indonesia has a long history in developing legal metrology institutions and metrology systems. The way forward had to be managed according to the political situation and the government of the day.
 
@@ -321,11 +323,9 @@ There are many obstacles in finding the most appropriate scheme that can ensure 
 
 Indonesia owes her success in building a legal metrology system not only to the Ministry of Trade represented by the DoM but also to many parties such as other ministries/agencies and district/city governments. Support and involvement of the local communities in monitoring measuring instruments are expected to form an alternative scheme that supports the achievement of the orderly metrology system. Such involvement led Indonesia to obtain the OIML CEEMS Award in 2020.
 
-e) Some testing capabilities will be also utilized for initial and subsequent verifications conducted by the DoM.
-
 The DoM must be responsible for changing the present system for governance flexibly to accommodate expected innovations in the future that may arise from Industry 4.0.
 
-c) The DoM accepts certificates issued under the OIML-CS. In 2021, the DoM will apply to be a Utilizer under the OIML-CS. In 2022, the DoM plans to apply to become an OIML Issuing Authority for NAWIs (R 76) and water meters (R 49), after discussion with the related parties in the DoM.
+e v o l u ti o n s 2020 recipient of the OIML CEEMS Award:
 
 The Directorate of Metrology under the Ministry of Trade of the Republic of Indonesia
 

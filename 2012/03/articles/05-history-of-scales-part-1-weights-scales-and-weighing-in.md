@@ -151,19 +151,19 @@ The Neanderthals traveled over the world for many millennia. They were hunters a
 
 This series of short articles under the theme “History of scales” is intended to offer readers – and especially young people who might still be in training and who will undertake responsi bilities in the future – a chance to broaden their knowledge of the scales which are used in enterprise and in trade transactions.
 
-Weights and measures are a matter of course for the manufacturer of scales as this subject is all that he is concerned with. But when was the scale invented? Why does such a measuring device exist at all? These are only a few of the many questions which will be answered in this multipart series of the History of scales.
-
 Approximately 10 000 years ago, sometime and somewhere, the first peasants had developed in the early dawn of human history. At other places a band of wandering nomads settled down along the shores of a lake and were dedicated to fishing. And with the changes in the way of living, they also created the first successful tools.
 
-Step by step they conquered the plant kingdom, cultivated the first field crops and planted cereals such as barley and einkorn wheat. The origins of the first agricultural cultivations presumably go back to former Mesopotamia.
+Weights and measures are a matter of course for the manufacturer of scales as this subject is all that he is concerned with. But when was the scale invented? Why does such a measuring device exist at all? These are only a few of the many questions which will be answered in this multipart series of the History of scales.
 
-HISTORY OF SCALES Part 1: Weights, scales and weighing in the course of time ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Editor’s Note A series of articles on the history of scales is being published in the next few issues of the OIML Bulletin. Today s weighing machines are all equipped with electronics and software, and have necessarily become more complex over time. It is hard for consumers and “simple” citizens to fully grasp how the mass (weight) is determined directly – indeed, even measuring instrument experts encounter more and more problems in understanding advanced technical specifications. It was therefore a matter of particular concern to Manfred Kochsiek (former Vice-President of PTB and former CIML Acting President) to show the development of scales right through to today's hightech products. Mr. Kochsiek called on the expertise of Mr. Euler and Mr. Weisser, both of whom are competent experts in the field of (non-)automatic weighing instruments. As authors of this article they have done an excellent job in compiling this history of scales in a simple but very comprehensible way. The Authors will be presented in the October edition of the Bulletin, in which the next two parts of this series will be published.
+Step by step they conquered the plant kingdom, cultivated the first field crops and planted cereals such as barley and einkorn wheat. The origins of the first agricultural cultivations presumably go back to former Mesopotamia. ING. WOLFGANG EULER, Hennef/Sieg and HEINZ WEISSER, Balingen Editor’s Note A series of articles on the history of scales is being published in the next few issues of the OIML Bulletin. Today s weighing machines are all equipped with electronics and software, and have necessarily become more complex over time. It is hard for consumers and “simple” citizens to fully grasp how the mass (weight) is determined directly – indeed, even measuring instrument experts encounter more and more problems in understanding advanced technical specifications. It was therefore a matter of particular concern to Manfred Kochsiek (former Vice-President of PTB and former CIML Acting President) to show the development of scales right through to today's hightech products. Mr. Kochsiek called on the expertise of Mr. Euler and Mr. Weisser, both of whom are competent experts in the field of (non-)automatic weighing instruments. As authors of this article they have done an excellent job in compiling this history of scales in a simple but very comprehensible way. The Authors will be presented in the October edition of the Bulletin, in which the next two parts of this series will be published.
 
 ![](../figures/fig-p019-01.png)
 
 The humans who had led an existence as hunting and gathering nomads until then eventually settled down. And with this significant jump in development, mankind began to measure for the first time, because people needed to determine the quantity of types of grains and calculate the size of plots of land, property, and surfaces. Measurements were also essential for the daily barter transactions.
 
-The origin of weighing scales How unimaginably vast is time and space. Our earth is at least three and a half billion years old. A grain of dust in the universe circling around the sun, along with the other planets that go to make up our solar system. And this sun in turn is only one of about fifty billion fixed stars which fill the Milky Way system.
+## The origin of weighing scales
+
+How unimaginably vast is time and space. Our earth is at least three and a half billion years old. A grain of dust in the universe circling around the sun, along with the other planets that go to make up our solar system. And this sun in turn is only one of about fifty billion fixed stars which fill the Milky Way system.
 
 Coconut, food or wooden sticks: simple but effective means to measure quantities and lengths Equal-armed balance Carrier Yoke employed by coolies
 
@@ -174,8 +174,6 @@ Coconut, food or wooden sticks: simple but effective means to measure quantities
 ![](../figures/fig-p020-03.png)
 
 ![](../figures/fig-p020-04.png)
-
-20 Part 2: Weights, scales and weighing through the ages The Roman steelyard The Roman steelyard with its sliding weight is a further development of the equal armed beam scale, around 500 B.C. It has been proven that the sliding weight beam scale had its origins in Egypt in about 1 400 BC. For the ancient Romans, this scale was an important basis for their trade empire. This is how sliding weight scales gradually became known as the “Roman scale” over the course of time. The various terms used here all refer to the same type of scale.
 
 Containers of similar size were initially employed for determining quantity, for example a hollowed-out coconut. And a wood stick or forearm helped to determine lengths, distances, surfaces, and goods. This simple but effective method only presupposes that two or more individuals accept the measure. And the ensuing measurements were nevertheless so beneficial that we in part still know and use them:
 
@@ -205,7 +203,7 @@ Both the Bible and the Koran insist on balance.
 
 Below are some examples of quotations indicating the importance of scales and units of measure:
 
-The platform scale and the equal armed beam scale (from 1669) Platform scales belong to the group of mechanical scales and operate on the principle of the equal armed beam scale. They are normally made for weighing ranges of up to 10 kg. During the weighing operation, the platform scale compares the mass of a known object, e.g. a commercial weight (standard weight) with that of goods weighed. The weight of the goods weighed matches that of the commercial weight when equilibrium is attained. On a platform scale, this is recognizable when the two tongues in the middle are aligned along the same line. The platform scale was invented in 1669.
+20 Part 2: Weights, scales and weighing through the ages The Roman steelyard The Roman steelyard with its sliding weight is a further development of the equal armed beam scale, around 500 B.C. It has been proven that the sliding weight beam scale had its origins in Egypt in about 1 400 BC. For the ancient Romans, this scale was an important basis for their trade empire. This is how sliding weight scales gradually became known as the “Roman scale” over the course of time. The various terms used here all refer to the same type of scale.
 
 Bible, Old Testament:
 
@@ -223,7 +221,9 @@ The invention of the Roman sliding weight scale of course had an immense signifi
 
 Remains of this scale or its rests have been found in all countries conquered by Rome. The scale still renders good service today, and the Roman steelyard scale is still the main scale used in Mediterranean countries.
 
-Market, mass and weight in the Middle Ages Mass and weight have been linked to the right to hold markets from time immemorial, as quoted by Pippin (744): “... that all towns shall apply, maintain in proper order and keep statutory markets and mass units”. In the cultural history of mankind, a market provides the opportunity to exchange goods in large settlements and The platform scale works on the principle of the equal armed beam scale
+## Market, mass and weight in the Middle Ages
+
+Mass and weight have been linked to the right to hold markets from time immemorial, as quoted by Pippin (744): “... that all towns shall apply, maintain in proper order and keep statutory markets and mass units”. In the cultural history of mankind, a market provides the opportunity to exchange goods in large settlements and The platform scale works on the principle of the equal armed beam scale
 
 ![](../figures/fig-p021-01.png)
 
@@ -233,7 +233,13 @@ Remark: Weights and weighing still determine the flow of money and goods today t
 
 Without scales it would also be impossible to maintain a properly functioning economy.
 
-The analogue signal and the equal armed beam scale Before we deal with the invention of the binary number system, let us again explain the term “analogue”. In the meantime, this term has become lost for most people, which is often noticeable in seminars. Simple explana - tions are not easy to obtain.
+## The platform scale and the equal armed beam scale (from 1669)
+
+Platform scales belong to the group of mechanical scales and operate on the principle of the equal armed beam scale. They are normally made for weighing ranges of up to 10 kg. During the weighing operation, the platform scale compares the mass of a known object, e.g. a commercial weight (standard weight) with that of goods weighed. The weight of the goods weighed matches that of the commercial weight when equilibrium is attained. On a platform scale, this is recognizable when the two tongues in the middle are aligned along the same line. The platform scale was invented in 1669.
+
+## The analogue signal and the equal armed beam scale
+
+Before we deal with the invention of the binary number system, let us again explain the term “analogue”. In the meantime, this term has become lost for most people, which is often noticeable in seminars. Simple explana - tions are not easy to obtain.
 
 Analogue (Greek) means proportionate, ratio, account. Freely translated, analogue means something like “similar”.
 

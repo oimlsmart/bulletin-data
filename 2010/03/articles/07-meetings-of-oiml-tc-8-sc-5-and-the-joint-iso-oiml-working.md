@@ -29,7 +29,7 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-TC/SC MEETING Meetings of OIML TC 8/SC 5 and the Joint ISO/OIML Working Group AFNOR, Paris 19–22 April 2010 MORAYO AWOSOLA, NMO OIML TC 8/SC 5 Secretariat
+OIML TC 8/SC 5 Secretariat
 
 The fourth meeting of the joint ISO/TC 30/SC 7, OIML/TC 8/SC 5 and CEN/TC 92 water meters standards working group was held at AFNOR, Paris on 19–22 April, 2010, courtesy of Fabrice Baron of AFNOR who welcomed the delegation to Paris.
 
@@ -37,13 +37,11 @@ A separate meeting of OIML TC 8/SC 5 under the UK NMO secretariat was also held 
 
 Although most of the intercontinental members of the joint ISO/OIML working group were unable to attend the meetings because of flights cancellation due to the recent eruptions from the Eyjafjallajökull volcano, the following members participated in the OIML TC 8/SC 5 meeting:
 
-The OIML meeting agreed that good progress had been made in the development of the drafts of Part 1 (Water meters intended for the metering of cold potable water and hot water - Part 1: Metrological and technical requirements) and Part 2 (Water meters intended for the metering of cold potable water and hot water - Part 2: Test methods of the harmonised standard.
-
-Resolutions
+## Resolutions
 
 Michael Reader-Harris, NEL UK (Convenor, joint ISO/OIML working group) David Michael BSI, (Secretary, joint ISO/OIML working group) Fabrice Baron (AFNOR, France) Willem Kool (BIML) Ian Holmes-Higgins (Elster, UK) Stephen Bruce (NMO, UK) Morayo Awosola (TC 8/SC 5 Secretariat, NMO) Marcel Schulze (CEN TC 92) Gilles Sauliere (France) Morel Emeric (France) Jürg Wyss (CEN TC 92) Schaller Martin (CH) The OIML meeting discussed the background to the 44th CIML resolution no.18 to withdraw OIML D 7 The evaluation of flow standards and facilities used for testing water meters. An investigative report from James Welsh (D 7 revision convenor) of Measurement Canada had recommended that OIML D 7 be withdrawn as it was deemed no longer relevant, outdated and containing information readily available on the internet. A vote from OIML TC 8/SC 5 supported this decision and the 44th CIML resolution no.18 (in October 2009, Kenya) formalised this decision. The OIML meeting agreed that further work was necessary to look into the possibility of either incorporating Parts 4 and 5 of the harmonised standard into the final OIML harmonised version or developing a new OIML Document based on Parts 4 and 5. Willem Kool, BIML Assistant Director, reported that he is replacing Samuel Just (who had left the BIML) in the joint ISO/OIML working group until a permanent replacement is found. He gave a brief report on the work at the BIML to revise the OIML Basic Publication ‘Directives for the Technical Work’, and the possible impact this may have on the work of the joint ISO/OIML working group in terms of a new OIML technical committee structure and the potential abolition of the OIML subcommittees (SCs) structure. The proposed change is not expected to affect the work of the joint ISO/OIML working group and a final decision on such changes is expected at the 45th CIML meeting in September 2010.
 
-ISO/OIML working group, recently left the working group to move on to other work and OIML TC 8/SC 5 would like to thank him for his contributions to the work and wish him the very best for the future.
+The OIML meeting agreed that good progress had been made in the development of the drafts of Part 1 (Water meters intended for the metering of cold potable water and hot water - Part 1: Metrological and technical requirements) and Part 2 (Water meters intended for the metering of cold potable water and hot water - Part 2: Test methods of the harmonised standard.
 
 (Water meters intended for the metering of cold potable water and hot water - Part 3: Test Report Format) the TC 8/SC 5 secretariat (UK) will work closely with Romania to develop and submit the second committee draft of part 3 to the joint ISO/OIML working group for comments and voting by November 2010, if possible along with parts 1 and 2.
 
@@ -54,6 +52,8 @@ by the joint ISO/OIML secretary and circulated by November 2010 to the OIML for 
 ## 2 In order to further speed up the development of part 3
 
 ## 3 Grabel van der Burg, a technical liaison with the joint
+
+ISO/OIML working group, recently left the working group to move on to other work and OIML TC 8/SC 5 would like to thank him for his contributions to the work and wish him the very best for the future.
 
 ## 4 ISO and the OIML will work closely together to
 
@@ -99,13 +99,9 @@ the certification system for prepackages;
 
 the revision of OIML R 87 on the quantity of product in prepackages;
 
-The revision of OIML R 87 The meeting discussed a number of issues to be considered in the revision of R 87 Quantity of product in prepackages:
-
-Definitions:
+## The revision of OIML R 87
 
 the revision of OIML R 79 on the labeling of prepackages; and cooperation with WELMEC WG 6 in drafting procedures for drained weight, etc. The certification system for prepackages In December 2009, the secretariat of TC 6 had circulated the collated comments on the first Committee Draft (1 CD) for an OIML Basic Publication International system for the certification of prepackages as complying with requirements for the quantity of product and associated labeling together with a draft for the 2 CD.
-
-Cooperation with WELMEC/WG 6:
 
 The meeting noted that some countries continue to oppose the further development of the certification system. However, all of these countries continue to contribute to the discussions, by sending written comments and/or participating in meetings.
 
@@ -118,6 +114,10 @@ In case the name of the registered packer does not appear on the prepackage, e.g
 It was considered that registration certificates should have a common layout, following a model to be included in an annex. The secretariat will draft wording for the registration certificate that will be published for public use, allowing for a code to be used to identify the packer, if necessary.
 
 All comments received on the 1 CD were considered during the meeting and changes to the draft 2 CD were made where considered necessary. The secretariat will circulate the final 2 CD to all members of TC 6 by 30 June 2010, with a request for vote and comment.
+
+The meeting discussed a number of issues to be considered in the revision of R 87 Quantity of product in prepackages:
+
+Definitions:
 
 The set of definitions in the current version of R 87 is based on the distinction between packing material TC/SC MEETING OIML TC 6 Prepackaged products Pretoria, South Africa 1–5 March 2010 WILLEM KOOL Assistant Director, BIML
 
@@ -141,7 +141,9 @@ Although OIML and Codex standards propagate the use of the average principle in 
 
 The secretariat of TC 6 will request further proposals for the revision of R 87 from TC members and, on the basis of those proposals, produce a First Committee Draft Revision (1 CD) to be circulated to TC members for comment only.
 
-The revision of OIML R 79 In December 2009, the secretariat had circulated a Third Working Document (3 WD) for the revision of OIML R 79 Labeling requirements for prepackaged products on the basis of comments received on the 2 WD. The secretariat had identified a number of controversial issues for discussion at the meeting:
+## The revision of OIML R 79
+
+In December 2009, the secretariat had circulated a Third Working Document (3 WD) for the revision of OIML R 79 Labeling requirements for prepackaged products on the basis of comments received on the 2 WD. The secretariat had identified a number of controversial issues for discussion at the meeting:
 
 Definitions:
 
@@ -175,6 +177,8 @@ The meeting agreed to re-instate the section on misleading practices in the draf
 
 On the basis of the discussions, the secretariat will prepare the next draft, which will be distributed as the 1 CD to the members of TC 6 for comment.
 
+Cooperation with WELMEC/WG 6:
+
 Procedures for drained weight, etc.
 
 WELMEC Guide 6.8 (Guidance for the verification of drained weight, drained washed weight and deglazed weight and extent of filling of rigid food containers) is under revision and WELMEC and the OIML agreed to cooperate in this work with the objective of reaching a consensus on procedures for determining the actual quantity of products in the scope of the WELMEC Guide. Such procedures are currently included in informative annexes to OIML R 87, but, in view of the intended certification system, it would be better to make the procedures normative.
@@ -187,6 +191,8 @@ It was noted that there are differences in the procedures between Codex, WELMEC 
 
 TC 6 will have to resolve whether to harmonize with either WELMEC or Codex or use the most simple of each.
 
-The future of OIML R 87 and OIML R 79 The meeting agreed that TC 6 should consider merging OIML R 87 and OIML R 79 into one publication dealing with the quantity of product in, and the labeling of prepackages, provided that the revised R 87 includes requirements for prepackages with variable nominal quantity, so that the scope of both publications would become the same.
+## The future of OIML R 87 and OIML R 79
+
+The meeting agreed that TC 6 should consider merging OIML R 87 and OIML R 79 into one publication dealing with the quantity of product in, and the labeling of prepackages, provided that the revised R 87 includes requirements for prepackages with variable nominal quantity, so that the scope of both publications would become the same.
 
 Next meeting The next meeting of TC 6 is scheduled to be held in Tokyo on 11–15 April 2011, at the kind invitation of Japan.

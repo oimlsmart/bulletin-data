@@ -70,8 +70,9 @@ articles:
 - seq: 4
   pubid: OIML Bulletin 2006-02-04
   slug: development-of-metrology-in-developing-economies-g-m-s-de
-  title: Development of metrology in developing economies - G.M.S de Silva
-  authors: []
+  title: Development of metrology in developing economies
+  authors:
+  - G.M.S de Silva
   lang: en
   section: null
   kind: article
@@ -276,7 +277,8 @@ articles:
   pubid: OIML Bulletin 2006-02-15
   slug: new-ciml-member-oiml-meetings-committee-drafts-received-by
   title: New CIML Member; OIML Meetings; Committee Drafts received by the BIML
-  authors: []
+  authors:
+  - Volume Xlvii • Number
   lang: en
   section: update
   kind: news
@@ -293,8 +295,9 @@ articles:
 - seq: 16
   pubid: OIML Bulletin 2006-02-16
   slug: uncertainty-in-type-approval-and-verification-h-morinaka
-  title: Uncertainty in type approval and verification - H. Morinaka
-  authors: []
+  title: Uncertainty in type approval and verification
+  authors:
+  - H. Morinaka
   lang: en
   section: null
   kind: article

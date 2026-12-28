@@ -38,6 +38,8 @@ Traditionally and until recent years in France, the control of measuring instrum
 
 J where applicable, conformity assessment of measuring instruments is performed in the framework of the quality assurance system (QAS) of the manufacturer, repairer or installer, approved by a designated body;
 
+J where not applicable or in cases where there is no approved QAS, verifications are performed, according to the case, by bodies designated by the Ministry of Industry or by bodies approved by the local authority representing the county in which the body is located;
+
 This English translation by the author is an abridged version of the French original, which is available as a PDF file on the OIML web site (www.oiml.org/2020). Due to space constraints,we regret we are unable to publish the French text. The presentation was given in English in Saint-Jean-de-Luz.
 
 ![](../figures/fig-p025-01.png)
@@ -56,8 +58,6 @@ J control of in service instruments (periodic verification in particular). In ad
 
 When the process of delegation of all these activities (called “first level activities”) is achieved, the essential activities of state officers will be:
 
-Surveillance of operators Set of activities implemented in order to check that operators respect their obligations and, in the case of operators having implemented a QAS, their commitments. These operators are of two main types: firstly designated bodies, agreed bodies, or French notified bodies, and secondly manufacturers, repairers or installers. “Designated body” means a body designated by the Ministry of Industry for certain activities of measuring The evolution of the metrological control of measuring instruments in France (The new professions in legal metrology) GÉRARD LAGAUTERIE Sous-direction de la Métrologie, France BIML Note:
-
 J surveillance of operators;
 
 J surveillance of instruments in service;
@@ -68,17 +68,15 @@ These activities are called “second level activities” because state officers
 
 This paper describes the new modalities of the state officers’ action in this context. Those are called the “new professions in legal metrology”. Synergies between these activities, factors for success and difficulties will be highlighted. Definitions The following definitions apply.
 
-Factors for success and difficulties to overcome New professions and competencies By no longer performing controls themselves, state officers will necessarily globally lose some competence. However, it is not a fundamental handicap if appropriate precautions are taken to maintain a level of competence sufficient for the new forms of surveillance. To that aim, as a first step, the new professions must be defined and may be classified as follows:
+Surveillance of operators Set of activities implemented in order to check that operators respect their obligations and, in the case of operators having implemented a QAS, their commitments. These operators are of two main types: firstly designated bodies, agreed bodies, or French notified bodies, and secondly manufacturers, repairers or installers. “Designated body” means a body designated by the Ministry of Industry for certain activities of measuring BIML Note:
 
-J where not applicable or in cases where there is no approved QAS, verifications are performed, according to the case, by bodies designated by the Ministry of Industry or by bodies approved by the local authority representing the county in which the body is located;
+seminar 2020 Repairers and installers Repairers and installers are also subject to an appropriate surveillance in order to check that they respect their obligations (see French text for more details).
 
 “Agreed body” means a body agreed by a local authority for certain activities of measuring instrument conformity assessment. These bodies have to demonstrate their competence and impartiality. “French notified body” means a body notified by the French Government for conformity assessment in application of a new approach Directive. Requirements for designated bodies are similar to those for notified bodies. Surveillance of instruments in service Set of activities implemented in order to check on the one hand that instruments in service are correctly maintained and verified and on the other hand, that they are suitable for use and correctly and legally used. Market surveillance For instruments intended for regulated usage, a set of activities implemented in order to:
 
 J check that instruments placed on the market and put into service have been subjected to appropriate conformity assessment procedures, conform to statutory requirements and are correctly marked, J undertake statutory corrective actions.
 
 For instruments not intended for regulated usage, a set of activities implemented in order to check that instruments put on the market are correctly marked.
-
-seminar 2020 Repairers and installers Repairers and installers are also subject to an appropriate surveillance in order to check that they respect their obligations (see French text for more details).
 
 Audit (definition according to ISO 9000: 2000) Systematic independent and documented process for obtaining audit evidence (facts, recordings) and evaluating it objectively to determine the extent to which audit criteria (requirements) are fulfilled.
 
@@ -88,7 +86,9 @@ In depth visits may be considered as small intermediate audits.
 
 seminar 2020 Unexpected visit (of surveillance) Unexpected visit of an operator, mainly intended to check the competence of staff in real situations, and to check that the staff fulfils the obligations and commitments of the operator in the presence or in the absence of the state officers as well.
 
-Global description of the situation The 2001 decree prescribes three categories of operators: J private bodies in charge of certification (designated or agreed);
+## Global description of the situation
+
+The 2001 decree prescribes three categories of operators: J private bodies in charge of certification (designated or agreed);
 
 J manufacturers, repairers or installers having a QAS approved by a designated body (Laboratoire national d’essais - LNE in particular); J manufacturers, repairers or installers having no approved QAS but having to request verification to a third party body.
 
@@ -122,13 +122,15 @@ The conclusions of each visit are recorded on a specific report. Unexpected surv
 
 The conclusions of each visit are recorded in a specific report. If appropriate, the information is passed to the designated body concerned.
 
-Surveillance of designated bodies in charge of certification (or French notified bodies) The surveillance of bodies designated by the Ministry of Industry is similar to that of agreed bodies, with the principal difference that the Sous-direction de la Métrologie (SDM), representing the central administration, plays the role of the pilot-DRIRE. The surveillance of the LNE is adapted taking into consideration the quasi-permanent relationship between the LNE and the SDM.
+## Surveillance of designated bodies in charge of certification (or French notified bodies)
 
-Surveillance of manufacturers, repairers and installers The surveillance of manufacturers corresponds to market surveillance (see later). The surveillance of repairers and installers is of the same nature, but in order to avoid ambiguity the expression “market surveillance” has been dedicated to placing on the market and putting into service of new (or considered as new) instruments, according to the meaning given to this concept by the Commission of the European Union. On the other hand, for questions of homogeneity and similarity, the same chapter applies to manufacturers as to repairers and installers.
+The surveillance of bodies designated by the Ministry of Industry is similar to that of agreed bodies, with the principal difference that the Sous-direction de la Métrologie (SDM), representing the central administration, plays the role of the pilot-DRIRE. The surveillance of the LNE is adapted taking into consideration the quasi-permanent relationship between the LNE and the SDM.
+
+## Surveillance of manufacturers, repairers and installers
 
 surveillance of manufacturers, repairers or installers) J officer in charge of instruction and follow-up of files, and corresponding judgments;
 
-J quality assessor;
+The surveillance of manufacturers corresponds to market surveillance (see later). The surveillance of repairers and installers is of the same nature, but in order to avoid ambiguity the expression “market surveillance” has been dedicated to placing on the market and putting into service of new (or considered as new) instruments, according to the meaning given to this concept by the Commission of the European Union. On the other hand, for questions of homogeneity and similarity, the same chapter applies to manufacturers as to repairers and installers.
 
 Moreover, the surveillance of manufacturers, repairers or installers may provide information on the behavior of these operators, but also on any of the bodies to which they delegate certification of instruments.
 
@@ -145,6 +147,10 @@ seminar 2020 J they have been subjected to the applicable metrological control; 
 Surveillance of instruments in service The surveillance of instruments in service consists essentially in verifying that:
 
 The surveillance of instruments in service could provide indication on certification bodies, for example have they correctly checked seals, proceeded correctly with stamping, filled in the metrological logbook, etc.
+
+J instruments in service are correctly maintained and controlled;
+
+J instruments are suitable for use and are correctly and legally used.
 
 This therefore includes surveillance of the users;
 
@@ -165,8 +171,6 @@ J at the same time as other activities;
 J after complaints.
 
 Modalities The surveillance of instruments in service consists in checking that:
-
-J instruments are suitable for use and are correctly and legally used.
 
 J instruments are in an apparent statutory state;
 
@@ -191,8 +195,6 @@ Occasional activities In addition to systematic aspects, market surveillance inv
 Occasional activities are often the only possible way to perform market surveillance for an instrument that has been subjected to CE (or CEE) control abroad. It consists in visiting locations at which instruments are imported and performing visual examination and tests that are easy to perform on site.
 
 Occasional activities necessitate specific credits in order to buy instruments sent to laboratories for fundamental tests to be performed. Reinforced surveillance Reinforced surveillance completes any form of systematic surveillance of: J operators;
-
-J instruments in service are correctly maintained and controlled;
 
 J instruments in service;
 
@@ -228,19 +230,23 @@ J operator intervening on several categories of instruments. Information obtaine
 
 seminar 2020 activity could provide information for other ones.
 
+Factors for success and difficulties to overcome New professions and competencies By no longer performing controls themselves, state officers will necessarily globally lose some competence. However, it is not a fundamental handicap if appropriate precautions are taken to maintain a level of competence sufficient for the new forms of surveillance. To that aim, as a first step, the new professions must be defined and may be classified as follows:
+
 ## 1 Control of bodies (classification partly applicable to
+
+J quality assessor;
 
 J technical assessor;
 
 J officer in charge of in depth visits;
 
-J officer in charge of checking the presence of statutory marking and other similar aspects; J officer in charge of more metrological investigation (tests, suitability for use, legal use of instruments, etc.).
-
-J officer in charge of checking the presence of statutory marking and other similar aspects; J officer in charge of further metrological investigation (conformity to type, etc.). As a second step the competencies necessary for each job must be analyzed as far as the following aspects are concerned:
-
 J officer in charge of unexpected surveillance visits.
 
 ## 2 Surveillance of instruments in service
+
+J officer in charge of checking the presence of statutory marking and other similar aspects; J officer in charge of more metrological investigation (tests, suitability for use, legal use of instruments, etc.).
+
+J officer in charge of checking the presence of statutory marking and other similar aspects; J officer in charge of further metrological investigation (conformity to type, etc.). As a second step the competencies necessary for each job must be analyzed as far as the following aspects are concerned:
 
 J general metrology and legal metrology;
 
@@ -251,8 +257,6 @@ J administrative law (European relations in particular) and juridical questions 
 seminar 2020 competencies for specialists, which results in appropriate training programs. Reflections on rules of qualification for state officers are in progress.
 
 In addition, it is also suggested that one way for maintaining competencies is to have state officers trained by certification bodies, by the LNE in particular. Sanctions Confidence in the new metrological control system implemented in France will require that the state implements appropriate surveillance, and that it rigorously applies the intended sanctions against contraveners. The DRIREs have received instructions in order to correctly perform the new forms of surveillance referred to above, to apply the appropriate administrative and penal sanctions and to make the results of their action known.
-
-In order to correctly apply the new implemented system and to face unanticipated situations, state officers must have an appropriate background of competencies. So it is necessary to take appropriate measures to acquire and maintain this competence by organizing suitable initial and ongoing training.
 
 For certification bodies, according to the offence committed, the administrative sanctions are:
 
@@ -271,5 +275,7 @@ Users that possess non-legal instruments, in particular those that do not submit
 ## Conclusion
 
 The DRIREs have been instructed on how to correctly perform the above operations. However, general instruction may not avoid state officers having to face situations that can not be foreseen.
+
+In order to correctly apply the new implemented system and to face unanticipated situations, state officers must have an appropriate background of competencies. So it is necessary to take appropriate measures to acquire and maintain this competence by organizing suitable initial and ongoing training.
 
 The delegation of certification activities to agreed or designated bodies must be done keeping the same level of metrological quality for measuring instruments. In the same way, the flexibility provided to operators intervening in the framework of their approved QAS shall be seriously controlled, first by bodies designated for this activity, but also by a state surveillance action. This necessitates maintaining an appropriate level of supervision of the system, even if this system relies on confidence in a first approach, and to have a set of efficient administrative and penal sanctions available. Sanctions must be applied rigorously and systematically whenever necessary. K

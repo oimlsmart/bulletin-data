@@ -30,19 +30,15 @@ source_pdf: oiml_bulletin_october_2001.pdf
 series_continuation: false
 ---
 
-- Le projet de reconnaissance a été initié par M.
+## Background
 
-Background The SECI Regional Road Transport Committee (RRTC) was created to implement the Memorandum of Understanding (MoU) on the Facilitation of International Road Transport of Goods in the SECI region, which was signed in Athens in 1999. The RRTC is composed of representatives of competent authorities of eleven SECI participating States. The Federal Republic of Yugoslavia, which has recently succeeded to most UNECE Transport Agreements and Conventions, has transmitted to the UNECE Secretariat a formal request to become a Party to the MoU.
+The SECI Regional Road Transport Committee (RRTC) was created to implement the Memorandum of Understanding (MoU) on the Facilitation of International Road Transport of Goods in the SECI region, which was signed in Athens in 1999. The RRTC is composed of representatives of competent authorities of eleven SECI participating States. The Federal Republic of Yugoslavia, which has recently succeeded to most UNECE Transport Agreements and Conventions, has transmitted to the UNECE Secretariat a formal request to become a Party to the MoU.
 
 Fourth Session The fourth session of the RRTC was co-chaired by Mrs. Ümit Armangil, Ministry of Transport, Turkey, and Mr. Martin Magold, UNECE. It was attended by delegates from Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, Hungary, the Former Yugoslav Republic of Macedonia, Romania and Turkey. A representative of the Federal Republic of Yugoslavia attended as an observer. Representatives of the USA (a SECI supporting State), the Black Sea Economic Cooperation (BSEC), the European Conference of Ministers of Transport (ECMT) and the OIML also attended the meeting.
 
 The Committee has now achieved concrete results in the following areas:
 
 - the identification of roads servicing international traffic (E-Roads) on which international transport lorries complying with the relevant regulations of the European Community on maximum dimensions and weights are allowed without requiring payment of charges for excess weights and dimensions. The objective is to provide transparency to the transport industry about payment of these charges;
-
-International Vehicle Weight Certificate At its third session, the RRTC had approved in principle a Protocol to the MoU introducing an International Vehicle Weight Certificate (IVWC). This is intended to avoid the current practice of weighing road transport vehicles at every border crossing when they are in transit across the region.
-
-ROAD TRANSPORT Southeast European Cooperative Initiative (SECI) Regional Road Transport Committee Istanbul (Turkey), 11–12 June 2001 IAN DUNMILL, BIML
 
 - the preparation of an International Vehicle Weight Certificate aimed at avoiding repetitive weighing of goods road vehicles at each border crossing point (see below). It is planned to include this certificate also into a new Annex 8 to the UNECE Convention on the Harmonization of Frontier Controls of Goods (1985);
 
@@ -56,21 +52,31 @@ ROAD TRANSPORT Southeast European Cooperative Initiative (SECI) Regional Road Tr
 
 - a review of visa facilitation procedures for professional drivers and promotion of best existing practices.
 
+## International Vehicle Weight Certificate
+
+At its third session, the RRTC had approved in principle a Protocol to the MoU introducing an International Vehicle Weight Certificate (IVWC). This is intended to avoid the current practice of weighing road transport vehicles at every border crossing when they are in transit across the region. Istanbul (Turkey), 11–12 June 2001 IAN DUNMILL, BIML
+
 The OIML had been invited to participate in the RRTC to provide independent expertise in the field of road transport vehicle weighing. Ian Dunmill (BIML) briefed the participants on the OIML and the relevant International Recommendations and Draft Recommendations for static and dynamic weighing , as well as providing technical input to the discussions. During this session, the IVWC was adopted in principle, and participants were invited to consult with competent national authorities on the introduction of the IVWC and in particular to identify, all legal, technical and administrative provisions and procedures that may be affected at the national level by the application of the IVWC. It is proposed to consider the results of these consultations at the next session in October 2001, at which stage the Protocol and its annexed IVWC will be formally adopted and will come into force three months later. K
 
 ![](../figures/fig-p035-01.png)
 
+## COMPTE RENDU EMLMF Réunion des 28–29 juin 2001
+
+NICOLE RENARD, Sous-Direction de la Métrologie, France
+
 La troisième réunion du Forum Euro-Méditerranéen de Métrologie Légale (EMLMF) s’est tenue les 28 et 29 juin 2001 à l’Hôtel Aquatis à Poitiers (France); entre temps, un séminaire avait eu lieu à Paris (voir ci-dessous). Ouverture Mme Annabi et M. Lagauterie souhaitent la bienvenue aux participants, qui se présentent et adoptent l’ordre du jour.
 
-Rapport sur le séminaire tenu à Paris les 30 novembre et 1er décembre 2000 M. Magaña et Mme Annabi expliquent que le but de ce séminaire, organisé par le Ministère Français de l’Industrie sous le patronage de l’OMC, de l’OIML et de l’ONUDI, était de montrer la cohérence et l’importance de la métrologie; le compte rendu sera disponible sur le site Internet de l’EMLMF et les actes seront publiés dans les langues d’intervention.
+## Rapport sur le séminaire tenu à Paris les 30 novembre et 1er décembre 2000
 
-État d’avancement des groupes de travail Les groupes de travail sont formés de personnes en provenance du nord et du sud de la Méditerranée. Les résumés suivants sont donnés:
+M. Magaña et Mme Annabi expliquent que le but de ce séminaire, organisé par le Ministère Français de l’Industrie sous le patronage de l’OMC, de l’OIML et de l’ONUDI, était de montrer la cohérence et l’importance de la métrologie; le compte rendu sera disponible sur le site Internet de l’EMLMF et les actes seront publiés dans les langues d’intervention.
+
+## État d’avancement des groupes de travail
+
+Les groupes de travail sont formés de personnes en provenance du nord et du sud de la Méditerranée. Les résumés suivants sont donnés:
 
 I) Formation (M. Wallerus)
 
 - Décision de fusionner le groupe Formation avec le groupe Assistance Technique
-
-- Décision de fusionner ce groupe avec le groupe Information Mutuelle.
 
 - Présentation du dernier projet de questionnaire, sur lequel il est demandé d’ajouter la langue utilisée pour la formation. La version corrigée ne sera pas rediscutée, et M. Wallerus l’enverra par e-mail aux membres du forum pour validation. Il sera disponible sur le site www.dam-germany.de.
 
@@ -79,6 +85,10 @@ I) Formation (M. Wallerus)
 - Il est prévu un séminaire régional sur la formation, en Tunisie, en octobre ou novembre 2001, mais le groupe Formation ne tiendra pas d’autres réunions.
 
 II) Reconnaissance des approbations de modèle (M. Yahyaoui)
+
+- Décision de fusionner ce groupe avec le groupe Information Mutuelle.
+
+- Le projet de reconnaissance a été initié par M.
 
 Lamoumri et repris par son successeur, M. Yahyaoui.
 
@@ -94,10 +104,8 @@ M. Magaña recommande une plus grande collaboration avec M. Birdseye et demande 
 
 - le questionnaire proposé par M. Magaña est validé, moyennant certaines observations mineures.
 
-Étude du projet de “Protocole d’accord”
+## Étude du projet de “Protocole d’accord”
 
 Le projet a été amendé en séance. Après modification par la Sous-Direction de la Métrologie, le texte français amendé sera envoyé aux participants pour être validé. Après validation, le protocole sera soumis à la signature des responsables de métrologie légale de tous les pays susceptibles d’être membres de l’EMLMF, avec pour but d’accomplir cette tâche avant la prochaine réunion.
 
 L’existence de l’EMLMF deviendra alors officielle après la signature du protocole d’accord, ce qui n’empêche pas que le Forum s’est réuni à trois reprises de manière informelle, comme l’a précisé Mme Annabi.
-
-COMPTE RENDU EMLMF Réunion des 28–29 juin 2001 NICOLE RENARD, Sous-Direction de la Métrologie, France

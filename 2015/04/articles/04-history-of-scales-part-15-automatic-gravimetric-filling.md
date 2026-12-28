@@ -352,61 +352,19 @@ series_continuation: true
 
 e v o l u ti o n s Net weighing instrument with flap gate feeding Net weighing instrument with dosing screw Net weighing instrument with belt feed Pneumatically controlled dosing flap gate for coarse and fine feed As G, but with an additional agitating device in the inlet Twin screw, designed as coarse and fine feed screw, propulsion via separate engines with end cap G A DS Free-flowing materials such as granulate, cereals, chemical fertilizer, salts, etc.
 
-e v o l u ti o n s Figure 1 Comparison of a gross weigher (without discharge device) with a net weigher (with discharge device)
+Scales have regulated the flow of money and goods for thousands of years. Without these measuring instruments, an orderly economic cycle could not exist today for trade and markets.
 
-![](../figures/fig-p012-01.png)
-
-e v o l u ti o n s Figure 2: Mass measurement and force measurement Mass measurement for mechanical beam balances Force measurement with the strain-gauge load cell as a bending beam LOAD CELL- Bending Beam Z6 Electromechanical scales Load/force transmission Load cell fastening Figure 3: Strain-gauge load cell as a flexible link Bizerba 4 strain gauges as a Wheatstone bridge in the unloaded state Analogue signal Digital signal Analogue-digital converter Figure 4: Schematic drawing of the deformation of the load cell metal body Tension of the strain gauge Compression of the strain gauge
-
-![](../figures/fig-p013-01.png)
-
-![](../figures/fig-p013-02.png)
-
-![](../figures/fig-p013-03.png)
-
-the past, today we almost exclusively find strain-gauge load cells.
-
-e v o l u ti o n s Fig. 8: Static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals (n), and the actual error on verification with regard to the relevant load
-
-![](../figures/fig-p017-01.png)
-
-e v o l u ti o n s Fig. 9: Verification plate: The rating plate (top) is attached to the mechanical part on the weighing instrument, whereas the large verification plate is for the evaluation unit. Both of them document that these parts form the weighing unit. Table 2: Maximum permissible deviation (MPD) of each fill MPD of each fill from the average Value of the mass of the fills, F of the fills for class X(1) (g) (as percentage of F or in grams) Initial verification In-service inspection F ≤ 50 7.2 % 9 % 50 &lt; F ≤ 100 3.6 g 4.5 g 100 &lt; F ≤ 200 3.6 % 4.5 % 200 &lt; F ≤ 300 7.2 g 9g 300 &lt; F ≤ 500 2.4 % 3 % 500 &lt; F ≤ 1 000 12 g 15 g 1 000 &lt; F ≤ 10 000 1.2 % 1.5 % 10 000 &lt; F ≤ 15 000 120 g 150 g 15 000 &lt; F 0.8 % 1 % Table copied from OIML R 61:2004
-
-![](../figures/fig-p018-01.png)
-
-e v o l u ti o n s Fig. 10: Maximum permissible preset value error (setting error) Preset value Minimum number of the fills, FP (kg) of test fills, n FP ≤ 1 kg 60 fills 1 kg &lt; FP ≤ 10 kg 30 fills 10 kg &lt; FP ≤ 25 kg 20 fills 25 kg &lt; FP 10 fills Table 3: Number of test fills Table copied from OIML R 61:2004
-
-![](../figures/fig-p019-01.png)
-
-e v o l u ti o n s A word from the Authors With this series, the objective of the Editorial team is to pass on their knowledge about scales and legal metrology to the next generation, which is still being taught and trained and which will in turn take on responsibilities in companies in the future. The Authors have therefore decided to donate their fees to vocational colleges. Figure 11: Left, top: Author Wolfgang Euler uses a mechanical gross weigher to bag loose products ready for delivery at manufacturer Fix-Waagen, Peter Steimel, Hennef/Sieg. Right, top: Palletizing bags. Below: Various loose products
-
-![](../figures/fig-p020-01.png)
-
-![](../figures/fig-p020-02.png)
-
-![](../figures/fig-p020-03.png)
-
-![](../figures/fig-p020-04.png)
-
-![](../figures/fig-p020-05.png)
-
-![](../figures/fig-p020-06.png)
-
-![](../figures/fig-p020-07.png)
+Measures of length and dry and liquid measures as well as scales are the oldest measuring instruments in the world. The origin of the weighing instrument – which is also a symbol of parity, truth and justice – dates back to the oldest cultures 10,000 years ago. Therefore, metrology has been the most important companion of human beings, so to say, since nomadic life was abandoned.
 
 Since then, markets and trade have formed the economic and cultural centre of human beings living together in communities. From the “Forum Romanum”
 
 of ancient Rome to today’s supermarkets and fresh produce markets worldwide, weights and weighing instruments have been indispensible components for the flow of money and goods. Age-old history-charged pieces of wisdom have been passed on to us from time immemorial. For example, there must be no injustice in the courts of law with regard to units of length, weight and dry and liquid measures, and only correct weighing instruments and weights are to be used. Another historical quote says that weights and measures should always be reliably complied with, so that the belongings of human beings are not in any way impaired.
-
-Scales have regulated the flow of money and goods for thousands of years. Without these measuring instruments, an orderly economic cycle could not exist today for trade and markets.
 
 “Mühle + Mischfutter” Issues No. 13, 15 and 19/2014 as well as the OIML Bulletin No. 4, Oct. 2014 already featured automatic totalizing weighing instruments in accordance with OIML R 107. These automatic hopper weighers serve to weigh different masses of a bulk product which depend on the product flow from weighing to weighing. Such bulk weighers are, for example, used as receiving weighers and/or shipping weighers for loose bulk products such as cereals, rice, soya, flour or concentrated feed (raw materials) for the loading and unloading of ships in harbors worldwide. HISTORY OF SCALES Part 15: Automatic
 
 Dosing facility Type Type of Bulk product, Bulk density bulk products e.g. (kg/m³) According to OIML R 61, automatic weighing instruments for the weighing of loose bulk products are also called automatic gravimetric filling instruments (AGFIs).
 
 AGFIs were developed to produce “identical preadjustable filling quantities” (e.g. 5 kg, 25 kg or 50 kg), whereby loose bulk products with target quantities of only a few grams (e.g. seeds, spices) up to 1000 kg and more are automatically weighed. Filling capacities in the packaging industry are between 60 and several thousand weighing operations per hour, depending on the filling quantity, the product and the type of weighing instrument. Following the invention of automatic net weighing instruments, the gross bag weigher was quickly developed which is based on the principle of the equal-arm beam balance. The advantage of this gross weigher is its considerably higher bagging capacity, as the required filling quantity – unlike in the case of the ratio weighing machine – was automatically achieved in one process step.
-
-Measures of length and dry and liquid measures as well as scales are the oldest measuring instruments in the world. The origin of the weighing instrument – which is also a symbol of parity, truth and justice – dates back to the oldest cultures 10,000 years ago. Therefore, metrology has been the most important companion of human beings, so to say, since nomadic life was abandoned.
 
 Friedrich Alois Quintenz (born 1774 in Gengenbach, died 1822 in Strasbourg) is deemed to be the inventor of the ratio weighing machine. In 1821 in Strasbourg, he applied for a patent for a portable platform weighing machine with a decimal transformation of speed, which soon became known throughout Germany as the ratio weighing machine. It largely superseded the equal-arm beam balance. The ratio weighing machine is thus the first fundamental new development after several thousand years of weighing instrument history. The ratio weighing machine principle is such that 1/10 of the load to be weighed is put in the weighing pan in the form of weights. In order to weigh a 1 kg load, one no longer needs a counterweight of 1000 g – as is the case with the equal-arm beam balance – but only a 100 g weight.
 
@@ -436,11 +394,25 @@ In accordance with the automatic mode of operation and the product flow, automat
 
 A Basic technical setup of AGFIs/BWs
 
-The world of strain-gauge load cells (force measurement). DMS Technology In the light of recent developments, “Weights, Scales and Weighing through the Ages” is, once again, dedicated to the topic of strain-gauge load cells (see OIML Bulletin, April 2013, pp. 17-23 The World of Load Cells).
+e v o l u ti o n s Figure 1 Comparison of a gross weigher (without discharge device) with a net weigher (with discharge device)
+
+![](../figures/fig-p012-01.png)
+
+## The world of strain-gauge load cells (force measurement). DMS Technology
+
+In the light of recent developments, “Weights, Scales and Weighing through the Ages” is, once again, dedicated to the topic of strain-gauge load cells (see OIML Bulletin, April 2013, pp. 17-23 The World of Load Cells).
 
 By way of introduction, here is a simple initial consideration: In the case of the mechanical beam balance, the weight of a known mass is the reference force. When measuring force with a strain-gauge load cell, the electrical change in the resistance, which is produced through the geometric change of a loaded metallic body, is the measure for the reference force. The “mass/force measurement” figures clearly show the difference between the two measuring processes.
 
 While in the “mass weighing”, the unknown weight is determined by the addition of weights until equilibrium is reached – or, expressed another way, in the case of Guidance on net weighing instruments (net weighers, weighing instruments with discharge device): such weighing instruments have, as a matter of principle, a higher bagging capacity, since the weighing instrument can begin at once the next weighing cycle as soon as the bulk product from the previous weighing has been emptied into the bag and while a new bag is being placed underneath the bagging hopper. This technique is, however, only recommendable for bulk products with good flowing properties and which do not stick to the bagging hopper (e.g. when filling cereals, sugar and pellets). In the case of gross weighers, the bagging capacity is considerably lower, since the balance can only begin with a new weighing cycle after the bag has been replaced. What is seemingly a disadvantage turns out to be an advantage when filling bulk products with poor flowing properties, since no material residues can form in the next bagging hopper as the bulk product to be weighed is conveyed directly into the package. This also minimizes the risk of contamination.
+
+e v o l u ti o n s Figure 2: Mass measurement and force measurement Mass measurement for mechanical beam balances Force measurement with the strain-gauge load cell as a bending beam LOAD CELL- Bending Beam Z6 Electromechanical scales Load/force transmission Load cell fastening Figure 3: Strain-gauge load cell as a flexible link Bizerba 4 strain gauges as a Wheatstone bridge in the unloaded state Analogue signal Digital signal Analogue-digital converter Figure 4: Schematic drawing of the deformation of the load cell metal body Tension of the strain gauge Compression of the strain gauge
+
+![](../figures/fig-p013-01.png)
+
+![](../figures/fig-p013-02.png)
+
+![](../figures/fig-p013-03.png)
 
 mechanical scales, the weight of a known mass is the reference force – in the case of the strain gauge load cell, weight is determined by the deformation of a piece of metal with ohmic resistors attached as a Wheatstone bridge (Sir Charles Wheatstone, 1802–1875, English scientist). As already explained in detail, force measurement is an analogue process, i.e. the deformation of the metal body also results in an analogue deformation of the ohmic resistor attached to the metal. The stronger the deformation, the stronger the measurement signal of the resistor to the weighing module. In the weighing module the A/D (analogue/digital) conversion then takes place.
 
@@ -458,9 +430,9 @@ Amplification A/D converter Analogue display Digital display Gross weigher (with
 
 Technical change in weighing technology Weighing technology, similar to the clock industry, has experienced a large and special structural change in the last few decades. Where lever systems for transformation, transmission and totalization did the work in e v o l u ti o n s Figure 5: Analogue/digital conversion Strain gauge Wheatstone bridge with
 
-It has to be noted, however, that apart from straingauge load cells, there are also other principles for measuring force, e.g. EMFC (electromagnetic force compensation load cells) and vibrating string technology.
+the past, today we almost exclusively find strain-gauge load cells.
 
-For this purpose, when the load is increased by adding/removing weights, the automatic weighing instrument (e.g. R 61) must comply with the maximum The measuring chain The strains to be measured with strain gauges are usually very small. As a result of this, the changes in resistance are also very low and cannot be measured in a direct way, for instance with an ohmmeter. It is thus necessary to integrate the strain gauge into a measuring chain, whereby an exact determination of the change in resistance of the strain gauge becomes possible.
+It has to be noted, however, that apart from straingauge load cells, there are also other principles for measuring force, e.g. EMFC (electromagnetic force compensation load cells) and vibrating string technology.
 
 The first link in the measuring chain is formed by the strain gauges themselves. They change the mechanical “strain” or the “compression” into an electric “change in resistance”.
 
@@ -476,7 +448,9 @@ The third link in the measuring chain is formed by the display. It transforms th
 
 amplifiers also contain analogue/digital conversion and thus allow both device types to be connected, either alternatively, or as shown in the example in Fig. 4. The above description of the measuring chain only roughly sketches the links which are absolutely necessary. In practice the measuring chain often has various extensions through additional components, such as selector switches, filters, peak value memory, limit switches, control output devices and others.
 
-OIML Recommendations (R) The OIML develops and publishes International Recommendations based on which many national metrology authorities issue, on demand and upon examination, OIML Certificates of Conformity.
+## OIML Recommendations (R)
+
+The OIML develops and publishes International Recommendations based on which many national metrology authorities issue, on demand and upon examination, OIML Certificates of Conformity.
 
 There are numerous OIML Recommendations, e.g.
 
@@ -484,11 +458,15 @@ for conveyor scales (R 50), for load cells (R 60), for automatic gravimetric fil
 
 OIML Certificates are not type approval certificates. However, they make it considerably easier to obtain national type approvals which are the pre-condition for the national verification of weighing instruments.
 
-National and international maximum permissible errors Verification – Static test with weights and dynamic test with static weighing in automatic mode with product/load (e.g. grain or flour, etc.) The testing of a weighing instrument submitted for verification includes testing for compliance with the constructional requirements, the verification regulation, and the type approval certificate. In addition, a variation test as well as a metrological test are carried out to check compliance with the maximum permissible errors on verification.
+## National and international maximum permissible errors
+
+Verification – Static test with weights and dynamic test with static weighing in automatic mode with product/load (e.g. grain or flour, etc.) The testing of a weighing instrument submitted for verification includes testing for compliance with the constructional requirements, the verification regulation, and the type approval certificate. In addition, a variation test as well as a metrological test are carried out to check compliance with the maximum permissible errors on verification.
 
 For the initial verification of automatic or nonautomatic weighing instruments, assumes that two tests are always carried out for verification:
 
 ## 1 Static test with weights in non-automatic mode
+
+For this purpose, when the load is increased by adding/removing weights, the automatic weighing instrument (e.g. R 61) must comply with the maximum The measuring chain The strains to be measured with strain gauges are usually very small. As a result of this, the changes in resistance are also very low and cannot be measured in a direct way, for instance with an ohmmeter. It is thus necessary to integrate the strain gauge into a measuring chain, whereby an exact determination of the change in resistance of the strain gauge becomes possible.
 
 e = verification scale interval/increment of the weighing instrument n = number of verification scale intervals of the weighing instrument Example:
 
@@ -497,6 +475,12 @@ Max. = 52 kg, verification scale interval:
 e = d = 0.02 kg Number of verification scale intervals n = (52 kg / 0.02 kg) = 2600 For Class III, the maximum permissible error on initial verification amounts to:
 
 from 0 to 500 e (0 to 10 kg), maximum permissible error ± 0.5 e = ± 0.01 kg from 500 e to 2000 e (10 kg to 40 kg), maximum permissible error ± 1.0 e = ± 0.02 kg from 2000 e to 2600 e (40 kg to 52 kg), maximum permissible error ± 1.5 e = ± 0.03 kg The maximum permissible errors in service are twice the maximum permissible errors at initial verification. Figure 8 (see next page) shows the static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals (n), and an example of the actual error on verification with regard to the relevant load. The static verification error curve was recorded at PBI Cambridge/UK on 19 October 1998 while testing a bagging weigher in order to obtain an OIML R 61 Certificate of Conformity from NMRO (then NWML), Teddington, UK.
+
+e v o l u ti o n s Fig. 8: Static maximum permissible errors on verification (W & M error limits) as a function of the number of verification scale intervals (n), and the actual error on verification with regard to the relevant load
+
+![](../figures/fig-p017-01.png)
+
+OIML R 61 – Automatic gravimetric filling instruments (AGFIs) In those countries where R 61 has already been adopted by the national governments, various accuracy classes X(x) are used for dynamic testing with a load in the case of AWIs/BW bagging weighers/automatic
 
 As a principle, only one accuracy class X(x) may be selected which is equal to or larger than the accuracy class Ref (x) mentioned and determined in the OIML Certificate.
 
@@ -508,9 +492,33 @@ Maximum permissible deviations according to R 61 Table 2 lists the maximum permi
 
 Initial verification maximum permissible errors on verification In-service maximum permissible errors in service Note that the maximum permissible errors in service no longer account for twice the maximum permissible error on verification.
 
-OIML R 61 – Automatic gravimetric filling instruments (AGFIs) In those countries where R 61 has already been adopted by the national governments, various accuracy classes X(x) are used for dynamic testing with a load in the case of AWIs/BW bagging weighers/automatic
-
 Maximum permissible preset value error (setting error) MPSE In the case of automatic weighing instruments which are equipped with a preset value setting device for the filling mass, the difference between the preset weight and the mean value of the weighing may not exceed 1/4 of the maximum permissible deviation of each weighing from the mean value for transactions (see Table 2 “Maximum permissible deviations according to R 61”). This also applies to initial verification and in service. Taking the various technical configurations of the AGFIs/bagging weighers, filling instruments as well as of the product to be filled and its (flowing) properties into account, it is now, according to R 61, possible to select and to determine smaller, medium and higher accuracy classes.
+
+e v o l u ti o n s Fig. 10: Maximum permissible preset value error (setting error) Preset value Minimum number of the fills, FP (kg) of test fills, n FP ≤ 1 kg 60 fills 1 kg &lt; FP ≤ 10 kg 30 fills 10 kg &lt; FP ≤ 25 kg 20 fills 25 kg &lt; FP 10 fills Table 3: Number of test fills Table copied from OIML R 61:2004
+
+![](../figures/fig-p019-01.png)
+
+e v o l u ti o n s A word from the Authors With this series, the objective of the Editorial team is to pass on their knowledge about scales and legal metrology to the next generation, which is still being taught and trained and which will in turn take on responsibilities in companies in the future. The Authors have therefore decided to donate their fees to vocational colleges. Figure 11: Left, top: Author Wolfgang Euler uses a mechanical gross weigher to bag loose products ready for delivery at manufacturer Fix-Waagen, Peter Steimel, Hennef/Sieg. Right, top: Palletizing bags. Below: Various loose products
+
+![](../figures/fig-p020-01.png)
+
+![](../figures/fig-p020-02.png)
+
+![](../figures/fig-p020-03.png)
+
+![](../figures/fig-p020-04.png)
+
+![](../figures/fig-p020-05.png)
+
+![](../figures/fig-p020-06.png)
+
+![](../figures/fig-p020-07.png)
+
+e v o l u ti o n s Fig. 9: Verification plate: The rating plate (top) is attached to the mechanical part on the weighing instrument, whereas the large verification plate is for the evaluation unit. Both of them document that these parts form the weighing unit. Table 2: Maximum permissible deviation (MPD) of each fill MPD of each fill from the average Value of the mass of the fills, F of the fills for class X(1) (g) (as percentage of F or in grams) Initial verification In-service inspection F ≤ 50 7.2 % 9 % 50 &lt; F ≤ 100 3.6 g 4.5 g 100 &lt; F ≤ 200 3.6 % 4.5 % 200 &lt; F ≤ 300 7.2 g 9g 300 &lt; F ≤ 500 2.4 % 3 % 500 &lt; F ≤ 1 000 12 g 15 g 1 000 &lt; F ≤ 10 000 1.2 % 1.5 % 10 000 &lt; F ≤ 15 000 120 g 150 g 15 000 &lt; F 0.8 % 1 % Table copied from OIML R 61:2004
+
+![](../figures/fig-p018-01.png)
+
+Taking the accuracy class X(x) into account, the setting error amounts to:
 
 Average – preset value ≤ 0.25 of the maximum permissible in-service deviation of each fill M from the average:
 
@@ -528,12 +536,10 @@ Previously, initial verification and in-service MPE values for AGFI (SWA) with p
 
 single weighing/bag from 5 kg to 50 kg:
 
-average of 10 weighing/bags from 5 kg to 50 kg:
-
 MPE ± 4 g per kg of filling weight;
+
+average of 10 weighing/bags from 5 kg to 50 kg:
 
 MPE ± 1.6 g per kg of filling weight.
 
 The maximum permissible errors in service are twice those at initial verification. - Summary of the test criteria 1 = Average mass of fill = S F/n (F = fill, n = number of fills tested) 2 = Maximum permissible preset value error (setting error), see R 61, 2.3.
-
-Taking the accuracy class X(x) into account, the setting error amounts to:

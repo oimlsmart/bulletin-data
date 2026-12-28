@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2011-04-04
 issue: 2011/04
 seq: 4
 title: 'Metrological traceability and uncertainty of measurement:'
-authors: []
+authors:
+- Elvira Buzac
+- Romanian Bureau of Legal Metrology
 lang: en
 section: technique
 kind: article

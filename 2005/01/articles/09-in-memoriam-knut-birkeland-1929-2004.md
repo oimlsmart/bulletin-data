@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2005-01-09
 issue: 2005/01
 seq: 9
 title: 'In memoriam: Knut Birkeland, 1929-2004'
-authors: []
+authors:
+- Volume Xlvi • Number
 lang: en
 section: update
 kind: news
@@ -321,11 +322,25 @@ Pavel Klenovsky´
 
 Pavel Klenovsky´
 
+## 32 Dreams about legal gas metering
+
+Jos G.M. van der Grinten K update
+
+Jos G.M. van der Grinten K informations
+
+## 37 OIML Certificate System: Certificates registered by the BIML, 2004.08 – 2004.10
+
+## 42 In memoriam: Knut Birkeland, 1929–2004
+
+## 42 En mémoire: Knut Birkeland, 1929–2004
+
 DECISIONS AND RESOLUTIONS OIML BULLETIN VOLUME XLVI • NUMBER 1 JANUARY 2005 K Contents
 
 ![](../figures/fig-p002-01.png)
 
 ![](../figures/fig-p002-02.png)
+
+## 44 Decisions and Resolutions: 12th International Conference
 
 39th CIML Meeting Development Council Meeting
 
@@ -341,6 +356,10 @@ DECISIONS AND RESOLUTIONS OIML BULLETIN VOLUME XLVI • NUMBER 1 JANUARY 2005 K 
 
 TWELFTH INTERNATIONAL OIML CONFERENCE, BERLIN:
 
+K Sommaire BULLETIN OIML VOLUME XLVI • NUMÉRO 1 JANVIER 2005
+
+![](../figures/fig-p003-01.png)
+
 ## 5 Surveillance métrologique des mesurages sur les réseaux publics de distribution
 
 Paul Dârvariu 12 Véhicule pour l’étalonnage dynamique d’un système de pesage en mouvement, à capteurs multiples Boudewijn Hoogvelt, Nol van Asseldonk, Ronald Henny, Hans van Loo et Gerben Visser K évolutions
@@ -348,6 +367,10 @@ Paul Dârvariu 12 Véhicule pour l’étalonnage dynamique d’un système de pe
 ## 23 Évaluation de conformité et métrologie: Quelle direction prendre?
 
 ## 32 Idées concernant le contrôle légal des compteurs de gaz
+
+## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.08 – 2004.10
+
+## 44 Décisions and Résolutions: 12ème Conférence Internationale
 
 39ème Réunion du CIML Réunion du Conseil de Développement
 
@@ -357,15 +380,11 @@ Paul Dârvariu 12 Véhicule pour l’étalonnage dynamique d’un système de pe
 
 ## 53 Distinctions OIML décernées à Berlin
 
-K Sommaire BULLETIN OIML VOLUME XLVI • NUMÉRO 1 JANVIER 2005
-
-![](../figures/fig-p003-01.png)
-
-K Editorial A period of transition Une période de transition I would like to thank all of you for your support in electing me as the next CIML President, and it is with great pride that I accept this new challenge. As well, I would like to take this opportunity to recognize the leadership provided by Manfred Kochsiek over the past year.
-
 ## 54 Lyon 2005: Communiqué
 
 ## 56 Nouveaux Membres; Réunions OIML; Projets de Comité reçus par le BIML
+
+K Editorial A period of transition Une période de transition I would like to thank all of you for your support in electing me as the next CIML President, and it is with great pride that I accept this new challenge. As well, I would like to take this opportunity to recognize the leadership provided by Manfred Kochsiek over the past year.
 
 One of the many benefits of being the President-elect is the transition period between the election in Berlin and the June 2005 CIML Meeting in Lyon when I will assume the duties of President. While I am already involved in the implementation of the Decisions and Resolutions of the 12th OIML Conference, this transition period will allow me the time to gain valuable insight and experience as I take on this new role.
 
@@ -385,13 +404,15 @@ Il ne faudrait surtout pas oublier le 50ème Anniversaire de l’OIML qui se tie
 
 ![](../figures/fig-p004-02.png)
 
-Foreword The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
+## Foreword
 
-Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
+The International Vocabulary of Terms in Legal Metrology defines metrological surveillance as a “control exercised in respect of the manufacture, import, installation, use, maintenance and repair of measuring instruments, performed in order to check that they are used correctly as regards the observance of metrology laws and regulations” [1]. On first reading this definition appears contradictory: how can one obtain information on the correct use of a measuring instrument by exercising controls over its manufacturer or importer? In fact though, the definition becomes clear when metrological surveillance is perceived as an overall activity performed after measuring instruments have been placed on the market, including both market surveillance and surveillance of instruments in service. There is a distinction between the two components: since the aim of market surveillance is to be sure that manufacturers and importers have only placed instruments on the market which meet legal requirements, in service surveillance is essentially targeted at the user, who is responsible for the suitability of the instrument to the process, its installation and maintenance, data acquisition, processing and use in transactions involving the public [2] [3].
 
 However, sometimes feedback to the manufacturer or importer is necessary, for instance when the measuring instrument is not suitable for its intended use (taking normal operating conditions into account).
 
 Despite the distinction between the two kinds of activities, there is a smooth passage from market surveillance to surveillance in service. Although the Measuring Instruments Directive 2004/22/EC (MID) [4] deals only with market surveillance, it does also contain some prescriptions that can be extended to in service surveillance. For instance, in all the four Annexes specific to instruments destined for public utilities measurements (MI-001, MI-002, MI-003 and MI-004), there is a requirement that obliges the distributor or the installer of a meter to determine the range of operating conditions (flow rate, temperature, pressure, current, etc.), “so that the meter is appropriate for the accurate measurement of consumption that is foreseen or foreseeable”.
+
+Market surveillance is performed in order to check that instruments intended for regulated use have been placed on the market and put into service on the basis of appropriate conformity assessment procedures and appropriate markings. For instruments not intended for regulated use, only the correctness of markings is checked. It is not the intention of this paper to go into market surveillance in depth, though in service surveillance of some instruments used in the field of public utilities will be detailed here. In this particular field, in service surveillance consists essentially in checking that:
 
 K The instrument was properly chosen according to:
 
@@ -415,13 +436,6 @@ K The instrument was subjected to legal metrological controls and is properly ma
 
 Free movement of measuring instruments in the global market will dramatically reduce the activities of legal metrology services in the stages before placing on the market and putting into use [4]. Generally speaking in those countries that import measuring instruments, the workload relating to type evaluations and initial verifications will substantially decrease. On the other hand the increase in utilities costs and new developments in measuring technologies (most of which are software-based) will lead to the temptation for the user to manipulate the instruments - or at least the measurement results. These factors create new responsibilities SURVEILLANCE Metrological surveillance in public utilities measurements PAUL DÂRVARIU Romanian Bureau of Legal Metrology (BRML)
 
-## Abstract
-
-The future of gas metering is determined by past, present and future developments in the areas of metrology, the economy and metering technology. For each of these areas, this paper will show current developments and also those that are likely to occur, or which users would like to see in the future. This overview will cover metrological, economical and technological aspects.
-Terminology related to measurement results can be divided into two categories representing available information and missing information, respectively. In the first catogory the reference value and deviation are found and the latter category includes everthing that leads to measurement uncertainty. Economically, the supply of natural gas will be metered on an energy basis. New miniaturized, fast responding and cheap gas composition measurements will contribute to this market demand.
-Not only the development of new metering principles and the improvement of existing principles are important, but also the measurement of flow profile, swirl, pulsations, acoustic noise, vibration and the thermodynamic properties of natural gases play a key role.
-In the future, research on flow meters, energy measurement, natural gas properties, disturbance testing and new metrological phenomena will remain interesting and challenging.
-
 This paper presents some possible implications of a legal metrology service within the scope of surveillance of measuring instruments used for certain public utilities such as water, gas and heat. The following examples attempt to demonstrate that although there is not necessarily any fraudulent intention in a commercial transaction and the manufacturer’s instructions are fully met, simply neglecting basic metrological principles can sometimes cause major conflicts between parties.
 
 ## 1 A balance that never closes
@@ -434,7 +448,9 @@ if all the apartments had been equipped with individual meters, the difference b
 
 Fig. 1 Water balance in a block of apartments Conclusions: In this case, the individual water meters cannot be used as custody transfer meters, but their measurement results can be used as inputs into a cost allocation system. From a metrological point of view, that approach has significant consequences: although these instruments are normal water meters, they should not be subjected to mandatory legal control, because of their particular use. Consequently, the meters could be checked as and when required on site using portable equipment. On the other hand, some national regulations have been proposed in order to recommend fair methods for water costs allocation.
 
-2 “Uncle Frost” and legal metrology Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
+## 2 “Uncle Frost” and legal metrology
+
+Facts: Many instruments from a large batch of a particular type of imported gas meters failed, only a few months after their putting into use. The failures ranged from measuring errors outside the permissible range to outright blocking of the mechanism.
 
 Actions and findings: 65 gas meters were sampled from the total batch of 37.500 installed meters. The sampled meters were uninstalled from the pipes and taken to the for legal metrology services, but since surveillance can only be partly performed within the scope of subsequent verifications, they must concentrate on other activities. The future of legal metrology will be characterized by a shift from a metrology system based on preventive measures to a rather repressive system, but supported by more advanced technical competence and by efficient cooperation with manufacturers, importers and installers [2] [5] [6] [7].
 
@@ -442,7 +458,9 @@ laboratory, where they were verified. The verification results (shown in Figure 
 
 Fig. 2 Verification results of a sample from a batch of gas meters Conclusions: From the point of view of ambient temperature and gas composition, the type of gas meter was not suitable. Since for security reasons the precise installation location cannot usually be changed, the only proposed measure was to ban the use of the whole batch of instruments.
 
-3 “Wet” breathing Facts: A large number of big heat meters installed in thermal substations failed very soon after their putting into use. In fact, their electronic circuits became damaged, although the instruments were apparently installed and used according to the manufacturer’s instructions.
+## 3 “Wet” breathing
+
+Facts: A large number of big heat meters installed in thermal substations failed very soon after their putting into use. In fact, their electronic circuits became damaged, although the instruments were apparently installed and used according to the manufacturer’s instructions.
 
 Actions and findings: Since drops of water were found inside the waterproof cases of the electronic circuits, three meters were subjected to complete climatic tests. Although all three instruments successfully passed the tests, poor waterproofing was still assumed to be the problem. Checking the working conditions, the inspectors found that the thermal substation operators usually pumped only cold water into the heating Meters with E&gt;mpe 37 % Blocked meters 2 % Higher pressure loss 6 % Meters with E&lt;mpe 55 %
 
@@ -456,8 +474,6 @@ Facts: The housing associations of 6 blocks of apartments fed from a thermal sub
 
 Actions and findings: The surveillance over five years of almost 6000 heat meters led to some interesting conclusions concerning the operating conditions inside the blocks’ basements. The first conclusion is that the poor conditions at the place of installation usually reduce the measurement accuracy and sometimes jeopardize the integrity of the meters. For example, the filling of the installations through the return pipe, the poor quality of the hot water as well as the negligence in repairing broken pipes, caused a build-up of solids in the flow meters, eventually blocking them. Generally speaking, the older buildings were not ready to “receive” heat-metering systems. Moreover, the working conditions in the basements (high levels of humidity and temperature, floods, rodents, insects, etc.) were not appropriate for the correct operation of such accurate instruments. All these negative factors increased the measurement uncertainties, making both the maintenance and metrological surveillance too laborious and expensive.
 
-Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
-
 The surveillance action finally established that although in both primary and secondary heating circuits there were similar metering solutions, the accuracy in the secondary circuit was substantially worse.
 
 A heat meter consists of a flow sensor (in principle, a hot water meter with a pulse generator), a pair of temperature sensors to measure the difference between temperatures at the inlet and the outlet of the energyconveying liquid and a calculator, which solves the equation:
@@ -469,8 +485,6 @@ In order to evaluate the measurement uncertainties in the above-mentioned heat d
 ![](../figures/fig-p008-03.png)
 
 ![](../figures/fig-p008-04.png)
-
-much poorer operating conditions and the 2-year regulated interval between two successive metrological verifications, one can estimate the average level of the systematic error given by “under-measurement” at – 1 %. Deposits of solids in meters can cause blockages during certain time periods, depending on the quality of the meter surveillance. In the case of common surveillance, considering the sometimes difficult access to locked or flooded basements, the value of (– 2 ± 1)% is a reasonable statistical average. These two additional sources are less effective in the primary circuits where the heat-conveying liquid is of high quality, the circuits are carefully monitored and breakdowns are more carefully dealt with.
 
 measurement uncertainties in that particular case, most of the conclusions could be extrapolated to the whole heat distribution system in Bucharest or even in the whole country.
 
@@ -494,6 +508,8 @@ K Ambient temperatures in the two installation places. Fig. 5 Comparison between
 
 ![](../figures/fig-p009-02.png)
 
+much poorer operating conditions and the 2-year regulated interval between two successive metrological verifications, one can estimate the average level of the systematic error given by “under-measurement” at – 1 %. Deposits of solids in meters can cause blockages during certain time periods, depending on the quality of the meter surveillance. In the case of common surveillance, considering the sometimes difficult access to locked or flooded basements, the value of (– 2 ± 1)% is a reasonable statistical average. These two additional sources are less effective in the primary circuits where the heat-conveying liquid is of high quality, the circuits are carefully monitored and breakdowns are more carefully dealt with.
+
 c) Calculator errors Operating conditions in the blocks’ basements (humidity, heat, floods, rodents, insects, etc.) are not normal operating conditions for accurate electronic instruments. These conditions cause additional errors to the calculators, especially those used for secondary circuits.
 
 d) Combined uncertainty in heat measurement Table 1 (see next page) shows the measurement uncertainties of similar heat meters installed in primary and secondary heating circuits. The results in the last row were obtained simply by using the equation of MPEs applicable to complete heat meters, according to the MID (requirement 3 in Annex MI-004) [4]. It clearly follows that the same heat meter has a much poorer accuracy when it is installed in the secondary circuit. Conclusions: Using similar heat meters in both primary and secondary heating circuits, a much larger uncertainty range in heat measurement in blocks of apartments is estimated. Since the most important uncertainty source is the temperature difference measurement, the simplest solution seems to be the improvement of installation and operating conditions for temperature sensors. Unfortunately, this action sometimes becomes impossible because of the age of certain buildings and many influence factors, which are usually unpredictable.
@@ -501,6 +517,8 @@ d) Combined uncertainty in heat measurement Table 1 (see next page) shows the me
 ## 5 Returning to the heat balance
 
 Facts: During the above-mentioned surveillance action, a bad energy balance in the warm water distribution was found, although no substantial warm water losses were Practice has demonstrated that many errors in temperature difference occur at the installation place in the secondary circuit. Both the different installation features of each temperature sensor and different operating conditions give rise to potential sources of errors. They consist in the difference in:
+
+Actions and findings: The accuracy of warm water metering was also monitored. Figure 3 shows the method used for metering warm water in Bucharest.
 
 The meter consists in a typical heat meter that measures both the volume of consumed water and the heat consumed to produce that volume of warm water.
 
@@ -542,10 +560,6 @@ To reduce the negative effects of overloading, the Directorate General Goods Tra
 As a part of the WIM-Hand project a multi-sensor WIM test site has been built at the A12/A50 highway near Arnhem in the East of The Netherlands. The choice of the multi-sensor approach and the design of the sensor array was based on [Gillespie, 1996], [Dolcemascolo, 1998], [Cebon, 1999], [WAVE, 2001] and others. The test site consists of sixteen rows of sensors, each row consisting of four Kistler Lineas Piezo Quartz sensors [Kunz, 1999]. The length of each of the Kistler sensors is 1.0 m, the spacing between each row of sensors is 1.5 m (see Figure 1). A full description of the design and installation of the test site can be found in [van Loo, 2001]. The system measures the wheel loads of all passing vehicles and stores the measured data from each sensor per vehicle in a database. Along with the measured data a number of video images of the vehicle are also stored.
 The measurement part of a WIM-system consists of the combination of the WIM-sensors and the surrounding pavement. As a result, a WIM-system can only be calibrated when the sensors are installed in the road pavement. The basic idea of a multiple sensor WIMsystem is that by taking sufficient samples of the WEIGHING IN MOTION Vehicle for dynamic calibration of a multiple sensor weigh-in-motion system BOUDEWIJN HOOGVELT, TNO Automotive NOL VAN ASSELDONK, Kalibra International RONALD HENNY, Road and Hydraulic Eng. Institute HANS VAN LOO, Road and Hydraulic Eng. Institute GERBEN VISSER, Kalibra International
 [Hutala, 1998]. However these vehicles are either based on outdated computer technology or not available for long periods of time in The Netherlands. That is why the possibilities were investigated to build a WIMcalibration vehicle in The Netherlands. The dynamic calibration of a WIM-system can be done in several ways: at low speed with standard trucks or at high speed with an instrumented vehicle. In the case of low speed calibration it is assumed that the dynamic part of the axle loads is negligible. Then the WIM-system can be calibrated to the axle loads that are measured when the vehicle is stationary. However, when the operational range of the WIM-system is tested at considerably higher speeds with such a standard truck, then the system is in effect not calibrated for this operational range. Since the speeds at the test site vary by around 80 km/h, high speed calibration is preferred.
-
-K technique
-
-K technique
 
 ## 2 Design of the vehicle
 
@@ -627,10 +641,6 @@ A more accurate time signal is generated by the GPS world clock (GPS-UTC). The a
 
 ### 6.1 Data processing
 
-## 7 Calibration
-
-### 7.1 Static calibration of the wheel load
-
 The data-acquisition system is based on the National Instruments PXI-1010 hardware and LABVIEW software. The signals of the two strain-gauge full bridge sets and the two accelerometers are recorded using the same sample frequency as used by the MSWIM system itself (8196 Hz). The time signal is derived from the GPS time generator.
 Before the actual calibration experiments the first axle is lifted from the ground and data is recorded, defining the zero. The measured data from the straingauge sensors during the calibration run is corrected in real-time for zero and for wheel inertia using the data from the accelerometers. The calibration measurement is controlled by a laptop computer in the cabin via a wireless link. After each run the calculated dynamic wheel load data is transferred to the MSWIM system, and the MSWIM data of each WIM sensor (time and load) is compared with the time history of the wheel load from the vehicle.
 Time stamping The wheel load data from the calibration vehicle and the MSWIM system are compared. A trigger point is needed for an accurate comparison of the data generated by two stand alone systems. Another option is to synchronize the time base of both data series.
@@ -642,10 +652,9 @@ The static wheel load from 15 to 75 kN is introduced by the steel blocs and/or b
 Several static experiments were carried out to check the stability of the system, with good results.
 Table 1 Static calibration factors of the strain gauges Location Gain [10-12 V/N] Left 9710.39 Right 9047.65
 
-### 7.2 Dynamic calibration of the wheel load
+## 7 Calibration
 
-measuring system The dynamic calibration of the wheel load measuring system was carried out on the same test bench as that used for the static calibration. With three nominal static wheel loads of 38, 50 and 60 kN a vertical sinusoidal sweep excitation is introduced by the hydraulic cylinders with an amplitude of 1.5 mm, and a frequency of 1.0 up to 13.5 Hz in 240 seconds. The left and right wheels were excited both in phase and anti phase. Of course the complete system, including the contribution from the accelerometers on the axle to correct for the inertia of the wheels, is taken into account during this dynamic calibration.
-same Time and Frequency Generator Datum ET6000 is used based on contact with six satellites [20]. It was decided that both WIM and vehicle data acquisition systems will use the same Datum ET6000 system.
+### 7.1 Static calibration of the wheel load
 
 measuring system The vehicle is placed in a leveled position with the wheels of the first axle (measuring axle) on two hydraulic cylinders (see Figures 11 and 12). A calibrated load cell between the wheels and the hydraulic cylinder is used to measure the actual wheel loads. Both wheels (left & right) of the first axle are located on a steel plateau. A ball-joint connection between the plateau and the load cell is used to exclude other loads then the wheel load ‘in-line’ with the load cell (see Figure 13). Figure 13 Hydraulic actuator, load cell and steel plate underneath the wheel set Figure 14 Gainfactor from strain gauge signal [V] to wheel load [N] W = Wheel T = Teflon S = Steel plate K = Load cell V = Displacement sensor P = Hydraulic cylinder A = Accelerometer on steel plate B = Ball-joint interface W A V K P T S B W
 ![](../figures/fig-p019-03.png)
@@ -662,13 +671,22 @@ An example of the corrected data of the load measuring system underneath the whe
 Figure 15 Right wheel, sinusoidal sinus sweep at 38 kN left and right wheel in phase Parameter Standard uncertainty [N] Sensitivity Uncertainty participation [N] Fi 3 / √12 1 0.87 Fd 3 / √12 1 0.87 δFd,dev,(right) 0.8 ⋅ 10-2 ⋅ F / √12 1 0.23 ⋅ 10-2 ⋅ F δFd,dev,(left) 0.9 ⋅ 10-2 ⋅ F / √12 1 0.26 ⋅ 10-2 ⋅ F δFd,unc 0.25 ⋅ 10-2 ⋅ F / 2 1 0.125 ⋅ 10-2 ⋅ F δFd,repro R ⋅ 10-2 ⋅ F / 2 1 0.5 ⋅ R ⋅ 10-2 ⋅ F δFd,drift (62.5 – (– 62.5)) / √12 1 36.1 δFd,temp NIHIL 1 0 Table 2 Uncertainty contribution of the elements at 38 kN
 ![](../figures/fig-p020-02.png)
 
-## 8 References
+### 7.2 Dynamic calibration of the wheel load
+
+measuring system The dynamic calibration of the wheel load measuring system was carried out on the same test bench as that used for the static calibration. With three nominal static wheel loads of 38, 50 and 60 kN a vertical sinusoidal sweep excitation is introduced by the hydraulic cylinders with an amplitude of 1.5 mm, and a frequency of 1.0 up to 13.5 Hz in 240 seconds. The left and right wheels were excited both in phase and anti phase. Of course the complete system, including the contribution from the accelerometers on the axle to correct for the inertia of the wheels, is taken into account during this dynamic calibration.
+same Time and Frequency Generator Datum ET6000 is used based on contact with six satellites [20]. It was decided that both WIM and vehicle data acquisition systems will use the same Datum ET6000 system.
 
 Rleft,38 = 2.05, and Rright,38 = 2.16 U38,left = 2.20 % U38,right = 2.34 % The maximum standard deviation from the sinus sweep test at the lowest and highest value for the wheel loads (25 and 75 kN) were not measured but estimated from the maximum uncertainty at each of the measured wheel loads on each side (see Figure 16).
 The calculation of the uncertainty was executed for all the frequency sweeps (phase and counter phase) and wheel loads of 38, 50 and 60 kN, at the left and right wheel (see Table 3) and for the wheel loads 25 and 75 kN (see Table 4).
 The uncertainty at all wheel loads between 25 kN and 75 kN is smaller then the requested 5 %. K Total uncertainty Total maximum uncertainty [%] 38 kN, left wheel 2.20 38 kN, right wheel 2.34 50 kN, left wheel 2.24 50 kN, right wheel 2.49 60 kN, left wheel 2.15 60 kN, right wheel 2.02 Table 3 Total maximum uncertainty at the three measured wheel loads 38, 50 and 60 kN, phase and counter phase, left and right Table 4 Total maximum estimated uncertainty at 25 and 75 kN, left and right Total uncertainty Total maximum uncertainty [%] 25 kN, left wheel 4.49 25 kN, right wheel 4.14 75 kN, left wheel 1.58 75 kN, right wheel 1.68 Figure 16 Standard deviation from the sinus sweep test, estimated at wheel loads 25 and 75 kN.
 ![](../figures/fig-p021-02.png)
 Evendinck, C van, ‘Meetsysteem ten behoeve van het WIM-Hand Kalibratievoertuig’; (In Dutch) TNO-rapport 03.OR.VD.042.1/RH; August 4, 2003
+
+## 8 References
+
+K technique
+
+K technique
 
 ## Abstract
 
@@ -679,8 +697,6 @@ In general, the paper will give up-to-date information on the developments outli
 Progress in metrology has always been largely driven by research and development of new solutions and technologies in relation to methods and instrumentation. In maintenance of measurement infrastructure, traceability of measurement results and related calibration of measuring instruments used play a crucial even if sometimes underestimated role: they provide a long-term information on metrological characteristics of instruments, enable their fitness for the given purpose to be assessed and to maintain various processes under control. Recently, due to globalization, internationally accepted uniformity in measurement and equipment calibration to globally accepted norms is gaining importance. By a rather broad definition of conformity assessment in ISO Guide 2:1996, calibration (and testing as well) was included among conformity assessment activities (CAA) and it is therefore essential for the metrology community to keep an eye on the development in this area. A couple of years ago, ISO CASCO launched a major project to cover all the CAAs by fullfledged ISO International Standards and thus to overcome the existing fragmentation in terms of various guides of an inferior status. The paper aims at providing up-to-date information on the status of work within this project from the viewpoint of metrology.
 
 ## 2 Conformity assessment and
-
-### 2.1 ISO/IEC 17000
 
 management systems Initially, it is important to highlight the relation between conformity assessment and management systems (sometimes wrongly reduced to quality management systems only). The whole conformity assessment hierarchy is schematically given in Figure 1. The basic principle here is that technical competence of various certification bodies which is most important for their correct performance should be assessed by (mostly national) accreditation bodies (NABs) - the process called accreditation. These certification bodies in turn CONFORMITY ASSESSMENT Conformity assessment and metrology: Where to go in the future?
 PAVEL KLENOVSKY´ CIML Member, Czech Republic
@@ -696,6 +712,22 @@ The representative of ILAC on the corresponding ISO CASCO working group WG 5 has
 There is another point to be made in this context. On the one hand, accreditors argue that due to the reason of impartiality accreditation bodies have to be set up as national monopolies and on the other hand accreditation of laboratories forms ca. 80 % of their capacity and represents a huge number of bodies (in Europe well over 10 000). At the same time calibration and testing are normal business activities, to a great deal outside any regulatory framework (as to calibration, 100 % outside). Firstly, under the circumstances, it is difficult to imagine a totally impartial attitude of accreditors towards any issues connected with (quality) management systems in laboratories. The opposition to a straightforward definition of conformity assessment without any technical reason, as described above, might serve as evidence of such an approach. Secondly, a sheer number of bodies, largely small and medium enterprises, find their access to the market being quite sensitive to quality-related issues through this highly monopolized arrangement - obviously something next to a new barrier to trade.
 J ISO/IEC 17020: Conformity assessment – General requirements for bodies performing certification of products J ISO/IEC 17021: Conformity assessment – General requirements for bodies providing assessment and certification for management systems J ISO/IEC 17024: Conformity assessment – General requirements for bodies operating certification of persons J ISO/IEC 17025:1999 General requirements for the competence of testing and calibration laboratories J ISO/IEC 17040: Conformity assessment – General requirements for peer assessment of conformity assessment bodies As decision-making should be present in CAAs it is important to formulate some rules for impartiality of CABs - the first attempt was made in 2003 through draft ISO PAS 17001. In the process of development of these standards it is crucial, on the part of ISO CASCO, to ensure, to a maximum extent, an impartial approach as potential vested interests (already present) of various parties involved could negatively influence the outcome. All the standards should also be properly inter-related and cross-referenced consistently using the terminology given by ISO/IEC 17000.
 From the view point of metrology, the most important ones are 17000, 17011, 17025 and 17040.
+
+### 2.1 ISO/IEC 17000
+
+This basic definition standard has eventually reached a final, FDIS, stage whereas a part of the controversy has been centered around the pivotal term “conformity assessment”. It has been argued from the beginning that a broad, flexible definition like “any activity concerned” in line with that given above is not consistent with any reasonable rules of procedure and with the generally accepted understanding of this term as outlined in Annex A (informative) “Principles of conformity assessment”, i.e. the three phases given above. As a result, calibration and testing should cease to formally be CAAs and the term “calibration” would not be mentioned among CAAs in the note attached to this term. The outcome has a comparatively large bearing on calibration (and testing) because it will set down the relationship of these activities to accreditation for a number of years to come, especially whether their management system will be subject to accreditation following their inclusion among CAAs or to certification stressing their
+The calibration part of their scope can be covered by accreditation against ISO/IEC 17025 but the rest of the activities should be covered by the ISO 9000 series of standards. This de facto implies operation of two quality systems in one body, independently audited and independently paid if the body needs to cover all the activities by a quality system. To overcome this problem the standard is structured as follows:
+J Management requirements (in fact quality management requirements from ISO 9001/9002:1994 + a requirement of impartiality);
+J Technical requirements (typical metrological requirements).
+In that way, the requirements of the ISO 9000:1994 series of standards form a sub-set of all the requirements of ISO 17025 and a full alignment can justifiably be claimed.
+However, just after the standard was implemented by labs the necessity arose to align it with the major revision of the ISO 9000 series of standards released in 2000 with a transition period by the end of 2003. That is why the responsible CASCO/WG 25 launched, at the end of 2001, a project of aligning ISO 17025 with ISO 9001:2000, ideally to finalize it by the end of the ISO 9000 transition period. It has to be pointed out here that the project could wait for a regular revision of ISO 17025 planned, according to the ISO rules, for 2004 (5 years after the publication of the current version) - the project was mainly accelerated by accreditors being afraid that the market of labs, so to speak, would be tapped by certifiers of QMS if the alignment was not achieved in time.
+First of all, it has to be pointed out here that both standards can be easily cross-referenced: ISO 9001 can stipulate that when the process of calibration or testing is present the requirements of ISO 17025 shall be fulfilled, ISO 17025 having been stripped to contain only the technical requirements. This is perfectly in line with the fact mentioned above that both activities are not real CAAs - only that accreditors will not make it happen at any cost.
+Just at the beginning the WG adopted the following principles for the alignment:
+J ISO/IEC 17025 is not a sector specific application standard of ISO 9001;
+J ISO/IEC 17025 should be a stand-alone standard;
+J ISO/IEC 17025 should not adopt the ISO 9001:2000 wording as it is;
+J The reference to ISO 9001 should not be lost in ISO/IEC 17025;
+J The changes in ISO/IEC 17025 should be as minimal as possible;
 
 ### 2.2 ISO PAS 17001
 
@@ -721,28 +753,6 @@ Conformity of the quality management system within which the laboratory operates
 WG 25 members tried to persuade the TC 176 (Mr.
 Chris Cox was present) that the second and third sentences be removed. Eventually, the third sentence was removed while TC 176 firmly stood on the inclusion of the second one: namely, it is in line with the current ISO/IEC rules for technical work as the alignment is not completely full (e.g. the process approach has not been addressed) - it is the unhappy result of the “minimal changes” approach (see above).
 and similar but less dismal results have been achieved repeatedly in the long-term. It is under the circumstances when accreditation is around for more than 10 years and no demand for any urgent corrective actions here seems to be imminent. The conclusion from here is that while accreditation is an acceptable way to formally take care of the technical competence of a huge number of bodies (on behalf of regulatory bodies) its technical added value is arguably rather doubtful, at least at present. The target day for publication of this standard is March 2005.
-
-This basic definition standard has eventually reached a final, FDIS, stage whereas a part of the controversy has been centered around the pivotal term “conformity assessment”. It has been argued from the beginning that a broad, flexible definition like “any activity concerned” in line with that given above is not consistent with any reasonable rules of procedure and with the generally accepted understanding of this term as outlined in Annex A (informative) “Principles of conformity assessment”, i.e. the three phases given above. As a result, calibration and testing should cease to formally be CAAs and the term “calibration” would not be mentioned among CAAs in the note attached to this term. The outcome has a comparatively large bearing on calibration (and testing) because it will set down the relationship of these activities to accreditation for a number of years to come, especially whether their management system will be subject to accreditation following their inclusion among CAAs or to certification stressing their
-The calibration part of their scope can be covered by accreditation against ISO/IEC 17025 but the rest of the activities should be covered by the ISO 9000 series of standards. This de facto implies operation of two quality systems in one body, independently audited and independently paid if the body needs to cover all the activities by a quality system. To overcome this problem the standard is structured as follows:
-J Management requirements (in fact quality management requirements from ISO 9001/9002:1994 + a requirement of impartiality);
-J Technical requirements (typical metrological requirements).
-In that way, the requirements of the ISO 9000:1994 series of standards form a sub-set of all the requirements of ISO 17025 and a full alignment can justifiably be claimed.
-However, just after the standard was implemented by labs the necessity arose to align it with the major revision of the ISO 9000 series of standards released in 2000 with a transition period by the end of 2003. That is why the responsible CASCO/WG 25 launched, at the end of 2001, a project of aligning ISO 17025 with ISO 9001:2000, ideally to finalize it by the end of the ISO 9000 transition period. It has to be pointed out here that the project could wait for a regular revision of ISO 17025 planned, according to the ISO rules, for 2004 (5 years after the publication of the current version) - the project was mainly accelerated by accreditors being afraid that the market of labs, so to speak, would be tapped by certifiers of QMS if the alignment was not achieved in time.
-First of all, it has to be pointed out here that both standards can be easily cross-referenced: ISO 9001 can stipulate that when the process of calibration or testing is present the requirements of ISO 17025 shall be fulfilled, ISO 17025 having been stripped to contain only the technical requirements. This is perfectly in line with the fact mentioned above that both activities are not real CAAs - only that accreditors will not make it happen at any cost.
-Just at the beginning the WG adopted the following principles for the alignment:
-J ISO/IEC 17025 is not a sector specific application standard of ISO 9001;
-J ISO/IEC 17025 should be a stand-alone standard;
-J ISO/IEC 17025 should not adopt the ISO 9001:2000 wording as it is;
-J The reference to ISO 9001 should not be lost in ISO/IEC 17025;
-J The changes in ISO/IEC 17025 should be as minimal as possible;
-
-## Conclusion
-
-At the end of this overview of the metrological, economical and technological aspects our dreams are summarized as below.
-As new insights in metrology become clearer to metrologists, developers and users of instruments, this will give an impulse to the improvement of instrumentation and the quality of products will improve. The introduction of the concept of available information (deviation, measured value) and missing information (uncertainty) helps people to find their way in the terminology that exists in metrology today.
-In a competitive liberalized market consumers will be more aware of value for money. As a result there will be a market demand for metering the energy of gas supplied. Also gas meter accuracy will attract more attention, certainly if energy prices increase.
-Technologically gas meters will be developed that are based on new techniques such as pulsations, vibrations and acoustic noise. Disturbance tests of flow profile and swirl generation can be performed with devices that can be installed in straight pipe lengths, thus avoiding the costs of full-scale tests with large diameter gas meters under high-pressure conditions. The thermodynamic properties of natural gases need to be known in a traceable way in order to improve metering accuracy. The research on gas metering and adjacent areas will certainly be very interesting for the future metering principles. Also energy meters will be developed.
-Instrumentation to measure gas composition will become much smaller in size, faster in response and cheaper. For prototype testing of new gas meters, standardized tests will be introduced.
 
 ### 2.4 ISO/IEC 17011
 
@@ -808,27 +818,12 @@ Pure testing labs confined to issuing a test report only and not involved in any
 Testing, test, testing laboratory (ISO Guide 2) in par. 13: “Testing is an action of carrying out one or more tests.” “Test - technical operation that consists of the determination of one or more characteristics of a given product, process or service according to a specified procedure.”
 “Testing lab - laboratory that performs tests.”
 
-Jos G.M. van der Grinten K update
+## Abstract
 
-## 37 OIML Certificate System: Certificates registered by the BIML, 2004.08 – 2004.10
-
-## 42 In memoriam: Knut Birkeland, 1929–2004
-
-## 44 Decisions and Resolutions: 12th International Conference
-
-Jos G.M. van der Grinten K informations
-
-## 37 Système de Certificats OIML: Certificats enregistrés par le BIML, 2004.08 – 2004.10
-
-## 42 En mémoire: Knut Birkeland, 1929–2004
-
-## 44 Décisions and Résolutions: 12ème Conférence Internationale
-
-## 32 Dreams about legal gas metering
-
-[1] OIML R 6 (1989): General provisions for gas volume meters, OIML, Paris, 1989.
-
-[2] OIML R 31 (1995): Diaphragm gas meters, OIML, Paris, 1995.
+The future of gas metering is determined by past, present and future developments in the areas of metrology, the economy and metering technology. For each of these areas, this paper will show current developments and also those that are likely to occur, or which users would like to see in the future. This overview will cover metrological, economical and technological aspects.
+Terminology related to measurement results can be divided into two categories representing available information and missing information, respectively. In the first catogory the reference value and deviation are found and the latter category includes everthing that leads to measurement uncertainty. Economically, the supply of natural gas will be metered on an energy basis. New miniaturized, fast responding and cheap gas composition measurements will contribute to this market demand.
+Not only the development of new metering principles and the improvement of existing principles are important, but also the measurement of flow profile, swirl, pulsations, acoustic noise, vibration and the thermodynamic properties of natural gases play a key role.
+In the future, research on flow meters, energy measurement, natural gas properties, disturbance testing and new metrological phenomena will remain interesting and challenging.
 
 ## Introduction
 
@@ -857,6 +852,20 @@ Consumers that are offered a free choice of gas supplier may become the owners o
 Sonar-based, clamp-on flow meter for gas and liquid applications, ISA Expo 2003 Technical Conference, October 2003, Houston, Texas, USA.
 Also for the speed of sound a standard is available [22]. However, traceability is still poorly documented despite the many computer programs that determine the viscosity and the isentropic coefficient, etc. from the gas composition, pressure and temperature. Especially, for differential pressure devices the accuracy of the measurement is dependent on the uncertainty of the calculated values of thermodynamic properties.
 
+[8] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP and OIML (1993): Guide to the expression of uncertainty in measurement (GUM), second edition, International Organization for Standardization, Geneva, 1995.
+
+## Conclusion
+
+At the end of this overview of the metrological, economical and technological aspects our dreams are summarized as below.
+As new insights in metrology become clearer to metrologists, developers and users of instruments, this will give an impulse to the improvement of instrumentation and the quality of products will improve. The introduction of the concept of available information (deviation, measured value) and missing information (uncertainty) helps people to find their way in the terminology that exists in metrology today.
+In a competitive liberalized market consumers will be more aware of value for money. As a result there will be a market demand for metering the energy of gas supplied. Also gas meter accuracy will attract more attention, certainly if energy prices increase.
+Technologically gas meters will be developed that are based on new techniques such as pulsations, vibrations and acoustic noise. Disturbance tests of flow profile and swirl generation can be performed with devices that can be installed in straight pipe lengths, thus avoiding the costs of full-scale tests with large diameter gas meters under high-pressure conditions. The thermodynamic properties of natural gases need to be known in a traceable way in order to improve metering accuracy. The research on gas metering and adjacent areas will certainly be very interesting for the future metering principles. Also energy meters will be developed.
+Instrumentation to measure gas composition will become much smaller in size, faster in response and cheaper. For prototype testing of new gas meters, standardized tests will be introduced.
+
+[1] OIML R 6 (1989): General provisions for gas volume meters, OIML, Paris, 1989.
+
+[2] OIML R 31 (1995): Diaphragm gas meters, OIML, Paris, 1995.
+
 ## References
 
 [3] OIML R 32 (1989): Rotary piston gas meters and turbine gas meters, OIML, Paris, 1989.
@@ -868,8 +877,6 @@ Also for the speed of sound a standard is available [22]. However, traceability 
 [6] OIML TC 8/SC 7 (2004): Measuring Systems for Gaseous Fuel, Third Committee Draft of a new Recommendation, Secretariat: Belgium and France.
 
 [7] BNM, CEM, CMI, DFM, IPQ, OFMET, PTB, SMIS, SMU, SP (2000): Metrology – in short, edited by Preben Howarth, DFM, Euromet project no. 595, Lyngby Denmark, first edition 2000.
-
-[8] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP and OIML (1993): Guide to the expression of uncertainty in measurement (GUM), second edition, International Organization for Standardization, Geneva, 1995.
 
 [9] BIPM, IEC, IFCC, ISO, IUPAC, IUPAP and OIML (1993): International Vocabulary of Basic and General Terms in Metrology, Vocabulaire International de Métrologie (VIM), bilingual edition, International Organization for Standardization, Geneva, 1993.
 

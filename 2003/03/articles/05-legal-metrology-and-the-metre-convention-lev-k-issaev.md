@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2003-03-05
 issue: 2003/03
 seq: 5
-title: Legal Metrology and the Metre Convention - Lev K. Issaev
-authors: []
+title: Legal Metrology and the Metre Convention
+authors:
+- Lev K. Issaev
 lang: en
 section: technique
 kind: article

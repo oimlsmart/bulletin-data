@@ -3,8 +3,8 @@ pubid: OIML Bulletin 2001-01-11
 issue: 2001/01
 seq: 11
 title: DEVELOPING COUNTRIES, PTB’s contribution to legal metrology in developing countries
-  - DR. EBERHARD SEILER
-authors: []
+authors:
+- Eberhard Seiler
 lang: en
 kind: article
 era: digital-pdf
@@ -28,12 +28,6 @@ figures:
 source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
-
-In cooperation with the PTB’s project partner in Thailand, a regional seminar on “The Importance of Legal Metrology and Opportunities of Regional Cooperation” was held in Chiang Mai, Thailand, on November 8–9, 1999. The seminar was attended by 46 participants from Cambodia, Lao PDR, Malaysia, Philippines, Thailand and Vietnam. Speakers from the BIML, the Asia Pacific Legal Metrology Forum (APLMF) and the PTB gave key information on:
-
-- the necessity for a verification system and its benefit to society, commerce and industry; and
-
-DEVELOPING COUNTRIES PTB’s contribution to legal metrology in developing countries DR.EBERHARD SEILER, Head of the Technical Cooperation Department, PTB, Germany
 
 ## 1 Introductory remarks
 
@@ -77,7 +71,11 @@ Bilateral projects exclusively intended to support relevant legal metrology are 
 
 Besides such bilateral projects, further activities are carried out for training (summarized in Table 2) and for other activities (Table 3). Since regional cooperation and the formation of regional markets is gaining in importance, the PTB has also started Technical Cooperation with regions. A cooperation with SADCMEL, the regional organization for legal metrology of the ten Southern African Development Community countries, has been established. Besides consultancy on regulations for prepacked goods, the newly established SADC Resource Center for Metrology Education has been supported by training trainers in the fields of mass, temperature and prepacked goods.
 
+In cooperation with the PTB’s project partner in Thailand, a regional seminar on “The Importance of Legal Metrology and Opportunities of Regional Cooperation” was held in Chiang Mai, Thailand, on November 8–9, 1999. The seminar was attended by 46 participants from Cambodia, Lao PDR, Malaysia, Philippines, Thailand and Vietnam. Speakers from the BIML, the Asia Pacific Legal Metrology Forum (APLMF) and the PTB gave key information on:
+
 - the global challenges to legal metrology;
+
+- the necessity for a verification system and its benefit to society, commerce and industry; and
 
 - actions that could be recommended for the development of a metrological infrastructure for consumer protection based on national and international requirements.
 

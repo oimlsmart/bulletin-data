@@ -30,8 +30,6 @@ source_pdf: oiml_bulletin_jan_2001.pdf
 series_continuation: false
 ---
 
-REPORT ILAC 2000 Technical Conference and Fourth General Assembly 30 October–4 November 2000, Washington D.C.
-
 The four-day ILAC 2000 Technical Conference for Testing and Laboratory Professionals was held in conjunction with the Fourth ILAC General Assembly.
 
 ## 1 Technical Conference
@@ -53,8 +51,6 @@ Session 6: Developing New Accreditation Systems This session provided examples a
 ## 2 ILAC Fourth General Assembly
 
 In her report to the General Assembly, Mrs. Belinda Collins (Chair) gave a summary of activities since the last GA and focused on key issues such as the incorporation of ILAC (likely in The Netherlands), the creation of a permanent secretariat, further strengthening of the cooperation with IAF, the ILAC MRA and admission of new Full and Associate Members.
-
-The General Assembly appointed Mr. Mike Pete (SANAS) as Chair and Mr. Daniel Pierre (COFRAC and EA) as Vice Chair of ILAC for 2000–2002.
 
 The event of major importance on the agenda was the ceremonial signing of the ILAC Multilateral Recognition Arrangement by the representatives of 35 calibration and/or testing laboratory accreditation bodies from 28 countries.
 
@@ -79,6 +75,8 @@ The OIML representative gave information on recent OIML events and activities of
 The General Assembly agreed that representatives of ILAC would participate at the annual tripartite meeting of the Convention du Mètre, of ILAC and of the OIML to be held at the BIML in February 2001.
 
 Representatives of regional bodies - APLAC, EA, IAAC and SADCA - also reported on their respective activities, recent developments and future plans.
+
+The General Assembly appointed Mr. Mike Pete (SANAS) as Chair and Mr. Daniel Pierre (COFRAC and EA) as Vice Chair of ILAC for 2000–2002.
 
 The next ILAC General Assembly will be held in Kyoto from 29 October to 2 November 2001. K
 

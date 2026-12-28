@@ -65,9 +65,9 @@ Not surprisingly, one finds that traffic safety is significantly improved when A
 
 ![](../figures/fig-p006-01.png)
 
-Figure 1: Entrance portal of the first ASC in Germany. The gantry houses the lane cameras for vehicle identification and the laser scanners for triggering.
-
 The ASC of interest here is a pilot system on a local highway with two lanes in each direction, where both lanes of one direction are subject to ASC over a total length of about 2.2 km (Fig.1). The highway lies just south of the city of Hannover in Northern Germany and is a route driven daily by 12 000 vehicles, among which many drivers are regular commuters. Being the first ASC in Germany, there has been intense press coverage. As a result, local drivers, and particularly the regular commuters, are well informed about whether the system is in operation or not. In addition, there is a large sign placed at the entrance to the controlled section notifying drivers of the ASC. This sign was installed when the ASC first came into operation and
+
+Figure 1: Entrance portal of the first ASC in Germany. The gantry houses the lane cameras for vehicle identification and the laser scanners for triggering.
 
 Table 1: Mean speeds and percentage of speeding drivers during the various phases of the project. Both results varied in line with measurement positions (see Fig. 2). Here the term "maximum" indicates that the values given refer to the position with highest mean speed and to the position with highest speeding rate.
 

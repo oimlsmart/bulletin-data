@@ -28,6 +28,12 @@ source_pdf: oiml_bulletin_jul_2007.pdf
 series_continuation: false
 ---
 
+LIAISONS UNIDO Meeting with the BIPM, ILAC and the OIML
+
+## 12 March 2007
+
+![](../figures/fig-p044-01.png)
+
 On the occasion of the annual JCDCMAS meeting held in Vienna in March 2007, Messrs. Alan Johnston, CIML President, Andrew Wallard, Director of the BIPM and Mike Peet, Immediate Past-Chair of ILAC, Liaisons of international Metrology and Accreditation Organizations to UNIDO, met with the UNIDO Director-General Mr. Kandeh Yumkella.
 
 Messrs. Pedro Espina, Executive Secretary of the Joint Committee of the Regional Metrology Organizations and the BIPM (JCRB) and Ian Dunmill, Assistant Director of the BIML, accompanied them.
@@ -47,9 +53,3 @@ The Delegation expressed its satisfaction with the cooperation between UNIDO and
 It expressed its appreciation to the Director-General for hosting the bilateral consultation meetings between UNIDO and the International Organizations as well as for taking the leadership in the activities of the Joint Committee on Coordination of Technical Assistance for Developing Countries in Metrology, Accreditation and Standardization (JCDCMAS).
 
 The representatives of the BIPM requested support from UNIDO in relation to their future involvement in the Committee on Technical Barriers to Trade of the World Trade Organization.
-
-LIAISONS UNIDO Meeting with the BIPM, ILAC and the OIML
-
-## 12 March 2007
-
-![](../figures/fig-p044-01.png)

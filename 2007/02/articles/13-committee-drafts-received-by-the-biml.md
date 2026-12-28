@@ -100,7 +100,9 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
-OIML Meeting 23–26 October 2007 - Shanghai, P.R. China 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members Ethiopia:
+## OIML Meeting
+
+23–26 October 2007 - Shanghai, P.R. China 42nd CIML Meeting and Associated Events The OIML is pleased to welcome the following new CIML Members Ethiopia:
 
 Mr. Wondwosen Fisseha Cameroon:
 
@@ -116,7 +118,7 @@ Procedure for calibration and verification of the main characteristics E 3 CD TC
 
 Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
 

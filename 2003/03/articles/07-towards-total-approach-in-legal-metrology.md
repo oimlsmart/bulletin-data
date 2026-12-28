@@ -154,7 +154,7 @@ About the means, with one exception, today we still only have the procedure to e
 
 We have also decided to add to the traditional scheme, type examination and product verification, the new features of the European Union as laid down in the new and global approach, and to complement this system which covers only the production and putting on the market, by the necessary ways and means to maintain measurement reliability in all stages of measurement activities. Unlike the classical system in which only one possibility of conformity assessment is offered, namely pattern approval and verification, the new system offers a modular solution at two phases of the life of measuring instruments.
 
-Firstly, the manufacturer has the choice of different modules in order to establish the conformity of its Towards total approach in legal metrology BRUNO VAUCHER, CIML MEMBER, DEPUTY DIRECTOR, METAS, SWITZERLAND
+Firstly, the manufacturer has the choice of different modules in order to establish the conformity of its
 
 ![](../figures/fig-p020-01.png)
 
@@ -200,7 +200,9 @@ Le code (ISO) indicatif de l'État Membre ayant délivré le certificat, avec le
 
 Les règles et conditions pour la demande, la délivrance et l’utilisation de Certificats OIML sont définies dans l’édition 2003 de la Publication P 1 Système de Certificats OIML pour les Instruments de Mesure. Les services nationaux de métrologie légale peuvent accepter les certificats sur une base volontaire; avec le développement entre Membres OIML d’un climat de confiance mutuelle et de reconnaissance des résultats d’essais, le Système simplifie les processus d’approbation de modèle pour les constructeurs et les autorités métrologiques par l’élimination des répétitions coûteuses dans les procédures de demande et d’essai. K Système de Certificats OIML:
 
-Certificats enregistrés 2003.02–2003.04 Pour des informations à jour: www.oiml.org OIML Certificate System:
+## Certificats enregistrés 2003.02–2003.04
+
+Pour des informations à jour: www.oiml.org OIML Certificate System:
 
 Certificates registered 2003.02–2003.04 For up to date information: www.oiml.org
 
@@ -300,7 +302,9 @@ The 13th Committee Meeting of COOMET (Euro-Asian Cooperation of National Metrolo
 
 The Meeting was organized by the restructured State Committee of Ukraine for Technical Regulation and Consumer Policy. 37 delegates from 10 (out of 13) member states participated: Belarus, Bulgaria, Cuba, Germany, DPR of Korea, Lithuania, Moldova, Russian Federation, Slovakia, Ukraine.
 
-Main discussion topics J Progress of the COOMET Working Program for 2002–2003 J First report on the new organizational structure (see Fig. 1) J Results of the:
+## Main discussion topics
+
+J Progress of the COOMET Working Program for 2002–2003 J First report on the new organizational structure (see Fig. 1) J Results of the:
 
 J TC 1 Joint Committee on Measurement Standards J TC 2 Legal Metrology (4th meeting) and J TC 1.1 General Metrology were held at the Republican Resort Center “Iy-Danyl” near Jalta, Ukraine from April 29 to 30, 2003.
 
@@ -310,7 +314,9 @@ J TC 1 Joint Committee on Measurement Standards J TC 2 Legal Metrology (4th meet
 
 - TC 4: Information and Training (Astafijeva, BY) J 10th JCRB and COOMET objectives J Implementation of the Meter Convention MRA J Financing of the Secretariat Report of the COOMET President The President, Dr. Zhagora, welcomed the participants, who briefly presented themselves. Delegates then reported on important progress achieved and/or changes made in the metrological infrastructures of the member states. Many of the joint discussion points concerned subjects such as market surveillance, accreditation, notification and certification, QM systems in accordance with ISO/IEC 9000 or 17025, the impact of the adoption of the Measuring Instruments Directive (MID) of the European Union, and extension of jurisdiction.
 
-RLMO REPORT 13th COOMET Meeting Jalta, Ukraine 29–30 April 2003 MANFRED KOCHSIEK Vice-President, PTB (Germany) Participants of the 13th COOMET Meeting, 29–30 of April, 2003, Jalta, Ukraine
+## RLMO REPORT 13th COOMET Meeting Jalta, Ukraine 29–30 April 2003
+
+MANFRED KOCHSIEK Vice-President, PTB (Germany) Participants of the 13th COOMET Meeting, 29–30 of April, 2003, Jalta, Ukraine
 
 ![](../figures/fig-p031-01.png)
 
@@ -324,7 +330,9 @@ A more detailed COOMET Development Program for 2003–2004 was approved. A paper
 
 ![](../figures/fig-p032-01.png)
 
-Meeting of TC 2: Legal metrology J The participants reported on the situation of legal metrology in their countries. At present, the efforts of meeting the requirements of ISO/IEC 17025 for test procedures are of decisive importance.
+## Meeting of TC 2: Legal metrology
+
+J The participants reported on the situation of legal metrology in their countries. At present, the efforts of meeting the requirements of ISO/IEC 17025 for test procedures are of decisive importance.
 
 J Nomination of the heads of the four Subcommittees of TC 2.
 
@@ -362,7 +370,9 @@ Consensus was also reached on amendments to standard sizes or units to be used f
 
 Consensus was reached on various amendments and it was agreed that the documents be recommended for adoption by the 13th SADCMEL meeting.
 
-13th SADCMEL meeting The meeting was attended by 37 people including members of the other structures, OIML, PTB, SADC secretariat and associate members. The following is a summary of the key agenda items.
+## 13th SADCMEL meeting
+
+The meeting was attended by 37 people including members of the other structures, OIML, PTB, SADC secretariat and associate members. The following is a summary of the key agenda items.
 
 Highlights from country reports were invited and it was encouraging to note that the provision of a legal metrology infrastructure in developing member countries is gaining momentum. Ian Dunmill gave an overview on current OIML activities and specific matters reported on included: RLMO NEWS SADC SQAM Meetings Livingstone, Zambia 7–11 April 2003 BRIAN BEARD Technical Advisor: Legal Metrology South African Bureau of Standards
 

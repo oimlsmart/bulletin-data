@@ -2,8 +2,10 @@
 pubid: OIML Bulletin 2022-02-06
 issue: 2022/02
 seq: 5
-title: E-vehicle charging - Dr Christian Mester and Dr Matthijs H.D. van der Wiel
-authors: []
+title: E-vehicle charging
+authors:
+- Christian Mester
+- Matthijs H.D. van der Wiel
 lang: en
 section: technique
 kind: article
@@ -28,6 +30,10 @@ source_pdf: oiml_bulletin_april_2022.pdf
 series_continuation: false
 ---
 
+Demand for electric cars has risen sharply in recent years. From a metrological point of view, a number of questions remain unanswered, such as how electricity meters in charging stations should be conformity assessed and with reference to which requirements. Various organisations, including OIML TC 12 Instruments for measuring electrical quantities, are active in this rapidly evolving domain of legal metrology. Switzerland DR MATTHIJS H.D. VAN DER WIEL Agentschap Telecom, Ministry of Economic Affairs and Climate Policy, The Netherlands 29 EVSE at a government office in Zwolle, The Netherlands. There is an increasing need for electric car charging infrastructures in many places worldwide. The OIML is playing a key role in ensuring trustworthy measurements of electrical energy transferred.
+
+![](../figures/fig-p030-01.png)
+
 ## Abstract
 
 ## 1 Introduction
@@ -35,12 +41,6 @@ series_continuation: false
 The market share of electric cars is growing at an ever faster rate. Electric vehicles (EVs) need charging stations to charge their batteries. The availability of public charging stations is one of the most important success factors for the acceptance of electric cars [1]. Consumers are used to the trustworthy measurement of volumes of petrol (gasoline) or diesel when they refuel their traditional car and so they expect the same level of trustworthiness from the measurement of electrical energy when they recharge their electric car.
 
 However, while legislation for petrol (gasoline) stations is well established, this is not yet the case for regulations for electric vehicle supply equipment (EVSE). To harmonise the approach and use knowledge available in different OIML Member States, OIML TC 12 received a mandate to work on this matter in 2016 and a subgroup was set up within Project Group p 1 working on a revision of R 46 Active electrical energy meters [2]. Given the enormously rapid pace at which the EV charging infrastructure is developing worldwide, an increasing number of individual economies is recognising an urgent need to develop national or regional metrology regulations for EV charging. To prevent initiatives from diverging, and to support international harmonisation of metrological requirements, an OIML publication on this topic will be needed very soon.
-
-Demand for electric cars has risen sharply in recent years. From a metrological point of view, a number of questions remain unanswered, such as how electricity meters in charging stations should be conformity assessed and with reference to which requirements. Various organisations, including OIML TC 12 Instruments for measuring electrical quantities, are active in this rapidly evolving domain of legal metrology.
-
-TRAFFIC E-vehicle charging DR CHRISTIAN MESTER Federal Institute of Metrology METAS, Switzerland DR MATTHIJS H.D. VAN DER WIEL Agentschap Telecom, Ministry of Economic Affairs and Climate Policy, The Netherlands 29 EVSE at a government office in Zwolle, The Netherlands. There is an increasing need for electric car charging infrastructures in many places worldwide. The OIML is playing a key role in ensuring trustworthy measurements of electrical energy transferred.
-
-![](../figures/fig-p030-01.png)
 
 ## 2 OIML Guide Electric vehicle
 
@@ -78,8 +78,6 @@ Standards on electrical power and energy transfer systems for electrically prope
 
 In 2014, the Directive 2014/94/EU on the deployment of alternative fuels infrastructure (AFID) [7] set out a framework of common measures in the EU. Its scope includes all alternative fuels with practical relevance, such as hydrogen, and it also covers means of transport other than road vehicles, e.g. ships. It does not cover metrology. The Directive required Member States to set up national policy frameworks to establish markets for alternative fuels and to ensure that recharging and refuelling stations are publicly available in sufficient number. Relevant to the design and operation of EVSE are restrictions on the types of connectors that are to be used for connecting vehicles to EVSE and requirements on the transparency in communicating the unit price prior to the start of a charging session. However, the implementation lacked “ambition, consistency and coherence” [8]. The lack of interoperable, easy-to-use recharging and refuelling infrastructure risked becoming a barrier to the uptake of low- and zero-emission road vehicles, vessels and stationary aircraft, which is fundamental to the European Green Deal, a major
 
-32 NordCharge consortia jointly prepared a provisional standard. Once EN 50470-4 is published, the provisional standard will become redundant. Since the common basis for both standards is the MID and the consortia are well represented in CENELEC TC 13, EN 50470-4 is expected to be very similar to the provisional standard. Should meters that are compliant with the provisional standard need to be modified to make them compliant with the future EN 50470-4, the modification will most likely be minimal.
-
 31 European policy aiming for the reduction of greenhouse gas emissions. Therefore, the European Commission proposes to replace the AFID by a regulation (AFIR) [8]. A Directive, on one hand, is addressed to Member States and is binding as to the results to be achieved only; the choice of form and methods is left to the Member States. A Regulation, on the other hand, is binding in its entirety and directly applicable in all Member States [9].
 
 ### 3.3 DKE
@@ -91,6 +89,8 @@ Seeing the need for a standard that can give presumption of conformity with lega
 In principle, IEC standards are transformed into CENELEC standards without modification. However, standards are commonly used as a means to show compliance with EU legislation such as the Measuring Instruments Directive (MID) [5]: If a product complies with a standard that is listed in the official journal of the EU, the manufacturer may presume compliance with the relevant EU legislation. Therefore, the relevant standards must be adapted to fulfil the requirements of the relevant regulation. In many cases, this means only that a European Annex ZZ is added. This annex establishes a link between the individual articles of the EU legislation and the clauses and subclauses of the standard. In some cases, however, a dedicated European standard has to be prepared. In the context of active electrical energy meters, the most relevant example is the EN 50470 series. At present, CENELEC TC 13 is preparing a new standard for DC active electrical energy meters, EN 50470-4; work started at the end of 2021. This standard is prepared in response to the European Commission’s mandate M/541 [6] and intended for giving presumption of conformity with the requirements of the MID.
 
 The decision of CENELEC TC 13 to start working on EN 50470-4 in response to the European Commission’s mandate M/541 was taken after the start of the LegalEVcharge project and the NordCharge activities explained below. Therefore, the LegalEVcharge and
+
+32 NordCharge consortia jointly prepared a provisional standard. Once EN 50470-4 is published, the provisional standard will become redundant. Since the common basis for both standards is the MID and the consortia are well represented in CENELEC TC 13, EN 50470-4 is expected to be very similar to the provisional standard. Should meters that are compliant with the provisional standard need to be modified to make them compliant with the future EN 50470-4, the modification will most likely be minimal.
 
 ### 3.5 EURAMET TCEM: LegalEVcharge
 
@@ -115,10 +115,6 @@ To exchange information on metrology regulations for EVSE between WELMEC members
 Free movement of goods is one of the four freedoms of the EU and its single market. In the context of legal metrology, two different mechanisms are relevant:
 
 harmonisation and mutual recognition. Harmonisation is achieved through common requirements, for example set out in a European Directive. Since all requirements across the Union are the same, goods can move freely. Mutual recognition (commonly referred to as the “Cassis de Dijon principle”), in turn, requires all Member States to accept goods lawfully marketed in another Member State and applies only in the absence of harmonisation. In this case, the requirements are not identical, but considered equivalent. A short list of legitimate public interest grounds for exceptions from the principle of mutual recognition is defined in Regulation (EU) 2019/515 [12].
-
-[12] Regulation (EU) 2019/515 of the European Parliament and of the Council of 19 March 2019 on the mutual recognition of goods lawfully marketed in another Member State and repealing Regulation (EC) No 764/2008, OJ L 91, 29.3.2019, p. 1–18
-
-[13] NIST Handbook 130 – Uniform Laws and Regulations in the Areas of Legal Metrology and Fuel Quality as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022)
 
 In the EU, metrology law is the responsibility of the individual Member States. However, the provisions for
 
@@ -154,8 +150,6 @@ In the context of the ever increasing urgency of the global energy transition, t
 
 [6] M/541: Commission implementing decision of 15.12.2015 on a standardisation request to the European Committee for Standardisation, to the European Committee for Electrotechnical Standardisation and to the European Telecommunicacertain measuring instruments are harmonised by the EU’s Measuring Instruments Directive (MID) [5].
 
-[14] NIST Handbook 44 – Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022) tions Standards Institute pursuant to Regulation (EU) No 1025/2012 of the European Parliament and of the Council as regards certain measuring instruments
-
 [7] Directive 2014/94/EU of the European Parliament and of the Council on the deployment of alternative fuels infrastructure, OJ L 307, 28.10.2014, p. 1–20
 
 [8] Proposal for a Regulation of the European Parliament and of the Council on the deployment of the alternative fuels infrastructure, and repealing Directive 2014/94/EU of the European Parliament and of the Council, COM(2021) 559, 14 July 2021
@@ -165,3 +159,9 @@ In the context of the ever increasing urgency of the global energy transition, t
 [10] VDE-AR-E 2418-3-100:2020-11 Electric mobility – Measuring systems for charging stations
 
 [11] LegalEVcharge: Practical legal metrology framework for electric vehicle charging stations, EURAMET TCEM project no 1539, www.metas.ch/legalevcharge
+
+[12] Regulation (EU) 2019/515 of the European Parliament and of the Council of 19 March 2019 on the mutual recognition of goods lawfully marketed in another Member State and repealing Regulation (EC) No 764/2008, OJ L 91, 29.3.2019, p. 1–18
+
+[13] NIST Handbook 130 – Uniform Laws and Regulations in the Areas of Legal Metrology and Fuel Quality as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022)
+
+[14] NIST Handbook 44 – Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices as adopted by the 106th National Conference on Weights and Measures 2021 (version 2022) tions Standards Institute pursuant to Regulation (EU) No 1025/2012 of the European Parliament and of the Council as regards certain measuring instruments

@@ -20,11 +20,7 @@ source_pdf: oiml_bulletin_apr_2008.pdf
 series_continuation: false
 ---
 
-OIML TC 5/SC 2 Software was established at the end of 1999 in application of the decision of the 34th CIML Meeting, held in Tunis. Its Secretariat is held jointly by Germany (PTB, represented by Ulrich Grottker) and the BIML (represented by Samuel Just). This Technical Subcommittee is responsible for the key task of drawing up the first OIML International Document related to software. It is composed of 20 P-Members and 14 O-Members (see table) and Liaisons such as CECIP or CECOD.
-
-OIML TC/SC MEETING OIML TC 5/SC 2 “Software”
-
-First meeting 13–14 December 2007 Berlin, Germany SAMUEL JUST TC 5/SC 2 Co-Secretariat/BIML Contact Person
+OIML TC 5/SC 2 Software was established at the end of 1999 in application of the decision of the 34th CIML Meeting, held in Tunis. Its Secretariat is held jointly by Germany (PTB, represented by Ulrich Grottker) and the BIML (represented by Samuel Just). This Technical Subcommittee is responsible for the key task of drawing up the first OIML International Document related to software. It is composed of 20 P-Members and 14 O-Members (see table) and Liaisons such as CECIP or CECOD. TC 5/SC 2 Co-Secretariat/BIML Contact Person
 
 P-Members:
 
@@ -36,15 +32,21 @@ This first meeting was kindly hosted by the PTB at its Berlin premises. 34 stake
 
 Before discussions started, the Secretariat reminded those present of the voting rules and proposed a time schedule for the next step of the project. The objective is to propose the document for approval at the next CIML Meeting/Conference in October 2008.
 
-Legally relevant The first issue discussed was related to the use and definition of the wording “legally relevant”. Participants concluded that even if this wording is not strictly “academic”, it is still the most appropriate because it does not have any metrological connotation. The definition agreed is therefore:
+## Legally relevant
+
+The first issue discussed was related to the use and definition of the wording “legally relevant”. Participants concluded that even if this wording is not strictly “academic”, it is still the most appropriate because it does not have any metrological connotation. The definition agreed is therefore:
 
 “Legally relevant: Software/hardware/data or part of the software/hardware/data of a measuring instrument which interferes with the accuracy of the measurement regulated by legal metrology or with the correct functioning of the measuring instrument.”
 
-Electronic sealing Another issue discussed during the meeting was the use of electronic sealing for measuring instruments.
+## Electronic sealing
+
+Another issue discussed during the meeting was the use of electronic sealing for measuring instruments.
 
 Basically, an audit trail (e.g. an event logger) can be considered as an electronic seal since it fulfils the same functions as a mechanical seal in that when a settable parameter of the measuring instrument is modified, the new value of this parameter is recorded in the audit trail in addition to the previous one. This serves to indicate when a metrological characteristic of the measuring instrument has been modified (such as a mechanical seal). Obviously, an electronic seal cannot be utilized in the same way as a mechanical seal, but it can be useful for specific applications (e.g. R 51:2006).
 
-Software identification The last important issue discussed during this meeting was software identification; the means of identification are well known and have been well accepted for a long time. But the way to indicate the software identification was actively discussed during the meeting and finally the following consensus was reached:
+## Software identification
+
+The last important issue discussed during this meeting was software identification; the means of identification are well known and have been well accepted for a long time. But the way to indicate the software identification was actively discussed during the meeting and finally the following consensus was reached:
 
 The software identification shall be displayed at the start up of the measuring instrument if the latter can be turned off and on again, or the software identification may be displayed on command during operation. An alternative solution was proposed during the meeting: the imprint of the software identification on the housing of the measuring instrument. This solution has to be considered under specific circumstances:
 

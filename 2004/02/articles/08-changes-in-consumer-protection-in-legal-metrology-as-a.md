@@ -105,8 +105,6 @@ seminar 2020 theless with a safe data transfer for the purpose of consumer prote
 
 With the introduction of new technologies, the mpes decrease for some kinds of measuring instruments. But improved accuracy does not always mean better consumer protection. We must realize that the price to be paid by the consumer also depends on the cost of the measurement. These costs can be very high for instruments of the utility companies because these instruments have to be re-assembled for re-verification. Since today’s electronic devices very often have a shorter lifetime with shorter validity of verification, it may be reasonable to define higher mpes in service for such devices which are very accurate when they are new. An optimization of the cost for the consumer might make it more reasonable to apply a factor higher than 2 between mpes for initial verification and those in service. In particular, this applies to measuring instruments with a small economic impact to the consumer. In the future the assessment procedure will change.
 
-The introduction of progressive intervals of validity of the verification period, starting with a short interval which is later extended, might contribute to an improved market surveillance of the manufacturer.
-
 As depicted in Figure 4, with series-produced instruments, it is standard procedure to carry out a type examination and a simplified examination of the final products, called initial verification. However, the manufacturing methods can have considerable influence on the individual measuring instruments, causing the latter to deviate from the type. These deviations cannot be recognized on initial verification. Therefore it may be reasonable to put the responsibility for this examination on the manufacturer on the basis of his quality system. This means that we do not apply the standard procedure but a quality system procedure with type approval. This quality system should be approved and under surveillance by an independent body. Sometimes this kind of examination is called manufacturer-verification or self-verification. However, there is still a limitation concerning the design stage. It is advisable that software-controlled instruments are not only tested when they have become a complete type or black box, but already at the design stage so that it is easier for the manufacturer to carry out modifications in time so that the instrument meets legal requirements. The quality system of the manufacturer should not cover only the manufacturing and the final product testing, but also the design stage. So one can see that Figure 2 Figure 3 Figure 4
 
 ![](../figures/fig-p022-01.png)
@@ -121,8 +119,6 @@ In order to achieve a testing and certification procedure with measuring instrum
 
 Figure 6 shows that by introducing ‘self-verification’ performed by the manufacturer or verification by another private certification body, there is a necessity for metrological surveillance by the government. We should distinguish between the surveillance of the manufacturer and the surveillance of the user of the measuring instrument. The ability of the manufacturer to put approved measuring instruments on the market has to be checked by market surveillance. The problem is that market surveillance can only apply when the instruments are already on the market. A modified verification is a possible tool for this task. With this ‘first verification’, the instruments can be checked on the basis of requirements which are valid at the time of the putting on the market. This procedure should guarantee that the manufacturer has met the requirements for all of his instruments.
 
-This procedure should mainly aim at the responsibility of the user.
-
 The surveillance of the user concerns the correct use of the measuring instrument and can be carried out by ‘re-verification’ or ‘inspection’. The requirements referring to this aim are not the same as at the time of Figure 5 Figure 6 Figure 7
 
 ![](../figures/fig-p023-01.png)
@@ -132,6 +128,8 @@ The surveillance of the user concerns the correct use of the measuring instrumen
 ![](../figures/fig-p023-03.png)
 
 24 seminar 2020
+
+This procedure should mainly aim at the responsibility of the user.
 
 ## Conclusion
 
@@ -144,5 +142,7 @@ This is important when the measurement results might be influenced by peripheral
 In summary, it may be noted that a preferably quantitative definition of consumer protection is necessary and that the maximum permissible errors in service should be reconsidered in this connection. Furthermore, the definition of a measurement result relevant to the price to pay is necessary so that the customer can check his bill on the basis of a correct measurement result. Legal metrology not only means trade with instruments; it also means trade with measuring results.
 
 The manufacturer has to develop the software in such a way that it may be tested. In addition, concerning modern measuring instruments, new conformity assessment procedures are required which make use of the manufacturer’s quality system.
+
+The introduction of progressive intervals of validity of the verification period, starting with a short interval which is later extended, might contribute to an improved market surveillance of the manufacturer.
 
 Concerning the surveillance of networked measuring systems, the Internet should be used by the verification authorities in order to check these measuring systems e.g. for download activities. As the quality of the measuring instruments is assessed by the manufacturer and/or by the certification body, also these bodies have to be monitored. In the future, the increasing privatization of the testing and certification bodies will become more and more a challenge for the legal metrology authorities. K putting on the market, but on using the instrument.

@@ -32,7 +32,14 @@ articles:
   pubid: OIML Bulletin 2016-03-02
   slug: portable-test-equipment-for-residential-utility-meters
   title: Portable test equipment for residential utility meters.
-  authors: []
+  authors:
+  - Young-Kag Ban
+  - Kepid Amstech
+  - Republic of Korea
+  - Young-Mun Kweon
+  - Young Dae Kim
+  - Metrology Industry Division
+  - Korea Testing
   lang: en
   section: null
   kind: article
@@ -197,7 +204,8 @@ articles:
   pubid: OIML Bulletin 2016-03-12
   slug: meeting-report-oiml-tc-12-instruments-for-measuring
   title: 'Meeting report: OIML TC 12 Instruments for measuring electrical quantities'
-  authors: []
+  authors:
+  - Phillip Mitchell
   lang: en
   section: update
   kind: news
@@ -247,7 +255,11 @@ articles:
   pubid: OIML Bulletin 2016-03-15
   slug: new-era-of-cooperation-for-the-global-weighing-industry
   title: New Era of Cooperation for the global Weighing Industry
-  authors: []
+  authors:
+  - Friedrich Trosse
+  - Cecip Secretary General
+  - Roland Nater
+  - Cecip International Cooperation Group President
   lang: en
   section: update
   kind: news

@@ -64,6 +64,8 @@ In all cases, the indication of the water content displayed by the moisture mete
 
 In the case of a moisture meter based on electrical capacitance:
 
+H (%) = f(εr , t, ...) Where H is the indication of water content, εr is the relative electrical permitivity of the grain sample, t is the temperature.
+
 In the case of a moisture meter using infrared absorbance:
 
 H (%) = f(∆φ, t, ...) where ∆φ is the variation of the flux (luminous).
@@ -86,41 +88,39 @@ Dans le cas d’un humidimètre capacitif:
 
 Dans le cas d’un humidimètre infrarouge:
 
-H (%) = f(∆φ, t, ...) avec ∆φ: la variation du flux lumineux INDIRECT MEASUREMENTS Moisture meters: A new certification approach Humidimètres: Une nouvelle approche dans la certification RÉGINE GAUCHER & ESTELLE SACCARDI LNE, France ENGLISH TRANSLATION ORIGINAL FRENCH TEXT
+H (%) = f(εr , t, ...) Avec H l’indication de titre en eau, εr la permittivité relative de l’échantillon de grain, t la température.
+
+H (%) = f(∆φ, t, ...) avec ∆φ: la variation du flux lumineux LNE, France ENGLISH TRANSLATION ORIGINAL FRENCH TEXT
 
 ### 1.2 The elaboration of the conversion curves
 
-a Exhaustivity of grain varieties In order to avoid multiplying the number of conversion curves, the method consists in using a single conversion curve per type as far as possible. For example, a curve for corn could be used for the determination of the water content in different varieties such as waxy maize, flint dent maize, or dent maize. For this, it is necessary to have as many varieties as possible for the elaboration of the conversion curve.
-
 The elaboration of these curves is done from a determination of the reference value of humidity according to standardized methods such as for example the practical reference method defined in International Standard ISO 712.
-
-L’élaboration de ces courbes de conversion s’effectue à partir d’une détermination de valeur de référence de l’humidité selon des méthodes normalisées telles que par exemple la méthode de référence pratique définie dans la Norme Internationale ISO 712.
-
-### 1.2 L’élaboration des courbes de conversion
 
 This method is applied to samples of grains with their natural humidity as shown in Fig. 1.
 
-Cette méthode est appliquée sur des échantillons de grains d’humidité naturelle (voir Fig. 1).
-
-Les échantillons qui servent à cette élaboration sont prélevés sur des récoltes en cours pour une espèce donnée à partir de différentes variétés de cette espèce et dans différentes régions.
-
 The samples which are used for this determination are collected from crops in the process of being harvested for a given type of grain, including different varieties of this type and emanating from different regions.
 
-Les conditions de prélèvement doivent en effet permettre de tenir compte de différents paramètres tels que ceux donnés en a, b, et c ci-dessous:
-
-a L’exhaustivité des variétés Afin d’éviter de multiplier le nombre de courbes de conversion, la méthode consiste dans la mesure du possible à se limiter à une courbe de conversion par espèce. Par exemple, une courbe de maïs qui pourra être utilisée pour la détermination de la teneur en eau des différentes variétés de maïs telles que maïs waxy, maïs corné denté, maïs denté. De ce fait on note l’importance de disposer du plus grand nombre possible de variétés pour l’élaboration de la courbe de conversion.
-
 The sampling process must take into account different parameters such as described in a, b, and c below:
+
+a Exhaustivity of grain varieties In order to avoid multiplying the number of conversion curves, the method consists in using a single conversion curve per type as far as possible. For example, a curve for corn could be used for the determination of the water content in different varieties such as waxy maize, flint dent maize, or dent maize. For this, it is necessary to have as many varieties as possible for the elaboration of the conversion curve.
 
 b Influence of geographical conditions Each region has different climatic conditions. In order to have as many different water contents as possible for Figure 1 Sample / Échantillon Sub-sample A / Sous échantillon A Sub-sample B / Sous échantillon B Moisture meter / Humidimètre Standardized reference method / Méthode de référence normalisée Href εr or / ou ∆φ Conversion
 
 ![](../figures/fig-p007-01.png)
 
+### 1.2 L’élaboration des courbes de conversion
+
+L’élaboration de ces courbes de conversion s’effectue à partir d’une détermination de valeur de référence de l’humidité selon des méthodes normalisées telles que par exemple la méthode de référence pratique définie dans la Norme Internationale ISO 712.
+
+Cette méthode est appliquée sur des échantillons de grains d’humidité naturelle (voir Fig. 1).
+
+Les échantillons qui servent à cette élaboration sont prélevés sur des récoltes en cours pour une espèce donnée à partir de différentes variétés de cette espèce et dans différentes régions.
+
+Les conditions de prélèvement doivent en effet permettre de tenir compte de différents paramètres tels que ceux donnés en a, b, et c ci-dessous:
+
+a L’exhaustivité des variétés Afin d’éviter de multiplier le nombre de courbes de conversion, la méthode consiste dans la mesure du possible à se limiter à une courbe de conversion par espèce. Par exemple, une courbe de maïs qui pourra être utilisée pour la détermination de la teneur en eau des différentes variétés de maïs telles que maïs waxy, maïs corné denté, maïs denté. De ce fait on note l’importance de disposer du plus grand nombre possible de variétés pour l’élaboration de la courbe de conversion.
+
 b L’influence des conditions géographiques Chaque région a ses spécificités climatiques, afin d’avoir un maximum de teneurs en eau différentes pour
-
-H (%) = f(εr , t, ...) Where H is the indication of water content, εr is the relative electrical permitivity of the grain sample, t is the temperature.
-
-H (%) = f(εr , t, ...) Avec H l’indication de titre en eau, εr la permittivité relative de l’échantillon de grain, t la température.
 
 the elaboration of the conversion curves, it is necessary to take samples in the various different regions.
 
@@ -184,15 +184,13 @@ Cette étude montre que les travaux d’évolution des exigences relatives aux h
 
 Commentaires de J.F. Magaña (BIML) Cet article sur les humidimètres montre la difficulté rencontrée avec tous les instruments fournissant des mesures indirectes, à savoir de mesurer une grandeur et de calculer une autre grandeur plus ou moins en corrélation avec la première. Parmi d’autres, il existe également les exemples suivants de mesures indirectes:
 
-J les réfractomètres, qui mesurent l’indice de réfraction des solutions sucrées et indiquent la teneur en sucre (qui est ensuite convertie en un pourcentage d’alcool probable dans les vins), J les saccharimètres polarimétriques, qui mesurent la rotation du plan de polarisation dans une solution sucrée et déterminent la teneur en saccharose dans la solution, J les éthylomètres, qui mesurent la concentration de certains radicaux de l’air expiré et affichent la concentration d’éthanol de l’air expiré (dans certains pays, ces éthylomètres la convertissent en concentration d’alcool dans le sang), Comments by J.F. Magaña (BIML) This article on moisture meters shows the difficulty raised by all instruments which provide indirect measurements, i.e. instruments which measure a quantity and then calculate another quantity which is more or less correlated with the first one.
-
 Other examples of such indirect measurements, among others, are:
+
+J les réfractomètres, qui mesurent l’indice de réfraction des solutions sucrées et indiquent la teneur en sucre (qui est ensuite convertie en un pourcentage d’alcool probable dans les vins), J les saccharimètres polarimétriques, qui mesurent la rotation du plan de polarisation dans une solution sucrée et déterminent la teneur en saccharose dans la solution, J les éthylomètres, qui mesurent la concentration de certains radicaux de l’air expiré et affichent la concentration d’éthanol de l’air expiré (dans certains pays, ces éthylomètres la convertissent en concentration d’alcool dans le sang), Comments by J.F. Magaña (BIML) This article on moisture meters shows the difficulty raised by all instruments which provide indirect measurements, i.e. instruments which measure a quantity and then calculate another quantity which is more or less correlated with the first one.
 
 J refractometers, which measure the refractive index of sugar solutions and give the sugar content (which is then converted into a probable alcohol percentage in wine), J polarimetric saccharimeters, which measure the rotation of the polarization plane in a sugar solution and determine the saccharose content in the solution, J breath analyzers, which measure the concentration of certain radicals in the breath and display the concentration of ethanol in the breath (in some countries, these breath analyzers convert this into concentration of alcohol in the blood), Figure 3 Sample / Échantillon Sample / Échantillon Transfer moisture meter / Humidimètre étalon Moisture meter under test / Humidimètre terrain Sub-sample A / Sous échantillon A Sub-sample B / Sous échantillon B Moisture meter / Humidimètre Standardized reference method / Méthode de référence normalisée Href Htrue / Hvraie Hread / Hlue No / Non OK Correlation examination, on criteria to be defined Examen de correlation sur critères à définir εr or / ou ∆φ New determination / Nouvelle détermination
 
 ![](../figures/fig-p010-01.png)
-
-J les instruments mesurant la vitesse des véhicules et le temps écoulé entre deux véhicules et ainsi évaluant la distance entre les véhicules, J les compteurs d’énergie thermique, qui mesurent le débit et la température d’un fluide et affichent la perte d’enthalpie dans un circuit à condition que le liquide soit de l’eau pure.
 
 Of course any measurement in any field of metrology is indirect. But in the cases mentioned here, a property of a product is evaluated by measuring another property (humidity from capacitance, etc.). This may be difficult with natural products, which are very variable.
 
@@ -201,6 +199,8 @@ Legal metrology must be very careful with such indirect measurements. When the c
 Without adequate precautions being taken, indirect measuring instruments cannot stay within the prescribed error limits, or alternatively the regulators will have to set unacceptably large maximum permissible errors. The measurement results given by such instruments may be criticized and questioned, and such doubts could then be extended to the whole legal metrology field. Legal metrology authorities must continuously make sure that comparisons between indirect measurements by type approved instruments, and direct measurements obtained by reference methods, show the acceptability of the indirect measurements. Only two alternatives are acceptable in legal metrology: J either the indirect measurement is not significantly affected by influence factors (compared with the maximum permissible error), and this has to be well demonstrated, J or the influence factors may have important consequences, in which case they must be taken into account in the use of the instrument.
 
 A set of error curves for the instrument, depending on the values of the influence factors as proposed in this article, is one solution. One can note that this is done with turbines for liquid measurement. When these turbines are approved for a wide range of viscosities, they have different error curves for different viscosity ranges. The pulse value of the turbine or the correction curve has to be adjusted to the nature of the liquid, or the instrument has to detect the viscosity range and use the appropriate curve.
+
+J les instruments mesurant la vitesse des véhicules et le temps écoulé entre deux véhicules et ainsi évaluant la distance entre les véhicules, J les compteurs d’énergie thermique, qui mesurent le débit et la température d’un fluide et affichent la perte d’enthalpie dans un circuit à condition que le liquide soit de l’eau pure.
 
 Évidemment, tout mesurage dans tout domaine de la métrologie est indirect. Mais dans les cas mentionnés ici, une propriété d’un produit est évaluée par le mesurage d’une autre propriété (humidité à partir de la capacitance, etc.). Cela peut s’avérer très délicat avec les produits naturels qui sont très variables.
 

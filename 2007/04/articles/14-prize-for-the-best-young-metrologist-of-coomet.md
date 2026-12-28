@@ -41,10 +41,6 @@ This work is the result of cooperation with the Federal Institute for Materials 
 
 The second prize went to the Ural Research Institute of Metrology (UNIIM) in Ekaterinburg and the third prize to the Host Institute. A special prize from the PTB for the best English lecture was given to Mrs. A. Skutina, also from UNIIM, Russia.
 
-The prize money was donated by internationally active measuring instrument manufacturers (GilbarcoMarconi; Sensus Metering Systems; Mettler-Toledo; Sartorius; Kromschröder).
-
-COOMET Prize for the “Best Young Metrologist of COOMET”
-
-MANFRED KOCHSIEK, Former PTB Vice-President Thorsten Dziomba, a young scientist, was awarded the title “Best Young Metrologist of COOMET”. His presentation convinced the high-ranking Committee, including the Presidents of several COOMET National Metrology Institutes (NMIs) The President of COOMET, Dr. G. Sidorenko, presents the winner’s certificate to Thorsten Dziomba (PTB Braunschweig)
+The prize money was donated by internationally active measuring instrument manufacturers (GilbarcoMarconi; Sensus Metering Systems; Mettler-Toledo; Sartorius; Kromschröder). Thorsten Dziomba, a young scientist, was awarded the title “Best Young Metrologist of COOMET”. His presentation convinced the high-ranking Committee, including the Presidents of several COOMET National Metrology Institutes (NMIs) The President of COOMET, Dr. G. Sidorenko, presents the winner’s certificate to Thorsten Dziomba (PTB Braunschweig)
 
 ![](../figures/fig-p048-01.png)

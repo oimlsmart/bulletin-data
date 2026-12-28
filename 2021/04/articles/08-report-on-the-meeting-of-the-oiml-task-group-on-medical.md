@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2021-04-11
 issue: 2021/04
 seq: 8
 title: Report on the meeting of the OIML Task Group on Medical devices
-authors: []
+authors:
+- Ian Dunmill
 lang: en
 section: update
 kind: news
@@ -23,7 +24,7 @@ During the 55th CIML Meeting in October 2020, OIML members expressed the need fo
 
 Roman Schwartz, CIML President, and Ian Dunmill, BIML Assistant Director, gave some introductory remarks about the background to setting up this Task Group and participants then discussed the problems and possible OIML strategies and solutions which could be followed.
 
-What are the issues for medical devices in legal metrology?
+## What are the issues for medical devices in legal metrology?
 
 Peter Mason, CEEMS AG Chairperson, explained his discussion paper Medical devices: The issues, which had been distributed before the meeting. This covered the following themes:
 
@@ -53,12 +54,12 @@ Infrared thermometers Brazil agreed to consider whether they could take over the
 
 Sphygmomanometers P.R. China had been responsible for convening the recently completed TC 18/SC 1/p 1 and p 2 projects.
 
-which developed R 148:2020 Non-invasive nonautomated sphygmomanometers and R 149:2020 Noninvasive automated sphygmomanometers. The BIML HEALTH Report on the meeting of the OIML Task Group on Medical devices IAN DUNMILL, BIML Assistant Director
-
-48 Adequacy of the Quality Infrastructure Peter Mason suggested that consideration should be given to a joint document with the BIPM and possibly the WHO on the adequacy of the quality infrastructure in support of measuring instruments in the light of the COVID-19 pandemic.
-
-WHO The BIML agreed to continue to follow up the possibility of cooperation between the WHO and the OIML. The results of this meeting seem to fit well with their aim of guidance on the regulation of essential medical devices with a measurement function. - For more information on the papers and presentations from the Task Group meeting, please contact Ian Dunmill at the BIML.
+which developed R 148:2020 Non-invasive nonautomated sphygmomanometers and R 149:2020 Noninvasive automated sphygmomanometers. The BIML
 
 agreed to contact them to see whether they might take on the convenership for two new projects to further revise these two Recommendations to cover verification and inspection in more detail. Although the ISO standard on this subject (ISO 81060-3) also covers continuous blood pressure measurement, it was proposed that a new revision of R 148 and R 149 should not cover this aspect at the moment, although it could be interesting to review this in a few years’ time when the IEC standard on the subject had advanced to the FDIS stage.
 
 Pulse oximeters The Task Group considered that there is a need for a new project to cover these instruments, which are covered by ISO 80601-2-61:2017. The BIML agreed to look for a Member State which could take on the convenership of a new project on these instruments. It should also be clear that the OIML’s work should be restricted to those instruments used by professionals, and would not cover, for example, wearable devices for use by the general public.
+
+48 Adequacy of the Quality Infrastructure Peter Mason suggested that consideration should be given to a joint document with the BIPM and possibly the WHO on the adequacy of the quality infrastructure in support of measuring instruments in the light of the COVID-19 pandemic.
+
+WHO The BIML agreed to continue to follow up the possibility of cooperation between the WHO and the OIML. The results of this meeting seem to fit well with their aim of guidance on the regulation of essential medical devices with a measurement function. - For more information on the papers and presentations from the Task Group meeting, please contact Ian Dunmill at the BIML.

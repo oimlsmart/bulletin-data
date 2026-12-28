@@ -107,7 +107,9 @@ Mr. Kildal (Norway) said that the Convention du Mètre MRA was heading along the
 
 In summarizing the discussions, Dr. Chappell said that he felt encouraged by all the contributions and requested the participants to send in their comments on both the draft MAA and the proposed IQ mark.
 
-Conclusion of the discussions Mr. Athané (BIML) formulated the conclusions to the Round Table as follows:
+## Conclusion of the discussions
+
+Mr. Athané (BIML) formulated the conclusions to the Round Table as follows:
 
 After having listened to reports on the subject what is happening in the field of mutual recognition agreements or arrangements within CIPM, ILAC, WTO and also at the bilateral level, the Round Table heard information concerning the state of progress of work in OIML TC 3/SC 5 and TC 6. The points of view on these activities - in particular in relation to TC 3/SC 5 - as expressed by certain participants differed considerably and opposite opinions were expressed particularly concerning the necessity for the work of TC 3/SC 5 and of accreditation, and the sufficiency of self declaration. However, there was a consensus concerning the fact that the mutual recognition of test results associated with OIML certificates of conformity is a necessary objective to achieve, but the ways to achieve this have still to be identified. K
 
@@ -561,7 +563,7 @@ Examen de la situation de certains TC/SC, si approprié
 
 ## 7 Onzième Conférence Internationale de Métrologie Légale
 
-Ordre du jour et programme
+## Ordre du jour et programme
 
 ## 8 Présidence du CIML
 
@@ -613,7 +615,9 @@ Ce rapport est imprimé en entier dans ce numéro du Bulletin. M. Athané indiqu
 
 M. Szilvássy indique qu’un rapport plus complet sera présenté à la Conférence et que le CIML doit seulement examiner la situation d’un petit nombre de Comités Techniques ou de Sous-Comités. Veuillez également vous référer aux pages 55–56 de ce Bulletin pour de plus amples informations.
 
-35ÈME RÉUNION DU CIML Rapport CHRIS PULHAM TRADUCTION: LAURENCE LICHTIG
+## 35ÈME RÉUNION DU CIML Rapport
+
+CHRIS PULHAM TRADUCTION: LAURENCE LICHTIG
 
 Londres 2000 Suite à un vote secret, le Comité nomme (avec la majorité requise) M. Magana comme futur Directeur du BIML (photo page 37).
 

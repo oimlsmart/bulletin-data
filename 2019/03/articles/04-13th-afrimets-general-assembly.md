@@ -64,8 +64,6 @@ Barbara Siegmund that the PTB Pan African Development Project has been renewed a
 
 The open session of the AFRIMETS GA was followed by a closed session on Friday 12 July.
 
-AFRIMETS 13th AFRIMETS General Assembly and associated meetings Helnan Dreamland Hotel, Giza, Egypt 8–12 July 2019 JACO MARNEWECK AFRIMETS Vice-Chair, Legal Metrology
-
 15 Delegates attending the 13th AFRIMETS General Assembly AFRIMETS TC-Legal SRMO representatives noted Office bearers elected for the period 2019 to 2021 Scientific Legal metrology CEMACMET Mr. Aristide Nguedeu tbc in September EAMET Mr. Philibert Zimulinda Mr. John-Paul Musimami MAGMET Mr. Benjaloun Mr. Abdelaziz NEWMET Mr. Bede Obayi Mr. Paul Date SADCMET/MEL Mr. Donald Masuku Mr. Jaco Marneweck SOAMET tbc tbc Chair Prof. Dr. Mohamed Amer NIS NEWMET Vice-Chair Scientific Dr. Henry Rotich KEBS EAMET Vice-Chair Legal Mr. Jaco Marneweck (2nd term) NRCS SADCMEL The AFRIMETS GA elected the office bearers in the table opposite for the period 2019 to 2021 and wished them all the best with their important tasks: The Intra-Africa Metrology System, AFRIMETS, remains committed to harmonising accurate measurement in Africa, establishing new measurement facilities, and gaining international acceptance for all measurements critical to export, environmental monitoring and sanitary and phytosanitary issues. -
 
 ![](../figures/fig-p016-01.png)

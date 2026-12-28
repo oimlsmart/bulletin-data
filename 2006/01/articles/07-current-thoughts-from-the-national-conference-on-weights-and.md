@@ -33,17 +33,9 @@ series_continuation: false
 
 NTEP Director
 
-The concept of pattern approval or type evaluation, as it is better known in the US, is not a new idea. Back in the late 1960s, the National Bureau of Standards (as it was called then) began issuing "Reports of Test". At this same time, many states had set up laboratories and required measuring instruments to be evaluated and certified before they could be placed in service within that state. In some cases, states would recognize the Certificates issued by other states. In all, there were at least 18 different possible Certificates that a company might be required to obtain before it could install a measuring instrument in all the various states in the US. In the mid-1970s work began to create a National Type Evaluation Program (NTEP). NTEP became operational in October 1984. Gradually, states began recognizing NTEP Certificates of Conformance that were at that time issued by the National Institute of Standards and Technology (NIST). This could be considered a Mutual Acceptance Arrangement agreed to by the states in the US.
-
-- Initial Verification;
-
-## Initial verification
-
-Contact information
-
-![](../figures/fig-p040-01.png)
-
 The United States is unique in many ways, and legal metrology is no exception. Unlike most industrialized countries in the world, the United States does not have a federalized legal metrology system. The individual states, via the Weights and Measures Laws adopted by and in force in each state, govern the regulation of weighing and measuring devices used in commerce. However, like many other countries around the world, the US does have a similar approach to legal metrology control. This includes type evaluation/certification, initial verification and subsequent verification. (Note: in the US the term "device" can currently refer to a weighing or measuring main element, a system or a measuring instrument).
+
+The concept of pattern approval or type evaluation, as it is better known in the US, is not a new idea. Back in the late 1960s, the National Bureau of Standards (as it was called then) began issuing "Reports of Test". At this same time, many states had set up laboratories and required measuring instruments to be evaluated and certified before they could be placed in service within that state. In some cases, states would recognize the Certificates issued by other states. In all, there were at least 18 different possible Certificates that a company might be required to obtain before it could install a measuring instrument in all the various states in the US. In the mid-1970s work began to create a National Type Evaluation Program (NTEP). NTEP became operational in October 1984. Gradually, states began recognizing NTEP Certificates of Conformance that were at that time issued by the National Institute of Standards and Technology (NIST). This could be considered a Mutual Acceptance Arrangement agreed to by the states in the US.
 
 The following is a quotation from the Scale Manufacturer's Association Metrology Control Plan (SMA MCP), 1999:
 
@@ -73,6 +65,10 @@ states would be collected in a database to be used by NTEP to ensure that device
 
 Question: What is initial verification?
 
+- Initial Verification;
+
+## Initial verification
+
 Answer: Initial verification is conducted on a new installation of a legal for trade device by the state or local jurisdiction within the first 30 days after the device is put in service. The time is limited to the first 30 days due to the fact that during this time, according to NIST Handbook 44, the device is required to meet acceptance tolerance; after 30 days, maintenance tolerances are required. This verification has two parts, inspection and performance testing. The inspection verifies suitability, installation, and traceability to NTEP CC (s) that apply to the system. The performance test verifies that the system meets the applicable accuracy or tolerance requirements.
 
 Question: What about influence factors, such as T.N.8. in the NIST Handbook 44 scales code?
@@ -80,6 +76,8 @@ Question: What about influence factors, such as T.N.8. in the NIST Handbook 44 s
 Answer: Influence factors cannot be evaluated in the field. They must be evaluated under controlled conditions. This indicates the need for an additional aspect in any Conformity Assessment Program to ensure manufacturers continue to produce devices to meet the requirements for influence factors.
 
 Over the course of several years, several working groups have been charged with coming up with a program that will meet the needs for a practical yet valuable conformity assessment program. The results of these various working groups yielded three main elements to the basic Conformity Assessment Program. The following summary and commentary provide some detail on this great amount of work.
+
+The main elements of the NTEP Conformity Assessment Program are:
 
 - Verified Conformity Assessment Program (VCAP).
 
@@ -107,8 +105,6 @@ Many NTEP certified devices must meet NIST Handbook 44 requirements for influenc
 
 The Verified Conformity Assessment Program will be site-specific and will focus on the site that controls testing of the device. The main elements of VCAP are:
 
-The main elements of the NTEP Conformity Assessment Program are:
-
 1) Documented Quality Management system governing the design and manufacture of the device.
 
 - Adequate control over subcontractors
@@ -125,19 +121,23 @@ The main elements of the NTEP Conformity Assessment Program are:
 
 3) An appropriate sampling plan, and acceptance criteria are in place and operating
 
-There is currently a great deal of interest in the topic of Conformity Assessment or Production to Type. A Conformity Assessment Program based on NTEP Certification, initial verification by the states and augmented by a Verified Conformity Assessment Program for devices subject to influence factor requirements is the direction in which the US is currently heading. There has been discussion on an international level on this topic. It is hoped that a better understanding of programs that are currently in place as well as programs that are now being developed or planned will enable all of us to implement the necessary components for effective Conformity Assessment Programs.
-
 4) A Nonconforming Material system to control non/ conforming/non-compliant devices and components (either manufactured or purchased)
 
 5) Appropriate Corrective Action system to deal with nonconforming /non-compliant devices
 
 6) Documentation that personnel have been properly trained
 
-The self-assessment shall demonstrate effective and compliant operation of the manufacturer's own VCAP program
-
 ## Summary
 
 7) The Certificate holder shall plan and implement a program of internal self-assessment
+
+The self-assessment shall demonstrate effective and compliant operation of the manufacturer's own VCAP program
+
+There is currently a great deal of interest in the topic of Conformity Assessment or Production to Type. A Conformity Assessment Program based on NTEP Certification, initial verification by the states and augmented by a Verified Conformity Assessment Program for devices subject to influence factor requirements is the direction in which the US is currently heading. There has been discussion on an international level on this topic. It is hoped that a better understanding of programs that are currently in place as well as programs that are now being developed or planned will enable all of us to implement the necessary components for effective Conformity Assessment Programs.
+
+Contact information
+
+![](../figures/fig-p040-01.png)
 
 Stephen A. Patoray Director, National Type Evaluation Program (NTEP) Administered by the National Conference on Weights and Measures, Inc. (NCWM)
 

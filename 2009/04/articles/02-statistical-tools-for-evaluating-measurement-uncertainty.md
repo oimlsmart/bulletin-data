@@ -74,19 +74,17 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-TEUVO LAMMI
-
 ![](../figures/fig-p018-01.png)
 
 ## Summary
 
 In this study particular emphasis is laid on the use of statistical tools when measurement uncertainty is evaluated for a single measured value, an arithmetic mean, or for a sum of values, the individual uncertainties of which are known. The uncertainty evaluated is used to judge the quality of the measurement being investigated.
 
-In this study, particular emphasis is laid on these tools and their use. A special review is given in Section 2 and their use is considered in connection with the treatment of the following subjects:
-
 ## 1 Introduction
 
 Nowadays, the uncertainty of measurement is evaluated by following the instructions given in the Guide to the expression of Uncertainty in Measurement (GUM) [1], which additionally includes the definitions of the uncertainty and types of its components, statistical tools, etc.
+
+In this study, particular emphasis is laid on these tools and their use. A special review is given in Section 2 and their use is considered in connection with the treatment of the following subjects:
 
 An analogy between a physical quantity and certain components of the uncertainty (Section 3).
 
@@ -118,7 +116,7 @@ The population distribution of all the above observations in the population is a
 
 a) An estimator can be regarded as a formula for a sample characteristic (2.4) and an estimate as its numerical value [2]. An arithmetic mean obtained from a sample is, say, an estimate and a kind of statistical image of the corresponding population mean or the so-called ‘true’ value/result.
 
-b) An estimate can be a point estimate (a single value) or an interval estimate (e.g. a measured value ± its measurement uncertainty). The so-called confidence interval, the end points of which are only given, is UNCERTAINTY Statistical tools for evaluating measurement uncertainty TEUVO LAMMI The Finnish Association of Technology for Weighing, Helsinki, Finland
+b) An estimate can be a point estimate (a single value) or an interval estimate (e.g. a measured value ± its measurement uncertainty). The so-called confidence interval, the end points of which are only given, is
 
 also an interval estimate. It covers the ‘true’ result of a measured value with a chosen ‘reliability’ or confidence level (cf. Figure 1), whereas a point estimate covers this ‘true’ result with a zero ‘reliability’ [5].
 
@@ -139,6 +137,8 @@ c) The covariance sxy is a measure of the association between the above x and y.
 x + y (x1 + y1, x2 + y2, … , xn + yn ) sx + y of the above n values x + y can be defined by sx (from x1, x2, … , xn), sy (from y1, y2, … , yn) and sxy as s2 x + y = sx 2 + sy 2 + 2 sxy (2) It is obtained from (1) by replacing 1) x with x + y,
 
 2) x¯¯ with x + y ¯¯¯¯¯¯¯¯ = x¯¯ + y¯¯ and 3) by taking into account (1’). To obtain an equivalent formula to (2) consider a vector the magnitude of which is sx + y [3]. Its two components are the vectors with magnitudes sx and sy separated by an angle φ (see Figure 2). Determine s2 x + y using the cosine rule (Figure 2):
+
+s 2 x + y = sx 2 + sy 2 – 2 sx sy cos (180° – φ) = sx 2 + sy 2 + 2 sxsy cos φ (2’)
 
 Figure 2. Using the cosine rule Sx+y can be expressed in terms of sx and sy separated by an angle φ [3].
 
@@ -216,13 +216,13 @@ x satisfying Φ(x) = 0.95 is called the 95 % fractile. The normal curve of the d
 
 σ/√n of N(μ, σ/√n) can be obtained by regarding each xi (i = 1, 2,…, n) as a realization of the random variable xi having the distribution N(μ, σ). So the variance of each xi is σ2 and the variance of Σxi is nσ2. The standard deviation of ¯¯ = x 1/nΣxi is obtained using the fact that the variance of 1/n Σxi equals 1/n2(the variance of Σxi ). So the standard deviation of ¯¯x = (the variance of ¯¯x)1/2 = {1/n2 (the variance of Σxi )}1/2 = (1/n2 nσ2)1/2 = (σ2/n)1/2 = σ/√n .
 
-individual uncertainties Ui of xi (i = 1, 2, …)
-
 ### 2.6 Confidence intervals for the parameters
 
 μ and σ of N(μ, σ)
 
 ### 2.6.1 Confidence interval for μ with the aid of a single
+
+measured value xo and a known σ Suppose xo is randomly drawn from a normal population N(μ, σ). Let σ be known and μ unknown. The Table 1. The correspondance between n, P and tp
 
 confidence interval for μ (2.3 b) can be obtained with the aid of xo and σ as follows:
 
@@ -231,8 +231,6 @@ from xo – λσ to xo + λσ (11) with a confidence level P. λ is a fractile o
 ### 2.6.2 Confidence interval for μ with the aid of x¯¯, s and
 
 a fractile of Student’s t-distribution Suppose a sample of n values x is drawn from a normal population N(μ, σ) with unknown (μ, σ). With the aid of their x¯¯ and s (2.4.1) a confidence interval (2.3 b) can be obtained for μ. It is from x¯¯ – tP s/√n to x¯¯ + tP s/√n (12) with a confidence level P. tP is a fractile of Student’s tdistribution according to the sample size n (or the number of degrees of freedom n – 1) and P. Examples of the correspondence between n, P and tP are given in Table 1.
-
-measured value xo and a known σ Suppose xo is randomly drawn from a normal population N(μ, σ). Let σ be known and μ unknown. The Table 1. The correspondance between n, P and tp
 
 ### 2.6.3 Confidence interval for σ with the aid of s and the
 
@@ -306,8 +304,6 @@ and for an arithmetic mean Let us deal with the calibration of a measuring instr
 
 Let the corrected indication near the maximum of the measuring range be xo. We begin to evaluate the uncertainty U for this xo which is a result of a single measured value in 4.1 and an arithmetic mean in 4.2. The components of U or the Type A and B variances (Section 3 and notes in 5.1.2) for the indication xo of the above instrument are arising a) from the measuring process of xo, b) from the uncertainty of the standard used for xo and c) from various properties of the instrument at xo (at the point of the measuring range at which xo is obtained). Note that if the so-called repeatability test is performed for the instrument at xo, then the results of this test can be used to give a Type A variance for the above case a).
 
-5.1.2 neff associated with Sc for (15) neff is a conceivable number associated with Sc (cf. νeff in Annex G of the GUM) and is similar to n in s (1), but the way how neff is associated with Sc and how neff can exactly be obtained are unknown. However, some factors influencing the value of neff are given in the following notes.
-
 ### 4.1 Uncertainty U for xo which is a single measured
 
 value
@@ -322,13 +318,9 @@ Suppose the single value xo is drawn from a normal population N(μ, σ) with unk
 
 2) The sum of these variances is formed and it is denoted by Sc 2.
 
-3) Regard nSc 2 as the combined (sample) variance of Σxoν , Sc 2/n as that of x¯¯ = 1/nΣxoν and Sc/√n as the combined (sample) standard deviation of x¯¯ (cf. nσ2 of Σxi and σ2/n and σ/√n of ¯¯ x in 2.5.3).
-
 3) Regard Sc as the combined (sample) standard deviation of the single measured value xo.
 
 4) The absolute value of the uncertainty U for xo is kSc where k is the coverage factor 2 or 3 (Gum).
-
-4) The absolute value of the uncertainty U for x¯¯ is kSc/√n. The coverage factor k and n of x¯¯ shall be k = 2 and n ≥ 4 or k = 3 and n ≥ 6 (5.3.1 to 5.3.4).
 
 5) The interval estimator (2.3 c) covering the ‘true’ value of xo is from xo – kSc to xo + kSc (from xo – U to xo + U) (15) with a confidence level given in 5.2.3. An interval estimator for a corrected indication xo’ differing from xo is obtained from (15) by using xo’ instead of xo and Sc is evaluated for xo’ in the same way as for xo.
 
@@ -346,7 +338,9 @@ Let xo1, xo2, …, xon denote n independent values drawn from N(μ, σ). Their a
 
 2) The sum of the above variances is formed and is denoted by nSc 2 (this Sc 2 ≈ Sc 2 in step 2) of 4.1.2).
 
-s 2 x + y = sx 2 + sy 2 – 2 sx sy cos (180° – φ) = sx 2 + sy 2 + 2 sxsy cos φ (2’)
+3) Regard nSc 2 as the combined (sample) variance of Σxoν , Sc 2/n as that of x¯¯ = 1/nΣxoν and Sc/√n as the combined (sample) standard deviation of x¯¯ (cf. nσ2 of Σxi and σ2/n and σ/√n of ¯¯ x in 2.5.3).
+
+4) The absolute value of the uncertainty U for x¯¯ is kSc/√n. The coverage factor k and n of x¯¯ shall be k = 2 and n ≥ 4 or k = 3 and n ≥ 6 (5.3.1 to 5.3.4).
 
 ## 5 Confidence levels used together with (15)
 
@@ -359,6 +353,8 @@ and (16)
 Consider (11) and replace σ with Sc (4.1.2) and λ with either k = 1.96≈2 or k = 3. In this way (15) is obtained from (11). According to 3.2.2 the uncertainty U = kSc as well as Sc are random variables. Thus the replacement of the constant σ (2.5.1) with this Sc , which is random in its nature, does not make it feasible to introduce a confidence level P from (11) into (15).
 
 One way to achieve P of (15) is to find more information about the above Sc. Therefore a number neff is defined in 5.1.2. This makes it possible to receive the information. Using this together with the procedures in 5.1.3 intervals of P’s can be obtained. These cover the ‘true’ confidence level P of (15) with a ‘reliability’ &gt;&gt; 0 and lead to a practical P of (15) in 5.2.3.
+
+5.1.2 neff associated with Sc for (15) neff is a conceivable number associated with Sc (cf. νeff in Annex G of the GUM) and is similar to n in s (1), but the way how neff is associated with Sc and how neff can exactly be obtained are unknown. However, some factors influencing the value of neff are given in the following notes.
 
 Notes: The components of U = kSc where k = 2 or 3 (4.1.2) are Type A and B variances (Section 3). Using (1) ((2) or (4)) Type A variances are determined from measured values, the numbers n of which are known. The sum of these n’s is one part of neff. The other part consists of information about Type B variances. Their effect on neff may be crucial because Sc may consist of quite a lot of Type B variances. For example, most of variances are Type B in a), b) and c) in step 1) (4.1.2). To obtain them distributions are used (3.2). If the distribution is normal, then special information (3.2.4) is available and its effect on neff can be significant. If the distribution is uniform (3.2.4), then less information and less effect on neff is possible. How this information can be converted into a number for neff is unknown. Here a guess of neff for Sc is given and it is from 11 to 31 (in fact neff – 1 from 10 to 30).
 
@@ -444,6 +440,8 @@ c) Regard these descriptions as practical confidence levels of (16) and thus, th
 
 ## 6 Uncertainty UΣ of Σxi in terms of the
 
+individual uncertainties Ui of xi (i = 1, 2, …)
+
 ### 6.1 Formulae for SΣ (5) to (8) and the uncertainty
 
 UΣ of Σxi Suppose 1) xi ’s (i = 1, 2, …) are working standards, 2) the individual uncertainties Ui of xi ’s are known and 3) the sums Σxi of two or more xi ’s are working standards as well. Let the uncertainty UΣ of Σxi depend on the individual Ui ’s of the terms in Σxi and on the correlation coefficients cos φij between each xi and xj in Σxi (i; j = 1, 2, …; i &gt; j). Each of these cos φij’s in one and the same sum Σxi is supposed to assume a value 0, 1/4, 1/2, 3/4 or
@@ -466,9 +464,7 @@ The uncertainty UΣ of a sum Σxi (Σxi can be 1) a sum of single values xo, 2) 
 
 2. So the right side becomes ΣUi 2.
 
-Write UΣ 2 = ΣUi
-
-2. Thus UΣ = (ΣUi 2 )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2)1/2) (17) i
+Write UΣ 2 = ΣUi 2 + 1/2ΣUi Uj . Thus UΣ = (Σ Ui 2 + 1/2 ΣUi Uj ) 1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + 1/2 Uy Ux )1/2) (18) i i&gt;j b) Let cos φij = 1/2 (φij = 60o). Use formula (7). Follow the same procedures as in a). So UΣ = (ΣUi 2 + ΣUi Uj )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + Uy Ux )1/2) (19) i i&gt;j c) Let cos φij = 3/4 (φij = 41.41o). Use formula (7’). Follow the same procedures as in a). So UΣ = (ΣUi 2 + 3/2 ΣUi Uj )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + 3/2 Uy Ux )1/2 ) (20) i i&gt;j d) Let cos φij = 1 (φij = 0°). Use formula (8) and multiply it by k2. So its left side becomes (ksΣ)2 . Denote it by UΣ
 
 6.2.2. The terms of the sum Σxi are pairwise correlated (cosφij &gt; 0 between xi and xj ; i; j = 1, 2,… ; i &gt; j) a) Let cos φij = 1/4 (φij = 75.52°). Use formula (6) and multiply it by k2. So its left side becomes (ksΣ)2.
 
@@ -476,7 +472,9 @@ Denote it by UΣ
 
 2. Its right side includes (ksi )2 and ksi ksj but by carrying out the replacement in 6.1 it includes (kSci)2 and kSci kScj or (kSci/√n)2 and kSci/√n kScj/√n. Both kScν and kScν/√n (ν = i or j) are denoted by Uν . So the right side becomes ΣUi 2 + 1/2ΣUi Uj .
 
-Write UΣ 2 = ΣUi 2 + 1/2ΣUi Uj . Thus UΣ = (Σ Ui 2 + 1/2 ΣUi Uj ) 1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + 1/2 Uy Ux )1/2) (18) i i&gt;j b) Let cos φij = 1/2 (φij = 60o). Use formula (7). Follow the same procedures as in a). So UΣ = (ΣUi 2 + ΣUi Uj )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + Uy Ux )1/2) (19) i i&gt;j c) Let cos φij = 3/4 (φij = 41.41o). Use formula (7’). Follow the same procedures as in a). So UΣ = (ΣUi 2 + 3/2 ΣUi Uj )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2 + 3/2 Uy Ux )1/2 ) (20) i i&gt;j d) Let cos φij = 1 (φij = 0°). Use formula (8) and multiply it by k2. So its left side becomes (ksΣ)2 . Denote it by UΣ
+Write UΣ 2 = ΣUi
+
+2. Thus UΣ = (ΣUi 2 )1/2 (if m = 2, UΣ = Ux + y = (Ux 2 + Uy 2)1/2) (17) i
 
 2. Its right side includes ksi but by carrying out the replacement in 6.1 it includes kSci or kSci/√n. Both are denoted by Ui . So the right side becomes (ΣUi )2.
 
@@ -552,8 +550,6 @@ If U/f meets the condition U/f &lt; 1 (the limit 1 is for k = 2; it should be &l
 
 Another limit 0.6 (for k = 2) is chosen in 7.4. With its aid a value is connected with the measurement classified into one of the classes in 7.3. This value tells about the quality of the measurement. Note that the above limits 1 and 0.6 for k = 2 can be different for different kinds of measurements. Here 1 and 0.6 are used as example limits.
 
-Table 4. sf/(f + U)≈[f/(f + U)2] sU. sU is the standard deviation of U and f/(f + U)2 the absolute value of the derivative of f/(f + U)
-
 ### 7.3 Quality classes
 
 On the basis of the condition U/f &lt; 1 (k = 2) define the quality classes of the measurement as Class 1) if 1/2 ≤ U/f &lt; 1 Class 2) if 1/3 ≤ U/f &lt; 1/2 Class 3) if 0 &lt; U/f &lt; 1/3 Instead of U/f use f/(f + U). The reason for this will be clear from 7.4. Using f/(f + U) the above classes can be defined as Class 1) if 0.5 &lt; f/(f + U) ≤ 0.67 equivalent to 1/2 f ≤ U &lt; f Class 2) if 0.67&lt; f/(f + U) ≤ 0.75 equivalent to 1/3 f ≤ U &lt; 1/2 f  (22) Class 3) if 0.75 &lt; f/(f + U) &lt; 1 equivalent to 0 &lt; U&lt; 1/3 f
@@ -571,6 +567,8 @@ Motivation. For a certain f let f/(f + U) assume a ‘large’ value, i.e., U is
 ### 7.4.2 The standard deviation of f/(f + U)
 
 According to 7.1 a) a good measurement is arrived at if its error is ≤ f and the corresponding ‘true’ error is likely to be ≤ f. To show the last-mentioned condition, use f/(f + U) (a random function because its variable U is random in its nature (3.2.2)) and the standard deviation sf/(f + U) of f/(f + U). An approximate formula of sf/(f + U) [4] and some example values of sf/(f + U) are given in Table 4 in the case where U assumes values close to its upper limit f, 1/2f or 1/3f in Class 1), 2) or 3) (22) respectively. b) The primary method to evaluate an uncertainty U is to determine the Type A and B variances explained in Section 3 and Notes of 5.1.2. U is then evaluated on the basis of these variances.
+
+Table 4. sf/(f + U)≈[f/(f + U)2] sU. sU is the standard deviation of U and f/(f + U)2 the absolute value of the derivative of f/(f + U)
 
 ### 7.4.3 Use of f/(f + U) and f/(f + U) – 2sf/(f + U)
 
@@ -594,24 +592,22 @@ Example: The calibration of two weights x1 and x2 of 50 kg is performed and the 
 
 Weight x1:
 
-Weight x2:
-
 f/(f + U) = 2500/(2500 + 460) = 0.84 and according to (22) the question is of Class 3). On the basis of b) the calibration is a good one.
+
+Weight x2:
 
 f/(f + U) = 2500/(2500 + 1160) = 0.68 and according to (22) the question is of Class 2). f/(f + U) – 2 sf/(f + U) = 0.68 – 2 × 0.044 = 0.59. Thus on the basis of c) the calibration is an almost good one.
 
-[1] “Guide to the Expression of Uncertainty in Measurement”, BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML. (1995 corrected and reprinted edition) 1992.
-
 ## References
+
+[1] “Guide to the Expression of Uncertainty in Measurement”, BIPM, IEC, IFCC, ISO, IUPAC, IUPAP, OIML. (1995 corrected and reprinted edition) 1992.
 
 [2] Casella, G & Berger, R.L: Statistical Inference, Duxbury Advanced Series. Second Edition, Thomson Learning, 2001.
 
 [3] Lindgren, B.W: Statistical Theory. Second Edition. Macmillan Publishing Co., INC. New York, 1968.
 
-(Variance of a Sum: § 2.3.4).
-
 [4] Hald, A: Statistical Theory with Engineering Applications, Wiley & Sons, Inc. London, 1952, printed by Toppan Company, LTD, Tokyo. (Test of significance of the correlation coefficient: §19.12; significant (partial) correlation coefficient: § 19.13 and § 20.1).
 
-[5] Lammi, T: Inferences based on the examination of statistical data. OIML Bulletin. Volume XLVII.
+[5] Lammi, T: Inferences based on the examination of statistical data. OIML Bulletin. Volume XLVII. Number 4 October 2006.
 
-Number 4 October 2006.
+(Variance of a Sum: § 2.3.4).

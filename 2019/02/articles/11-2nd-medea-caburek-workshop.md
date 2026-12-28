@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2019-02-14
 issue: 2019/02
 seq: 11
 title: 2nd MEDEA CABUREK Workshop
-authors: []
+authors:
+- Sri Lanka
 lang: en
 section: update
 kind: news
@@ -32,7 +33,6 @@ MEDEA
 
 # 2nd MEDEA CABUREK Workshop
 
-Colombo, Sri Lanka  
 9–11 April 2019
 
 “CABUREK” (“**Ca**pacity **Bu**ilding in Technical and Scientific Organizations Using **R**egional **E**xperiences and **K**nowledge”) is an instrument developed and implemented by the PTB in cooperation with NMI partners in Latin America and the Caribbean. The experiences and methodology were systematized and the CABUREK concept was developed.
@@ -40,6 +40,8 @@ Colombo, Sri Lanka
 Within the MEDEA 2 (**M**etrology – **E**nabling **D**eveloping **E**conomies in **A**sia) project, the CABUREK instrument is being transferred to the Asian region and is being implemented from 2018-2020.
 
 During the Planning Workshop of the MEDEA 2 project in July 2018 in Hong-Kong, the representatives from the Economies defined the following three topics to work under the CABUREK scheme:
+
+Workhop participants
 
 - Metrology awareness program
 - Need analysis to implement a calibration / verification service
@@ -54,5 +56,3 @@ During the second workshop, the participants not only reported on the progress o
 A SWOT analysis training course and an awareness-raising seminar were held during the week of CABUREK. Mr. Guo Su, on behalf of the BIML, gave a presentation on the OIML and its benefit to audiences from Asian countries, who are especially interested in the OIML-CS.
 
 ![](../figures/fig-p029-01.png)
-
-Workhop participants

@@ -146,7 +146,8 @@ articles:
   pubid: OIML Bulletin 2015-03-09
   slug: announcement-17th-international-metrology-congress
   title: 'Announcement: 17th International Metrology Congress'
-  authors: []
+  authors:
+  - Paris with the Enova Show
   lang: en
   section: update
   kind: news
@@ -161,8 +162,10 @@ articles:
 - seq: 10
   pubid: OIML Bulletin 2015-03-10
   slug: oiml-seminar-in-chengdu-p-r-china-metrology-in-daily-life
-  title: 'OIML Seminar in Chengdu, P.R. China: Metrology in daily life'
-  authors: []
+  title: OIML SEMINAR Metrology in daily life
+  authors:
+  - Anna Cypionka
+  - Ian Dunmill
   lang: en
   section: update
   kind: news

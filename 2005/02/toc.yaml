@@ -167,7 +167,8 @@ articles:
   pubid: OIML Bulletin 2005-02-11
   slug: oiml-tc-8-sc-5-meeting
   title: OIML TC 8/SC 5 Meeting
-  authors: []
+  authors:
+  - Volume Xlvi • Number
   lang: en
   section: update
   kind: news
@@ -183,7 +184,8 @@ articles:
   pubid: OIML Bulletin 2005-02-12
   slug: oiml-tc-3-sc-4-working-group-meeting
   title: OIML TC 3/SC 4 Working Group Meeting
-  authors: []
+  authors:
+  - Hartmut Apel
   lang: en
   section: update
   kind: news

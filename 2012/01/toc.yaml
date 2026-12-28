@@ -121,7 +121,8 @@ articles:
   pubid: OIML Bulletin 2012-01-07
   slug: opening-speeches-46th-ciml-meeting-agenda-and-resolutions
   title: Opening Speeches - 46th CIML Meeting Agenda and Resolutions
-  authors: []
+  authors:
+  - Czech Republic
   lang: en
   section: null
   kind: news
@@ -196,7 +197,8 @@ articles:
     BIML structure: Staff changes at the BIML - Stephen Patoray OIML Systems: Basic
     and MAA Certificates registered by the BIML, 2011.10-2011.12 List of OIML Issuing
     Authorities'
-  authors: []
+  authors:
+  - Luis Mussio
   lang: en
   section: null
   kind: news
@@ -271,7 +273,8 @@ articles:
   pubid: OIML Bulletin 2012-01-15
   slug: information-milestones-in-metrology-iv
   title: 'Information: “Milestones in Metrology IV”'
-  authors: []
+  authors:
+  - the very beginning
   lang: en
   section: update
   kind: news

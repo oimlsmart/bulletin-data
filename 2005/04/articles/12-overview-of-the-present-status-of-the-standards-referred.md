@@ -3,7 +3,13 @@ pubid: OIML Bulletin 2005-04-12
 issue: 2005/04
 seq: 12
 title: Overview of the present status of the standards referred to in OIML D 11
-authors: []
+authors:
+- Giuseppe Ardimento
+- Rosario Gaudiosi
+- Silvana Iovieno
+- Liliana Smeraldo
+- Measures Officers – Camera di Commercio
+- Industria Artigianato e Agricoltura di Napoli
 lang: en
 section: update
 kind: news

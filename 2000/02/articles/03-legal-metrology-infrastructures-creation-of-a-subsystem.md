@@ -41,9 +41,7 @@ Industrial investment projects also had a bearing on the situation, since they i
 
 - lack of an infrastructure to carry out tests.
 
-As a result, some aspects were generally not taken into account during these actions, namely:
-
-LEGAL METROLOGY INFRASTRUCTURES Creation of a subsystem for the execution of tests on measuring instruments in the Republic of Cuba YSABEL REYES PONCE, Head of INIMET Testing Laboratory and LUIS REVUELTA FORMOSO, Director of INIMET, Republic of Cuba
+As a result, some aspects were generally not taken into account during these actions, namely: YSABEL REYES PONCE, Head of INIMET Testing Laboratory and LUIS REVUELTA FORMOSO, Director of INIMET, Republic of Cuba
 
 - quality;
 

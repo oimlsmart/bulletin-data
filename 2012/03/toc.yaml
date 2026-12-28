@@ -50,9 +50,10 @@ articles:
 - seq: 3
   pubid: OIML Bulletin 2012-03-03
   slug: assessment-of-domestic-diaphragm-gas-meter-service
-  title: Assessment of domestic diaphragm gas meter service lifetime - F. Cascetta
-    and G. Rotondo
-  authors: []
+  title: Assessment of domestic diaphragm gas meter service lifetime
+  authors:
+  - F. Cascetta
+  - G. Rotondo
   lang: en
   section: null
   kind: article

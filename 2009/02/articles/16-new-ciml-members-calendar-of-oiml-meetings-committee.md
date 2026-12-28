@@ -3,7 +3,11 @@ pubid: OIML Bulletin 2009-02-16
 issue: 2009/02
 seq: 16
 title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
-authors: []
+authors:
+- Republic of Kenya
+- Salesio Paul Njiru
+- Republic of Korea
+- Iksoo Kim
 lang: en
 section: update
 kind: news
@@ -91,8 +95,6 @@ source_pdf: oiml_bulletin_apr_2009.pdf
 series_continuation: false
 ---
 
-OIML Meetings 5–8 May 2009, Douai, France TC/SC Secretariat Training - Second Session 11–15 May 2009, Ottawa, Canada OIML TC 8/SC 5 - ISO TC 30/SC 7 2–5 June 2009, Veliki Brijun Island, Croatia OIML Seminar on smart meters 17, 18 and 19 June 2009, METAS, Switzerland Combined R 49/R 60/R 76 CPR Meeting The OIML is pleased to welcome the following new CIML Members Republic of Kenya:
-
 Mr. Salesio Paul Njiru Republic of Korea:
 
 Mr. Iksoo Kim Monaco:
@@ -107,17 +109,11 @@ If you are a Subscriber and do not yet have a login or password, please contact 
 
 bulletin@oiml.org
 
-Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.
+## OIML Meetings
 
-OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
+5–8 May 2009, Douai, France TC/SC Secretariat Training - Second Session 11–15 May 2009, Ottawa, Canada OIML TC 8/SC 5 - ISO TC 30/SC 7 2–5 June 2009, Veliki Brijun Island, Croatia OIML Seminar on smart meters 17, 18 and 19 June 2009, METAS, Switzerland Combined R 49/R 60/R 76 CPR Meeting The OIML is pleased to welcome the following new CIML Members Republic of Kenya:
 
-The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
-
-- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
-
-- the paper originals of any relevant photos, illustrations, diagrams, etc.;
-
-- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+## OIML Members RLMOs Liaison Institutions Manufacturers’ Associations Consumers’ & Users’ Groups, etc.
 
 The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulham@oiml.org) Feature: Metrology in Jordan and Slovenia Editorial by Eberhard Seiler ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 2 APRIL 2009 Quarterly Journal Organisation Internationale de Métrologie Légale 13th International Conference and 43rd CIML Meeting Sydney, Australia ISSN 0473-2812 OIML BULLETIN VOLUME L • NUMBER 1 JANUARY 2009 Quarterly Journal Organisation Internationale de Métrologie Légale First OIML TC/SC Secretariat Training Session ISSN 0473-2812 OIML BULLETIN VOLUME XLIX • NUMBERS 3-4 JULY-OCTOBER 2008 Quarterly Journal Organisation Internationale de Métrologie Légale OIML BULLETIN VOLUME XLIX • NUMBER 2 APRIL 2008 Quarterly Journal Software in Legal Metrology Organisation Internationale de Métrologie Légale ISSN 0473-2812
 
@@ -136,3 +132,13 @@ The Editor, OIML Bulletin BIML, 11 Rue Turgot, F-75009 Paris, France (chris.pulh
 ![](../figures/fig-p062-07.png)
 
 ![](../figures/fig-p062-08.png)
+
+The OIML Bulletin is a forum for the publication of technical papers and diverse articles addressing metrological advances in trade, health, the environment and safety - fields in which the credibility of measurement remains a challenging priority. The Editors of the Bulletin encourage the submission of articles covering topics such as national, regional and international activities in legal metrology and related fields, evaluation procedures, accreditation and certification, and measuring techniques and instrumentation. Authors are requested to submit:
+
+- a titled, typed manuscript in Word or WordPerfect either on disk or (preferably) by e-mail;
+
+- the paper originals of any relevant photos, illustrations, diagrams, etc.;
+
+- a photograph of the author(s) suitable for publication together with full contact details: name, position, institution, address, telephone, fax and e-mail. Note: Electronic images should be minimum 150 dpi, preferably 300 dpi. Papers selected for publication will be remunerated at the rate of 23 € per printed page, provided that they have not already been published in other journals. The Editors reserve the right to edit contributions for style, space and linguistic reasons and author approval is always obtained prior to publication. The Editors decline responsibility for any claims made in articles, which are the sole responsibility of the authors concerned. Please send submissions to:
+
+Call for papers Technical articles on legal metrology related subjects Features on metrology in your country Accounts of Seminars, Meetings, Conferences Announcements of forthcoming events, etc.

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2007-03-14
 issue: 2007/03
 seq: 14
 title: Joint Committee for Guides in Metrology (JCGM)
-authors: []
+authors:
+- Willem Kool
 lang: en
 section: update
 kind: news
@@ -59,15 +60,13 @@ Following the publication of the GUM, many organizations have felt the need to d
 
 “Guidelines for evaluating and expressing the uncertainty of NIST measurement results” [5];
 
-JCGM: NEWS & UPDATE Joint Committee for Guides in Metrology (JCGM) WILLEM KOOL, BIML
+## 1 For general information about the JCGM see:
+
+http://www.bipm.org/en/committees/jc/jcgm/
 
 “The expression of uncertainty and confidence in measurement” (UKAS Guide) [6];
 
 “Quantifying uncertainty in analytical measurement”
-
-## 1 For general information about the JCGM see:
-
-http://www.bipm.org/en/committees/jc/jcgm/
 
 (EURACHEM/CITEC) [7];
 
@@ -89,23 +88,21 @@ the behaviour of physical or mathematical systems. For more information, see:
 
 http://en.wikipedia.org/wiki/Monte_carlo_method
 
-## 3 For explanation, see:
-
-http://en.wikipedia.org/wiki/Least-squares_method
-
 (represented in terms of their real and imaginary components, or their magnitude and phase) and the coefficients of a calibration curve. Supplement 2 extends the application of the GUM to multivariate models.
-
-Application of the least-squares method 3. This document will provide guidance on the application of the least-squares method, or least-squares adjustment to data evaluation problems in metrology.
 
 Modelling (Supplement 3). This document will provide guidance on developing and working with a model of measurement (construction, classification and computation). The Supplement will include examples from a range of metrology disciplines as well as guidance on numerical analysis issues.
 
 The role of measurement uncertainty in deciding conformance to specified requirements. As in the case of type approval and verification of measuring instruments, measurement is often used as the basis for deciding whether a quantity (the measurand) falls within a specified interval of permissible values. Because of the uncertainty, there is a risk of error: to accept a quantity as conforming, although it may actually be non-conforming, or vice versa. This document addresses the problem of calculating the conformance probability and the probabilities of the two types of error, the specification limits and the limits of the acceptance zone. The choice of acceptance zone limits as such depends on the implications of the accept/reject decision errors, and is not the subject of this document.
 
+Application of the least-squares method 3. This document will provide guidance on the application of the least-squares method, or least-squares adjustment to data evaluation problems in metrology.
+
 Supplement 1 is now in the final stage of preparation and will be published shortly. The introductory document and the concepts and principles documents are also at an advanced stage and are expected to be published in the coming year. Following discussions in the JCGM on the importance of the document on the role of measurement uncertainty in deciding conformance to specified requirements, which is of particular interest to the OIML, this document now has a very high priority.
 
-The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
-
 For more information about the documents that WG1 is preparing, see the article “Evolution of the Guide to the Expression of Uncertainty in Measurment” by Bich, et.al. [9].
+
+## 3 For explanation, see:
+
+http://en.wikipedia.org/wiki/Least-squares_method
 
 ## 4 WG2: Revision of the VIM
 
@@ -140,6 +137,8 @@ The GUM will be made available free of charge on a web site in HTML format; this
 ## 6 Impact on OIML work
 
 The new edition of the VIM will require a review and revision of the VIML (International Vocabulary of Terms in Legal Metrology) [11]. This work will be undertaken by OIML TC 1 (Terminology), for which Poland holds the Secretariat, and will start within the next few months.
+
+The document on the role of measurement uncertainty in deciding conformance to specified requirements, now being prepared by JCGM-WG1, is of major importance to most of the OIML TCs and SCs and has considerable impact on the specification of metrological requirements and test procedures for measuring instruments. OIML Secretariats will be asked to comment on draft version of the document and may contribute to its development by providing WG1 with examples of practical problems in the application of the GUM uncertainty framework to measurements performed in the context of type evaluation and verification of measuring instruments. A first draft for comment may be distributed in 2008.
 
 ## 7 References
 

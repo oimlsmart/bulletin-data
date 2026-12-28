@@ -120,6 +120,10 @@ source_pdf: oiml_bulletin_apr_2007.pdf
 series_continuation: false
 ---
 
+The periodic verification of measuring systems for legal volumes of liquids is, generally, more complex than the corresponding laboratory calibration because of the necessity to operate directly in field, without disconnecting the meter from the distribution network. For this reason, guaranteeing a lower uncertainty than the tolerance limits prescribed by the various applicable international standards is often difficult.
+
+This paper describes the principal methods (gravimetric and volumetric) for the calibration and verification of standard capacity measures used in the legal control of volumetric meters for liquids other than water, widely used for measuring volumes in commercial transactions and in the fiscal checking of oil products. It also describes the hierarchy of standard capacity measures that guarantees traceability to national standards and that transfers the unit of volume measurement to the primary standards owned by the local metrology authority (CCIAA), and to the working standards used in the field by the authority itself or by the laboratories that maintain and service the measuring systems.
+
 ## Abstract
 
 ## 1 Introduction
@@ -140,33 +144,33 @@ A positive displacement volumetric meter continuously splits the measured flow i
 
 The metrological characteristics of traditional volumetric meters are summarized in Table 1.
 
-The oil products distribution industry and the activity of fiscal checking of commercialized hydrocarbon volumes require the use of suitable volumetric meters that are type approved or certified by the competent national legal metrology authority. The tolerance requirements of these measuring systems are normally checked by the local legal metrology authorities by means of suitable test facilities, including suitable capacity measures whose requirements are defined by the appropriate legal provisions (see Table 2). Problems in calibrating standard capacity measures for liquids other than water M. DELL’ISOLA, A. FRATTOLILLO Dipartimento di Ingegneria Meccanica, delle Strutture, Ambiente e Territorio - DIMSAT University of Cassino G. ARDIMENTO, R. GAUDIOSI Ufficio Metrico – Camera di Commercio Industria Artigianato e Agricoltura - CCIAA - di Napoli This paper was presented at the 2003 ATI (Associazione Termotecnica Italiana - Italian Thermotechnics Engineers’ Association) Symposium.
+The oil products distribution industry and the activity of fiscal checking of commercialized hydrocarbon volumes require the use of suitable volumetric meters that are type approved or certified by the competent national legal metrology authority. The tolerance requirements of these measuring systems are normally checked by the local legal metrology authorities by means of suitable test facilities, including suitable capacity measures whose requirements are defined by the appropriate legal provisions (see Table 2). delle Strutture, Ambiente e Territorio - DIMSAT University of Cassino G. ARDIMENTO, R. GAUDIOSI Ufficio Metrico – Camera di Commercio Industria Artigianato e Agricoltura - CCIAA - di Napoli This paper was presented at the 2003 ATI (Associazione Termotecnica Italiana - Italian Thermotechnics Engineers’ Association) Symposium.
 
 Fig. 1 The most common elements to measure liquids other than water: a) with rotary piston, b) with shovels, c) with lobes, d) with tri-rotor, e) with bi-rotor, f) with nutating disc. Advantages Limits
 
 for measuring liquids other than water Current Italian standards impose that all fuel meters (and therefore not all meters for measuring liquids other than water) used in commercial transactions must be subject to two verification tests: (i) the “initial verification” is carried out by the manufacturer or by the Legal Metrology Authorities (the CCIAA’s) and in an onsite situation before the meter is put on the market and (ii) “periodic verification” takes place, subsequently, in the field to verify the maintenance of the metrological characteristics.
 
-- Different drawings for different viscosity of the fluid (different calibration curves for different fluids)
-
 - Wide measurement range
 
 - Better reliability and precision
 
-- Correction of the density of the fluid is needed
-
 - Negligible effects of installation
-
-- Sensibility to impurities and to gas bubbles in the liquid (a filter and a gas eliminating device are needed)
-
-- Large pressure losses
-
-- Typical stability of each measuring system according to the parts which are in motion
 
 - Guarantee against fraud
 
 - Resistance to corrosion
 
 - Low sensibility to temperature and pressure variations
+
+- Different drawings for different viscosity of the fluid (different calibration curves for different fluids)
+
+- Correction of the density of the fluid is needed
+
+- Sensibility to impurities and to gas bubbles in the liquid (a filter and a gas eliminating device are needed)
+
+- Large pressure losses
+
+- Typical stability of each measuring system according to the parts which are in motion
 
 - Non linear characteristic varying with the flowrate (can be made linear with electronic heads) Table 1 Metrological characteristics inherent in meters for measuring liquids other than water periodic verifications of such meters. Specific procedures for the management of the calibration of the capacity measures, and for the methods of error and uncertainty calculations, are proposed and analyzed. This paper deals briefly with such standards, and also Italian legislation and OIML Recommendations relative to meters for liquids other than water; it discusses capacity measures utilized in the initial and
 
@@ -184,9 +188,9 @@ for measuring liquids other than water Current Italian standards impose that all
 
 Directive Approved Object R.D. no. 7088/1890 23 August 1890 Testo Unico delle leggi sui pesi e sulle misure R.D. no. 226/1902 12 June 1902 Regolamento per la Fabbricazione dei Pesi e delle Misure per Pesare e per Misurare R.D. no. 242/1909 31 January 1909 Regolamento sul servizio metrico DPR no 1215/58 12 November 1958 Modificazioni e aggiunte al Regolamento per la fabbricazione dei pesi, delle misure a degli strumenti per pesare e misurare (R.D. no. 226/1902) Law no. 33/67 31 January 1967 Ammissione alla verificazione metrica delle misure per oli minerali in genere ed altri liquidi della capacità di 5,10, 20, 25, 50 e 100 kL 71/319/CEE 26 July 1971 Riavvicinamento delle legislazioni degli Stati membri relative ai contatori di liquidi diversi dall’acqua 71/348/CEE 12 October 1971 Riavvicinamento delle legislazioni degli Stati membri relative ai dispositivi accessori per contatori di liquidi diversi dall’acqua 77/313/CEE 5 April 1977 Riavvicinamento delle legislazioni degli Stati membri in materia di complessi di misurazione per liquidi diversi dall’acqua DPR no.736/82 12 August 1982 Implementation of Directive CEE 319 DPR no.737/82 12 August 1982 Implementation of Directive CEE 348 DPR no.856/82 23 August 1982 Implementation of Directive CEE 313 Law 236/91 29 August 1991 Modifica alle disposizioni del Testo Unico dei pesi e misure DM 179/2000 28 August 2000 Nuove disposizioni su verifica prima DM 182/2000 28 August 2000 Nuove disposizioni su verifica periodica Table 2 List of Directives relevant to meters for measuring liquids other than water and to standard capacity measures
 
-## 2 Initial and periodic verification of meters
-
 In Italy, the obligation to verify and render measuring instruments subject to legal control was introduced with the “Testo unico delle leggi sui pesi e sulle misure”, integrated, subsequently in 1902, by the “Regolamento per la fabbricazione dei pesi e delle misure per pesare e per misurare” and, in the last 30 years, modified by the European Directives acknowledged by a special D.P.R. (see Table 2 ). The Italian law 236/91, which modifies the “Testo unico delle leggi sui pesi e sulle misure”, allows instrument manufacturers to verify and legalize their own instruments in an autonomous manner. This possibility was confirmed when the Minister for Industry issued a special rule in the Decree of 28 March 2000, no. 179, putting into effect the abovementioned law and laying down specifications for initial verification in accordance with principles guaranteeing the quality of production instruments in accordance with procedures for ensuring metrological conformity. It is important to note that, for the first time, the concept of mutual recognition was introduced in an Italian Legal Metrology Decree.
+
+## 2 Initial and periodic verification of meters
 
 ### 2.1 Initial verification
 
@@ -206,10 +210,6 @@ Line B: Meter and volume indicator, for type approval and initial verification. 
 
 With regard to periodic verification, the EU standards leave to the Member States the option to execute the appropriate controls to verify the metrological characteristics and to fix their criteria and periodicity. In some European States, these controls do not have a fixed periodicity; in others, instruments used notably in consumer trade have be inspected for example annually. In Italy, periodic verification was modified and integrated by Decree no. 182 (28 March 2000), which introduced substantial innovations in comparison with the previous standards, establishing a two-yearly verification periodicity for fuel dispenser systems and four-yearly for measurement systems for liquids other than fuel and water. The possibility to delegate, under certain conditions and pre-established formalities, periodic verifications to laboratories accredited by the Chamber of Commerce and operating in conformity to UN CEI EN ISO/IEC 17025 [2], is a further innovative element. Such delegation is surely an important aspect in legal metrology in Italy, because controls on the operation of instruments have always been the exclusive competence of the legal inspectors (whose work and powers have recently been transferred to the Chamber of Commerce).
 
-The periodic verification of measuring systems for legal volumes of liquids is, generally, more complex than the corresponding laboratory calibration because of the necessity to operate directly in field, without disconnecting the meter from the distribution network. For this reason, guaranteeing a lower uncertainty than the tolerance limits prescribed by the various applicable international standards is often difficult.
-
-This paper describes the principal methods (gravimetric and volumetric) for the calibration and verification of standard capacity measures used in the legal control of volumetric meters for liquids other than water, widely used for measuring volumes in commercial transactions and in the fiscal checking of oil products. It also describes the hierarchy of standard capacity measures that guarantees traceability to national standards and that transfers the unit of volume measurement to the primary standards owned by the local metrology authority (CCIAA), and to the working standards used in the field by the authority itself or by the laboratories that maintain and service the measuring systems.
-
 The MPEs on periodic verification are equal to those on initial verification, unlike other types of instruments whose MPE is generally fixed as being equal to twice that on initial verification [1].
 
 ## 3 Problems in calibrating volumetric
@@ -226,15 +226,11 @@ The standard volumetric calibration uncertainty is an often neglected, but unfor
 
 The geometric, gravimetric [4] and volumetric (or comparative) methods [5] are those that are currently used for standard capacity measure calibration. The first, based on the geometric measurement of the internal capacity dimensions, is used only for large and geometrically regular containers (e.g. gasometers). The gravimetric method is based on weighing the pure water measuring liquids other than water (for volumes over
 
-The gravimetric method consists, as mentioned above, in the measurement of the filling liquid mass; to do this the use of water with laboratory quality degree (type III or IV), with conductivity not above 1·10-4 S/m and free from dissolved gas and heavy metals, is sufficient. The measurement of the mass is carried out in air and is corrected considering both the buoyancy force and the effects produced by the variations in the reference temperature. Figure 2a shows a flow chart related to the gravimetric calibration procedure.
-
-- The gravimetric method results are on average more accurate but this method is also more expensive and complex to realize, especially in field, than the volumetric method;
-
 (6) apparent mass (with known density) necessary to fill (to empty) the capacity standard up to a reference level marked on it. This method is generally used in the laboratory to measure small or average capacities and is certainly the most accurate one. Finally the volumetric method, used for cisterns, reservoirs and capacities, is based on the comparison of the volume readings of a fluid (generally de-ionized water) decanted from the standard to the capacity under test, or vice versa. In this paper the authors exclusively refer to the gravimetric and volumetric methods.
 
-Vnom nominal volume of the capacity under test.
-
 ### 3.1 The gravimetric method
+
+The gravimetric method consists, as mentioned above, in the measurement of the filling liquid mass; to do this the use of water with laboratory quality degree (type III or IV), with conductivity not above 1·10-4 S/m and free from dissolved gas and heavy metals, is sufficient. The measurement of the mass is carried out in air and is corrected considering both the buoyancy force and the effects produced by the variations in the reference temperature. Figure 2a shows a flow chart related to the gravimetric calibration procedure.
 
 Environmental test conditions are, generally, equal to 20 °C (with a maximum oscillation of 2 °C and a maximum time variation of 1 °C/h) and to 50 ± 10 % R.H., although the tests can also be carried out at different temperatures and relative humidity (between 15–30 °C and 35–65 % R.H.) [6]. However, it must be underlined that the reference condition t0 is different for each liquid tested, in particular for oil and alcohol based products where the temperature is set to 15 °C.
 
@@ -264,6 +260,8 @@ Equation (5) presents the advantage of easily identifying the most important cal
 
 - the calibration procedure (preparation, dissolved air, etc.) u(p) (this can be considered as negligible in good laboratory practice).
 
+Applying the uncertainty propagation law [7], the combined standard uncertainty related to the test volume VTO is:
+
 Fig. 2 Flow chart related to the gravimetric (a) volumetric (b) calibration procedure. SC = Standard Capacity, UTC = Capacity Under Test a) b)
 
 ![](../figures/fig-p011-01.png)
@@ -288,6 +286,10 @@ The basic hypothesis is that the mass of the liquid mT transferred to the capaci
 
 The volume measurement requires, necessarily, the measurement of the possible difference between the test temperature t and the reference temperature t0 to which the reference standard has been calibrated. This difference, in fact, produces both a variation of the test standard VT0 and the reference standard VC0 volumes and a variation of the water density ρw expressed by: (8) Considering that in the case examined the temperature variations during the measurement are negligible (zero average value) and consequently the variations in the density of the water filling the standard (Σ i Δρci = 0) (neglecting the infinitesimal ones of superior order), it can be assumed:
 
+(9) Re-writing the second part of equation (9) as:
+
+(10) from which:
+
 (11) The error in the volume measurement of the test capacity is therefore [4]:
 
 (12) where VTL is the volume reading on the graduated test capacity.
@@ -310,8 +312,6 @@ Equation (14) is used to evaluate the calibration error when using the “fine�
 
 - uncertainty of the calibration procedure u(p) (this can be ignored for good laboratory practice).
 
-Applying the uncertainty propagation law [7], the combined standard uncertainty related to the test volume VTO is:
-
 Applying the uncertainty propagation law [7], the sensitivity coefficients ci , associated with the generic value xi in equation (6), are given in the second column of Table 5.
 
 3.2.b The “ordinary” comparative method This method can be utilized to verify large capacity measures in test plants and using a traceable standard capacity with a 5–10 smaller times nominal value.
@@ -324,15 +324,13 @@ Equation (15) can be simplified, and neglecting the infinitesimal terms of super
 
 (16) As for equation (14), the correlations between the different measured temperatures can be eliminated, using the variables and δβ = βΤ − Βc; substituting them in (16) it is straightforward to obtain: (17) Applying the uncertainty propagation law [7], the sensitivity coefficients ci , associated with the generic value xi in equation (6), are given in the third column of Table 5.
 
-(9) Re-writing the second part of equation (9) as:
-
-(10) from which:
-
 Table 5 Sensitivity coefficients in the volumetric method uncertainty evaluation
 
 ## 4 Conclusions
 
 The methods of measurement illustrated in this paper show that:
+
+- The gravimetric method results are on average more accurate but this method is also more expensive and complex to realize, especially in field, than the volumetric method;
 
 - The volumetric method is effective both in the laboratory and in field tests, guaranteeing performances fit for use in the periodic verification of standard measures;
 
@@ -381,6 +379,8 @@ VTL volume reading on the capacity under test graduated scale at temperature tT;
 VT0 volume of the capacity under test at temperature t0;
 
 VC0 volume of the standard capacity at temperature t0 (comparative method);
+
+Vnom nominal volume of the capacity under test.
 
 ## References
 

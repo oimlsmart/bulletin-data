@@ -207,13 +207,15 @@ source_pdf: oiml_bulletin_jan_2014.pdf
 series_continuation: true
 ---
 
-HISTORY OF WEIGHING Part 11: Weighing loose bulk products WOLFGANG EULER AND WERNER BRAUN, Hennef/Sieg
+Hennef/Sieg
 
 ![](../figures/fig-p014-01.png)
 
 ![](../figures/fig-p014-02.png)
 
 ## 1 OIML R 107 Discontinuous totalizing
+
+automatic weighing instruments (totalizing hopper weighers) for receiving and shipping loose bulk products
 
 ### 1.1 Bulk and loose bulk products – introduction
 
@@ -346,8 +348,6 @@ The diagram of the receiving/shipping bulk logistics first shows, on the left, t
 1883-2000: G balance. Here: G100 with residue weigher 1962-1971: Automatic bench scales with (ZBF) double-pendulum mechanism 1972-1981: Receiving/shipping scales with automatic bench scales (spring mechanism) 1st design with decimal checkweigher and shockmount frame for mobile receiving lift at the pier Hopper scales for receiving and loading bulk goods receiving/shipping scales 101/501 Small cereal silo in Canada with G100 Silo facility of the J. Müller company in Brake-Unterweser Receiving/shipping scales up to 10 000 kg Hopper scales for receiving and loading bulk goods Since 1981 receiving/shipping scales in full load-cell design. Output: up to 1 550 t/h heavy cereals 1981: 5 receiving/shipping scales 10 000 kg in Rio Grande Right: 3 of 4 mobile lifts in Rio Grande OIML R 107 Discontinuous totalizing automatic weighing instruments (totalizing hopper-weighers). Receiving and shipping through the ages.
 
 ![](../figures/fig-p018-01.png)
-
-automatic weighing instruments (totalizing hopper weighers) for receiving and shipping loose bulk products
 
 Chronos G 100 at the Demeter Biohof in Hennef-Dambroich (100 kg damping weight). Note that when closed (center picture) it can be locked by key to protect against unauthorized intervention.
 

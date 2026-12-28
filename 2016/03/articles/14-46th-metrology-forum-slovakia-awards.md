@@ -44,8 +44,6 @@ On behalf of the Slovak Office for Normalization, Metrology and Testing, Mr. Joz
 
 The Metrology Forum is an annual event organized by the Slovak Metrological Society on the occasion of World Metrology Day. Professionals from the world of science and technology regularly attend and actively contribute with presentations on specific topics. The main aim of the conference is to underline the importance of measurement and metrology in a global context and also to discuss the problematics of the chosen field of industry. This 46th year’s event was dedicated to the topic Measurement management system in the automotive industry.
 
-SLOVAKIA 46th Metrology Forum Awards for Stephen Patoray
-
 ![](../figures/fig-p033-01.png)
 
 ![](../figures/fig-p033-02.png)

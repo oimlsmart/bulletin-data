@@ -98,8 +98,9 @@ articles:
 - seq: 6
   pubid: OIML Bulletin 2005-01-06
   slug: dreams-about-legal-gas-metering-jos-g-m-van-der-grinten
-  title: Dreams about legal gas metering - Jos G.M. van der Grinten
-  authors: []
+  title: Dreams about legal gas metering
+  authors:
+  - Jos G.M. van der Grinten
   lang: en
   section: evolutions
   kind: article
@@ -145,7 +146,8 @@ articles:
   pubid: OIML Bulletin 2005-01-09
   slug: in-memoriam-knut-birkeland-1929-2004
   title: 'In memoriam: Knut Birkeland, 1929-2004'
-  authors: []
+  authors:
+  - Volume Xlvi • Number
   lang: en
   section: update
   kind: news
@@ -193,7 +195,10 @@ articles:
   pubid: OIML Bulletin 2005-01-12
   slug: oiml-tc-8-sc-8-working-group-meeting
   title: OIML TC 8/SC 8 Working Group Meeting
-  authors: []
+  authors:
+  - Jos G.M. van der Grinten
+  - NMi Certin
+  - The Netherlands
   lang: en
   section: update
   kind: news
@@ -259,7 +264,9 @@ articles:
   pubid: OIML Bulletin 2005-01-16
   slug: new-members-oiml-meetings-committee-drafts-received-by-the
   title: New Members; OIML Meetings; Committee Drafts received by the BIML
-  authors: []
+  authors:
+  - K Qatar
+  - K Tajikistan
   lang: en
   section: update
   kind: news

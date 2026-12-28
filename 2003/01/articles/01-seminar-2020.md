@@ -3,7 +3,9 @@ pubid: OIML Bulletin 2003-01-01
 issue: 2003/01
 seq: 1
 title: seminar 2020
-authors: []
+authors:
+- Gerard Faber
+- Ciml President
 lang: en
 kind: article
 era: digital-pdf
@@ -48,6 +50,6 @@ In my view this is an official description of a coherent system of laws, regulat
 
 Concerning the responsibilities of states, let me add that in my view, in the future the state will increasingly act as the monitoring organism for a national metrology system, rather than actually itself carrying out all the technical work that has to be done. I strongly believe that in the future, within the state “machinery” there will be a small unit for metrology comprised of highly trained legal and technical specialists, with people also coming from industry and universities, to form a kind of think-tank for metrology and to monitor the national measurement system. Much practical work will be done by independent organizations, including industry itself. I also believe that this development is not a bad one. It is absolutely not necessary that verification, testing for type approval, and even maintaining national standards should by definition be done by people from government. The government and the state should monitor the system and ensure that everything is organized in the right way. My view is that in the future, type approval will be completely in the hands of independent laboratories and industry and that initial verification, as we know it today, will disappear.
 
-This makes it necessary that in the coming years, we allocate much more attention to what we call “market General introduction to the Seminar GERARD FABER, CIML President
+This makes it necessary that in the coming years, we allocate much more attention to what we call “market
 
 ![](../figures/fig-p005-01.png)

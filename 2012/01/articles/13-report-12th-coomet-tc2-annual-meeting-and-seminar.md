@@ -55,9 +55,11 @@ Opening Session and Impact of the Participants Fundamentals of Legal Metrology P
 
 Fourteen experts and a number of young metrology staff attended the meeting. Two experts from the EUadvisory group took notes on the seminar and attended the session on information exchange, in order to become familiar with developments in legal metrology in COOMET member countries and to make new contacts.
 
-COOMET 12th COOMET TC2 Annual Meeting and Seminar “Experiences and Developments in Legal Metrology”
-
 ![](../figures/fig-p045-01.png)
+
+Legal metrology experts from both the COOMET community and also from Europe (especially Germany) contributed their specific experience. In general the workshop audience was very receptive, and a number of
+
+![](../figures/fig-p046-01.png)
 
 specific topics for further seminars and practically oriented workshops were identified:
 
@@ -66,7 +68,3 @@ experiences of conformity assessment in the case of the Measuring Instruments Di
 how can accreditation support legal metrology? and experiences of pre-package control.
 
 It was decided that as a result of the annual TC2 meeting a workshop regarding the specific topic of “prepackage control” should be organized as a first priority. Tsakhhadzor was an excellent meeting venue and all the participants were very happy with the whole event. Special thanks go to Vahan Sahakyan and Narine Oganyan from the National Metrology Institute of Armenia for their excellent organization of the event. The participants contributed actively and discussed the features of several possible implementation variants. Two main concepts for legal metrology systems were identified: one was based on established systems which have been adapted to cater for recent changes in national circumstances and which are related to preserving competence in the authorities, and the other was based on a completely new metrological infrastructure without constraints and also with the necessity to build up staff and competence in legal metrology in corresponding bodies. This could be related to the accreditation of such bodies.
-
-Legal metrology experts from both the COOMET community and also from Europe (especially Germany) contributed their specific experience. In general the workshop audience was very receptive, and a number of
-
-![](../figures/fig-p046-01.png)

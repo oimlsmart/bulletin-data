@@ -59,9 +59,7 @@ The legislative basis of the State Metrology Service of Ukraine includes the Law
 
 The Law determines the legal and organizational fundamentals for ensuring uniform measurements in Ukraine, as well as regulating relations in metrological activity. It aims to assist the development of science, technology and the national economy, to protect citizens and the economy of Ukraine from the potentially negative consequences of inaccurate measurement results, to create favorable conditions for the development of international relationships and international trade, as well as to establish the basic legal principles of metrological activity at national level.
 
-The Derzhspozyvstandard of Ukraine (DSSU) exercises the state management of the activities on assurance of the uniformity of measurements in Ukraine. The resolutions of the DSSU on metrology which are adopted within its competence are obligatory for ministries, departments, local authorities, enterprises, organizations, business entities and foreign manufacturers importing measuring instruments into Ukraine. If an international agreement with Ukraine MID Implementation of the European Directive on Measuring Instruments in Ukraine OLEH VELYCHKO, Director of Institute of State Enterprise “Ukrmetrteststandard”, Kyiv, Ukraine TETYANA GORDIYENKO, Head of Department of State Enterprise “UkrSREC”, Kyiv, Ukraine
-
-In Ukraine the following specific conformity assessment modules are used:
+The Derzhspozyvstandard of Ukraine (DSSU) exercises the state management of the activities on assurance of the uniformity of measurements in Ukraine. The resolutions of the DSSU on metrology which are adopted within its competence are obligatory for ministries, departments, local authorities, enterprises, organizations, business entities and foreign manufacturers importing measuring instruments into Ukraine. If an international agreement with Ukraine
 
 Measurement results may be used provided that the corresponding characteristics of measurement errors or uncertainty are known. Measuring instruments must comply with the specified operating conditions as well as with the specified accuracy requirements. Only those measuring instruments that have been successfully verified, calibrated or metrologically certified are authorized for production, repair, sale or hire in Ukraine.
 
@@ -105,6 +103,8 @@ In 2006–2008 the titles and references of the harmonized standards and normati
 
 ## 3 Modules of conformity assessment of
 
+measuring instruments for the MID The state of the art in measurement technology is subject to constant evolution which may lead to changes in the needs for conformity assessments. Therefore, for
+
 each category of measuring instruments and, where appropriate, sub-assemblies, there must be an appropriate procedure or a choice between different procedures of equivalent stringency.
 
 The procedures adopted are as required by Council Decision 93/465/EEC concerning the modules for the various phases of the conformity assessment procedures and the rules for the affixing and use of the “CE”
@@ -116,8 +116,6 @@ However, derogations were made in the MID for these modules in order to reflect 
 The conformity assessment of a measuring instrument with the relevant essential requirements is carried out by the application, at the choice of the manufacturer, of one of the conformity assessment procedures listed in the instrument-specific Annexes of the MID. The manufacturer shall provide, where appropriate, technical documentation for specific instruments or groups of instruments as set out in the MID. The conformity assessment modules making up the procedures are described in Annexes A to H1 of the MID, and shown in Table 2 for the MID and the Ukrainian terms of reference for the measuring instruments.
 
 For the purposes of the MID, the following conformity assessment modules are used (see Table 2): B – type examination (state testing and type approval of measuring instruments by application of national standard DSTU 3400 in Ukraine);
-
-measuring instruments for the MID The state of the art in measurement technology is subject to constant evolution which may lead to changes in the needs for conformity assessments. Therefore, for
 
 C – declaration of conformity to type based on internal production control (not used in Annexes MI 001–MI 010).
 
@@ -133,23 +131,23 @@ E1 – declaration of conformity based on quality assurance of final product ins
 
 F – declaration of conformity to type based on product verification (initial verification for production, as necessary, periodic verification of measuring instruagreed normative document. The use of European technical standards or internationally agreed normative documents should therefore be optional.
 
-- electronic systems or systems with software B+D/B+F/G/H1 (B+F/G+F/G) Material measures: MI-008
-
 - capacity serving measures A1/F1/D1/E1/B+E/B+D/H (B+F/G+F/G) Dimensional measuring instruments: MI-009
+
+- electronic systems or systems with software B+D/B+F/G/H1 (B+F/G+F/G) Material measures: MI-008
 
 - mechanical or electromechanical devices F1/E1/D1/B+F/B+E/B+D/H/H1/G (B+F/G+F/G)
 
 - electronic devices or devices with software B+F/B+D/H1/G (B+F/G+F/G) ments in application of national standard DSTU 2708 in Ukraine) (preceded by module B);
 
-F1 – declaration of conformity based on product verification (without module B);
+- mechanical systems B+D/B+E/D1/F1/G/H1 (B+F/G+F/G)
+
+- electromechanical systems B+D/B+E/B+F/G/H1 (B+F/G+F/G)
 
 - linear measures F1/D1/B+D/H/G (B+F/G+F/G)
 
 Table 2 Conformity assessment modules for measuring instruments for Annexes of the MID and the Ukrainian terms of reference on measuring instruments Measuring instruments MID Conformity assessment modules for the in the MID Annexes Annex MID (in the Ukrainian terms of reference on measuring instruments) Water meters MI-001 B+F/B+D/H1 (B+F/G+F/G) Gas meters and volume conversion devices MI-002 Active electrical energy meters MI-003 Heat meters MI-004 Taximeters MI-007 Exhaust gas analyzers MI-010 Measuring systems for continuous and dynamic MI-005 measurement of quantities of liquids other than water (with additional module G) Automatic weighing instruments: MI-006
 
-- mechanical systems B+D/B+E/D1/F1/G/H1 (B+F/G+F/G)
-
-- electromechanical systems B+D/B+E/B+F/G/H1 (B+F/G+F/G)
+F1 – declaration of conformity based on product verification (without module B);
 
 G – declaration of conformity based on unit verification (state metrological certification of measuring instruments in application of national standard DSTU 3215 in Ukraine);
 
@@ -157,13 +155,15 @@ H – declaration of conformity based on full quality assurance;
 
 H1 – declaration of conformity based on full quality assurance plus design examination.
 
+In Ukraine the following specific conformity assessment modules are used:
+
+B – for the realization of international agreements between Ukraine and other countries, and after recognition of the results of state testing of measuring instruments and applicable type approval of measuring instruments with inclusion in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400 [5];
+
 F – for the realization of initial verification for production and, as necessary, periodic verification of measuring instruments in application of national standard DSTU 2708 [6];
 
 G – for the realization of state metrological certification of measuring instruments and in order to receive a metrological certificate for each measuring instrument in application of national standard DSTU 3215 [7].
 
 Conformity assessment procedure B+F is used for the realization of state testing and type approval of measuring instruments in application of DSTU 3400, initial verification for production (and, as necessary, periodic verification) of measuring instruments in application of DSTU 2708. For this conformity
-
-B – for the realization of international agreements between Ukraine and other countries, and after recognition of the results of state testing of measuring instruments and applicable type approval of measuring instruments with inclusion in the State Register of Measuring Instruments of Ukraine in application of national standard DSTU 3400 [5];
 
 Conformity assessment procedure G+F is used for the realization of state metrological certification of measuring instruments in application of national standard DSTU 3215, and for periodic verification in application of national standard DSTU 2708. For this conformity assessment procedure each measuring instrument must pass state metrological certification and hence obtain a verification certificate in application of national standard DSTU 2708.
 

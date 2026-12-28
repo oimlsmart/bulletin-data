@@ -2,9 +2,17 @@
 pubid: OIML Bulletin 2023-03-07
 issue: 2023/03
 seq: 7
-title: Construction and application of a power metrology intelligent laboratory Jing
-  Meng, Xiaomeng Duan, Jingfen Bai, Yubo Yang, Bo Gao, Hao Chen
-authors: []
+title: POWER METROLOGY Construction and application of a power metrology intelligent
+  laboratory
+authors:
+- Jing Meng
+- Xiaomeng Duan
+- Jingfen Bai
+- Yubo Yang
+- Bo Gao
+- Hao Chen
+- China Electric Power Research Institute
+- P.R. China
 lang: en
 section: technique
 kind: article
@@ -42,7 +50,7 @@ In view of the above problems, it is proposed to use the Internet of Things (IoT
 
 intelligent laboratory The main workflow of the traditional power metrology laboratory can be defined as follows: for the measured equipment, personnel operate the equipment to carry out detection work, and issue a certificate according to the test results. The above workflow involves the fiveelement theory of “human, machine, material, method and environment” in the field of laboratory management, and produces corresponding personnel management, equipment management, material management, sample and system management, and environmental control requirements.
 
-The standard ISO/IEC 17025 “General requirements for the competence of testing and calibration POWER METROLOGY Construction and application of a power metrology intelligent laboratory JING MENG, XIAOMENG DUAN, JINGFEN BAI, YUBO YANG, BO GAO, HAO CHEN China Electric Power Research Institute, P.R. China 42
+The standard ISO/IEC 17025 “General requirements for the competence of testing and calibration 42
 
 Figure 1: Intelligent laboratory platform
 

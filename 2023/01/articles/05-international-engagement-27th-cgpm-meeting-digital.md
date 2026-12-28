@@ -76,17 +76,22 @@ source_pdf: oiml_bulletin_jan_2023.pdf
 series_continuation: false
 ---
 
-**15–18 November 2022**
-**Versailles, France**
+INTERNATIONAL ENGAGEMENT
+
+# 27th CGPM Meeting
 
 ANTHONY DONNELLAN
 BIML Director
 
 ![](../figures/fig-p017-01.png)
 
-A number of parallel meetings were held with delegates to the CGPM to discuss various matters concerning the OIML.
-
 The 27th Conférence Générale des Poids et Mesures (CGPM) Meeting at Versailles, France from 15–18 November 2022 saw the OIML, represented by the BIML Director, Anthony Donnellan, provide a strategic presentation on the future of key matters of relevance to the OIML, which impact the international legal metrology community and how the OIML and the BIPM collaborate.
+
+**15–18 November 2022**
+**Versailles, France**
+
+**15–18 November 2022**
+**Versailles, France**
 
 The presentation provided an overview of a number of strategic areas. These included:
 
@@ -103,20 +108,13 @@ The presentation provided an overview of a number of strategic areas. These incl
 
 Anthony Donnellan giving his presentation to the CGPM (Photo: BIPM)
 
-Photo: BIPM
-
-![](../figures/fig-p018-02.png)
-
 The 27th CGPM Meeting was held in Versailles (Photo: BIPM)
-
-# 27th CGPM Meeting
-
-**15–18 November 2022**
-**Versailles, France**
 
 The BIML Director’s presentation also enabled him to introduce the CIML President elect, Bobjoseph Mathew (Switzerland) and for him to make some closing remarks to CGPM delegates.
 
 The CGPM audience was interested in the topics covered and the work undertaken by the OIML. This was especially evident regarding the ongoing and strategic work to elevate the profile of metrology as an integral part of the international Quality Infrastructure. This is exemplified by the significant effort extended by the BIML to successfully progress a *World Day of Metrology* with UNESCO to this point, in conjunction with the BIPM, and the strategic work also undertaken by the BIML to better align the Organisation’s activities with the UN Sustainable Development Goals (SDG), and lastly the work with the IO Partnership of the OECD.
+
+A number of parallel meetings were held with delegates to the CGPM to discuss various matters concerning the OIML.
 
 The OIML appreciated the opportunity to be part of the 27th CGPM Meeting, and to share with delegates the vision and progress made by the OIML.
 
@@ -136,7 +134,11 @@ The OIML appreciated the opportunity to be part of the 27th CGPM Meeting, and to
 
 ![](../figures/fig-p018-03.png)
 
-The OIML engages in cooperation with the BIPM on many subjects
+Photo: BIPM
+
+![](../figures/fig-p018-02.png)
+
+## The OIML engages in cooperation with the BIPM on many subjects
 
 **Cooperation with the BIPM**
 
@@ -150,8 +152,6 @@ The OIML cooperates with the BIPM on many subjects, including:
 - Organisational, corporate and governance matters.
 
 Additionally, Joint Task Group meetings have been convened and strategy established.
-
-INTERNATIONAL ENGAGEMENT
 
 BOBJOSEPH MATHEW AND LUIS MUSSIO
 

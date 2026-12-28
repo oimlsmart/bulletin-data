@@ -30,19 +30,11 @@ source_pdf: oiml_bulletin_july_2021.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-Each legal metrology authority enacts, through regulations, a set of software security requirements to mitigate attacks that modify the software embedded in measuring instruments. The embedded software must be approved by the metrological authority to be in use, i.e., must comply with requirements [PBMC+14]. The integrity of the approved software is one of the most critical concerns of software security regulation requirements [PPST15]. In legal metrology, measuring instruments must prove their software’s integrity to a customer or an official auditor. The integrity check is typically obtained through a device attestation protocol. A device attestation protocol allows a softwarecontrolled device to make a reliable statement about its memory content. The device attestation has two SOFTWARE ZKASP: ZKP-based attestation of software possession for measuring instruments LUÍS T.A.N. BRANDÃO, National Institute of Standards and Technology (NIST), USA At NIST as a contractor from Strativia CARLOS E.C. GALHARDO, National Institute of Metrology, Quality and Technology (INMETRO), Brazil RENÉ PERALTA, National Institute of Standards and Technology (NIST), USA 47 1 European harmonized standards rely on Notified Bodies [Gal13]. Author’s note: Certain commercial entities, equipment, or materials may be identified in this document in order to describe an experimental procedure or concept adequately. Such identification is neither intended to imply recommendation or endorsement by INMETRO or NIST, nor to imply that they are necessarily the best available for the purpose. Editor’s note: This paper will be presented at the CIML2021 Conference in Lyon, France in September 2021. The CIM Organization Committee has kindly given permission to the Editors of the OIML Bulletin to publish it in this Special Edition.
-
-48 A proof that uses the randomness from a pulse has a lower bound in time, as it cannot be created before the pulse was publicly known. The time interval between the present moment, and this lower bound could be used as a quantitative measure of freshness. This freshness is publicly verifiable, as the randomness beacon stores each timestamped pulse signed and hash-chained in a publicly-readable database. Furthermore, a user can query the database to retrieve any previous pulse and its associated data [Che18].
-
 Software-controlled measuring instruments used in commercial transactions, such as fuel dispensers and smart meters, are sometimes subject to “memory replacement” attacks. Cybercriminals replace the approved software by a malicious one that then tampers with measurement results, inflicting a financial loss to customers and companies. To mitigate such attacks, legal metrology systems often require regular device attestation, where an auditor checks that the device possesses (“knows”) the approved software. However, current attestation methods usually require the software to be known by the auditor, thus increasing the risk of inadvertent leakage or malicious theft of proprietary information, besides facilitating its malicious adulteration. To address this issue, we propose that legal metrology systems consider the use of zero-knowledge proofs of knowledge (ZKPoK), as a way of enabling attestation of possession of approved software, while ensuring its confidentiality from the auditor. To further provide publicly verifiable evidence of freshness, each such proof can be related to a fresh random value from a public randomness beacon. This article describes the basic conceptual idea, while also discussing pitfalls that should be avoided.
 
-A public randomness beacon is a time-stamped source of randomness [KBPB19]. It broadcasts, at regular time intervals, a fresh sequence of time-stamped random bits called a pulse. It has three critical properties: unpredictability, autonomy, and consistency. Unpredictability means no one can consistently predict the output bits provided. Autonomy means no one could alter the probability distribution of the output bits. Consistency means all users could rely on periodically new random bits [FIP11].
+## Keywords
 
-![](../figures/fig-p049-01.png)
-
-Keywords Device attestation, Legal metrology, Proof of knowledge, Public auditability, Randomness beacon, Zeroknowledge proof.
+Device attestation, Legal metrology, Proof of knowledge, Public auditability, Randomness beacon, Zeroknowledge proof.
 
 ## Introduction
 
@@ -50,7 +42,9 @@ In modern society, measuring instruments are a cornerstone of many activity sect
 
 While scientific metrology is the science of measurement, legal metrology can be defined as the “practice and process of applying a regulatory structure and enforcement to metrology” [OIML12]. Laws concerning measuring instruments are needed when measurement errors or fraud could affect commercial transactions, public safety, health-related measurements, or the environment [Kel19]. Most countries have at least one national metrological authority [OIML13] to enforce the metrological regulations and execute legal metrology procedures1.
 
-While the proposed solution is conceptually simple, it is important to avoid a number of pitfalls. For example, while the generation of a hash of the software requires knowledge of the software, a proof of knowledge of the said hash is not a proof of knowledge of the software. Thus, the ZKASP solution should simultaneously be succinct and require access to the full participants: the verifier V (the auditor), and the prover P (the instrument). The main goal is to enable V to check that P is a valid device – usually, that P has some embedded software trusted by V.
+## Abstract
+
+Each legal metrology authority enacts, through regulations, a set of software security requirements to mitigate attacks that modify the software embedded in measuring instruments. The embedded software must be approved by the metrological authority to be in use, i.e., must comply with requirements [PBMC+14]. The integrity of the approved software is one of the most critical concerns of software security regulation requirements [PPST15]. In legal metrology, measuring instruments must prove their software’s integrity to a customer or an official auditor. The integrity check is typically obtained through a device attestation protocol. A device attestation protocol allows a softwarecontrolled device to make a reliable statement about its memory content. The device attestation has two Standards and Technology (NIST), USA At NIST as a contractor from Strativia CARLOS E.C. GALHARDO, National Institute of Metrology, Quality and Technology (INMETRO), Brazil RENÉ PERALTA, National Institute of Standards and Technology (NIST), USA 47 1 European harmonized standards rely on Notified Bodies [Gal13]. Author’s note: Certain commercial entities, equipment, or materials may be identified in this document in order to describe an experimental procedure or concept adequately. Such identification is neither intended to imply recommendation or endorsement by INMETRO or NIST, nor to imply that they are necessarily the best available for the purpose. Editor’s note: This paper will be presented at the CIML2021 Conference in Lyon, France in September 2021. The CIM Organization Committee has kindly given permission to the Editors of the OIML Bulletin to publish it in this Special Edition.
 
 Device attestation is, in general, implemented as a challenge-response protocol [CGLH+11]. Figure 1 shows the five main steps:
 
@@ -78,15 +72,25 @@ session keys [KBGK17]; or timestamps from a real-time clock [ERT17].
 
 In our approach, a public randomness beacon is used as an innovative source of time-bound and verifiable randomness.
 
+A public randomness beacon is a time-stamped source of randomness [KBPB19]. It broadcasts, at regular time intervals, a fresh sequence of time-stamped random bits called a pulse. It has three critical properties: unpredictability, autonomy, and consistency. Unpredictability means no one can consistently predict the output bits provided. Autonomy means no one could alter the probability distribution of the output bits. Consistency means all users could rely on periodically new random bits [FIP11].
+
+![](../figures/fig-p049-01.png)
+
+48 A proof that uses the randomness from a pulse has a lower bound in time, as it cannot be created before the pulse was publicly known. The time interval between the present moment, and this lower bound could be used as a quantitative measure of freshness. This freshness is publicly verifiable, as the randomness beacon stores each timestamped pulse signed and hash-chained in a publicly-readable database. Furthermore, a user can query the database to retrieve any previous pulse and its associated data [Che18].
+
 Legal metrology tries to mitigate the malicious software replacement attack by requiring regular device attestation (software integrity verification), where an auditor checks that the device possesses (“knows”) the original software by comparing it to a copy held by the auditor. However, the requirement of giving the auditor a view of the software has two important consequences: it impairs the protection of the manufacturer’s intellectual property, and it constrains the set of possible auditors (i.e., to those allowed to see the software). This paper argues that legal metrology frameworks should take advantage of state-of-the-art practical cryptography to provide an enhanced solution to the described attestation problem. In particular, the advanced solution, dubbed ZKASP, proposes the use of a zero-knowledge based attestation of software possession for measuring instruments. By using a zeroknowledge proof of knowledge (ZKPoK), the auditor, even if unacquainted with the approved software, can check whether a measuring instrument contains the approved software. This is a desirable property for legal metrology applications that have a dual requirement of confidentially and auditability of the embedded software.
 
 In the proposed solution, the assurance of confidentiality becomes technical/cryptographic, instead of depending on a non-disclosure agreement by the auditor. Besides the official auditors, the customers can also run the protocol before a commercial transaction, to ensure that the instruments are able to prove knowledge of the correct software.
 
 The proposed solution also enables freshness based on a “nonce”, which is obtained from a public randomness beacon. The timestamped nonce creates an upper bound for the age of the proof, which can be publicly verified. This solution also prevents replay attacks, where a valid proof is maliciously repeated. Current public randomness sources, such as the NIST Beacon have a period of as low as a one-minute.
 
+While the proposed solution is conceptually simple, it is important to avoid a number of pitfalls. For example, while the generation of a hash of the software requires knowledge of the software, a proof of knowledge of the said hash is not a proof of knowledge of the software. Thus, the ZKASP solution should simultaneously be succinct and require access to the full participants: the verifier V (the auditor), and the prover P (the instrument). The main goal is to enable V to check that P is a valid device – usually, that P has some embedded software trusted by V.
+
 ## 2 System model and building blocks
 
 For a given type of measuring instrument, there are various parties in the system of interest:
+
+Measuring instruments (a.k.a. provers): the individual instruments that are required to provide a proof of knowledge of the approved software.
 
 Auditors (a.k.a. verifiers): those that interact with the measuring instrument to verify that the instrument “knows” the approved software. Usually these are official auditors, but in the proposed solution they can also be regular customers.
 
@@ -121,6 +125,8 @@ To ensure this, we let the external challenge C be the hash of various strings t
 ## 2 We call it “external” to avoid confusion with a common [internal]
 
 “challenge” step in the generation of π.
+
+## 3 ZKASP protocols
 
 ### 3.1 Setup (initial deployment)
 
@@ -164,8 +170,6 @@ The described protocol is agnostic to the ZKPoK technique used to prove knowledg
 
 It is conceivable that low-resource devices may be unable to efficiently perform the generic ZKPoK described in Section 3.2. For those cases, we describe a much more efficient approach, essentially based on a simple discrete-log ZKPoK (a Schnorr proof [Sch91]). The tradeoff, as compared with the previous solution, is that it requires a more active role by the authority (or the vendor), and a corresponding synchronization by the auditor. Elliptic curve parameters. The system uses global elliptic curve parameters [SP 800-186] agreed by every party. These include a cyclic group Gq of order q and generator G, e.g., based on Curve25519 [RFC 7748], which can be the same as already used for signatures. context. For example, the proof π ← Π(C, S) becomes bound to the time t, and to the prover and verifier identities (IDP , IDV), if we require C = (t, µt , IDP , IDV), where µt is a random string produced at time t by a public source of randomness.
 
-## 3 ZKASP protocols
-
 ## 4 An actual implementation can do more verifications, such as
 
 checking that the timestamp is acceptable.
@@ -199,8 +203,6 @@ ZKASP is a proposal for verifying the possession of software by measuring instru
 ### 4.1 Foreseen ZKASP deployment
 
 An adoption of the ZKASP approach is expected to be suitable for deployment in instruments with microcontrollers running without an operating system. These micro-controllers, used in “built-for-purpose measuring instruments” (a type P computer, as specified by WELMEC 7.2 [WEL19]), would be chosen to support a chosen ZKPoK implementation5. Instruments such as fuel dispensers (gas pumps), utility meters, grain moisture meters, and non-automatic weighing instruments (grocery store scales) are examples of measuring instruments that could benefit from ZKASP. It is worth noting that ZKASP is a hybrid device attestation protocol [SL16] that depends on software and specialized hardware to secure the instrument’s secret signing key.
-
-Measuring instruments (a.k.a. provers): the individual instruments that are required to provide a proof of knowledge of the approved software.
 
 Concrete implementations are beyond the scope of this paper, but even in settings where the general ZKASP approach (a direct ZKPoK of a pre-image of the hash of a long software) may be too expensive (say, due to low resources of the micro-controller), it is possible to consider the lightweight version we described, based on a very efficient Schnorr proof (Section 3.3), albeit requiring a more active role by the authority and synchronization by the auditor.
 

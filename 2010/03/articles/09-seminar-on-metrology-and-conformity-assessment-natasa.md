@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2010-03-09
 issue: 2010/03
 seq: 9
-title: Seminar on metrology and conformity assessment - Natasa Mejak-Vukovic and Leslie
-  Pendrill List of OIML Issuing Authorities
-authors: []
+title: Seminar on metrology and conformity assessment
+authors:
+- Natasa Mejak-Vukovic
+- Leslie Pendrill
 lang: en
 section: update
 kind: news
@@ -38,9 +39,7 @@ source_pdf: oiml_bulletin_jul_2010.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-The area of quality-assured measurement technology
+## 2 March 2010
 
 NATASˇA MEJAK-VUKOVICˇ WELMEC Chair LESLIE PENDRILL EURAMET Chair
 
@@ -49,8 +48,6 @@ Metrology and conformity assessment for the benefit of European Neighborhood Pol
 ## Introduction
 
 Conformity assessment of products and processes of all kinds is receiving increased attention. Some of the major challenges of modern society, such as energy and the environment, are being met by a strengthening of quality infrastructures, an umbrella covering: metrology, standardization, testing, certification, quality management systems and accreditation. Traditional conformity assessment is typically made in situations where products and processes are legally regulated because of economic, safety or other serious societal concerns. The field has widened recently, both in the scope of legal metrology as well as to cover even non-regulated areas and the common marketing of products, as for example in the New Legislative Framework of the European Commission [Decision No 768/2008/EC].
-
-“Some of the developing countries in the Arabic countries have small NMI metrology institutes.
 
 Metrology – quality-assured measurement – is a key element in conformity assessment since measurement quality determines product quality. The main objective of this EURAMET - WELMEC seminar was to give appropriate support to European Neighborhood Policy (ENP) countries in the area of metrology and conformity assessment. Participants were representatives of Ministries of Trade and National Metrological Institutes of the ENP countries and Russia.
 
@@ -72,8 +69,6 @@ During the seminar the following lectures were given:
 
 Harmonized Measurements and their International Recognition by Mr. Wolfgang Schmid (EURAMET), Operation of National Metrology Institutes - the European experience by Mr. Arnold Leitner (EURAMET), Directive on Measuring Instruments – the experiences of Member States by Ms. Natasˇa Mejak Vukovicˇ (WELMEC), Possibility for Neighboring Countries to prepare for an ACAA (Agreement on Conformity Assessment and Acceptance of Industrial products) by Mr. Daniel Hanekuyk (EC DG Enterprise and Industry), Free movement of goods in non-harmonized area - Mutual Recognition Principle and The future of Services in the Internal Market by Mr. Pavel Klenovsky´ (WELMEC), CONFORMITY ASSESSMENT Seminar on metrology and conformity assessment Brussels, Belgium
 
-## 2 March 2010
-
 Role of quality-assured measurement (traceability, uncertainty) in Conformity Assessment. European cooperation by Mr. Leslie Pendrill (EURAMET), Example of Metrology Infrastructure Development:
 
 South-East Europe – current status and future developments by Mr. Janko Drnovsˇek (WELMEC), Market Surveillance: Checking compliance with conformity regulations by Mr. Gerald Freistetter (WELMEC).
@@ -94,6 +89,10 @@ Measurements of products can be made at different times and places, such as when
 
 When assessing compliance of product characteristics with requirements (e.g. for health, safety or environmental reasons), the risks of incorrect decisions (e.g. approval of defective products) arising from limited measurement quality can be explicitly quantified since metrology declares limits on measurement quality in terms of measurement uncertainty.
 
+## Abstract
+
+The area of quality-assured measurement technology
+
 - “Metrology” – provides an essential support for sustained growth and innovation in many sectors and industries.
 
 Accurate measurement is, however, not an end in itself, but when planning a particular measurement, it is important to adapt the measurement quality to the task at hand, that is, one seeks “fitness for purpose”.
@@ -102,9 +101,13 @@ Traditional ‘rules of thumb’ have set more or less arbitrary limits on measu
 
 This kind of needs-based metrological planning is essential not only in an individual conformity assessment but in performing a needs-based dimensioning of national metrology systems, for instance in the ENP countries.
 
-ENP country future needs An important final session of this Seminar consisted of group discussions where the participants themselves considered, debated and formulated recommendations about their needs and mechanisms to meet these needs in strengthening metrological and quality infrastructures in these European Neighborhood Policy countries, including alignment to EU requirements where appropriate.
+## ENP country future needs
+
+An important final session of this Seminar consisted of group discussions where the participants themselves considered, debated and formulated recommendations about their needs and mechanisms to meet these needs in strengthening metrological and quality infrastructures in these European Neighborhood Policy countries, including alignment to EU requirements where appropriate.
 
 Examples of some recommendations from the group discussions were:
+
+“Some of the developing countries in the Arabic countries have small NMI metrology institutes.
 
 Individually these institutes not cover all the metrology activities. Sharing facilities of neighboring Arabic countries can help build a good and strong NMI.”
 

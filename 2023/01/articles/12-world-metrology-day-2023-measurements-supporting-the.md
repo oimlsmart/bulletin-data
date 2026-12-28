@@ -84,13 +84,15 @@ series_continuation: false
 
 ![](../figures/fig-p034-01.png)
 
+# Press release
+
 # World Metrology Day
 
 INTI — Instituto Nacional de Tecnología Industrial
 
-**Measurements supporting the global food system**
+## WORLD METROLOGY DAY – 20 May 2023
 
-Bureau International des Poids et Mesures · OIML
+**World Metrology Day - 20 May 2023**
 
 **20 May 2023**
 www.worldmetrologyday.org
@@ -101,19 +103,13 @@ www.worldmetrologyday.org
 
 ![](../figures/fig-p035-02.png)
 
-# Press release
-
-## WORLD METROLOGY DAY – 20 May 2023
-
-### Measurements supporting the global food system
-
-**Release:**
-
 May 20 is World Metrology Day, commemorating the anniversary of the signing of the **Metre Convention** in 1875. This treaty provides the basis for a worldwide coherent measurement system that underpins scientific discovery and innovation, industrial manufacturing and international trade, as well as the improvement of the quality of life and the protection of the global environment.
 
 The theme for World Metrology Day 2023 is **Measurements supporting the global food system**. This theme was chosen because of the increasing challenges of climate change, and global distribution of food in a world whose population reached 8 billion at the end of 2022.
 
 Across the world, national metrology institutes continually advance measurement science by developing and validating new measurement techniques at the necessary level of sophistication. The national metrology institutes participate in measurement comparisons coordinated by the *Bureau International des Poids et Mesures* (BIPM) to ensure the reliability of measurement results worldwide.
+
+Bureau International des Poids et Mesures · OIML
 
 The *International Organization of Legal Metrology* (OIML) develops International Recommendations, which aim to align and harmonize requirements worldwide in many fields. The OIML also operates the OIML Certification System (OIML-CS) which facilitates international acceptance and global trade of regulated measuring instruments.
 
@@ -147,15 +143,19 @@ Further information, including a message from the Directors, posters, and a list
 
 ![](../figures/fig-p036-03.png)
 
+**Mr Anthony Donnellan**
+*Director of the BIML*
+
 **Dr Martin Milton**
 *Director of the BIPM*
 
 ![](../figures/fig-p036-04.png)
 
-**Mr Anthony Donnellan**
-*Director of the BIML*
+**Measurements supporting the global food system**
 
-**World Metrology Day - 20 May 2023**
+### Measurements supporting the global food system
+
+**Release:**
 
 **Measurements supporting the global food system**
 

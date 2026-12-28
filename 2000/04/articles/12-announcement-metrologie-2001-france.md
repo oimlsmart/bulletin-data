@@ -55,7 +55,9 @@ source_pdf: oiml_bulletin_october_2000.pdf
 series_continuation: false
 ---
 
-- Presentation The International Metrology Congress is organized every two years by the Collège Métrologie of the Mouvement Français pour la Qualité. The aims of the Congress are:
+## - Presentation
+
+The International Metrology Congress is organized every two years by the Collège Métrologie of the Mouvement Français pour la Qualité. The aims of the Congress are:
 
 - to highlight new techniques of measurement and calibration that have been or are being developed; and
 
@@ -71,21 +73,23 @@ It will attract over 600 people from 30 different countries, and from every circ
 
 - manufacturers and users of measuring instruments;
 
+- measuring instruments;
+
 - quality managers; and
 
 - teachers and researchers.
 
 Métrologie 2001 is organized under the aegis of the Bureau National de Métrologie (BNM) and with the scientific support of the National Physical Laboratory (NPL).
 
-- Topics The control of measurement and testing is an essential condition to ensure the quality of products. Métrologie 2001 will address the following themes to meet these needs:
+## - Topics
+
+The control of measurement and testing is an essential condition to ensure the quality of products. Métrologie 2001 will address the following themes to meet these needs:
 
 - measurement uncertainties;
 
 - comparisons;
 
 - capability of measurement facilities;
-
-- measuring instruments;
 
 - traceability, calibration and verification;
 
@@ -131,11 +135,15 @@ Authors have the possibility of developing those topics either in a general way 
 
 - biotechnologies and medical applications.
 
-- Presentation of papers The selection of papers will be made by a Scientific and Technical Committee. The Committee will choose the mode of presentation according to the subject: oral presentations, posters or round tables.
+## - Presentation of papers
+
+The selection of papers will be made by a Scientific and Technical Committee. The Committee will choose the mode of presentation according to the subject: oral presentations, posters or round tables.
 
 Authors will be able to present their papers either in French or English and simultaneous translation will be provided.
 
-- Exhibition An exhibition of metrological equipment will be located at the same venue as the Congress from Monday, October 22 (16:00) through Thursday, October 25 (12:00). Registration forms and conditions will be sent out on request (see Organizing Committee contact details below).
+## - Exhibition
+
+An exhibition of metrological equipment will be located at the same venue as the Congress from Monday, October 22 (16:00) through Thursday, October 25 (12:00). Registration forms and conditions will be sent out on request (see Organizing Committee contact details below).
 
 ORGANIZING COMMITTEE President Patrick LEBLOIS - MECASEM Métrologie - Besançon Vice-Presidents Pierre Barbier - Collège Métrologie Patrick REPOSEUR - COFRAC - Paris Secretariat Métrologie 2001 Sandrine GAZAL Maison de l’Entreprise, 429, rue de l’Industrie, 34966 Montpellier Cedex 2, France Tel: 33 (0)4 67 06 20 36 Fax: 33 (0)4 67 06 20 35 E-mail: sandrine.gazal@wanadoo.fr Web: www.metrologie2001.com October 2001 Saint-Louis (Alsace), France Métrologie 2001
 
@@ -167,7 +175,9 @@ Il rassemble désormais plus de 600 participants, de 30 pays différents et de t
 
 Métrologie 2001 est organisé avec le concours du Bureau National de Métrologie (BNM), et la participation scientifique du National Physical Laboratory (NPL).
 
-- Thèmes La maîtrise des mesures et des essais est une condition indispensable pour garantir la qualité des produits. Afin de répondre à ces préoccupations Métrologie 2001 abordera les thèmes suivants:
+## - Thèmes
+
+La maîtrise des mesures et des essais est une condition indispensable pour garantir la qualité des produits. Afin de répondre à ces préoccupations Métrologie 2001 abordera les thèmes suivants:
 
 - incertitudes de mesure;
 
@@ -221,8 +231,12 @@ Les conférenciers ont la possibilité de développer ces thèmes soit d’une m
 
 - biotechnologies et applications médicales.
 
-- Présentation des conférences La sélection des conférences sera réalisée par un Comité Scientifique et Technique. Ce comité choisira le mode de présentation en fonction des sujets: conférences orales, conférences affichées ou tables rondes. Les conférenciers pourront présenter leur sujet soit en français, soit en anglais. Une traduction simultanée sera assurée.
+## - Présentation des conférences
 
-- Exposition Une exposition de matériels métrologiques se déroulera sur le lieu du congrès du lundi 22 octobre à 16h au jeudi 25 octobre à 12h. Les modalités de participation seront adressées sur demande (voir coordonnées du Comité d’Organisation cicontre).
+La sélection des conférences sera réalisée par un Comité Scientifique et Technique. Ce comité choisira le mode de présentation en fonction des sujets: conférences orales, conférences affichées ou tables rondes. Les conférenciers pourront présenter leur sujet soit en français, soit en anglais. Une traduction simultanée sera assurée.
+
+## - Exposition
+
+Une exposition de matériels métrologiques se déroulera sur le lieu du congrès du lundi 22 octobre à 16h au jeudi 25 octobre à 12h. Les modalités de participation seront adressées sur demande (voir coordonnées du Comité d’Organisation cicontre).
 
 ![](../figures/fig-p039-01.png)

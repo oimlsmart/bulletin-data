@@ -73,13 +73,11 @@ This article discusses a simple procedure used to test, with a reference standar
 
 ## 1 The standard capacity measures
 
-to be controlled The standard capacity measures to be controlled are of the cylindrical type with narrow neck and sight glass window embedded in the neck to enlarge the sensitivity around the nominal capacity of the measure. Usually there are two sight glasses, one opposite the other, and the smallest graduation is equal to the maximum permissible error (mpe) of the measure which is equal to 1/2000 of the nominal capacity of the standard [3,4]. CAPACITY MEASURES A simple method for the in-field control of standard capacity measures used by licensed verifiers of fuel dispensing devices GIUSEPPE ARDIMENTO, Deputy Director Market Regulatory Service and Consumers Affairs Camera di Commercio di Napoli, Italy 13 Photo 1: A set of Italian standard capacity measures for the verification of fuel dispensers (courtesy of LS Laboratorio Strumentazioni - via Padre Michele, 49 15050 Carbonara Scrivia – AL) Photo 2: A verification session The reference capacity measures used by a weights and measures officer supervising the work of accredited laboratories are of the same type, and are often tested at the office by means of gravimetric methods to achieve a lower test uncertainty.
+to be controlled The standard capacity measures to be controlled are of the cylindrical type with narrow neck and sight glass window embedded in the neck to enlarge the sensitivity around the nominal capacity of the measure. Usually there are two sight glasses, one opposite the other, and the smallest graduation is equal to the maximum permissible error (mpe) of the measure which is equal to 1/2000 of the nominal capacity of the standard [3,4]. 13 Photo 1: A set of Italian standard capacity measures for the verification of fuel dispensers (courtesy of LS Laboratorio Strumentazioni - via Padre Michele, 49 15050 Carbonara Scrivia – AL) Photo 2: A verification session The reference capacity measures used by a weights and measures officer supervising the work of accredited laboratories are of the same type, and are often tested at the office by means of gravimetric methods to achieve a lower test uncertainty.
 
 ![](../figures/fig-p014-01.png)
 
 ![](../figures/fig-p014-02.png)
-
-14 (6) Thus, the real reading of the meniscus of the working standard sight glass Vl ’ will give the real error:
 
 1. the temperature of the water used in the comparison must remain uniform during the water transfer within 1 °C from the reference standard to the working standard;
 
@@ -102,6 +100,8 @@ Applying equation (2) to the reference standard and to the working standard, we 
 (3) (4) The error, at 15 °C, is thus:
 
 (5) Considering as assumed that tR =tS = t, the reading on the sight glass of the working standard, if it were exact, would be:
+
+14 (6) Thus, the real reading of the meniscus of the working standard sight glass Vl ’ will give the real error:
 
 ## Conclusions
 

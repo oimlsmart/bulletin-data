@@ -94,7 +94,9 @@ series_continuation: false
 
 ## Abstract
 
-of the standard track scale The standard instrument used to inspect the standard track scale is designed to maximum limits of analogue detection of the test weight wagon.
+## of the standard track scale
+
+The standard instrument used to inspect the standard track scale is designed to maximum limits of analogue detection of the test weight wagon.
 
 ![](../figures/fig-p007-01.png)
 
@@ -116,7 +118,7 @@ OIML R 76 stipulates in subclause 3.5.1 that the mpe of a Class III scale for tr
 
 Static track scales for business usage (which fall under the category of nonautomatic weighing instruments and which are widely used in China for railway transportation trade measurements) should also meet the above requirements. However, the measurement mpe of railway track scale test weight wagons should be less than 1/3 of the Class III mpe in Table 1. The standard track scale (which is the standard equipment used for measurement inspection of the test weight wagon) should be less than 1/3 of the mpe of the test weight wagon. Therefore, the mpe of the standard track scale should be less than 1/9 of the mpe of Class III in Table 1. Since the mpe of Class II scales stipulated in R 76 is 1/10 that of Class III scales, the standard track scale should meet Class II requirements.
 
-Maximum permissible errors on initial verification Class Class Class Class For loads m expressed in verification scale intervals e ± 0.5 e 0  m  50 000 0  m  5 000 0  m  500 0  m  50 ± 1 e 50 000  m  200 000 5 000  m  20 000 500  m  2 000 50  m  200 ± 1.5 e 200 000  m 20 000  m  100 000 2 000  m  10 000 200  m  1 000 Table 1 Maximum permissible errors for increasing or decreasing loads BIML note: Table reproduced as in OIML R 76 AN APPLICATION OF R 76 New standard measurement transmission device for standard track scales CHEN-SENLIN, National Track Scale Measurement Center, Standards & Metrology Research Institute (Ministry of Railways), Zhang-Xuewei, China
+Maximum permissible errors on initial verification Class Class Class Class For loads m expressed in verification scale intervals e ± 0.5 e 0  m  50 000 0  m  5 000 0  m  500 0  m  50 ± 1 e 50 000  m  200 000 5 000  m  20 000 500  m  2 000 50  m  200 ± 1.5 e 200 000  m 20 000  m  100 000 2 000  m  10 000 200  m  1 000 Table 1 Maximum permissible errors for increasing or decreasing loads BIML note: Table reproduced as in OIML R 76 (Ministry of Railways), Zhang-Xuewei, China
 
 ![](../figures/fig-p005-01.png)
 

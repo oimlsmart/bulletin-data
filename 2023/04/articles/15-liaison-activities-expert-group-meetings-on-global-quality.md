@@ -123,7 +123,9 @@ Climate change remains the most urgent challenge for humanity. What role can qua
 
 Industry is a major source of greenhouse gas (GHG) emissions, but at the same time can provide environmentally friendly business solutions. What role can quality and standards play in supporting industry to both adapt to and help mitigate climate change? How can they contribute to fostering the role of industry as it seeks innovative solutions?
 
-EGM on the Quality Infrastructure for Sustainable Development Index Background The Quality Infrastructure for Sustainable Development (QI4SD) Index aims to provide a framework of indicators that summarises the overall state of development of a country’s and/or region’s Quality Infrastructure (QI) and its readiness to support the Sustainable Development Goals (SDGs). The QI4SD Index analyses QI in five dimensions – standardisation, metrology, accreditation, conformity assessment and policy – and maps out indicators for each. It then links these indicators to the three pillars of sustainable development, namely people, prosperity, and planet (the three Ps).
+## EGM on the Quality Infrastructure for Sustainable Development Index
+
+Background The Quality Infrastructure for Sustainable Development (QI4SD) Index aims to provide a framework of indicators that summarises the overall state of development of a country’s and/or region’s Quality Infrastructure (QI) and its readiness to support the Sustainable Development Goals (SDGs). The QI4SD Index analyses QI in five dimensions – standardisation, metrology, accreditation, conformity assessment and policy – and maps out indicators for each. It then links these indicators to the three pillars of sustainable development, namely people, prosperity, and planet (the three Ps).
 
 The data for the indicators was provided from INetQI members’ official information, and from a joint ISO-UNIDO survey in the case of the policy indicator, considering the period from February to June 2022. The Index allows for a rapid assessment of the QI system in a country and/or region by means of a score. The first edition of the Index was launched in June 2022.
 
@@ -145,9 +147,7 @@ conducted in Saudi Arabia.
 
 ## 4 To present the QI4SD Index Africa Report as a tool
 
-for strategy development, whilst highlighting the value and the use of the Index.
-
-LIAISON ACTIVITIES Expert Group Meetings on Global Quality Tools IAN DUNMILL, BIML Assistant Director
+for strategy development, whilst highlighting the value and the use of the Index. IAN DUNMILL, BIML Assistant Director
 
 ![](../figures/fig-p060-01.png)
 
@@ -173,7 +173,9 @@ International Organization for Standardisation (ISO) International Electrotechni
 
 ![](../figures/fig-p061-01.png)
 
-EGM on Digital Transformation of National Standards Bodies (NSBs) Background Digital Transformation is described as a process that leverages digital technologies to foster organisational changes in areas such as strategy, business models, processes, leadership, and culture, all with the goal of adding value to society. On the other hand, digitisation is primarily about using technology to enhance efficiency, reduce costs, and optimise operations within an organisation. UNIDO is conscious of the relevance of standardisation as one of the pillars of quality infrastructure, and developed a methodology for undertaking a Digital Maturity Assessment, as a more precise and secure first stage of the digital transformation journey for national standards bodies.
+## EGM on Digital Transformation of National Standards Bodies (NSBs)
+
+Background Digital Transformation is described as a process that leverages digital technologies to foster organisational changes in areas such as strategy, business models, processes, leadership, and culture, all with the goal of adding value to society. On the other hand, digitisation is primarily about using technology to enhance efficiency, reduce costs, and optimise operations within an organisation. UNIDO is conscious of the relevance of standardisation as one of the pillars of quality infrastructure, and developed a methodology for undertaking a Digital Maturity Assessment, as a more precise and secure first stage of the digital transformation journey for national standards bodies.
 
 Objectives of the Expert Group Meeting (EGM) The EGM had three main objectives:
 

@@ -3,7 +3,8 @@ pubid: OIML Bulletin 2003-02-08
 issue: 2003/02
 seq: 8
 title: OIML Development Council
-authors: []
+authors:
+- Volume Xliv • Number
 lang: en
 kind: article
 era: digital-pdf
@@ -243,13 +244,9 @@ source_pdf: oiml_bulletin_apr_2003.pdf
 series_continuation: false
 ---
 
-**Task Group - 37th CIML Meeting**
-
-K technique
-
 ## 5 Calibration of electronic nonautomatic weighing instruments - Error analysis
 
-Paschalis Tsimitras K seminar 2020
+legal metrology
 
 ## 20 Desirable legal metrology framework for the APLMF
 
@@ -259,26 +256,31 @@ Akira Ooiwa K evolutions
 
 Ulrich Grottker & Roman Schwartz K Saint-Jean 2002
 
+Ulrich Grottker & Roman Schwartz K Saint-Jean 2002
+
+**Task Group - 37th CIML Meeting**
+
+K technique
+
 ## 32 OIML Development Council – Task Group – 37th CIML Meeting
 
 Accounts in French K update
 
 ## 54 OIML Certificate System: Certificates registered by the BIML, 2002.11 – 2003.01
 
+## 60 Rapports: Réunion de OIML TC 5/SC 1
+
 ## 60 Reports: OIML TC 5/SC 1 Meeting
 
 61 4th EMLMF Forum Meeting
 
-## 68 SADCMEL Seminar
-
 69 9th APLMF Forum Meeting
+
+## 68 SADCMEL Seminar
 
 ## 72 OIML Technical Activities: 2002 Review / 2003 Forecasts
 
 ## 80 New CIML Members; OIML Meetings; Committee Drafts received by the BIML
-
-THE PRESIDENTIAL COUNCIL MET AT THE BIML ON 24–25 FEBRUARY 2003 OIML BULLETIN VOLUME XLIV • NUMBER 2 APRIL 2003 K Contents
-![](../figures/fig-p002-02.png)
 
 K technique 5 Étalonnage des instruments de pesage électroniques non automatiques - Analyse des erreurs Paschalis Tsimitras K séminaire 2020
 
@@ -288,15 +290,13 @@ Akira Ooiwa K évolutions
 
 ## 24 Les logiciels en métrologie légale
 
-Ulrich Grottker & Roman Schwartz K Saint-Jean 2002
+en métrologie
 
 ## 32 Conseil de Développement de l’OIML – “Task Group” – 37ème Réunion du CIML
 
 Comptes rendus en français K informations
 
 ## 54 Système de Certificats OIML: Certificats enregistrés par le BIML, 2002.11 – 2003.01
-
-## 60 Rapports: Réunion de OIML TC 5/SC 1
 
 64 4ème Réunion du Forum de l’EMLMF
 
@@ -317,9 +317,18 @@ However in between now and then, there is still much to do. A number of OIML TC 
 
 In Kyoto, a total of approximately ten OIML Recommendations and policy papers will be submitted for approval - a significant increase on previous years and this is an excellent sign, especially in view of the Presidential Council discussions held at the BIML during the last week in February concerning plans to accelerate OIML technical work. “Technical Committees and Subcommittees are encouraged to progress in the work they have set out to accomplish, and in case of difficulty they should not hesitate to request assistance from other TCs or SCs, or from the BIML” said Gerard Faber, CIML President. The Council discussed a BIML paper drawn up on the subject, which pointed out that only six countries held two-thirds of the total number of Secretariats. BIML proposals were put forward that aimed at identifying long-standing projects and specific problems faced by Secretariats, and the BIML is in a position to improve communication by means of the Internet and, in certain cases, also by hiring experts for specific tasks, a resource that many countries lacked. TC/SC work should be prioritized, lists of Recommendations requiring review and/or revision maintained, and the Secretariats contacted with a view to establishing a timetable for this work.
 
+THE PRESIDENTIAL COUNCIL MET AT THE BIML ON 24–25 FEBRUARY 2003 OIML BULLETIN VOLUME XLIV • NUMBER 2 APRIL 2003 K Contents
+![](../figures/fig-p002-02.png)
+
 The BIML will continue efforts in this area and report back in Kyoto, where the subject will again be discussed. K CHRIS PULHAM EDITOR, B I M L
 
 ![](../figures/fig-p004-01.png)
+
+## CALIBRATION Calibration of electronic nonautomatic weighing instruments - Error analysis
+
+Paschalis Tsimitras K seminar 2020
+
+PASCHALIS TSIMITRAS, Kilkis, Greece
 
 ## Summary
 
@@ -328,6 +337,8 @@ Various designs of nonautomatic electronic weighing instruments are employed wit
 J Traceability to a national standard;
 
 J Statement of uncertainty for the indicated (net weight) values without correction of systematic deviations; confidence level at least 95 % according to EAL-R2; and J Consideration of the environmental conditions on the site at which the weighing is used during measurements.
+
+## 1 Introduction
 
 ## 1 Introduction
 
@@ -365,7 +376,7 @@ uw 2 = s2 (3)
 
 The standard uncertainty of the resolution error of the indication, I, for diverse scale intervals di in multiplerange instruments is given by: (4) For single-range instruments, the variance of the rounding error is:
 
-CALIBRATION Calibration of electronic nonautomatic weighing instruments - Error analysis PASCHALIS TSIMITRAS, Kilkis, Greece
+The variance of the rounding error is:
 
 (5) The assumption is that the distribution is rectangular. According to the rectangular distribution, the base is d and the height is 1/d.
 
@@ -387,8 +398,6 @@ An a-priori distribution is proposed, according to Figure 1. Fig. 1 A-priori dis
 
 ![](../figures/fig-p006-02.png)
 
-(9) (10) (11) x
-
 - = mean average of the distribution (12) Eecc = the maximum value between E* and e σ2 = θ · Eecc2 (13) κ = (– 5) · ζ + 25 (14) (15) For E* = e ⇒ symmetric distribution and for κ =1 ⇒θ = 1/3: rectangular A-priori distribution and for κ → ∞ ⇒θ = 1/6: triangular A-priori distribution E1ecc = (1/2) · (1/λ2) ·Eecc · λ = Eecc/(2·λ) (16) With λ = Pe / Max The variance vecc is given by:
 
 vecc = θ · (E1ecc/Max)2 = θ · [Eecc/(2 · λ · Max)]2 = θ · [Eecc/(2 · Pe)]2 (17) The standard uncertainty of eccentricity is given by: uecc2 = vecc · I2 (18) According to the assumption: I ≅ mc
@@ -396,6 +405,8 @@ vecc = θ · (E1ecc/Max)2 = θ · [Eecc/(2 · λ · Max)]2 = θ · [Eecc/(2 · P
 ## 5 Deviation of indication (Linearity)
 
 ### 5.1 Conventional weighing indication value
+
+(9) (10) (11) x
 
 For the calculation of the error of indication, a new term is introduced: the conventional weighing indication value mc *, which is equal to the mass of a weight piece having a density ρc = 8000 [kg/m3] at air density ρα0 = 1,2 [kg/m3], and has the same weighing indication of a mass m having a density ρk at air density ρα.
 
@@ -493,8 +504,6 @@ Standard deviation s = 0,000516 [g] uw = s2 = 26,67 · 10-8 [g2]
 
 ### 12.4 Resolution
 
-The variance of the rounding error is:
-
 ur 2 = [(d/2) · 3-0.5]2 = d2/12 = 8,33 ·10-8 [g2]·
 
 ### 12.5 Eccentricity (Off-center loading)
@@ -512,6 +521,12 @@ Measurement Conventional Conventional Indication [g] Ii – mci* = EI i value of
 Abest = – 0,00024 [g] Bbest = – 4,30·10-6 [g/g] ∆ = 863947,44 [g2] σE 2 = 10,07 · 10-8 [g2] σ Α 2 = 3,81 · 10-8 [g2] σ B 2 = 1,05 · 10-12 [g2/g2] The systematic error is the greatest absolute value from: MAX | Abest + Bbest · Ii ± (t95/Nε 1/2) · [σA 2 + I2 σ B 2 ] 0,5 | = = 0,00024 + (4,30 · 10-6) · I + (1,89/Nε 1/2) · [3,81 · 10-8 + (1,05 · 10-12) · I2] 0,5 where t95 corresponds to a unilateral confidence level of 95 % (see DIN1319-3). Fig. 2 Relationship between Nε and indication (max = N for I = (ΣIi )/N) Nε Net display with increasing load [g]
 
 ![](../figures/fig-p016-01.png)
+
+## Net display with increasing load [g]
+
+Uncertainty [g]
+
+![](../figures/fig-p018-01.png)
 
 ### 12.7 Uncertainty from drift of instruments
 
@@ -533,10 +548,6 @@ Test Distribution fd I = 320 [g] I = 160 [g] I = 80 [g] u2[1σ][g2] 100*ui /uc u
 
 ### 12.11 Uncertainty budget
 
-Net display with increasing load [g] Uncertainty [g]
-
-![](../figures/fig-p018-01.png)
-
 ## 13 Conclusions
 
 A new a-priori distribution has been introduced for eccentricity, where the coefficient κ is determined according to the characteristics of eccentric loading, for each weighing instrument. The minimum value of random uncertainty is not found for I = 0 (in the paradigm of the current paper the minimum value is found for I = 59 g). As “N” increases the minimum random uncertainty takes a smaller value and this minimum is transferred to higher indications.
@@ -547,7 +558,199 @@ The formulation of the systematic error as Abest + Bbest I, gives the most proba
 
 The author wishes to acknowledge the kind assistance of Dr. Kleanthis T. Geramanis. Paschalis Tsimitras tsimitras.paschalis@vdi.de
 
-## References
+![](../figures/fig-p019-01.png)
+20 seminar 2020
+
+Considering the economic and legal particularities of the Asia-Pacific region, during this presentation I will attempt to focus on some specific APLMF opinions, and to outline one possible way of shaping the future international legal metrology framework that should satisfy such calls for change.
+One of the main characteristics of the APLMF’s demands is based on the vast diversity in the values of our member economies, which all have different economic and cultural situations. Will it be possible to satisfy their different needs by an internationally unified regulatory legal system? It is clear that for the APLMF member economies, the desirable functions of a future legal system should not be accomplished by traditional legal metrology structures and concepts. So I propose to attempt to draw a sketch of legal metrology as it could be in the future; this sketch will doubtless be a new, complex system that should cover future social demands, and the system should consist of governmental/intergovernmental legal control and reliable metrology in various markets and fields.
+Legal metrology has a longstanding history that dates back thousands of years, but which has been indispensable for the foundation of current national systems. Many APEC member economies have implemented their own metrology laws, which were originally intended only for domestic purposes. Therefore, each one comprised different fields and scopes depending on each economy’s individual economic situation and legal framework. Nowadays, even domestic legal metrology should adapt to the international scenario in order to satisfy the strong demand generated by APEC/WTO activities. However, it can be expected that many difficulties will arise if we mix together the numerous different metrology laws of all the economies concerned, or if we oblige them to use only one law for the sake of “harmonization”. Since the task facing legal metrology is a new task, the system should also be a new one, and one which should be based on international activities.
+
+## 2 Characteristics of the Asia-Pacific Region
+
+Since I took over the APLMF Presidency from Mr. Birch in January 2002, I have visited several economies and held frank talks with the persons responsible for legal metrology. Based on this survey, I summarize below the problems faced by our member economies:
+J We should follow the trend towards the globalization of trade so as to meet the needs of WTO/APEC activities and to adapt to new international trade infrastructures. The motivation for this might either be of a competitive nature to “win the trade race”, or purely to attempt to survive in the new framework.
+J We usually see poor legal metrology groundwork when confronting such global needs, because the legal system was originally established for domestic purposes and was designed to involve the least possible technical control. J The different member economies enjoy varying legal metrology conditions.
+J We have difficulties in acquiring the necessary budgets to restructure our work. In order to obtain the budgets, it is essential to increase awareness amongst both the public and politicians.
+J We have to ensure a high level of collaboration and share common information so as to move forward in a common direction.
+
+## 3 Common benefits of APLMF activities
+
+In order to enjoy a good level of collaboration and cooperation, we have to identify common benefits in our activities. Firstly, many economies (especially the smaller ones) are eager to obtain up to date and precise information concerning topical international activities and technical matters.
+J The APLMF will begin an information delivering service concerning the OIML and other related subjects. In legal metrology, OIML Recommendations and Documents are considered as model standards and are now becoming almost regulatory standards in the international arena as well.
+Desirable legal metrology framework for the APLMF AKIRA OOIWA President, Asia-Pacific Legal Metrology Forum
+![](../figures/fig-p020-01.png)
+seminar 2020 Therefore, it is very difficult to determine just one single acceptable standard model for such a wide range of different economies. If the proposed new solution would be the determination of just one standard selected from all the existing ones, and if all the member economies were forced to adhere to it, it is clear that many problems would arise in the process.
+Harmonizing these differences is essential in establishing a new international framework of legal metrology. Now the OIML is developing a new Mutual Acceptance Arrangement, the purpose of which is to accept the test results data of measuring instrument type approvals. I think that the MAA is a preliminary reform which will doubtless lead to further subsequent reforms; we are looking at several comparable lists to ensure that the differences between the present and future purposes of legal metrology are catered for.
+
+## 4 Common subjects
+
+In the Asia-Pacific area, we have to think about the possibility of restructuring legislation in legal metrology. J We will need new methodology to guarantee metrological confidence in national or international bodies. J It is predicted that the technical part of legal metrology should be entrusted more dynamically to the private sector. This change may be realized by using internationally approved documented standards and laboratory accreditation activities.
+
+## 5 Diversity of the various economies
+
+No special rules are in place governing the international acceptance of verification results obtained by other economies: each economy has to judge such acceptance by itself. But we do notice that across the member economies there are many differences in economic structure and status, industrial fields, status of development and size of each industry, climate, natural resources, surface area, culture, population and political situation. And these differences give rise to a wide diversity in the requirements for technical knowledge, range of fields, and quality level of goods.
+seminar 2020 law will act as a supervisor that grades and adjusts the confidence level of every measurement rather than merely acting as a player of such measurements. In the future and in addition to the present ones, legal metrology will cover such fields as analytical chemistry, safety grading, health analysis, food quality, game fairness, reliability of data, security of information and so on.
+
+## 6 New purposes of legal metrology
+
+### 6.1 Present purpose of legal metrology
+
+The main purposes of legal metrology are related to tax collection, penalties, and to fair trade - i.e. consumer protection. In some economies, safety, medical and/or environmental metrology is also included in legal metrology. In general, legal metrology should be performed in order to make a judgment with reference to the one single acceptable threshold level that was determined by the government as the standard. Because the purpose of the law is generally to act as a crackdown, usually such a reference level is relatively low enough (in the technical sense) that the level can easily be reached.
+
+### 6.2 Future purpose of legal metrology
+
+On the other hand, the main emphasis of legal metrology in the future will be shifted to focus on the quality of human life, and the confidence level transparency of its related activities will be more essential because of international accessibility. For example in supermarkets, consumers are interested not only in the exact quantity of food they are buying but also in its quality and safety as well. Many foodstuffs are imported and this means that each consumer needs more information to estimate a total quality value according to his or her interest. Therefore, legal metrology in the future should ensure that various kinds of measurements are carried out, showing the values on a dynamic scale with some estimation of the confidence levels. A new metrology J We need better coordination of testing, verification and calibration techniques in the field of legal metrology. Training programs and technical support are frequently requested by almost all member economies. In the APLMF, several training courses have already been held on the subjects of testing/ verification of NAWI, oil dispensers and rice moisture meters. J For these activities, we have to date mainly used our own APLMF budget or bilateral aide between members. But the finances available are far from what is needed. The APLMF will increase cooperation with APEC, participate more in APEC activities, and will make more funding applications in the future. One of the projects - started in 2001 and still ongoing - is the “Study of and Training in Rice Moisture Meters”, which is specific to the Asia-Pacific area.
+J The project is moving on to the next phase: based on the results of surveys and training, we are preparing to propose a plan to revise the OIML Recommendation on “Moisture Meters for Cereal Grains and Oilseeds” so as to introduce an article that covers rice moisture meters.
+
+## 7 New technology and instruments for
+
+### 7.1 Present instruments and technologies
+
+Traditional legal metrology relates to limited technical areas, namely weights and measures, which involves trading quantity measurements in principle. The instruments concerned are, for example, weighing scales or oil dispensers used in the retail sector or gas filling stations, and water meters and gas meters used in the home. These instruments are mainly used for consumer trade measurements. Besides trade metrology, some economies have introduced safety metrology and - recently - environmental and medical metrology, but the areas covered are still limited in scope.
+
+### 7.2 Future instruments and technologies
+
+Future instrumentation will inevitably involve information technology (IT) and network systems and this is an area that is progressing and changing very rapidly. The technical problem of such new instrumentation is that we need to develop reliable interfacing methodology between differing IT instruments themselves, and between IT and electrical, mechanical, analytical, and chemical measuring instrumentations. As an example, some utility meters have already been connected up to information networks and automatic data collection has been achieved. In order to show an acceptable level of confidence in such automatic systems, network security will be a topical new subject area where controls will become increasingly necessary.
+
+## 8 New active player for legal metrology
+
+### 8.1 Present players in legal metrology
+
+In the traditional concept of metrology law, the government is responsible for all those measurements that the law covers on behalf of the people, and therefore all technological bases (i.e. instruments) should be supplied by the government because only the government can afford these technologies with confidence.
+Consequently there should be a certain number of metrology officers whose role it is to test and verify utility meters and their standards. But this system has become difficult to operate because the number of such instruments has increased so rapidly. At present many economies are introducing a system that enables the government to commission the private sector (such as manufactures) to verify the instruments on behalf of the government. Furthermore, in new technological fields such as analytical chemistry for food safety measurements it is difficult to instantly integrate new instruments into the full governmental control procedure because the necessary technological know-how usually does not belong to the government but to industry.
+
+### 8.2 Future players in legal metrology
+
+Considering that so many new instruments will appear on the market and that they will have to be controlled by the government so as to meet the conditions of the new dynamic trade framework, it is quite clear that the traditional legal metrology method of operation will not be able to keep up with such new technologies. The main player in the legal metrology field will change over from being the government to the private sector, meaning entities such as manufactures, market traders, or IT companies. The problem of this transition in responsibility is how to achieve acceptable confidence levels in the private sector. New reform concepts should be introduced into metrological laws and their ensuing structure in order to involve IT as a powerful tool for managing confidence in metrology.
+
+## 9 New role of government for
+
+legal metrology Let us assume that there are four different players in legal metrology: J The first is the demander of qualified measurement results (usually traders or consumers), J The second is the controller of such measurements and the entity that evaluates their confidence (the government), J The third is the supplier of measurement technology (historically the government, but in the future the main part of this role will be taken over by the private sector), and J The fourth is the holder of the resulting measurements.
+seminar 2020 performance. The new role of government will be to supervise the harmonization of domestic diversity as well as wider international diversity. Both domestic and international problems may be solved by similar methodologies as mentioned above using IT. I would like to emphasize that the biggest role of the government will be the establishment of information control systems for legal metrology, with acceptable levels of confidence and transparency so that this system can easily be accessed by other economies and by the international legal metrology framework. This system should be technologically flexible and demonstrate a stable level of confidence. K But there are problems in the private sector taking on such responsibilities, since the field concerned has classically been trade measurement, but other measurements have been involved such as safety, medical, environmental, and food measurements, and these cannot easily be involved in this system. If the purpose of legal metrology is to demonstrate a confidence level for every parameter that should be controlled by the government, then the demanded contents and their quality levels will become more diversified in the future. The essential changes in legal metrology will be the separation of the role of the measuring technology supplier from the government to the private sector in order to correspond to numerous possible demands, which will enable better Dr. Akira Ooiwa
+![](../figures/fig-p023-01.png)
+
+## 1 Special features of software in
+
+legal metrology Software has gained much in importance since the introduction of microprocessor technology in metrology. Due to the high precision of the manufacturing processes for mechanical and electronic components, the metrological behavior and the functionality of measuring instruments are today mainly determined by software and, consequently, by the programmer. This applies even more to PC-based measuring instruments which can be programmed to meet the specific needs of the customer. Measuring instruments subject to legal control have also benefited from this development.
+Software examinations in legal metrology differ from those carried out in other areas in several essential points:
+J The prime objective of legal metrology is to protect the consumer from material damage due to incorrect or manipulated measurement data, i.e. the software requirements principally aim to prevent unauthorized changes of the program code, type- and devicespecific parameters, and measurement data; J The objective of type approval is to certify that a welldefined type of measuring instrument meets certain requirements; as a consequence the metrologically significant software implemented in type approved instruments must remain in conformity with the software as specified in the type approval document; and J The time spent on software examination at type approval stage must be appropriately proportional to the testing effort for the traditional hardware testing. Another important aspect is the increasing international harmonization of legal regulations and test procedures which also has an effect on the software examinations performed by the various type approval bodies. Worldwide, the number of bilateral agreements for the mutual recognition of test results is increasing, and the OIML is working towards a multilateral Mutual Acceptance Arrangement (MAA) [2]. One important question therefore to be clarified is in what way software examinations by type approval bodies can be rendered as objective and uniform as possible. Apart from that, effective metrological surveillance of measuring instruments in the field increasingly requires appropriate solutions for software identification.
+
+### 1.1 Correctness of measurement
+
+The correctness of measurement of today’s measuring instruments is strongly determined by the software. It is therefore an important aim of software examination to prove that the software algorithms used for computing the final measurement values are correct. For most of the measuring instrument categories subject to legal control, however, this is not achieved by examining the programmed software algorithms. The more usual way is to compare the measurement results with a known reference (so-called “black box testing”). The possibility of comparing the measurement functions with a physical reference of high precision (e.g. test weights) and under different ambient conditions or disturbance influences for most of the measuring instrument categories allows sufficient test depth at relatively low cost and is therefore applied wherever possible. Only in a few cases is the source code checked, particularly if an instrument is very complex or if there are very high demands for safety of evidence (e.g. speedometers for traffic surveillance). In these rare cases the so-called “walk through method” could be applied as a test procedure, where the examiner reconstructs all relevant program functions in his mind.
+Since the protection of the program code and parameters and of stored or transmitted measurement data is the prime objective in legal metrology, an important aspect of software examination at type approval stage is the evaluation of the protective measures envisaged by the manufacturer.
+
+### 1.2 Measuring stability
+
+Legal regulations for measuring instruments generally include a requirement for appropriate measuring stabilNEW TECHNOLOGY Software in Legal Metrology ULRICH GROTTKER, ROMAN SCHWARTZ PTB (Germany) This article was originally published in [1] and has since been revised and translated
+erably increased worldwide, manufacturers have the legitimate wish that the costs for the approval of new products should not considerably increase as a result of additional software testing. Although, from the point of view of legal metrology, economic aspects are not predominant, there is general agreement that the costs arising from examination and approval, i.e. for the complete examination, should be kept within reasonable limits, the more so as - despite all the international efforts to achieve mutual recognition of test results - the manufacturer of a measuring instrument subject to legal control still needs a couple of national approvals for several countries and thus incurs multiple testing efforts and costs. As already mentioned, an essential way to reduce costs is to perform “black box testing” of the complete instrument which indirectly serves to examine a large part of the software, and to limit the additional software tests to the mere examination of the software documentation supplied by the manufacturer. Only in exceptional cases will the application of the next differentiation level, i.e. the examination of the source code, be justified.
+In each case it should be borne in mind that contrary to specially sensitive areas, such as safety engineering, the legal regulations for measuring instruments serve to protect “only” material values. Therefore the damage which might be caused by incorrect measurements must be carefully weighed up against the necessary testing effort.
+
+### 1.3 Testing effort
+
+In the field of measuring instruments subject to legal control, priority is traditionally given to hardware testing, and as the pressure on expenditure has consid-
+On the basis of these guides, software tests for PCbased weighing systems, including their modules (components) such as indicators, digital weighing modules, cash-registers and data storage devices, have practically become routine in Europe, and also the use of “software securing” means for the protection of legally relevant parameters.
+
+## 2 Technological development
+
+With the use of microprocessors and the new and manifold possibilities they offer, rapid developments were also witnessed in the 1970s in the field of metrology. By the early 1980s, modularly built weighing systems with “free-programmable” microcomputer controls were already being developed, for example for dosage, mixing and filling processes. For applications subject to legal control, in the beginning, questions of standardization and protectiveness of the interfaces between the communicating assemblies and auxiliary devices as well as self-checking measures for fault detection had priority. At that time, free-programmable auxiliary devices such as data processing units were not, however, considered acceptable for applications subject to legal control. In the late 1980s, the uncontested success of the personal computer (PC) began in all technical areas and also in the field of legal metrology. In the mid 1990s, for example, twenty new types of PC-based measuring systems had already been approved by the PTB, half of them from the field of weighing instruments. The greatest problem when using PCs for applications subject to ity, i.e. satisfactory maintenance of the correctness of measurement over a specified period of time, for example over the period of validity of the verification. The measuring stability cannot be examined directly. For software it would seem that measuring stability is not a problem at all, because - contrary to the hardware properties of a measuring instrument - a program cannot change once it has been written and protected against changes.
+In software technology, however, there are distinct findings that statistically, software has properties in the course of its life cycle which are similar to those of purely mechanical or electromechanical instruments.
+This means that though the behavior of programs cannot change due to ageing for physical reasons, it can in fact change due to varying stresses (combinations of input data) or due to intentional program modifications in contiguous program parts.
+Besides this interpretation of “measuring stability” another aspect has to be considered regarding software, namely the possibility of modifying a program after type approval. Manufacturers have a vital interest in utilizing the flexibility of software-controlled instruments, i.e. to adapt them to the special needs and demands of the application. By contrast the purpose of type approval is to define and set certain components, characteristics and functions of an instrument, including its software, to the extent necessary. In order to find a compromise for these two opposed interests, the modularization of the software which is the state of the art for object-oriented programming is rather convenient. In this way it is relatively easy to realize both a software separation and a software identification of the legally relevant software part. This affords the manufacturer sufficient flexibility regarding those applications not subject to legal control and at the same time it guarantees the required measuring stability - here in the sense of software conformity - with regard to the legally relevant properties. In most fields of application it is sufficient to specify the degree of conformity between the series instrument and the test pattern in functional terms, i.e. only the legally relevant functions need to be in conformity with the approval documentation, though not the source code itself. Only in special fields of application, e.g. in the case of evidential measurements, must the legally relevant software (or even the complete software) of each individual series instrument be bit-to-bit identical with that of the type pattern.
+
+## 3 Present state of European Regulations
+
+### 3.1 Software requirements for weighing
+
+instruments For PC-based non-automatic weighing instruments (NAWIs) subject to legal control, in 1995 and for the first time WELMEC established EU consistent software requirements which are set out in WELMEC Guide 2.3 [4]. Since 1997 this Guide is applied to automatic weighing instruments (AWIs) as well. Guide 2.3 addresses the level of protection against fraudulent use, the software structure, software identification and software documentation. Software is regarded as a “module” for which, under certain circumstances, a separate certificate can be issued (see Fig. 1). Such a certificate does not, however, have the legal status of an EU type approval certificate as this can be issued only for complete weighing instruments or weighing systems. Apart from the software requirements as such, Guide 2.3 also legal control is their high flexibility and hence their vulnerability towards unauthorized changes of both program code and data. PCs are designed for flexibility so that - with the support of the manufacturer or programmer - the user can determine and modify all software-controlled functions without too much effort on his own.
+This flexibility, however, definitely stands in contradiction to the concept of type approval where certain characteristics and/or components are defined and set so that they cannot be modified without the official consent of the approving body. Consequently, strict attempts were first made to apply these principles to PCs as well, with the result that the newly gained flexibility of PC-based measuring systems was almost completely lost for applications in legal metrology.
+It was very soon recognized that software-controlled measuring instruments subject to legal control required new concepts. In Europe, comprehensive discussions on software requirements and software examination in the regulated area began in the early 1990s. In 1993 the European Weighing Instrument Directive [3] came into force which corroborated the manufacturer’s position and responsibility, and also intensified the cooperation of the European type approval bodies.
+It is not by chance that WELMEC, the (Western) European Legal Metrology Cooperation, was founded in
+1990. The result of the software discussions in WELMEC is set out in the WELMEC Guides 2.3 [4], 2.5
+Fig.1 Example of a “free-programmable” system with software separation and protective software interface: modularly built weighing system with a PC used as a module (data storage device subject to legal control) Legally relevant software part as module Subject to legal control Weighing instrument PC as module Software part not subject to legal control Peripheral device not subject to legal control Protective software interface Printer Windows operating system
+- Data storage device
+- Indication of stored data
+- Database of customer data
+- Issuing of receipts
+- etc. 1004 kg Indicator Loadreceptor
+![](../figures/fig-p026-01.png)
+in this direction, aiming at achieving EU consistent, generally accepted and uniformly applied software requirements on the basis of the MID. With the exception of two examples, Guide 7.1 does not as yet contain any measuring instrument specific software requirements and specifications. These are currently being drawn up within the framework of an EU project [9] (see 4.1). Since Guide 7.1 has already been presented in a former article [10], only the most essential aspects will be briefly summarized below.
+Besides a “Terminology” section that defines terms such as “source code” or “electronic signature”, Guide 7.1 contains 11 essential software requirements which relate to the following five aspects:
+J Software design and structure Example: “The legally relevant software shall be designed in such a way that it is not inadmissibly influenced by other software.”
+J Software protection Example: “Legally relevant programs and data shall be protected against accidental or unintentional changes by unauthorized persons.”
+J Software conformity Example: “For the verification of conformity an identification of the legally relevant software and suitable instructions shall be available.”
+J Testability “The functionality of the instrument (to be approved) must be testable.”
+J Documentation for type approval “The legally relevant software, including its hardware and software environment, shall be suitably documented.” The formulation of the 11 essential software requirements of a more or less general character complies with the aim of the European “New Approach” to interfere as little as possible with progress in technology by restricting oneself to the most fundamental requirements and goals, thus avoiding to prescribe technical state-of-theart solutions. WELMEC Guide 7.1 also identifies three criteria which play an important role regarding software requirements and software examination in legal metrology. For each of these criteria, three requirement levels are defined (low, medium, high):
+J The Protection Level, which is dependent on the respective field of application and risk Example (“medium” level): “The legally relevant software is protected against intentional changes with simple common software tools (text editors).”
+contains definitions and explanations of important terms, examples of acceptable technical solutions, and suggestions and notes with regard to the content of software test reports and certificates. The Guide has meanwhile been amended by three annexes, the last one dealing with downloading of software (see 4.2).
+
+### 3.2 Requirements for data storage devices subject
+
+to legal control For many applications in legal metrology, especially for modularly built measuring systems using PCs as a module or as peripheral equipment, data storage devices can help to solve problems if, for example, measurement data are processed by a non-verified PC and printed by a non-verified printer connected to the PC (see Fig. 1). For the same purpose so-called “alibi printers” are still used, but due to their considerable disadvantages they are increasingly being replaced by data storage devices. With the adoption of WELMEC Guide 2.5 [5] in 1997, harmonized European regulations were for the first time available for data storage devices subject to legal control [7].
+
+### 3.3 Software requirements for measuring instruments according to the European Measuring
+
+Instruments Directive (MID) As a result of the encouraging experience gained with Guide 2.3 and also the growing need for uniform software requirements and software examination in Europe also for other types of measuring instruments falling within the scope of the European Measuring Instruments Directive (MID) [8], WELMEC Working Group 7 “Software” was founded in 1996 to succeed the former WG7 “Peripheral Equipment, Interfaces and Microcomputers”. The new Working Group comprises representatives of type approval bodies from almost all of the Member States of the European Union and the EFTA and representatives of European manufacturers’ and distributors’ associations from the areas of weighing instruments, fuel dispensers, and electricity and gas meters. As early as 1999, a general software guide was produced by this new Working Group and published as WELMEC Guide 7.1 [6]. The software requirements of Guide 7.1 are derived more or less directly from the MID, especially from the technical requirements of Annex I. Although only a few of these requirements specifically relate to software, they indirectly contain some important software aspects which, however, require a uniform interpretation. Guide 7.1 is a first step
+J Fault detection Examples: fault detection is possible by simple means or is performed by hardware / is not possible by simple means and requires software measures.
+J Long-term storage of measurement values Example: long-term storage is intended.
+J Measurement principle Examples: cumulative measurements (e.g. electricity meters) / repeatable measurements / simple (static) measurements.
+In total, 26 different technical properties or configurations can be distinguished. As mentioned already, the specific software requirements, derived from the MID and WELMEC Guide 7.1, are currently being drawn up within the framework of an EU project (see 4.1).
+
+### 3.4 Example of the application of WELMEC
+
+Guide 7.1 at national level WELMEC Guide 7.1 can also be applied to measuring instruments which will not come under the MID. In Germany, for example, in the course of the liberalization of the European energy market (presently for electricity and gas), there was a particular need for software requirements for complex meters used for industrial applications that are capable of being read remotely by a central processing unit at the energy supplier or distributor. These complex meters - which are not intended to be used for domestic applications - will probably not come under the MID. Therefore national requirements, based on Guide 7.1, have recently been drawn up in collaboration with the industry, verification authorities and the testing laboratories involved [11]. These German regulations - which are in line with Guide 7.1 - will especially cover meters with extended functions, i.e. meters with data transmission via open communication networks and software separation (see Fig. 2). These complex meters are still subject of a feasibility study but it is expected that they will be introduced soon.
+The configuration shown in Fig. 2 consists of a measuring transducer at the place of use, a database within a central processing unit at the distributor’s site, and a separate displaying unit which will normally be realized with a desktop computer situated in the office of the industrial customer. Instead of being directly indicated at the place of measurement, the measurement values will at first be transmitted via an open communication network for processing and storage in the central processing unit. To prevent the transmitted data from being J The Examination Level in type examination Example (“medium” level): “In addition to the normal type examination tests (hardware tests = “Black Box Tests” = level “low”) the software is examined on the basis of a description of the software functions supplied by the manufacturer. It is verified whether the documented functions are complete and consistent.”
+J The Degree of Software Conformity of type pattern and individual series device Example (level “low”): The software implemented in the series device is in conformity with the approved and documented functions of the type. Minor corrections of the source code are permitted as long as the functionality documented remains unchanged.”
+It is envisaged that the Guide will define software requirements for different categories of measuring instruments, depending on the respective risk of fraud. Suggestions are the categories “meters”, “commercial transactions/services”, “evidential measurements” and “environment/health”.
+In addition, eight technical aspects are identified which, depending on measuring instrument type and configuration, may have an influence on the software requirements or software examination. It is clear, for example, that for an electricity meter with just a few simple functions, different software requirements are needed than for a personal computer integrated into a complex measuring system. The following technical properties of a measuring system are considered essential for defining specific software requirements: J Hardware configuration Examples: Single instrument with or without interface / modular system with closed or open bus system.
+J User interface Examples: closed user interface (legally relevant operation only) / open user interface (change from legally relevant operation to operation not subject to legal control).
+J Software loading Examples: loading of software is not possible (e.g.
+EPROM) / downloading (e.g. by modem or from the Internet) is possible.
+J Software structure Examples: legally relevant software parts and software parts not subject to legal control are separated / not separated.
+J Software environment Examples: the software environment is defined / not defined.
+EDV Non-verified software The project encompasses the following work packages: J Definition and drafting of detailed software requirements for all types of MID measuring instruments for which software plays a role; this applies to the measuring instrument categories of (simple) “meters” (electricity, gas, heat, in part also water), “commercial transactions” (fuel dispensers, automatic weighing instruments, dimensional measuring instruments) and “official transactions/services”
+(taximeters). Beyond this, technical solutions that are acceptable for these measuring instruments should be developed, assistance given to manufacturers and programmers, and training courses held for the staff in charge of software examination.
+J Formulation of uniform software examination methods and tools (including checklists) and their validation, taking economic aspects (testing effort) into account; drawing up of suitable measures for protecting and identifying approved software; discussion of suitable testing and validation methods for software design (including software separation). J Tracing back of the new software requirements and test methods to existing international standards such as ITSEC [12] and “Common Criteria” (as far as possible) [13]. J Discussion of new developments in software technology and their potential effects on software requirements and software examination, for example: downloading of software and remote monunintentionally or intentionally changed they will be completed by an electronic signature that is generated in the measuring transducer. This signature allows the authenticity and integrity of the transmitted data to be checked at any site. The respective program for checking and visualizing the transmitted data will especially reside in the desktop computer used as displaying unit. Thus, any change in the measurement values on their long way from the transducer via the central processing unit back to the displaying unit can be detected at the end of the chain. This ensures, in the sense of consumer protection, the same trustworthiness as if the measurement values were directly indicated at the place of use.
+
+## 4 Current focal areas and future activities
+
+### 4.1 EU GROWTH Project “MID-Software”
+
+Within the framework of the GROWTH Program of the European Commission, the “MID Software” project (with a duration of two years) was approved at the end of 2001 [9]. It started in January 2002, and the PTB is responsible for the project management. Technically, and as regards personnel, the project is closely linked to the work of WELMEC WG7 “Software” and basically has the same objective, i.e. to draw up specific software requirements for MID measuring instruments on the basis of MID Annex I and WELMEC Guide 7.1, and their uniform application in software examination in the EU member states.
+Fig. 2 Example of a future complex meter for industrial (not domestic) applications with data transmission via an open communication network and software separation 093821,23 kWh 06:00 10,3 07:00 43,7 08:00 288,1 09:00 276,8 10:00 215,4 Measuring transducer 093821,23 kWh 06:00 10,3 07:00 43,7 08:00 288,1 09:00 276,8 10:00 215,4
+- No measurement value indication
+- No long-term storage
+- Extraction and check of data from central database
+- Indication in a special visualisation program
+- Storage of the measurement values in the central unit, cryptographically signed
+- Transmission of signed data sets to central unit Place of use Central processing unit S1 S1 S1
+![](../figures/fig-p029-01.png)
+essential requirements concerning downloading of software was adopted by the WELMEC Committee in June 2002 and published as an Annex to the revised WELMEC Guide 2.3 [4].
+
+In the MID Software project, 16 participants from 13 European countries are taking part, among these 10 representatives of national metrology institutes or type approval bodies and six manufacturers from the areas of weighing instruments, fuel dispensers, taximeters and electricity meters. Twelve of the 16 participants are also members of the WELMEC WG7 “Software.”
+
+### 4.2 Downloading of software
+
+Whilst in the beginning, the software of microprocessorcontrolled instruments was stored in non-volatile storages (e.g. PROM, EPROM), in the 1990s new storage technologies (e.g. EEPROM, Flash Memory) allowed software to be exchanged via interfaces without the respective hardware storage having to be replaced. For manufacturers of measuring instruments and for users, it is of increasing interest that the software can be downloaded without the time-consuming and costly in situ intervention of a service engineer. Whereas in the beginning, modems were used for software update by floppy or CD-ROM supplied for this purpose, the use of the Internet has been gaining in importance lately for the downloading of software.
+In legal metrology, it was the manufacturers of fuel dispensers in particular who, even in the early 1990s, asked for permission to download certain software parts not subject to legal control, especially the parts containing the price information for petrol stations. One prerequisite for such downloading is the clear separation of legally relevant software from software not subject to legal control.
+In the field of weighing instruments, downloading of software has considerably gained in significance since the end of the 1990s due to the increasing use of the Internet. As the pressure on costs has also greatly increased worldwide, the producers would like to use the new technologies not only for updates of software not subject to legal control but also for legally relevant software parts, especially for approved software modules having a test certificate according to WELMEC Guide 2.3. In 2001, the general technical conditions and requirements necessary in this context were discussed and prepared by WELMEC WG2. A Guide with five
+Communities, Draft Document 2000/0233 (COD), Version 12995/2/02 Rev. 2, Brussels, 9 Dec. 2002
+Physikalisch Technische Bundesanstalt (PTB) Braunschweig, Germany Email: Roman.Schwartz@ptb.de Dr. Ulrich Grottker Head of Project “Examination of Software and Interfaces in Legal Metrology” Physikalisch-Technische Bundesanstalt (PTB) Braunschweig, Germany Email: Ulrich.Grottker@ptb.de
+![](../figures/fig-p031-01.png)
+![](../figures/fig-p031-02.png)
+32 Saint-Jean 2002 A Réunion du Conseil de Développement A 37ème Réunion du CIML Saint-Jean-de-Luz (France) 1–4 octobre 2002 Deux réunions organisées par le BIML se sont tenues à l’hôtel Hélianthal, Saint-Jean-de-Luz.
+A Le Conseil de Développement de l’OIML s’est réuni le mardi matin 1er octobre suivant une réunion du “Task Group” nouvellement créé, et A Le Comité International de Métrologie Légale a tenu sa Trente-septième Réunion du 1er (après-midi) au 4 octobre.
+![](../figures/fig-p032-01.png)
+33 Saint-Jean 2002 Ordre du Jour Participation Ouverture Appel des Délégués Approbation de l’ordre du jour
+
+### 4.3 OIML Technical Subcommittee
+
+TC 5/SC 2 “Software”
+The OIML has already issued a great number of International Recommendations and Documents with requirements for measuring instruments subject to legal control. From the classification of the SCs according to measuring instrument types it follows, however, that the subject of software so far has not been dealt with in a uniform way. It is the task of the OIML Technical Subcommittee TC 5/SC 2 “Software”, to draw up software requirements for all types of measuring instruments on an interdisciplinary basis. As a first step, a questionnaire was drawn up and distributed by the Co-secretariat (France and Germany) to investigate the 34 members’ need for software requirements and the priority they attach to them, the specific conditions prevailing in the individual countries and any experience available in the handling of software.
+On the basis of the replies received, a work plan for future activities will be drawn up. One important next step will certainly be that a Working Draft of a “horizontal” OIML Document will be prepared containing software requirements, either directly applicable to software-controlled measuring instruments, or to be considered when measuring instrument specific OIML Recommendations will be revised to include relevant software aspects in the future.
+One should not forget, however, that for softwarecontrolled measuring instruments subject to legal control, a uniform and competent software examination by the various type approval bodies is at least as important as the appropriate software requirements themselves. K
+
+## 5 References
 
 [1] Grottker, U.; Schwartz, R.: Software im gesetzlichen Messwesen. PTB Mitteilungen 112, No. 2 (2002), pp. 126-138
 
@@ -579,163 +782,11 @@ The author wishes to acknowledge the kind assistance of Dr. Kleanthis T. Geraman
 
 [15] Davis,R.S.; Equation for the Determination of the Density of Moist Air. (1981/91) Metrologia 29 (1992) pp. 67-70
 
-![](../figures/fig-p019-01.png)
-20 seminar 2020
-## 1 Introduction
-Considering the economic and legal particularities of the Asia-Pacific region, during this presentation I will attempt to focus on some specific APLMF opinions, and to outline one possible way of shaping the future international legal metrology framework that should satisfy such calls for change.
-One of the main characteristics of the APLMF’s demands is based on the vast diversity in the values of our member economies, which all have different economic and cultural situations. Will it be possible to satisfy their different needs by an internationally unified regulatory legal system? It is clear that for the APLMF member economies, the desirable functions of a future legal system should not be accomplished by traditional legal metrology structures and concepts. So I propose to attempt to draw a sketch of legal metrology as it could be in the future; this sketch will doubtless be a new, complex system that should cover future social demands, and the system should consist of governmental/intergovernmental legal control and reliable metrology in various markets and fields.
-Legal metrology has a longstanding history that dates back thousands of years, but which has been indispensable for the foundation of current national systems. Many APEC member economies have implemented their own metrology laws, which were originally intended only for domestic purposes. Therefore, each one comprised different fields and scopes depending on each economy’s individual economic situation and legal framework. Nowadays, even domestic legal metrology should adapt to the international scenario in order to satisfy the strong demand generated by APEC/WTO activities. However, it can be expected that many difficulties will arise if we mix together the numerous different metrology laws of all the economies concerned, or if we oblige them to use only one law for the sake of “harmonization”. Since the task facing legal metrology is a new task, the system should also be a new one, and one which should be based on international activities.
-## 2 Characteristics of the Asia-Pacific Region
-Since I took over the APLMF Presidency from Mr. Birch in January 2002, I have visited several economies and held frank talks with the persons responsible for legal metrology. Based on this survey, I summarize below the problems faced by our member economies:
-J We should follow the trend towards the globalization of trade so as to meet the needs of WTO/APEC activities and to adapt to new international trade infrastructures. The motivation for this might either be of a competitive nature to “win the trade race”, or purely to attempt to survive in the new framework.
-J We usually see poor legal metrology groundwork when confronting such global needs, because the legal system was originally established for domestic purposes and was designed to involve the least possible technical control. J The different member economies enjoy varying legal metrology conditions.
-J We have difficulties in acquiring the necessary budgets to restructure our work. In order to obtain the budgets, it is essential to increase awareness amongst both the public and politicians.
-J We have to ensure a high level of collaboration and share common information so as to move forward in a common direction.
-## 3 Common benefits of APLMF activities
-In order to enjoy a good level of collaboration and cooperation, we have to identify common benefits in our activities. Firstly, many economies (especially the smaller ones) are eager to obtain up to date and precise information concerning topical international activities and technical matters.
-J The APLMF will begin an information delivering service concerning the OIML and other related subjects. In legal metrology, OIML Recommendations and Documents are considered as model standards and are now becoming almost regulatory standards in the international arena as well.
-Desirable legal metrology framework for the APLMF AKIRA OOIWA President, Asia-Pacific Legal Metrology Forum
-![](../figures/fig-p020-01.png)
-seminar 2020 Therefore, it is very difficult to determine just one single acceptable standard model for such a wide range of different economies. If the proposed new solution would be the determination of just one standard selected from all the existing ones, and if all the member economies were forced to adhere to it, it is clear that many problems would arise in the process.
-Harmonizing these differences is essential in establishing a new international framework of legal metrology. Now the OIML is developing a new Mutual Acceptance Arrangement, the purpose of which is to accept the test results data of measuring instrument type approvals. I think that the MAA is a preliminary reform which will doubtless lead to further subsequent reforms; we are looking at several comparable lists to ensure that the differences between the present and future purposes of legal metrology are catered for.
-## 6 New purposes of legal metrology
-### 6.1 Present purpose of legal metrology
-The main purposes of legal metrology are related to tax collection, penalties, and to fair trade - i.e. consumer protection. In some economies, safety, medical and/or environmental metrology is also included in legal metrology. In general, legal metrology should be performed in order to make a judgment with reference to the one single acceptable threshold level that was determined by the government as the standard. Because the purpose of the law is generally to act as a crackdown, usually such a reference level is relatively low enough (in the technical sense) that the level can easily be reached.
-### 6.2 Future purpose of legal metrology
-On the other hand, the main emphasis of legal metrology in the future will be shifted to focus on the quality of human life, and the confidence level transparency of its related activities will be more essential because of international accessibility. For example in supermarkets, consumers are interested not only in the exact quantity of food they are buying but also in its quality and safety as well. Many foodstuffs are imported and this means that each consumer needs more information to estimate a total quality value according to his or her interest. Therefore, legal metrology in the future should ensure that various kinds of measurements are carried out, showing the values on a dynamic scale with some estimation of the confidence levels. A new metrology J We need better coordination of testing, verification and calibration techniques in the field of legal metrology. Training programs and technical support are frequently requested by almost all member economies. In the APLMF, several training courses have already been held on the subjects of testing/ verification of NAWI, oil dispensers and rice moisture meters. J For these activities, we have to date mainly used our own APLMF budget or bilateral aide between members. But the finances available are far from what is needed. The APLMF will increase cooperation with APEC, participate more in APEC activities, and will make more funding applications in the future. One of the projects - started in 2001 and still ongoing - is the “Study of and Training in Rice Moisture Meters”, which is specific to the Asia-Pacific area.
-J The project is moving on to the next phase: based on the results of surveys and training, we are preparing to propose a plan to revise the OIML Recommendation on “Moisture Meters for Cereal Grains and Oilseeds” so as to introduce an article that covers rice moisture meters.
-## 4 Common subjects
-In the Asia-Pacific area, we have to think about the possibility of restructuring legislation in legal metrology. J We will need new methodology to guarantee metrological confidence in national or international bodies. J It is predicted that the technical part of legal metrology should be entrusted more dynamically to the private sector. This change may be realized by using internationally approved documented standards and laboratory accreditation activities.
-## 5 Diversity of the various economies
-No special rules are in place governing the international acceptance of verification results obtained by other economies: each economy has to judge such acceptance by itself. But we do notice that across the member economies there are many differences in economic structure and status, industrial fields, status of development and size of each industry, climate, natural resources, surface area, culture, population and political situation. And these differences give rise to a wide diversity in the requirements for technical knowledge, range of fields, and quality level of goods.
-seminar 2020 law will act as a supervisor that grades and adjusts the confidence level of every measurement rather than merely acting as a player of such measurements. In the future and in addition to the present ones, legal metrology will cover such fields as analytical chemistry, safety grading, health analysis, food quality, game fairness, reliability of data, security of information and so on.
-## 7 New technology and instruments for
-legal metrology
-### 7.1 Present instruments and technologies
-Traditional legal metrology relates to limited technical areas, namely weights and measures, which involves trading quantity measurements in principle. The instruments concerned are, for example, weighing scales or oil dispensers used in the retail sector or gas filling stations, and water meters and gas meters used in the home. These instruments are mainly used for consumer trade measurements. Besides trade metrology, some economies have introduced safety metrology and - recently - environmental and medical metrology, but the areas covered are still limited in scope.
-### 7.2 Future instruments and technologies
-Future instrumentation will inevitably involve information technology (IT) and network systems and this is an area that is progressing and changing very rapidly. The technical problem of such new instrumentation is that we need to develop reliable interfacing methodology between differing IT instruments themselves, and between IT and electrical, mechanical, analytical, and chemical measuring instrumentations. As an example, some utility meters have already been connected up to information networks and automatic data collection has been achieved. In order to show an acceptable level of confidence in such automatic systems, network security will be a topical new subject area where controls will become increasingly necessary.
-## 8 New active player for legal metrology
-### 8.1 Present players in legal metrology
-In the traditional concept of metrology law, the government is responsible for all those measurements that the law covers on behalf of the people, and therefore all technological bases (i.e. instruments) should be supplied by the government because only the government can afford these technologies with confidence.
-Consequently there should be a certain number of metrology officers whose role it is to test and verify utility meters and their standards. But this system has become difficult to operate because the number of such instruments has increased so rapidly. At present many economies are introducing a system that enables the government to commission the private sector (such as manufactures) to verify the instruments on behalf of the government. Furthermore, in new technological fields such as analytical chemistry for food safety measurements it is difficult to instantly integrate new instruments into the full governmental control procedure because the necessary technological know-how usually does not belong to the government but to industry.
-### 8.2 Future players in legal metrology
-Considering that so many new instruments will appear on the market and that they will have to be controlled by the government so as to meet the conditions of the new dynamic trade framework, it is quite clear that the traditional legal metrology method of operation will not be able to keep up with such new technologies. The main player in the legal metrology field will change over from being the government to the private sector, meaning entities such as manufactures, market traders, or IT companies. The problem of this transition in responsibility is how to achieve acceptable confidence levels in the private sector. New reform concepts should be introduced into metrological laws and their ensuing structure in order to involve IT as a powerful tool for managing confidence in metrology.
-## 9 New role of government for
-legal metrology Let us assume that there are four different players in legal metrology: J The first is the demander of qualified measurement results (usually traders or consumers), J The second is the controller of such measurements and the entity that evaluates their confidence (the government), J The third is the supplier of measurement technology (historically the government, but in the future the main part of this role will be taken over by the private sector), and J The fourth is the holder of the resulting measurements.
-seminar 2020 performance. The new role of government will be to supervise the harmonization of domestic diversity as well as wider international diversity. Both domestic and international problems may be solved by similar methodologies as mentioned above using IT. I would like to emphasize that the biggest role of the government will be the establishment of information control systems for legal metrology, with acceptable levels of confidence and transparency so that this system can easily be accessed by other economies and by the international legal metrology framework. This system should be technologically flexible and demonstrate a stable level of confidence. K But there are problems in the private sector taking on such responsibilities, since the field concerned has classically been trade measurement, but other measurements have been involved such as safety, medical, environmental, and food measurements, and these cannot easily be involved in this system. If the purpose of legal metrology is to demonstrate a confidence level for every parameter that should be controlled by the government, then the demanded contents and their quality levels will become more diversified in the future. The essential changes in legal metrology will be the separation of the role of the measuring technology supplier from the government to the private sector in order to correspond to numerous possible demands, which will enable better Dr. Akira Ooiwa
-![](../figures/fig-p023-01.png)
-## 1 Special features of software in
-legal metrology Software has gained much in importance since the introduction of microprocessor technology in metrology. Due to the high precision of the manufacturing processes for mechanical and electronic components, the metrological behavior and the functionality of measuring instruments are today mainly determined by software and, consequently, by the programmer. This applies even more to PC-based measuring instruments which can be programmed to meet the specific needs of the customer. Measuring instruments subject to legal control have also benefited from this development.
-Software examinations in legal metrology differ from those carried out in other areas in several essential points:
-J The prime objective of legal metrology is to protect the consumer from material damage due to incorrect or manipulated measurement data, i.e. the software requirements principally aim to prevent unauthorized changes of the program code, type- and devicespecific parameters, and measurement data; J The objective of type approval is to certify that a welldefined type of measuring instrument meets certain requirements; as a consequence the metrologically significant software implemented in type approved instruments must remain in conformity with the software as specified in the type approval document; and J The time spent on software examination at type approval stage must be appropriately proportional to the testing effort for the traditional hardware testing. Another important aspect is the increasing international harmonization of legal regulations and test procedures which also has an effect on the software examinations performed by the various type approval bodies. Worldwide, the number of bilateral agreements for the mutual recognition of test results is increasing, and the OIML is working towards a multilateral Mutual Acceptance Arrangement (MAA) [2]. One important question therefore to be clarified is in what way software examinations by type approval bodies can be rendered as objective and uniform as possible. Apart from that, effective metrological surveillance of measuring instruments in the field increasingly requires appropriate solutions for software identification.
-### 1.1 Correctness of measurement
-The correctness of measurement of today’s measuring instruments is strongly determined by the software. It is therefore an important aim of software examination to prove that the software algorithms used for computing the final measurement values are correct. For most of the measuring instrument categories subject to legal control, however, this is not achieved by examining the programmed software algorithms. The more usual way is to compare the measurement results with a known reference (so-called “black box testing”). The possibility of comparing the measurement functions with a physical reference of high precision (e.g. test weights) and under different ambient conditions or disturbance influences for most of the measuring instrument categories allows sufficient test depth at relatively low cost and is therefore applied wherever possible. Only in a few cases is the source code checked, particularly if an instrument is very complex or if there are very high demands for safety of evidence (e.g. speedometers for traffic surveillance). In these rare cases the so-called “walk through method” could be applied as a test procedure, where the examiner reconstructs all relevant program functions in his mind.
-Since the protection of the program code and parameters and of stored or transmitted measurement data is the prime objective in legal metrology, an important aspect of software examination at type approval stage is the evaluation of the protective measures envisaged by the manufacturer.
-### 1.2 Measuring stability
-Legal regulations for measuring instruments generally include a requirement for appropriate measuring stabilNEW TECHNOLOGY Software in Legal Metrology ULRICH GROTTKER, ROMAN SCHWARTZ PTB (Germany) This article was originally published in [1] and has since been revised and translated
-erably increased worldwide, manufacturers have the legitimate wish that the costs for the approval of new products should not considerably increase as a result of additional software testing. Although, from the point of view of legal metrology, economic aspects are not predominant, there is general agreement that the costs arising from examination and approval, i.e. for the complete examination, should be kept within reasonable limits, the more so as - despite all the international efforts to achieve mutual recognition of test results - the manufacturer of a measuring instrument subject to legal control still needs a couple of national approvals for several countries and thus incurs multiple testing efforts and costs. As already mentioned, an essential way to reduce costs is to perform “black box testing” of the complete instrument which indirectly serves to examine a large part of the software, and to limit the additional software tests to the mere examination of the software documentation supplied by the manufacturer. Only in exceptional cases will the application of the next differentiation level, i.e. the examination of the source code, be justified.
-In each case it should be borne in mind that contrary to specially sensitive areas, such as safety engineering, the legal regulations for measuring instruments serve to protect “only” material values. Therefore the damage which might be caused by incorrect measurements must be carefully weighed up against the necessary testing effort.
-## 2 Technological development
-With the use of microprocessors and the new and manifold possibilities they offer, rapid developments were also witnessed in the 1970s in the field of metrology. By the early 1980s, modularly built weighing systems with “free-programmable” microcomputer controls were already being developed, for example for dosage, mixing and filling processes. For applications subject to legal control, in the beginning, questions of standardization and protectiveness of the interfaces between the communicating assemblies and auxiliary devices as well as self-checking measures for fault detection had priority. At that time, free-programmable auxiliary devices such as data processing units were not, however, considered acceptable for applications subject to legal control. In the late 1980s, the uncontested success of the personal computer (PC) began in all technical areas and also in the field of legal metrology. In the mid 1990s, for example, twenty new types of PC-based measuring systems had already been approved by the PTB, half of them from the field of weighing instruments. The greatest problem when using PCs for applications subject to ity, i.e. satisfactory maintenance of the correctness of measurement over a specified period of time, for example over the period of validity of the verification. The measuring stability cannot be examined directly. For software it would seem that measuring stability is not a problem at all, because - contrary to the hardware properties of a measuring instrument - a program cannot change once it has been written and protected against changes.
-In software technology, however, there are distinct findings that statistically, software has properties in the course of its life cycle which are similar to those of purely mechanical or electromechanical instruments.
-This means that though the behavior of programs cannot change due to ageing for physical reasons, it can in fact change due to varying stresses (combinations of input data) or due to intentional program modifications in contiguous program parts.
-Besides this interpretation of “measuring stability” another aspect has to be considered regarding software, namely the possibility of modifying a program after type approval. Manufacturers have a vital interest in utilizing the flexibility of software-controlled instruments, i.e. to adapt them to the special needs and demands of the application. By contrast the purpose of type approval is to define and set certain components, characteristics and functions of an instrument, including its software, to the extent necessary. In order to find a compromise for these two opposed interests, the modularization of the software which is the state of the art for object-oriented programming is rather convenient. In this way it is relatively easy to realize both a software separation and a software identification of the legally relevant software part. This affords the manufacturer sufficient flexibility regarding those applications not subject to legal control and at the same time it guarantees the required measuring stability - here in the sense of software conformity - with regard to the legally relevant properties. In most fields of application it is sufficient to specify the degree of conformity between the series instrument and the test pattern in functional terms, i.e. only the legally relevant functions need to be in conformity with the approval documentation, though not the source code itself. Only in special fields of application, e.g. in the case of evidential measurements, must the legally relevant software (or even the complete software) of each individual series instrument be bit-to-bit identical with that of the type pattern.
-### 1.3 Testing effort
-In the field of measuring instruments subject to legal control, priority is traditionally given to hardware testing, and as the pressure on expenditure has consid-
-On the basis of these guides, software tests for PCbased weighing systems, including their modules (components) such as indicators, digital weighing modules, cash-registers and data storage devices, have practically become routine in Europe, and also the use of “software securing” means for the protection of legally relevant parameters.
-## 3 Present state of European Regulations
-### 3.1 Software requirements for weighing
-instruments For PC-based non-automatic weighing instruments (NAWIs) subject to legal control, in 1995 and for the first time WELMEC established EU consistent software requirements which are set out in WELMEC Guide 2.3 [4]. Since 1997 this Guide is applied to automatic weighing instruments (AWIs) as well. Guide 2.3 addresses the level of protection against fraudulent use, the software structure, software identification and software documentation. Software is regarded as a “module” for which, under certain circumstances, a separate certificate can be issued (see Fig. 1). Such a certificate does not, however, have the legal status of an EU type approval certificate as this can be issued only for complete weighing instruments or weighing systems. Apart from the software requirements as such, Guide 2.3 also legal control is their high flexibility and hence their vulnerability towards unauthorized changes of both program code and data. PCs are designed for flexibility so that - with the support of the manufacturer or programmer - the user can determine and modify all software-controlled functions without too much effort on his own.
-This flexibility, however, definitely stands in contradiction to the concept of type approval where certain characteristics and/or components are defined and set so that they cannot be modified without the official consent of the approving body. Consequently, strict attempts were first made to apply these principles to PCs as well, with the result that the newly gained flexibility of PC-based measuring systems was almost completely lost for applications in legal metrology.
-It was very soon recognized that software-controlled measuring instruments subject to legal control required new concepts. In Europe, comprehensive discussions on software requirements and software examination in the regulated area began in the early 1990s. In 1993 the European Weighing Instrument Directive [3] came into force which corroborated the manufacturer’s position and responsibility, and also intensified the cooperation of the European type approval bodies.
-It is not by chance that WELMEC, the (Western) European Legal Metrology Cooperation, was founded in
-1990. The result of the software discussions in WELMEC is set out in the WELMEC Guides 2.3 [4], 2.5
-Fig.1 Example of a “free-programmable” system with software separation and protective software interface: modularly built weighing system with a PC used as a module (data storage device subject to legal control) Legally relevant software part as module Subject to legal control Weighing instrument PC as module Software part not subject to legal control Peripheral device not subject to legal control Protective software interface Printer Windows operating system
-- Data storage device
-- Indication of stored data
-- Database of customer data
-- Issuing of receipts
-- etc. 1004 kg Indicator Loadreceptor
-![](../figures/fig-p026-01.png)
-in this direction, aiming at achieving EU consistent, generally accepted and uniformly applied software requirements on the basis of the MID. With the exception of two examples, Guide 7.1 does not as yet contain any measuring instrument specific software requirements and specifications. These are currently being drawn up within the framework of an EU project [9] (see 4.1). Since Guide 7.1 has already been presented in a former article [10], only the most essential aspects will be briefly summarized below.
-Besides a “Terminology” section that defines terms such as “source code” or “electronic signature”, Guide 7.1 contains 11 essential software requirements which relate to the following five aspects:
-J Software design and structure Example: “The legally relevant software shall be designed in such a way that it is not inadmissibly influenced by other software.”
-J Software protection Example: “Legally relevant programs and data shall be protected against accidental or unintentional changes by unauthorized persons.”
-J Software conformity Example: “For the verification of conformity an identification of the legally relevant software and suitable instructions shall be available.”
-J Testability “The functionality of the instrument (to be approved) must be testable.”
-J Documentation for type approval “The legally relevant software, including its hardware and software environment, shall be suitably documented.” The formulation of the 11 essential software requirements of a more or less general character complies with the aim of the European “New Approach” to interfere as little as possible with progress in technology by restricting oneself to the most fundamental requirements and goals, thus avoiding to prescribe technical state-of-theart solutions. WELMEC Guide 7.1 also identifies three criteria which play an important role regarding software requirements and software examination in legal metrology. For each of these criteria, three requirement levels are defined (low, medium, high):
-J The Protection Level, which is dependent on the respective field of application and risk Example (“medium” level): “The legally relevant software is protected against intentional changes with simple common software tools (text editors).”
-contains definitions and explanations of important terms, examples of acceptable technical solutions, and suggestions and notes with regard to the content of software test reports and certificates. The Guide has meanwhile been amended by three annexes, the last one dealing with downloading of software (see 4.2).
-### 3.2 Requirements for data storage devices subject
-to legal control For many applications in legal metrology, especially for modularly built measuring systems using PCs as a module or as peripheral equipment, data storage devices can help to solve problems if, for example, measurement data are processed by a non-verified PC and printed by a non-verified printer connected to the PC (see Fig. 1). For the same purpose so-called “alibi printers” are still used, but due to their considerable disadvantages they are increasingly being replaced by data storage devices. With the adoption of WELMEC Guide 2.5 [5] in 1997, harmonized European regulations were for the first time available for data storage devices subject to legal control [7].
-### 3.3 Software requirements for measuring instruments according to the European Measuring
-Instruments Directive (MID) As a result of the encouraging experience gained with Guide 2.3 and also the growing need for uniform software requirements and software examination in Europe also for other types of measuring instruments falling within the scope of the European Measuring Instruments Directive (MID) [8], WELMEC Working Group 7 “Software” was founded in 1996 to succeed the former WG7 “Peripheral Equipment, Interfaces and Microcomputers”. The new Working Group comprises representatives of type approval bodies from almost all of the Member States of the European Union and the EFTA and representatives of European manufacturers’ and distributors’ associations from the areas of weighing instruments, fuel dispensers, and electricity and gas meters. As early as 1999, a general software guide was produced by this new Working Group and published as WELMEC Guide 7.1 [6]. The software requirements of Guide 7.1 are derived more or less directly from the MID, especially from the technical requirements of Annex I. Although only a few of these requirements specifically relate to software, they indirectly contain some important software aspects which, however, require a uniform interpretation. Guide 7.1 is a first step
-J Fault detection Examples: fault detection is possible by simple means or is performed by hardware / is not possible by simple means and requires software measures.
-J Long-term storage of measurement values Example: long-term storage is intended.
-J Measurement principle Examples: cumulative measurements (e.g. electricity meters) / repeatable measurements / simple (static) measurements.
-In total, 26 different technical properties or configurations can be distinguished. As mentioned already, the specific software requirements, derived from the MID and WELMEC Guide 7.1, are currently being drawn up within the framework of an EU project (see 4.1).
-### 3.4 Example of the application of WELMEC
-Guide 7.1 at national level WELMEC Guide 7.1 can also be applied to measuring instruments which will not come under the MID. In Germany, for example, in the course of the liberalization of the European energy market (presently for electricity and gas), there was a particular need for software requirements for complex meters used for industrial applications that are capable of being read remotely by a central processing unit at the energy supplier or distributor. These complex meters - which are not intended to be used for domestic applications - will probably not come under the MID. Therefore national requirements, based on Guide 7.1, have recently been drawn up in collaboration with the industry, verification authorities and the testing laboratories involved [11]. These German regulations - which are in line with Guide 7.1 - will especially cover meters with extended functions, i.e. meters with data transmission via open communication networks and software separation (see Fig. 2). These complex meters are still subject of a feasibility study but it is expected that they will be introduced soon.
-The configuration shown in Fig. 2 consists of a measuring transducer at the place of use, a database within a central processing unit at the distributor’s site, and a separate displaying unit which will normally be realized with a desktop computer situated in the office of the industrial customer. Instead of being directly indicated at the place of measurement, the measurement values will at first be transmitted via an open communication network for processing and storage in the central processing unit. To prevent the transmitted data from being J The Examination Level in type examination Example (“medium” level): “In addition to the normal type examination tests (hardware tests = “Black Box Tests” = level “low”) the software is examined on the basis of a description of the software functions supplied by the manufacturer. It is verified whether the documented functions are complete and consistent.”
-J The Degree of Software Conformity of type pattern and individual series device Example (level “low”): The software implemented in the series device is in conformity with the approved and documented functions of the type. Minor corrections of the source code are permitted as long as the functionality documented remains unchanged.”
-It is envisaged that the Guide will define software requirements for different categories of measuring instruments, depending on the respective risk of fraud. Suggestions are the categories “meters”, “commercial transactions/services”, “evidential measurements” and “environment/health”.
-In addition, eight technical aspects are identified which, depending on measuring instrument type and configuration, may have an influence on the software requirements or software examination. It is clear, for example, that for an electricity meter with just a few simple functions, different software requirements are needed than for a personal computer integrated into a complex measuring system. The following technical properties of a measuring system are considered essential for defining specific software requirements: J Hardware configuration Examples: Single instrument with or without interface / modular system with closed or open bus system.
-J User interface Examples: closed user interface (legally relevant operation only) / open user interface (change from legally relevant operation to operation not subject to legal control).
-J Software loading Examples: loading of software is not possible (e.g.
-EPROM) / downloading (e.g. by modem or from the Internet) is possible.
-J Software structure Examples: legally relevant software parts and software parts not subject to legal control are separated / not separated.
-J Software environment Examples: the software environment is defined / not defined.
-EDV Non-verified software The project encompasses the following work packages: J Definition and drafting of detailed software requirements for all types of MID measuring instruments for which software plays a role; this applies to the measuring instrument categories of (simple) “meters” (electricity, gas, heat, in part also water), “commercial transactions” (fuel dispensers, automatic weighing instruments, dimensional measuring instruments) and “official transactions/services”
-(taximeters). Beyond this, technical solutions that are acceptable for these measuring instruments should be developed, assistance given to manufacturers and programmers, and training courses held for the staff in charge of software examination.
-J Formulation of uniform software examination methods and tools (including checklists) and their validation, taking economic aspects (testing effort) into account; drawing up of suitable measures for protecting and identifying approved software; discussion of suitable testing and validation methods for software design (including software separation). J Tracing back of the new software requirements and test methods to existing international standards such as ITSEC [12] and “Common Criteria” (as far as possible) [13]. J Discussion of new developments in software technology and their potential effects on software requirements and software examination, for example: downloading of software and remote monunintentionally or intentionally changed they will be completed by an electronic signature that is generated in the measuring transducer. This signature allows the authenticity and integrity of the transmitted data to be checked at any site. The respective program for checking and visualizing the transmitted data will especially reside in the desktop computer used as displaying unit. Thus, any change in the measurement values on their long way from the transducer via the central processing unit back to the displaying unit can be detected at the end of the chain. This ensures, in the sense of consumer protection, the same trustworthiness as if the measurement values were directly indicated at the place of use.
-## 4 Current focal areas and future activities
-### 4.1 EU GROWTH Project “MID-Software”
-Within the framework of the GROWTH Program of the European Commission, the “MID Software” project (with a duration of two years) was approved at the end of 2001 [9]. It started in January 2002, and the PTB is responsible for the project management. Technically, and as regards personnel, the project is closely linked to the work of WELMEC WG7 “Software” and basically has the same objective, i.e. to draw up specific software requirements for MID measuring instruments on the basis of MID Annex I and WELMEC Guide 7.1, and their uniform application in software examination in the EU member states.
-Fig. 2 Example of a future complex meter for industrial (not domestic) applications with data transmission via an open communication network and software separation 093821,23 kWh 06:00 10,3 07:00 43,7 08:00 288,1 09:00 276,8 10:00 215,4 Measuring transducer 093821,23 kWh 06:00 10,3 07:00 43,7 08:00 288,1 09:00 276,8 10:00 215,4
-- No measurement value indication
-- No long-term storage
-- Extraction and check of data from central database
-- Indication in a special visualisation program
-- Storage of the measurement values in the central unit, cryptographically signed
-- Transmission of signed data sets to central unit Place of use Central processing unit S1 S1 S1
-![](../figures/fig-p029-01.png)
-essential requirements concerning downloading of software was adopted by the WELMEC Committee in June 2002 and published as an Annex to the revised WELMEC Guide 2.3 [4].
-### 4.3 OIML Technical Subcommittee
-TC 5/SC 2 “Software”
-The OIML has already issued a great number of International Recommendations and Documents with requirements for measuring instruments subject to legal control. From the classification of the SCs according to measuring instrument types it follows, however, that the subject of software so far has not been dealt with in a uniform way. It is the task of the OIML Technical Subcommittee TC 5/SC 2 “Software”, to draw up software requirements for all types of measuring instruments on an interdisciplinary basis. As a first step, a questionnaire was drawn up and distributed by the Co-secretariat (France and Germany) to investigate the 34 members’ need for software requirements and the priority they attach to them, the specific conditions prevailing in the individual countries and any experience available in the handling of software.
-On the basis of the replies received, a work plan for future activities will be drawn up. One important next step will certainly be that a Working Draft of a “horizontal” OIML Document will be prepared containing software requirements, either directly applicable to software-controlled measuring instruments, or to be considered when measuring instrument specific OIML Recommendations will be revised to include relevant software aspects in the future.
-One should not forget, however, that for softwarecontrolled measuring instruments subject to legal control, a uniform and competent software examination by the various type approval bodies is at least as important as the appropriate software requirements themselves. K
-## 5 References
-In the MID Software project, 16 participants from 13 European countries are taking part, among these 10 representatives of national metrology institutes or type approval bodies and six manufacturers from the areas of weighing instruments, fuel dispensers, taximeters and electricity meters. Twelve of the 16 participants are also members of the WELMEC WG7 “Software.”
-### 4.2 Downloading of software
-Whilst in the beginning, the software of microprocessorcontrolled instruments was stored in non-volatile storages (e.g. PROM, EPROM), in the 1990s new storage technologies (e.g. EEPROM, Flash Memory) allowed software to be exchanged via interfaces without the respective hardware storage having to be replaced. For manufacturers of measuring instruments and for users, it is of increasing interest that the software can be downloaded without the time-consuming and costly in situ intervention of a service engineer. Whereas in the beginning, modems were used for software update by floppy or CD-ROM supplied for this purpose, the use of the Internet has been gaining in importance lately for the downloading of software.
-In legal metrology, it was the manufacturers of fuel dispensers in particular who, even in the early 1990s, asked for permission to download certain software parts not subject to legal control, especially the parts containing the price information for petrol stations. One prerequisite for such downloading is the clear separation of legally relevant software from software not subject to legal control.
-In the field of weighing instruments, downloading of software has considerably gained in significance since the end of the 1990s due to the increasing use of the Internet. As the pressure on costs has also greatly increased worldwide, the producers would like to use the new technologies not only for updates of software not subject to legal control but also for legally relevant software parts, especially for approved software modules having a test certificate according to WELMEC Guide 2.3. In 2001, the general technical conditions and requirements necessary in this context were discussed and prepared by WELMEC WG2. A Guide with five
-Communities, Draft Document 2000/0233 (COD), Version 12995/2/02 Rev. 2, Brussels, 9 Dec. 2002
-Physikalisch Technische Bundesanstalt (PTB) Braunschweig, Germany Email: Roman.Schwartz@ptb.de Dr. Ulrich Grottker Head of Project “Examination of Software and Interfaces in Legal Metrology” Physikalisch-Technische Bundesanstalt (PTB) Braunschweig, Germany Email: Ulrich.Grottker@ptb.de
-![](../figures/fig-p031-01.png)
-![](../figures/fig-p031-02.png)
-32 Saint-Jean 2002 A Réunion du Conseil de Développement A 37ème Réunion du CIML Saint-Jean-de-Luz (France) 1–4 octobre 2002 Deux réunions organisées par le BIML se sont tenues à l’hôtel Hélianthal, Saint-Jean-de-Luz.
-A Le Conseil de Développement de l’OIML s’est réuni le mardi matin 1er octobre suivant une réunion du “Task Group” nouvellement créé, et A Le Comité International de Métrologie Légale a tenu sa Trente-septième Réunion du 1er (après-midi) au 4 octobre.
-![](../figures/fig-p032-01.png)
-33 Saint-Jean 2002 Ordre du Jour Participation Ouverture Appel des Délégués Approbation de l’ordre du jour
-## 1 Élection du Président du Conseil de Développement
-de l’OIML pour la période 2002–2004
-## 2 Rapports des Groupes de Travail sur les activités
-depuis la réunion du Conseil de Développement de 2001 (Moscou, Fédération de Russie)
-## 3 Rapport et discussion sur la première réunion
-du “Task Group” du Conseil de Développement (30 septembre 2002)
-## 4 Proposition pour les activités du Conseil de
-Développement pour 2002–2003
-## 5 Autres questions
-## 6 Prochaine réunion
-## 7 Conclusion et clôture de la réunion
+## References
 SAINT-JEAN 2002 Réunion du Conseil de Développement de l’OIML 1 octobre 2002 TRADUIT DU RAPPORT PAR IAN DUNMILL, BIML
 ## Introduction
 Le Conseil de Développement s’est tenu le 1er octobre 2002 à l’hôtel Hélianthal, Saint-Jean-de-Luz, conjointement avec la 37ème Réunion du CIML. La réunion était présidée par Mme Ghaïet-ElMouna Annabi, Présidente du Conseil de Développement. Siégeaient également à la table de présidence M. Faber, Président du CIML, M. J.-F. Magaña, Directeur du BIML et M. I. Dunmill, Adjoint au Directeur du BIML.
 M. Faber et Mme Annabi ont souhaité la bienvenue aux Délégués puis la présence de 38 États Membres et sept Membres Correspondants fut constatée par M. Magaña, ainsi que celle de représentants de l’Organisation Mondiale du Commerce (OMC) et du Système InterAméricain de Métrologie (SIM). Par ailleurs, il fut noté la présence de deux observateurs de la Côte d’Ivoire, de deux Membres Honoraires du CIML et de membres du personnel du BIML.
-## 1 Élection du Président
 Le Conseil a approuvé l’ordre du jour (voir encadré) et a procédé à l’élection pour la présidence du Conseil pour 2002–2004. Etant donné qu’il n’y avait pas d’autre candidature et que Mme Annabi était prête à continuer à assumer cette responsabilité, son mandat qui arrivait à son terme à l’occasion de cette réunion a été reconduit à l’unanimité pour une période de deux ans.
 ## 2 Rapports des Groupes de Travail
 Les rapports écrits sur les activités des trois Groupes de Travail depuis la réunion du Conseil en 2001 (tenue à M. Faber et Mme Annabi
@@ -749,7 +800,13 @@ M. Magaña a informé les Participants que des moyens plus efficaces d’échang
 - Collecte d’informations sur les besoins des services nationaux de métrologie dans leurs domaines prioritaires de mesure;
 - Utilisation des laboratoires de vérification complète comme base pour proposer des équipements aux laboratoires métrologiques dans les pays en développement; et
 - Développement d’une série de laboratoires typiques de vérification complète en commençant par le mesurage dimensionnel, les mesures de masse, de pression, de flux, de température et électriques.
-## 3 Première réunion du “Task Group” du
+## 1 Élection du Président du Conseil de Développement
+## 1 Élection du Président
+de l’OIML pour la période 2002–2004
+## 2 Rapports des Groupes de Travail sur les activités
+depuis la réunion du Conseil de Développement de 2001 (Moscou, Fédération de Russie)
+## 3 Rapport et discussion sur la première réunion
+du “Task Group” du Conseil de Développement (30 septembre 2002)
 Conseil de Développement (30 septembre 2002): Rapport et discussion Un rapport écrit sur la première réunion du “Task Group” a été distribué (voir page 38). Un problème particulier était le fait que la réunion du Conseil de Développement était très similaire à la réunion du CIML, ce qui n’était pas une façon très efficace de travailler. M. Faber estimait que l’aide aux pays en développement était l’un des domaines de travail les plus importants de l’OIML; le Conseil de la Présidence avait discuté ce point, et avait décidé de mettre en place un “Task Group”.
 M. Magaña a expliqué que la première réunion avait consisté en une session de “brainstorming” qui s’était concentrée sur deux sujets: le plan d’action pour l’aide de l’OIML aux pays en développement, et la structure qui pouvait être mise en place pour permettre à ces actions d’être accomplies aussi efficacement que possible. Deux sujets principaux avaient été examinés: les actions qui permettent aux pays en développement de participer aux activités de l’OIML, et les actions que l’OIML pourrait entreprendre pour aider les pays en développement à améliorer leurs systèmes de métrologie légale. Une liste préliminaire d’actions avait été établie, parmi lesquelles figurait la révision de OIML D 1 Loi de
 35 Saint-Jean 2002 union. M. Seiler a suggéré que ce comité commun aiderait à mieux faire prendre conscience au public de l’importance de la métrologie, de telle sorte qu’il devienne plus facile d’obtenir l’aide des organisations donatrices. Il a remercié le BIML du soutien apporté aux activités de développement organisées par l’Allemagne et a demandé aux autres pays de songer à mettre en place des programmes de développement similaires.
@@ -763,9 +820,17 @@ La majeure partie du travail du “Task Group” serait effectuée en utilisant 
 Nombre des personnes présentes ont exprimé l’opinion qu’il était temps de changer la structure du Conseil de Développement actuel pour permettre à l’OIML de mieux répondre aux besoins des pays en développement ainsi que d’accroître la prise de conscience de l’importance de la métrologie dans d’autres organisations, y compris celles régionales qui incluaient des pays qui n’étaient ni des États Membres, ni des Membres Correspondants de l’OIML. Il était par conséquent extrêmement important de prendre en considération leurs opinions, à la fois dans la mise en place d’activités et pour faire entendre les opinions et les besoins des pays en développement. L’OIML pourrait contribuer à identifier les experts concernés et un centre d’informations en ligne à l’usage des pays en développement pourrait aussi être établi. Cependant, concernant la fourniture de formations dans la langue du pays qui en bénéficie, il semble peutêtre plus judicieux qu’elle incombe aux organisations régionales, plus à même de répondre aux besoins locaux. M. Leitner a dit que l’Autriche considérait qu’il était important d’assurer une étroite coopération entre l’OIML, l’ONUDI et la Convention du Mètre. M. Magaña a répondu que dans le but d’améliorer une telle coordination, un comité commun incluant l’OIML, le BIPM, l’ILAC, l’ISO, la CEI et IAF avait été mis en place en février 2002 pour coordonner l’aide aux pays en développement. En particulier, ce comité avait pour but d’aider les organisations de développement à mettre au point des programmes cohérents dans lesquels la métrologie serait présentée de façon systématique. Ainsi, les pays en développement seraient en mesure d’établir une infrastructure globale incluant la métrologie primaire et légale, l’étalonnage, l’accréditation, etc. La première réunion de ce comité s’était tenue en juin, et la deuxième (à laquelle l’OIML avait été représentée par le BIPM) durant le week-end précédant la présente ré-
 gées par des organismes nationaux de normalisation, qui avaient rarement de bons contacts avec les organismes de métrologie. Il conseilla ainsi vivement aux Participants de contacter leurs organismes nationaux de normalisation afin de se tenir au courant de telles activités et de s’assurer que leurs points de vue étaient représentés dans les réponses aux enquêtes telles que celle mentionnée par Mme Liu.
 M. Magaña conclut ce point en mentionnant que tous commentaires ou suggestions pourraient être envoyés au BIML afin que le plan d’action final pour le “Task Group” puisse être mis en place dès que possible.
+Développement pour 2002–2003
+## 6 Prochaine réunion
+## 6 Prochaine réunion
+## 7 Conclusion et clôture de la réunion
+## 7 Conclusion et clôture de la réunion
+## 3 Première réunion du “Task Group” du
+## 4 Proposition pour les activités du Conseil de
 ## 4 Proposition pour les activités du Conseil
 de Développement pour 2002–2003 M. Magaña a suggéré que les propositions détaillées à la fin du point 3 de l’ordre du jour soient considérées comme programme de travail pour le Conseil de Développement pour l’année à venir. Mme Liu a proposé que les activités communes OMC/OIML puissent également être ajoutées au programme, ce qui a été approuvé.
 M. Eggermont a demandé quelle serait la relation entre les Groupes de Travail existants et le nouveau “Task Group”. M. Magaña a répondu que les trois Groupes de Travail existants devraient continuer leur travail (en étroite coopération avec le “Task Group”) car le “Task Group” pourrait contribuer de façon importante à leur travail. Chaque Groupe de Travail pourrait aussi décider de transférer tout ou partie de son travail au “Task Group”.
+## 5 Autres questions
 ## 5 Autres questions
 ### 5.1 Projet ONUDI – OIML – PTB en Afrique
 M. Ela Essi a demandé s’il existait des informations mises à jour sur ce projet, suite à une visite d’experts au Cameroun deux années auparavant. M. Seiler a répondu qu’une lettre d’intention avait été signée par l’ONUDI, l’OIML et le PTB concernant la coopération pour les activités des pays en développement, particulièrement en Afrique. Le PTB mettait également au point un projet de coopération technique pour le soutien de la métrologie et des essais dans les pays d’Afrique occidentale, en étroite coopération avec l’ONUDI. L’objectif était de déterminer l’aide nécessaire en matière de métrologie et d’essais et de fournir une solution intégrée de sorte que les pays en question puissent en tirer le bénéfice maximal. Des séminaires spéciaux sur la vérification des instruments de pesage, des distributeurs de carburant, etc. devraient aussi être organisés dans un futur proche et M. Seiler a ajouté que la participation d’autres pays était toujours bienvenue. Un projet similaire pour les pays les moins développés de l’Asie venait juste de commencer.
@@ -779,10 +844,6 @@ Un rapport sur la réunion EMLMF est publié dans ce numéro du Bulletin, page 6
 ### 5.3 Formation dans la région de SADCMEL
 M. Carstens a rapporté que le document sur les exigences de formation minimale pour les experts en métrologie légale dans la région était presque terminé. Une fois adopté par les membres, des cours de formation 36 Saint-Jean 2002
 37 Saint-Jean 2002
-## 6 Prochaine réunion
-Il a été proposé que la prochaine réunion du Conseil de Développement soit tenue conjointement avec la 38ème Réunion du CIML qui se tiendra à Kyoto, au Japon en novembre 2003. Le “Task Group” se réunirait dans six mois environ.
-## 7 Conclusion et clôture de la réunion
-Mme Annabi a conclu la réunion, en disant qu’elle avait espéré qu’il y aurait plus de réactions des Participants concernant les possibilités de restructuration du Conseil de Développement dans la mesure où cela est susceptible de rendre le travail plus dynamique et efficace. Elle a remercié les Participants de l’intérêt qu’ils portaient au Conseil, en mettant tout en oeuvre pour aider les pays en développement à promouvoir le plus possible la métrologie légale durant l’année à venir. K des formateurs seraient organisés. Un atelier sur la modernisation de la métrologie légale et la législation avait été organisé à Pretoria et tous les pays membres y ont participé. Un cours sur la vérification des instruments de pesage à fonctionnement non automatique s’était aussi tenu et douze pays membres y avaient participé.
 ### 5.4 Traduction des publications en arabe
 M. Magaña a expliqué que M. Al-Gossair avait demandé que le sujet de la traduction des publications de l’OIML en arabe soit ajouté au programme de travail. Le BIML travaillerait avec lui pour développer cette proposition.
 ![](../figures/fig-p037-01.png)
@@ -812,6 +873,8 @@ Les méthodes de travail constituent également un problème essentiel pour l’
 Ce sont, mes chers Collègues, les sujets principaux que nous aurons à examiner et/ou à décider lors de cette réunion. Ainsi, pour clore mon allocution, je me tourne vers le Directeur du Bureau afin qu’il soit procédé à l’appel des Délégués avant d’entamer les discussions sur les divers points de l’ordre du jour. Merci pour votre attention, et tous mes encouragements pour le succès de cette réunion. K
 ![](../figures/fig-p039-01.png)
 40 Saint-Jean 2002 Ordre du Jour Allocution d’ouverture Appel des délégués - Quorum Approbation de l’ordre du jour
+Il a été proposé que la prochaine réunion du Conseil de Développement soit tenue conjointement avec la 38ème Réunion du CIML qui se tiendra à Kyoto, au Japon en novembre 2003. Le “Task Group” se réunirait dans six mois environ.
+Mme Annabi a conclu la réunion, en disant qu’elle avait espéré qu’il y aurait plus de réactions des Participants concernant les possibilités de restructuration du Conseil de Développement dans la mesure où cela est susceptible de rendre le travail plus dynamique et efficace. Elle a remercié les Participants de l’intérêt qu’ils portaient au Conseil, en mettant tout en oeuvre pour aider les pays en développement à promouvoir le plus possible la métrologie légale durant l’année à venir. K des formateurs seraient organisés. Un atelier sur la modernisation de la métrologie légale et la législation avait été organisé à Pretoria et tous les pays membres y ont participé. Un cours sur la vérification des instruments de pesage à fonctionnement non automatique s’était aussi tenu et douze pays membres y avaient participé.
 ## 1 Approbation du compte-rendu de la 36ème Réunion du CIML
 ## 2 Mise en oeuvre des Décisions et Résolutions de la 11ème Conférence
 et de la 36ème Réunion du CIML
@@ -1053,6 +1116,13 @@ The special problem of frequent changes in the standards referred to in D 11 was
 For more detailed information, Readers are encouraged to consult the full minutes of the meeting which will be available by the time this edition of the OIML Bulletin is published, and which will have been distributed to TC 5/SC 1 P- and O-members, the Organizations in Liaison and the participants of the meeting. K OIML TC 5/SC 1 Sub-committee Meeting Delft (The Netherlands) 21–22 October, 2002 GEP ENGLER OIML Contact Person, NMi Secretary, OIML TC 5/SC 1
 ![](../figures/fig-p060-01.png)
 The fourth meeting of the Euro-Mediterranean Legal Metrology Forum (EMLMF) was held on Saturday 28 September 2002 at the Espace Olano in Saint-Jean-de-Luz (France).
+## 28 September, 2002
+NICOLE RENARD Sous-direction de la Métrologie, France
+did not have a database but encouraged each country to publish approvals on its web site. It could then publish links to these various national legal metrology sites. Mrs. Martens (representing CECIP) would proceed in the same way for manufacturers. In the future, the OIML had the intention of setting up a search engine which would enable individual type approvals to be found.
+Replying to a question from Mr. Ben Hassine concerning the list of contact persons responsible for type approvals, Mr. Magaña specified that lists of both CIML Members and OIML certificate Issuing Authorities were already published on the OIML web site.
+J Resolution no. 7: The Working Group will be in charge of following the progress of work in OIML TC 3.
+J Resolution no. 8: The OIML will encourage each Member State to publish its type approvals on their own national web sites.
+J Resolution no. 9: CECIP will encourage member manufacturers to publish their type approvals concerning their own products.
 ## 1 Opening
 Mr. Lagauterie passed on Mrs. Annabi’s apologies for her absence; she had been held up in Tunis for professional reasons. He then welcomed the participants who introduced themselves before adopting the agenda with the following amendments:
 A Mr. Magaña would present his report on the OIML (Item 11) in the course of the morning; and A The Memorandum of Understanding (Item 4) would be signed during the mid-morning break.
@@ -1067,18 +1137,6 @@ Mr. Ben Hassine (representing Tunisia) then shared his country’s experience as
 J Resolution no. 2: The Forum will initiate contacts with the European Commission in order to attempt to secure funding, with the support of the BIML Director (presentation of regional activity and the importance of legal metrology).
 J Resolution no. 3: Libya and Egypt will be sent copies of the minutes of the EMLMF meeting, and also documentation on its activities.
 J Resolution no. 4: The minutes of the Forum meeting, as well as a copy of the MoU for signing, will be distributed to participants and to those countries RLMO MEETING 4th EMLMF Forum Meeting Saint-Jean-de-Luz (France)
-## 28 September, 2002
-NICOLE RENARD Sous-direction de la Métrologie, France
-did not have a database but encouraged each country to publish approvals on its web site. It could then publish links to these various national legal metrology sites. Mrs. Martens (representing CECIP) would proceed in the same way for manufacturers. In the future, the OIML had the intention of setting up a search engine which would enable individual type approvals to be found.
-Replying to a question from Mr. Ben Hassine concerning the list of contact persons responsible for type approvals, Mr. Magaña specified that lists of both CIML Members and OIML certificate Issuing Authorities were already published on the OIML web site.
-J Resolution no. 7: The Working Group will be in charge of following the progress of work in OIML TC 3.
-J Resolution no. 8: The OIML will encourage each Member State to publish its type approvals on their own national web sites.
-J Resolution no. 9: CECIP will encourage member manufacturers to publish their type approvals concerning their own products.
-## 5 Legal Metrology Directory
-Mrs. Renard No replies had been received to this inquiry. This document could be the answer to the need to be aware of the contacts for legal metrology in the various EMLMF member countries; the questionnaire is included as an annex to the full minutes and can also be downloaded at www.industrie.gouv.fr/metro under the selection “EuroMediterranean”. The login is “members” and the password is “medeuro” (no quotes). J Resolution no. 10: The questionnaire, which can already be downloaded from the EMLMF web site, will be attached to the (full) minutes.
-## 6 Signatories to the Memorandum
-of Understanding (MoU) Two countries had indicated that they did not wish to sign the MoU: Austria and Switzerland. As at the date of the meeting, nine EMLMF member states had signed it: Belgium, Cyprus, France, Germany, Israel, Malta, Spain, Tunisia, and the United Kingdom. Two member states were awaiting approval from their respective authorities: Morocco and Yugoslavia. that have shown interest in the work of the EMLMF.
-However, those that do not return the MoU, signed, will no longer receive accounts detailing work carried out. J Resolution no. 5: Whenever necessary, personal contact will be made if this would facilitate the signing up of a new member.
 ## 4 State of advancement of the Working
 Groups
 ### 4.1 Training – Technical assistance
@@ -1090,31 +1148,34 @@ Mutual information Mr. Yahyaoui At the 2001 Forum meeting in Poitiers, this WG h
 - The first concerned certificates of conformity, which were currently available for consultation on the OIML web site (an improved database would soon be uploaded): information concerning the certificate number, name of the Issuing Authority and name the beneficiary were available for consultation. Whilst it was not yet technically possible to upload the actual certificates onto the site, paper copies were still mailed out by the Bureau to all Member States.
 - The second role concerned national type approvals and European type approvals. In this field, the OIML
 are commercially oriented registration fees are payable, though in the context of international technical cooperation AFNOR can act as a relay and assist in securing financial aid.
-### 7.3 LNE
-Mr. Miraucourt The LNE presented its inter-company catalog of training courses which are adaptable to suit intra-company use. These training programs are also commercially oriented and registration fees are therefore payable.
-### 7.4 METAS
-Mr. Ullrich METAS gave information on training offered to Swiss verification officers to qualify - Mr. Ulrich explained that this training could also be offered to other partners as certain modules were of general interest. The next session would take place in 2005 or 2006. There were no registration costs but transport and accommodation costs had to be borne by the attendees and the number of participants was limited.
-J Resolution no. 13: METAS will keep the Presidency informed as to the dates of forthcoming training courses.
-### 7.5 DAM
-Mr. Wallerus Mr. Wallerus presented DAM, and in particular its financing methods. He explained that DAM was a non profit-making body which proposed training courses for German verification officers as well as other partners. The PTB should be consulted as far as questions concerning the financing of training costs were concerned.
-### 7.6 ESM
-Mr. Lagauterie As no representative from the ESM (Ecole Supérieure de Métrologie or Higher School of Metrology in English) was able to attend the Forum meeting, Mr. Lagauterie pointed out that the ESM training program took one year to complete and that students could possibly qualify for a grant. The ESM was part of the École des Mines in Douai J Resolution no. 11: A copy of the Memorandum of Understanding and the list of countries having signed it will be attached to the (full) minutes.
+## 5 Legal Metrology Directory
+Mrs. Renard No replies had been received to this inquiry. This document could be the answer to the need to be aware of the contacts for legal metrology in the various EMLMF member countries; the questionnaire is included as an annex to the full minutes and can also be downloaded at www.industrie.gouv.fr/metro under the selection “EuroMediterranean”. The login is “members” and the password is “medeuro” (no quotes). J Resolution no. 10: The questionnaire, which can already be downloaded from the EMLMF web site, will be attached to the (full) minutes.
+## 6 Signatories to the Memorandum
+of Understanding (MoU) Two countries had indicated that they did not wish to sign the MoU: Austria and Switzerland. As at the date of the meeting, nine EMLMF member states had signed it: Belgium, Cyprus, France, Germany, Israel, Malta, Spain, Tunisia, and the United Kingdom. Two member states were awaiting approval from their respective authorities: Morocco and Yugoslavia. that have shown interest in the work of the EMLMF.
+However, those that do not return the MoU, signed, will no longer receive accounts detailing work carried out. J Resolution no. 5: Whenever necessary, personal contact will be made if this would facilitate the signing up of a new member.
 ## 7 Presentation of legal metrology
 training offers
-### 7.1 PTB
 Mr. Kochsiek Mr. Kochsiek gave information to the participants concerning the PTB’s experience in the field of training, especially with the Russian Federation and China. He explained that the main lesson that could be drawn from these partnerships was the importance of the language used during the training: the most effective solution for training local employees was to use the mother tongue of the country in which the training took place.
 He put forward a training offer, subject to finding a country to host and organize the program. After discussion it appeared that two sessions should be organized: one in French and one in English. For the former, Tunisia volunteered to coordinate the 2003 program and Malta volunteered to coordinate the 2004 program in English. However, anything that was arranged would be conditional on the PTB’s availability and the latter would confirm practical possibilities to the Forum President.
 In this context the PTB would cover the costs of the speakers, plus a percentage of the travel and accommodation costs of the participants. Documents were currently available in German and Tunisia (subject to being allocated sufficient funding) would deal with their translation into French and possibly into Arabic if necessary. J Resolution no. 12: Bilateral relations between on the one hand PTB-Tunisia and on the other hand PTB-Malta will be established in order to finalize the setting up of these training programs, for which there will be no registration costs. All costs for the speakers will be covered and at least partial travel and accommodation costs will be covered for the participants.
 ### 7.2 AFNOR
+### 7.2 AFNOR
 Mr. Quévat CAP AFNOR presented its inter-company catalog of training courses which are adaptable to suit intra-company use and which can also serve as a basis for designing purpose-built courses. As these training programs
 La quatrième réunion du Forum Euro-Méditerranéen de Métrologie Légale (EMLMF) s’est tenue le samedi 28 septembre 2002 à l’espace Olano à Saint-Jean-de-Luz (France).
-## 1 Ouverture
-Monsieur Lagauterie présente les excuses de Madame Annabi qui est retenue à Tunis par des obligations professionnelles et souhaite la bienvenue aux participants qui se présentent et adoptent l’ordre du jour avec les deux modifications suivantes:
-A La présentation du rapport de l’OIML, prévue au point 11, sera faite dans le courant de la matinée par Monsieur Magaña, A La signature du protocole d’accord, prévue au point 4, s’effectuera lors de la pause en milieu de matinée.
-## 2 Vote pour l’élection du Président
-et du Vice-Président Compte tenu de l’absence de Madame Annabi et du petit nombre de votants (neuf: quatre protocoles ont été retournés signés à la Sous-direction de la Métrologie en France, cinq seront signés en séance, et deux sont en attente de réponse de l’autorité de tutelle), après discussion, il est proposé d’élire un Président, à titre transitoire pour une année (jusqu’à la prochaine réunion du Forum).
-J Résolution n° 1: Monsieur Lagauterie est élu Président à l’unanimité.
-- a higher education level engineer training establishment - which offers courses lasting several days on technical subjects, notably metrology-related, for verification officers and industrials.
+### 7.3 LNE
+### 7.3 LNE
+Mr. Miraucourt The LNE presented its inter-company catalog of training courses which are adaptable to suit intra-company use. These training programs are also commercially oriented and registration fees are therefore payable.
+### 7.4 METAS
+### 7.4 METAS
+Mr. Ullrich METAS gave information on training offered to Swiss verification officers to qualify - Mr. Ulrich explained that this training could also be offered to other partners as certain modules were of general interest. The next session would take place in 2005 or 2006. There were no registration costs but transport and accommodation costs had to be borne by the attendees and the number of participants was limited.
+J Resolution no. 13: METAS will keep the Presidency informed as to the dates of forthcoming training courses.
+### 7.5 DAM
+### 7.5 DAM
+Mr. Wallerus Mr. Wallerus presented DAM, and in particular its financing methods. He explained that DAM was a non profit-making body which proposed training courses for German verification officers as well as other partners. The PTB should be consulted as far as questions concerning the financing of training costs were concerned.
+### 7.6 ESM
+### 7.6 ESM
+Mr. Lagauterie As no representative from the ESM (Ecole Supérieure de Métrologie or Higher School of Metrology in English) was able to attend the Forum meeting, Mr. Lagauterie pointed out that the ESM training program took one year to complete and that students could possibly qualify for a grant. The ESM was part of the École des Mines in Douai J Resolution no. 11: A copy of the Memorandum of Understanding and the list of countries having signed it will be attached to the (full) minutes.
+### 7.7 NWML
 ### 7.7 NWML
 Mr. Birdseye Mr. Birdseye gave a quick presentation of training courses offered by the NWML and pointed out that reimbursement of registration costs could be applied for.
 ## 8 Report on the Training Seminar
@@ -1124,18 +1185,18 @@ Mr. Freistetter Mr. Freistetter gave a presentation on WELMEC activities and the
 ## 10 Miscellaneous items
 J Resolution no. 14: Candidates willing to organize the next Forum meeting are requested to make themselves known. J Resolution no. 15: The date and venue of the next Forum meeting will be fixed in line with proposals received by the President.
 ## 11 Conclusion
+## 11 Conclusion
 In concluding the meeting the President thanked the interpreters, the participants, Mr. Magaña and the BIML who had all rendered this meeting possible.
 Photos of participants taken during the meeting will be available for viewing on the EMLMF’s web site. K RÉUNION RLMO 4ème Réunion du Forum de l’EMLMF Saint-Jean-de-Luz (France) 28 septembre, 2002 NICOLE RENARD Sous-direction de la Métrologie, France
 plaire du protocole pour signature. Par contre, ceux qui ne renverront pas le protocole signé ne seront plus destinataire des minutes de nos travaux.
 J Résolution n° 5: Des contacts personnels seront pris chaque fois que nécessaire afin de faciliter l’adhésion d’un nouveau membre.
-## 4 État d’avancement des Groupes de Travail
-### 4.1 Formation - Assistance technique
-Monsieur Wallerus Une seule réponse au questionnaire a été reçue à ce jour. Monsieur Wallerus précise que le but de ce questionnaire est de pouvoir justifier des demandes de financement. Il rappelle qu’il n’est pas indispensable de remplir toutes les cases et que le modèle du questionnaire se trouve sur le site web de la DAM à l’adresse suivante: www.damgermany.de A la demande de plusieurs participants, il est demandé à Monsieur Wallerus de proposer un modèle renseigné du questionnaire afin d’aider les différents pays à le remplir. Par ailleurs, il est indiqué que probablement beaucoup de membres n’avaient pas compris qu’ils devaient trouver le questionnaire par eux-mêmes sur le site.
-J Résolution n° 6: Le groupe de travail proposera un modèle renseigné du questionnaire.
-### 4.2 Reconnaissance d’approbations de modèles –
-Information mutuelle Monsieur Yahyaoui Lors de la dernière réunion du Forum en 2001 à Poitiers, le groupe avait été chargé d’établir une liste des organismes de délivrance d’approbations de modèle par pays ainsi que les noms des contacts.
-Monsieur Magaña précise que dans le domaine des approbations de modèle, le rôle de l’OIML se compose de deux aspects:
-- Le premier concerne les certificats de conformité qui sont actuellement disponibles sur le site web de l’OIML (une nouvelle base de données plus conviviale sera prochainement mise en place). Sur ce site, on trouve le numéro de certificat, le nom de l’organisme de délivrance et le nom du titulaire du certificat. Il n’est pas possible de mettre en ligne le certificat in extenso, par contre, il est envoyé sous forme papier à tous les États membres.
+## 1 Ouverture
+Monsieur Lagauterie présente les excuses de Madame Annabi qui est retenue à Tunis par des obligations professionnelles et souhaite la bienvenue aux participants qui se présentent et adoptent l’ordre du jour avec les deux modifications suivantes:
+A La présentation du rapport de l’OIML, prévue au point 11, sera faite dans le courant de la matinée par Monsieur Magaña, A La signature du protocole d’accord, prévue au point 4, s’effectuera lors de la pause en milieu de matinée.
+## 2 Vote pour l’élection du Président
+et du Vice-Président Compte tenu de l’absence de Madame Annabi et du petit nombre de votants (neuf: quatre protocoles ont été retournés signés à la Sous-direction de la Métrologie en France, cinq seront signés en séance, et deux sont en attente de réponse de l’autorité de tutelle), après discussion, il est proposé d’élire un Président, à titre transitoire pour une année (jusqu’à la prochaine réunion du Forum).
+J Résolution n° 1: Monsieur Lagauterie est élu Président à l’unanimité.
+- a higher education level engineer training establishment - which offers courses lasting several days on technical subjects, notably metrology-related, for verification officers and industrials.
 ## 3 Rapport de l’OIML
 Monsieur Magaña L’OIML se félicite de la création du Forum EuroMéditerranéen de la Métrologie Légale qui s’ajoute aux cinq organisations régionales existantes: WELMEC, APLMF, SADCMEL, COOMET, Système Interaméricain de Métrologie Légale. L’OIML encourage l’activité de ces organisations afin de favoriser la confiance mutuelle et de lui faire connaître les besoins spécifiques de chaque région.
 La relation de l’OIML avec les organisations régionales fera l’objet d’une discussion au cours de la prochaine réunion du Comité International de Métrologie Légale.
@@ -1146,44 +1207,35 @@ J Résolution n° 2: Le Forum prendra contact avec la Commission Européenne pou
 J Résolution n° 3: La Libye et l’Egypte seront destinatrices du compte rendu et de la documentation sur l’EMLMF.
 J Résolution n° 4: Le compte rendu de ce Forum sera envoyé aux participants et aux pays qui ont manifesté de l’intérêt pour nos travaux, ainsi qu’un exem-
 J Résolution n° 11: Un exemplaire du protocole et la liste des pays l’ayant signé seront annexés au compte rendu (complet) de la réunion.
-## 7 Présentation des offres de formation
-en métrologie
-### 7.1 PTB
-Monsieur Kochsiek Monsieur Kochsiek fait part aux participants de l’expérience du PTB dans le domaine de la formation, en particulier avec la Russie et la Chine. Le principal enseignement tiré de ces collaborations est l’importance de la langue d’intervention: la langue maternelle du pays est la plus appropriée pour la formation des agents de terrain. Il propose une offre de formation, sous réserve de trouver un pays hôte pour l’organisation. Après un tour de table, il résulte que deux sessions devraient être organisées, l’une en français, l’autre en anglais. Pour la première, la Tunisie se porte volontaire pour 2003 et pour la seconde, Malte confirme sa proposition pour juin 2004. Toutefois, toute organisation est conditionnée par la disponibilité du PTB qui confirmera les possibilités pratiques au Président du Forum. Dans ce cadre, le PTB prend en charge les intervenants, et un pourcentage des frais de déplacement et d’hébergement des participants. Les documents sont actuellement disponibles en allemand, la Tunisie, sous réserve de financement, se chargera de la traduction en français, voire en arabe si nécessaire.
-J Résolution n° 12: Des relations bilatérales PTBTunisie d’une part et PTB-Malte d’autre part seront prises afin de finaliser la mise en place de ces formations sans frais d’inscriptions avec prise en charge totale des intervenants et prise en charge au moins partielle des frais de déplacement et d’hébergement des stagiaires.
-### 7.2 AFNOR
-Monsieur Quévat CAP AFNOR présente son offre de formation inter-entreprise sur catalogue. Elle est adaptable en intra-entreprise et peut également servir de base à la création de stage sur-mesure. Il s’agit d’une offre de service et donc assujettie à des frais d’inscription. Dans le cadre de la coopération technique internationale, l’AFNOR peut être un relais et aider à trouver des aides financières.
-Le support de la présentation de Monsieur Quévat de CAP AFNOR est annexé au compte rendu complet.
-- Le second aspect concerne les approbations de modèle nationales et les certificats européens d’approbation de modèle. Dans ce domaine, l’OIML n’a pas de base de données mais peut inciter chaque pays à mettre en ligne les approbations sur son propre site et pourra ainsi créer des liens vers les différents sites nationaux de métrologie légale. Madame Martens, représentante du CECIP, fera la même démarche auprès des fabricants. Dans l’avenir, l’OIML envisage de mettre en place un moteur de recherche qui permettra de trouver une approbation de modèle. A la question de Monsieur Ben Hassine concernant la liste des contacts des personnes responsables des approbations de modèle, Monsieur Magaña précise qu’il existe une liste des Membres du CIML et une liste des autorités de délivrance de certificats OIML.
-J Résolution n° 7: Le groupe de travail se chargera du suivi des travaux du comité technique TC 3 de l’OIML. J Résolution n° 8: L’OIML incitera chaque État Membre à mettre en ligne ses approbations de modèle sur son site national.
-J Résolution n° 9: Le CECIP incitera les industriels adhérents à mettre en ligne les approbations de modèle concernant leur propre fabrication.
+## 4 État d’avancement des Groupes de Travail
+### 4.1 Formation - Assistance technique
+Monsieur Wallerus Une seule réponse au questionnaire a été reçue à ce jour. Monsieur Wallerus précise que le but de ce questionnaire est de pouvoir justifier des demandes de financement. Il rappelle qu’il n’est pas indispensable de remplir toutes les cases et que le modèle du questionnaire se trouve sur le site web de la DAM à l’adresse suivante: www.damgermany.de A la demande de plusieurs participants, il est demandé à Monsieur Wallerus de proposer un modèle renseigné du questionnaire afin d’aider les différents pays à le remplir. Par ailleurs, il est indiqué que probablement beaucoup de membres n’avaient pas compris qu’ils devaient trouver le questionnaire par eux-mêmes sur le site.
+J Résolution n° 6: Le groupe de travail proposera un modèle renseigné du questionnaire.
+### 4.2 Reconnaissance d’approbations de modèles –
+Information mutuelle Monsieur Yahyaoui Lors de la dernière réunion du Forum en 2001 à Poitiers, le groupe avait été chargé d’établir une liste des organismes de délivrance d’approbations de modèle par pays ainsi que les noms des contacts.
+Monsieur Magaña précise que dans le domaine des approbations de modèle, le rôle de l’OIML se compose de deux aspects:
+- Le premier concerne les certificats de conformité qui sont actuellement disponibles sur le site web de l’OIML (une nouvelle base de données plus conviviale sera prochainement mise en place). Sur ce site, on trouve le numéro de certificat, le nom de l’organisme de délivrance et le nom du titulaire du certificat. Il n’est pas possible de mettre en ligne le certificat in extenso, par contre, il est envoyé sous forme papier à tous les États membres.
 ## 5 Répertoire de la Métrologie Légale
 Madame Renard Aucune réponse à cette enquête n’a été reçue. Ce document pourrait répondre au besoin de connaître les contacts des différents pays membres de l’EMLMF dans le domaine de la métrologie légale. Le questionnaire est joint au compte-rendu complet. Il se trouve également en ligne sur le site de l’EMLMF, à l’adresse suivante: www.industrie.gouv.fr/metro à la rubrique EuroMéditerranée. Le login est “membres” et le mot de passe est “medersa”.
 J Résolution n° 10: Le questionnaire déjà mis en ligne sur le site de l’EMLMF sera envoyé à nouveau avec le compte rendu (complet).
 ## 6 Signatures du protocole d’accord
 Deux pays ont indiqué qu’ils ne souhaitaient pas signer le protocole d’accord: Autriche et Suisse.
 A ce jour, neuf pays membres de l’EMLMF ont signé le protocole d’accord: Allemagne, Belgique, Chypre, Espagne, France, Israël, Malte, Royaume-Uni et Tunisie. Deux pays membres sont en attente de l’avis de leur autorité de tutelle: Maroc et Yougoslavie.
-### 7.7 NWML
-Monsieur Birdseye Monsieur Birdseye fait une rapide présentation de l’offre que propose le NWML en matière de formation. Il précise que la prise en charge des frais d’inscription peut être demandée.
-## 8 Rapport sur le Séminaire de formation
-tenu a Tunis Monsieur Ben Hassine En 2001, un atelier de formation sur les pré-emballages s’est tenu à Tunis avec la participation de vingt personnes (4 participants d’Algérie, 1 du Bénin, 2 du Burkina, 1 de Djibouti, 2 du Maroc et 10 de Tunisie). Cette formation a eu lieu avec l’appui du DAM, du PTB, du service de coopération (GTZ) et de fabricants d’instruments de contrôle qui ont fait don du matériel à la Sous-direction de la Métrologie tunisienne.
-## 9 Rapport de WELMEC
-Monsieur Freistetter Monsieur Freistetter fait une présentation des activités de WELMEC dont le support est annexé au compte rendu complet.
-## 10 Questions diverses
-J Résolution n° 14: Il est fait appel à candidature pour l’organisation du prochain Forum.
-J Résolution n° 15: La date et le lieu du prochain Forum seront fixés en fonction des propositions reçues par le Président.
-## 11 Conclusion
-En conclusion, le Président remercie les interprètes, les participants ainsi que Monsieur Magaña et le BIML qui ont permis l’organisation de ce Forum.
-Des photos rassemblant les participants ont été prises et seront mises en ligne sur le site de l’EMLMF. K
-### 7.3 LNE
+## 7 Présentation des offres de formation
+### 7.1 PTB
+### 7.1 PTB
+Monsieur Kochsiek Monsieur Kochsiek fait part aux participants de l’expérience du PTB dans le domaine de la formation, en particulier avec la Russie et la Chine. Le principal enseignement tiré de ces collaborations est l’importance de la langue d’intervention: la langue maternelle du pays est la plus appropriée pour la formation des agents de terrain. Il propose une offre de formation, sous réserve de trouver un pays hôte pour l’organisation. Après un tour de table, il résulte que deux sessions devraient être organisées, l’une en français, l’autre en anglais. Pour la première, la Tunisie se porte volontaire pour 2003 et pour la seconde, Malte confirme sa proposition pour juin 2004. Toutefois, toute organisation est conditionnée par la disponibilité du PTB qui confirmera les possibilités pratiques au Président du Forum. Dans ce cadre, le PTB prend en charge les intervenants, et un pourcentage des frais de déplacement et d’hébergement des participants. Les documents sont actuellement disponibles en allemand, la Tunisie, sous réserve de financement, se chargera de la traduction en français, voire en arabe si nécessaire.
+J Résolution n° 12: Des relations bilatérales PTBTunisie d’une part et PTB-Malte d’autre part seront prises afin de finaliser la mise en place de ces formations sans frais d’inscriptions avec prise en charge totale des intervenants et prise en charge au moins partielle des frais de déplacement et d’hébergement des stagiaires.
+Monsieur Quévat CAP AFNOR présente son offre de formation inter-entreprise sur catalogue. Elle est adaptable en intra-entreprise et peut également servir de base à la création de stage sur-mesure. Il s’agit d’une offre de service et donc assujettie à des frais d’inscription. Dans le cadre de la coopération technique internationale, l’AFNOR peut être un relais et aider à trouver des aides financières.
+Le support de la présentation de Monsieur Quévat de CAP AFNOR est annexé au compte rendu complet.
+- Le second aspect concerne les approbations de modèle nationales et les certificats européens d’approbation de modèle. Dans ce domaine, l’OIML n’a pas de base de données mais peut inciter chaque pays à mettre en ligne les approbations sur son propre site et pourra ainsi créer des liens vers les différents sites nationaux de métrologie légale. Madame Martens, représentante du CECIP, fera la même démarche auprès des fabricants. Dans l’avenir, l’OIML envisage de mettre en place un moteur de recherche qui permettra de trouver une approbation de modèle. A la question de Monsieur Ben Hassine concernant la liste des contacts des personnes responsables des approbations de modèle, Monsieur Magaña précise qu’il existe une liste des Membres du CIML et une liste des autorités de délivrance de certificats OIML.
+J Résolution n° 7: Le groupe de travail se chargera du suivi des travaux du comité technique TC 3 de l’OIML. J Résolution n° 8: L’OIML incitera chaque État Membre à mettre en ligne ses approbations de modèle sur son site national.
+J Résolution n° 9: Le CECIP incitera les industriels adhérents à mettre en ligne les approbations de modèle concernant leur propre fabrication.
 Monsieur Miraucourt Le LNE présente son offre de formation inter-entreprise sur catalogue. Elle est également adaptable en intraentreprise. Il s’agit d’une offre de service et donc assujettie à des frais d’inscription. Le support de la présentation de Monsieur Miraucourt du LNE est annexé au compte rendu complet.
-### 7.4 METAS
 Monsieur Ullrich METAS présente la formation dispensée pour la qualification des vérificateurs suisses. Elle peut être offerte à d’autres partenaires, certains modules étant d’intérêt général. La prochaine session aura lieu en 2005 ou 2006. Il n’y a pas de frais d’inscription mais l’hébergement et le déplacement sont à la charge du stagiaire et le nombre de participants est limité.
 Le support de la présentation de Monsieur Ullrich de METAS est annexé au compte rendu complet.
 J Résolution n° 13: METAS tiendra la présidence informée des dates programmées pour la prochaine session de formation.
-### 7.5 DAM
 Monsieur Wallerus Monsieur Wallerus présente la DAM et en particulier son mode de financement. Cet organisme est sans but lucratif. La DAM propose des formations qui sont dispensées aux vérificateurs allemands ainsi qu’à d’autres partenaires. Les possibilités de prise en charge du financement d’une formation sont à voir avec le PTB. Le support de la présentation de Monsieur Wallerus du DAM est annexé au compte rendu complet.
-### 7.6 ESM
 Monsieur Lagauterie En l’absence de représentant de l’École Supérieure de Métrologie (ESM), Monsieur Lagauterie précise que la formation dispensée par l’ESM se déroule sur une année. Les élèves peuvent bénéficier d’une bourse.
 L’ESM est intégrée dans une école d’ingénieurs (École des Mines de Douai) qui dispense des formations de quelques jours sur des thèmes techniques particuliers en métrologie pour les vérificateurs et les industriels. La documentation concernant l’école supérieure de métrologie est annexée au compte rendu complet.
 I n line with its policy of adopting OIML Recommendations to ensure harmonized technical regulations within the SADC Region, SADCMEL identified the implementation of OIML R 117 and related documents as one of its priorities. In order for decision makers to gain an understanding of the many requirements and permit a uniform regional interpretation, it was decided to organize a seminar dealing with requirements for measuring systems for liquids other than water.
@@ -1324,3 +1376,13 @@ OIML TECHNICAL ACTIVITIES 2002 2003 TC 17/SC 7 Breath testers
 - Digital electrocardiographs and electrocardioscopes 1 CD 2 CD TC 18/SC 5 Measuring instruments for medical laboratories
 - Spectrophotometers for medical laboratories DR Vote/Approval
 K OIML Meetings 2–3 June 2003 - Paris, France TC 3/SC 5 - Conformity Assessment Workshop on the MAA 4–6 June 2003 - Paris, France TC 3 - Metrological control Revision D 1 18–19 September 2003 - Beijing, China (To be confirmed) TC 17/SC 1 - Humidity Revision R 59 September 2003 - Copenhagen, Denmark (To be confirmed) TC 13 - Measuring Instruments for Acoustics and Vibration (in conjunction with the IEC TC 29 Meeting) 6–9 October 2003 - Paris, France TC 8/SC 3 Dynamic volume measurement (liquids other than water) TC 8/SC 4 Dynamic mass measurement (liquids other than water) Revisions of R 86, R 105 and R 117 4–8 November 2003 - Kyoto, Japan Development Council Meeting 38th CIML Meeting The OIML is pleased to welcome the following new K CIML Members K China Mr. Wang Qinping K Macedonia Mr. Danco Pendovski www.oiml.org J Bulletin J Calendar J Certificates J Events J Liaisons J Member Listings J News J OIML Structures J Orders J Publications J TCs and SCs K Committee Drafts Received by the BIML, 2002.11.01 – 2003.01.31 Hierarchy scheme for density measuring instruments E 2 CD TC 9/SC 4 Russian Federation Revision R 51 E 3 CD TC 9/SC 2 United Kingdom Automatic catchweighing instruments Revision R 39 E 1 CD TC 10/SC 6 United States Verification of hardness testing machines (Rockwell systems)
+Monsieur Birdseye Monsieur Birdseye fait une rapide présentation de l’offre que propose le NWML en matière de formation. Il précise que la prise en charge des frais d’inscription peut être demandée.
+## 8 Rapport sur le Séminaire de formation
+tenu a Tunis Monsieur Ben Hassine En 2001, un atelier de formation sur les pré-emballages s’est tenu à Tunis avec la participation de vingt personnes (4 participants d’Algérie, 1 du Bénin, 2 du Burkina, 1 de Djibouti, 2 du Maroc et 10 de Tunisie). Cette formation a eu lieu avec l’appui du DAM, du PTB, du service de coopération (GTZ) et de fabricants d’instruments de contrôle qui ont fait don du matériel à la Sous-direction de la Métrologie tunisienne.
+## 9 Rapport de WELMEC
+Monsieur Freistetter Monsieur Freistetter fait une présentation des activités de WELMEC dont le support est annexé au compte rendu complet.
+## 10 Questions diverses
+J Résolution n° 14: Il est fait appel à candidature pour l’organisation du prochain Forum.
+J Résolution n° 15: La date et le lieu du prochain Forum seront fixés en fonction des propositions reçues par le Président.
+En conclusion, le Président remercie les interprètes, les participants ainsi que Monsieur Magaña et le BIML qui ont permis l’organisation de ce Forum.
+Des photos rassemblant les participants ont été prises et seront mises en ligne sur le site de l’EMLMF. K

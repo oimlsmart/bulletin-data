@@ -2,8 +2,9 @@
 pubid: OIML Bulletin 2023-02-07
 issue: 2023/02
 seq: 5
-title: 'RLMO Feature (GULFMET): The GCC Certification Scheme - Eng. Omar S. Kanakrieh'
-authors: []
+title: 'RLMO Feature (GULFMET): The GCC Certification Scheme'
+authors:
+- Eng. Omar S. Kanakrieh
 lang: en
 section: evolutions
 kind: article
@@ -32,7 +33,6 @@ series_continuation: false
 
 # The GCC Certification Scheme
 
-ENG. OMAR S. KANAKRIEH  
 Head of Metrology  
 Gulf Standardization Organization, Saudi Arabia
 
@@ -67,4 +67,4 @@ GULFMET would like to thank the OIML for its continued support and cooperation a
 
 ![](../figures/fig-p022-01.png)
 
-GCC Certification Scheme process flowchart
+## GCC Certification Scheme process flowchart

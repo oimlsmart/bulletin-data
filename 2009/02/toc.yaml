@@ -81,8 +81,9 @@ articles:
   pubid: OIML Bulletin 2009-02-05
   slug: slovenian-experiences-in-establishing-a-modern-system-of
   title: Slovenian experiences in establishing a modern system of legal metrology
-    - Natasa Mejak Vukovic and Dr. Igor Kovse
-  authors: []
+  authors:
+  - Natasa Mejak Vukovic
+  - Igor Kovse
   lang: en
   section: evolutions
   kind: article
@@ -98,7 +99,10 @@ articles:
   pubid: OIML Bulletin 2009-02-06
   slug: jordanian-metrology-system-reality-and-aspirations-osama
   title: 'Jordanian Metrology System: Reality and aspirations. Osama Melhem'
-  authors: []
+  authors:
+  - Osama Melhem
+  - Director of the Metrology Department
+  - Jordan Institution for Standards
   lang: en
   section: evolutions
   kind: article
@@ -114,7 +118,9 @@ articles:
   pubid: OIML Bulletin 2009-02-07
   slug: revision-of-a-42-year-old-agreement
   title: 'Revision of a 42 year-old Agreement:'
-  authors: []
+  authors:
+  - Samuel Just
+  - Project Leader
   lang: en
   section: null
   kind: article
@@ -262,7 +268,11 @@ articles:
   pubid: OIML Bulletin 2009-02-16
   slug: new-ciml-members-calendar-of-oiml-meetings-committee
   title: New CIML Members, Calendar of OIML meetings, Committee Drafts received
-  authors: []
+  authors:
+  - Republic of Kenya
+  - Salesio Paul Njiru
+  - Republic of Korea
+  - Iksoo Kim
   lang: en
   section: update
   kind: news

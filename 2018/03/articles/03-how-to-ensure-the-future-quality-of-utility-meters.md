@@ -39,13 +39,13 @@ source_pdf: oiml_bulletin_july_2018.pdf
 series_continuation: false
 ---
 
+UTILITY METERS
+
 Physikalisch-Technische Bundesanstalt (PTB), Germany
 
 ## Abstract
 
 OIML Guide 20 [1] states that the key elements of metrological quality control for utility meters are initial verification, followed by subsequent verification at periodic intervals.
-
-UTILITY METERS
 
 Focusing on subsequent verification, the PTB has developed a procedure that guarantees with high confidence that 95 % of the measuring instruments fulfil conformance standards at all times. This procedure exceeds the scope of OIML Guide 20, current practices and former German regulations that merely guarantee that measuring instruments fulfil conformance standards at the time of inspection.
 
@@ -93,8 +93,6 @@ OIML G 20 [1] states, “one generally accepted aim of legal metrology is that a
 
 Standard sampling methods [20, 2, 21] verify the compliance of measuring instruments at the time of inspection. They do not verify compliance during an extension of the period of validity (as acknowledged in the introduction to [1]). To predict future compliance based on a sample of devices, a so-called reliability function needs to be assumed. Section 2.1 describes the linear reliability function, which allows the future requirement of 95 % to be transformed into a higher requirement at the time of verification.
 
-The linear reliability function is the simplest such function and is approximately equivalent to the well-known exponential reliability model, which has a constant failure rate. (Cf. [11] for detailed reasoning and limitations.)
-
 Based on this transformation, the method in section 2.2 (called the Default Method here) applies standard attribute sampling methods [2]. Application of this method relies on minimum assumptions. Section 2.3 relies on the linear transformation as well, but makes use of a more efficient method for meters whose measurement deviation is known to take a certain form and for which measurement deviation is the only cause of failure. A theorem [8] has shown that verifying stricter thresholds for the measurement deviation then guarantees regulation (R) when the well-known sampling plans in [1] are applied.
 
 These two alternative methods are combined in section 2.4.
@@ -110,6 +108,8 @@ for validity extension periods $T$ and ages at the time of inspection $t_i$. Thi
 ![](../figures/fig-p019-01.png)
 
 **Figure 1** Transformation of the 95 % reliability required at the time of the next inspection $t_2 + T$ into a reliability $p_i$ at the time of the current inspection $t_2$ for a linearly decreasing number of functioning meters in a lot (Cf. equation (1).)
+
+The linear reliability function is the simplest such function and is approximately equivalent to the well-known exponential reliability model, which has a constant failure rate. (Cf. [11] for detailed reasoning and limitations.)
 
 When the time periods $T$ and $t_i$ are not known exactly, [11] also generalizes the linear transformation (1). For example, when authorities know the date of the next inspection only in terms of the calendar year, and when in addition the lot is composed of meters with different ages (where $d$ is the maximum age difference in a lot, and $t_i = t_1 + T(i - 1)$ composed of the initial period of validity $t_1$ and $(i - 1)$ extensions of length $T$), then the required proportion of compliant meters increases to
 
@@ -128,6 +128,21 @@ In summary, to apply transformation (2), the following assumptions must hold:
   - inspections $1, \dots, i$ having extended (or extending) the period of validity by $T$ years.
 
 ---
+
+| Initial period of validity *t*₁ | Number of different years of initial operation *d* | Extension period *T* | 1/γ for 1st extension | 1/γ for 2nd extension | 1/γ for 3rd extension | 1/γ for 4th extension | 1/γ for 5th extension |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 8 | 2 | 8 | 0.753 | 0.809 | 0.833 | 0.846 | 0.854 |
+| 8 | 1 | 8 | 0.764 | 0.813 | 0.835 | 0.847 | 0.855 |
+| 8 | 2 | 4 | 0.793 | 0.823 | 0.839 | 0.849 | 0.856 |
+| 8 | 1 | 4 | 0.803 | 0.827 | 0.842 | 0.851 | 0.857 |
+| 6 | 2 | 6 | 0.741 | 0.804 | 0.829 | 0.843 | 0.852 |
+| 6 | 1 | 6 | 0.758 | 0.809 | 0.832 | 0.845 | 0.854 |
+| 6 | 2 | 3 | 0.781 | 0.816 | 0.834 | 0.845 | 0.852 |
+| 6 | 1 | 3 | 0.796 | 0.823 | 0.838 | 0.848 | 0.854 |
+| 5 | 2 | 5 | 0.731 | 0.800 | 0.827 | 0.842 | 0.851 |
+| 5 | 1 | 5 | 0.753 | 0.807 | 0.830 | 0.844 | 0.852 |
+| 5 | 2 | 3 | 0.761 | 0.807 | 0.829 | 0.842 | 0.850 |
+| 5 | 1 | 3 | 0.781 | 0.816 | 0.834 | 0.845 | 0.852 |
 
 Procedures to verify assumptions (1) are currently being developed (see section 3). As discussed in [11], utility meters showing some specific non-linear behaviour still may be conservatively covered by the linear approach. For short validity extension periods, assumptions (1) continue to hold approximately after the inspection. For example, in Germany the reliability of utility meters is trusted to still be linear when the validity period is extended by only two years.
 
@@ -156,6 +171,10 @@ Regulation (R) can be guaranteed by verifying the transformed reliability $p_i$ 
 
 [^1]: The specification of test properties is a subjective decision. Typically, a type I error of 10 % – or equivalently a confidence of 90 % – is chosen at the required reliability $p_i$ (that is, no more than every 10th lot of unsatisfactory quality is to be falsely accepted), and a type II error of 5 % is chosen at the reliability level $q_i &gt; p_i$ (that is, no more than every 20th lot of satisfactory quality is to be falsely rejected).
 
+Specific sampling plans may be calculated efficiently via software or may be retrieved from look-up tables. Table 1 in the Appendix contains an extract of typical settings for ease of application. In brief, the default procedure for guaranteeing regulation (R) is summarized as follows:
+
+---
+
 **Procedure 1:** Default Method
 
 - provide evidence verifying assumptions (1) and (2);
@@ -166,20 +185,13 @@ Regulation (R) can be guaranteed by verifying the transformed reliability $p_i$ 
 
 ---
 
-- provide evidence verifying assumptions (1), (2) and (3);
-- look up $1/\gamma$ in Table 2 (or use equations (2) and (3));
-- decide on single or double sampling;
-- choose the row in Table 3 or 4 according to the lot size;
-- verify $n$ randomly selected utility meters;
-- the lot is accepted when
-  - all meters are compliant with respect to all criteria other than measurement deviation, and
-  - no more than $c$ devices have a measurement deviation larger than $\Delta/\gamma$;
-
 **Example 2:** Default Method
 
 Continuing Example (1) with 1201 to 3200 meters in the lot, verifying the reliability $p_i = 0.969$ at the time of inspection requires the sampling plan in the column $\text{LQ} = 2.7$ of Table 1 and thus $(n, c) = (141, 1)$. That is, when no more than one out of 141 randomly sampled meters is non-conforming, the lot meets regulation (R) with high confidence.
 
 ---
+
+Verifying the reliability $p_i = 0.969$ in Example (1) consists in verifying the reliability of 92 % when assumptions (3) hold. For the lot, conformance then focuses on measurement deviations being smaller than $\Delta/\gamma$ according to equation (3). With 1 201 to 3 200 meters in the lot, sampling plan $(n, c) = (80, 3)$ (cf. Table 3) enforces regulation (R). That is, no more than three out of 80 randomly sampled meters may be non-conforming; furthermore, these three failures must all be due to measurement deviations that are larger than $0.812\,\Delta$.
 
 The sample sizes in Table 1 are larger than those in [1] because the requirements are distinctly stricter ($p_i &gt; 0.92$). As a result, consumers are better protected against malfunctioning meters and incorrect utility bills – especially between inspections.
 
@@ -188,8 +200,6 @@ The main advantage of these default sampling plans is their simplicity: look-up 
 ### 2.3 The Efficient Method
 
 When, in addition to the minimum assumptions of the Default Method, knowledge about the quality of utility meters is available, more efficient sampling plans are conceivable. The high costs associated with replacing in-service utility meters may be reduced, allowing effort to instead be directed towards improving specific quality characteristics of meters and obtaining evidence verifying these characteristics.
-
-evidence verifying the above assumptions does application of the sampling plans in [1] guarantee future conformance of 95 %.
 
 A quality characteristic whose quantitative impact was proven in [8] is measurement deviation. Specifically, when the following assumptions hold, it is now known that at least $100p_i$ % of a population meets specification $\Delta$:
 
@@ -215,17 +225,24 @@ That is, instead of requiring a large sample to verify the high reliability $p_i
 
 To verify the stricter specification above, standard sampling procedures such as [2] can again be applied. Consequently, the more efficient sampling plans in [1] (which were formerly used in Germany) guarantee regulation (R) when the assumptions (3) apply. These sampling plans are more efficient than the Default Method yet also provide a higher level of protection to consumers against malfunctioning meters and incorrect utility bills than with previous practice. That is, only with the mathematical proof in [8] and only with
 
+evidence verifying the above assumptions does application of the sampling plans in [1] guarantee future conformance of 95 %.
+
 For ease of application, the single and double sampling plans of [1, 2] are reproduced in Tables 3 and 4 in the Appendix.
 
 In brief, the efficient procedure for guaranteeing regulation (R) is summarized as follows:
 
 ---
 
-Specific sampling plans may be calculated efficiently via software or may be retrieved from look-up tables. Table 1 in the Appendix contains an extract of typical settings for ease of application. In brief, the default procedure for guaranteeing regulation (R) is summarized as follows:
-
----
-
 **Procedure 2:** Efficient Method
+
+- provide evidence verifying assumptions (1), (2) and (3);
+- look up $1/\gamma$ in Table 2 (or use equations (2) and (3));
+- decide on single or double sampling;
+- choose the row in Table 3 or 4 according to the lot size;
+- verify $n$ randomly selected utility meters;
+- the lot is accepted when
+  - all meters are compliant with respect to all criteria other than measurement deviation, and
+  - no more than $c$ devices have a measurement deviation larger than $\Delta/\gamma$;
 
 otherwise, the lot is not accepted.
 
@@ -236,8 +253,6 @@ Procedures for verifying the additional assumptions (3), so-called qualification
 ---
 
 **Example 3:** Efficient Method
-
-Verifying the reliability $p_i = 0.969$ in Example (1) consists in verifying the reliability of 92 % when assumptions (3) hold. For the lot, conformance then focuses on measurement deviations being smaller than $\Delta/\gamma$ according to equation (3). With 1 201 to 3 200 meters in the lot, sampling plan $(n, c) = (80, 3)$ (cf. Table 3) enforces regulation (R). That is, no more than three out of 80 randomly sampled meters may be non-conforming; furthermore, these three failures must all be due to measurement deviations that are larger than $0.812\,\Delta$.
 
 Compared to the sampling plan (141,1) in Example (2), the Efficient Method reduces the number of devices under test considerably and allows for more failures – although under stricter specifications.
 
@@ -342,21 +357,6 @@ The authors would like to thank Dr. Stephan Mieke (PTB) for his preliminary work
 | 35001 to 150000 | 500 | 4 | 500 | 5 | 500 | 7 | 500 | 8 | 500 | 10 | 500 | 13 | 500 | 15 |
 
 Table 2: For typical scenarios, values of the factor 1/γ are listed to verify the tighter specification Δ/γ in the efficient sampling method (cf. section 2.3), which guarantee regulation (R). Values are selectively extracted from Table 2 in [8].
-
-| Initial period of validity *t*₁ | Number of different years of initial operation *d* | Extension period *T* | 1/γ for 1st extension | 1/γ for 2nd extension | 1/γ for 3rd extension | 1/γ for 4th extension | 1/γ for 5th extension |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 8 | 2 | 8 | 0.753 | 0.809 | 0.833 | 0.846 | 0.854 |
-| 8 | 1 | 8 | 0.764 | 0.813 | 0.835 | 0.847 | 0.855 |
-| 8 | 2 | 4 | 0.793 | 0.823 | 0.839 | 0.849 | 0.856 |
-| 8 | 1 | 4 | 0.803 | 0.827 | 0.842 | 0.851 | 0.857 |
-| 6 | 2 | 6 | 0.741 | 0.804 | 0.829 | 0.843 | 0.852 |
-| 6 | 1 | 6 | 0.758 | 0.809 | 0.832 | 0.845 | 0.854 |
-| 6 | 2 | 3 | 0.781 | 0.816 | 0.834 | 0.845 | 0.852 |
-| 6 | 1 | 3 | 0.796 | 0.823 | 0.838 | 0.848 | 0.854 |
-| 5 | 2 | 5 | 0.731 | 0.800 | 0.827 | 0.842 | 0.851 |
-| 5 | 1 | 5 | 0.753 | 0.807 | 0.830 | 0.844 | 0.852 |
-| 5 | 2 | 3 | 0.761 | 0.807 | 0.829 | 0.842 | 0.850 |
-| 5 | 1 | 3 | 0.781 | 0.816 | 0.834 | 0.845 | 0.852 |
 
 Table 3: Single sampling plans for the efficient sampling method (cf. section 2.3) that guarantee regulation (R). Values are selectively extracted from Table 2 in [1] and Table A in [2].
 

@@ -47,19 +47,17 @@ source_pdf: oiml_bulletin_oct_2009.pdf
 series_continuation: false
 ---
 
-## Abstract
-
-WINE The role of Portuguese legal metrology in the field of oenology MARIA DO CÉU FERREIRA Portuguese Institute for Quality Table 1 Evolution of total production by geographical region
-
 This paper presents a brief overview of the Portuguese wine and vineyard sectors, focusing on the traceability chain to Portuguese national measurement standards.
-
-The Portuguese wine growing sector is very important for the national economy both by tradition, and also because there are excellent natural and unique conditions; it represents 14 % of total agricultural production.
 
 Brief descriptions are given of the measuring instruments used in legal and applied metrology, and of the quality control of wine production within the framework of Portuguese metrological requirements and European Community Directives.
 
 ## 1 Introduction
 
 Portugal has a long-standing tradition in the export of wines: since the XVI century as an organized activity, but with Roman origins since the 1st century B.C.
+
+## Abstract Table 1 Evolution of total production by geographical region
+
+The Portuguese wine growing sector is very important for the national economy both by tradition, and also because there are excellent natural and unique conditions; it represents 14 % of total agricultural production.
 
 The trade balance has a positive evolution and table wine represents 65 % of all exports, with a value of 50 % for Porto Wine.
 
@@ -149,15 +147,15 @@ According to the minimum distance between the centers of adjacent graduation lin
 
 All these alcoholmeter characteristics are verified by calibration, at a reference temperature. IPQ realizes about 60 alcoholmeters per year.
 
-One important application of refractometry in the field of metrology is the measurement of the Table 5 Testing methods performed by IPQ Table 6 Maximum permissible errors for hydrometers Figure 2 Hydrometer
-
-![](../figures/fig-p034-01.png)
-
 ### 4.3 Refractometry
 
 Refractometers are instruments to measure the refractive index using the phenomenon of light refraction.
 
 According to the most common definitions, the refractive index n of a homogeneous substance is the ratio of the speed of light in a vacuum to the speed of light in the substance concerned (see Figure 3).
+
+One important application of refractometry in the field of metrology is the measurement of the Table 5 Testing methods performed by IPQ Table 6 Maximum permissible errors for hydrometers Figure 2 Hydrometer
+
+![](../figures/fig-p034-01.png)
 
 ## 5 Conclusions
 

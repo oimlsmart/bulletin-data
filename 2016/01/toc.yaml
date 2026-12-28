@@ -212,7 +212,8 @@ articles:
   pubid: OIML Bulletin 2016-01-12
   slug: report-meeting-of-oiml-tc-8-sc-1-static-volume-and-mass
   title: 'Report: Meeting of OIML TC 8/SC 1 Static volume and mass measurement'
-  authors: []
+  authors:
+  - Gudrun Wendt
   lang: en
   section: update
   kind: news

@@ -55,17 +55,17 @@ source_pdf: oiml_bulletin_oct_2007.pdf
 series_continuation: false
 ---
 
+## 18 May 2007
+
 MICHEL TURPAIN CECIP Permanent Secretary Czech Republic Finland France Germany Hungary Italy Netherlands Poland Romania Russia Slovak Republic Spain Switzerland Ukraine United Kingdom
 
 ![](../figures/fig-p044-01.png)
 
-Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 57ème Assemblée Générale à Londres, à l’invitation de la Fédération du Pesage du Royaume-Uni, United Kingdom Weighing Federation, UKWF.
+CECIP, the European Committee of Weighing Instruments Manufacturers, held its 57th General Assembly in London, at the invitation of the United Kingdom Weighing Federation, UKWF.
 
 Following a boat trip up the Thames which allowed delegates to discover the city of London and its splendid monuments, the General Assembly took place in the salons of the Guoman Tower Hotel on the banks of the Thames, offering a superb view of Tower Bridge. As every year, a number of guests and members of CECIP gave presentations on a wide range of topics concerning our activity:
 
 Mr. Jeff Llewellyn, NWML Director (National Weights and Measures Laboratory) gave a presentation on the “Evolutions of Weights and Measures Regulations following the implementation of the Measuring Instruments Directive”, Mr. Jeremy Sage, from the company Stringer & Co.
-
-CECIP, the European Committee of Weighing Instruments Manufacturers, held its 57th General Assembly in London, at the invitation of the United Kingdom Weighing Federation, UKWF.
 
 Ltd., presented the “Guide for Members of the United Kingdom Weighing Federation”, Miss Zsuzsanna Dakai, DG Enterprise and Industry, European Commission, presented “Market Surveillance in the European Union”, Mr. John Anthony, Technical Expert at the UKWF, presented “Legal Metrology Certificates in the United Kingdom Weighing Federation”, and M. Denis Turner, Chief Economist at HSBC Bank, presented “Economic Trends”.
 
@@ -81,8 +81,6 @@ This year a partial CECIP Bureau election took place to replace Dr. Fabio Martig
 
 President Mr. Antonio Matute Spanish Federation Vice-President Mr. Richard Herbert United Kingdom Federation Vice-President Mr. Martin Stoll Swiss Federation Member Dr. Günther Maaz German Federation Member Mr. Daniel Stastny Czech Republic Federation Newly elected Member Mr. Vincent van der Wel Dutch Federation Permanent Secretary Mr. Michel Turpain French Federation CECIP 57th General Assembly London, United Kingdom
 
-## 18 May 2007
-
 The General Assembly ended with a Gala Dinner in the superb Cutlers Livery Hall. The Cutlers’ Corporation is one of the oldest corporations in the City of London and received its first Royal Charter from Henry V in 1416.
 
 The last day was devoted to a tour of London, though this time by coach, and included discovering the Globe Theatre where Shakespeare plays are staged. The visits finished off with a traditional pub lunch.
@@ -91,11 +89,15 @@ We express our sincere thanks to our British friends, to President Tony Mellor, 
 
 See you next year in France!
 
-CECIP 57ème Assemblée Générale Londres, Royaume-Uni 18 mai 2007 MICHEL TURPAIN Secrétaire Permanent du CECIP Allemagne Espagne Finlande France Hongrie Italie Pays-Bas Pologne République Slovaque République Tchèque Roumanie Royaume-Uni Russie Suisse Ukraine
+## CECIP 57ème Assemblée Générale Londres, Royaume-Uni 18 mai 2007
+
+MICHEL TURPAIN Secrétaire Permanent du CECIP Allemagne Espagne Finlande France Hongrie Italie Pays-Bas Pologne République Slovaque République Tchèque Roumanie Royaume-Uni Russie Suisse Ukraine
 
 ![](../figures/fig-p045-01.png)
 
 ![](../figures/fig-p045-02.png)
+
+Le CECIP, Comité Européen des Constructeurs d’Instruments de Pesage, vient de tenir sa 57ème Assemblée Générale à Londres, à l’invitation de la Fédération du Pesage du Royaume-Uni, United Kingdom Weighing Federation, UKWF.
 
 Après la découverte de la ville de Londres et de ses splendides monuments du pont d’un bateau naviguant sur la Tamise, notre Assemblée Générale s’est tenue dans les salons du Guoman Tower Hotel toujours au bord de la Tamise avec une superbe vue sur Tower Bridge !
 

@@ -2,9 +2,10 @@
 pubid: OIML Bulletin 2000-02-01
 issue: 2000/02
 seq: 1
-title: FUEL DISPENSERS Practical hints for the verification of fuel dispensers - W.
-  GÖGGE and E. SCHÄFER
-authors: []
+title: FUEL DISPENSERS Practical hints for the verification of fuel dispensers
+authors:
+- W. Gögge
+- E. Schäfer
 lang: en
 kind: article
 era: digital-pdf
@@ -173,6 +174,14 @@ source_pdf: oiml_bulletin_april_2000.pdf
 series_continuation: false
 ---
 
+E. Schäfer W. Gögge Verification Authority of Rhineland-Palatinate, Bad Kreuznach, Germany
+
+![](../figures/fig-p004-01.png)
+
+![](../figures/fig-p004-02.png)
+
+![](../figures/fig-p004-03.png)
+
 ## Introduction
 
 Measuring equipment for gas stations has to be verified, since firstly customers have no means of checking whether they really receive the quantity shown on the fuel dispenser indicator, and secondly gas station owners cannot control whether they receive the correct sales revenue for the quantity of fuel delivered. So both the former and the latter must be able to trust the fuel dispensers concerned to function correctly within a predefined maximum permissible error; incorrect or inaccurate functioning can lead to a significant advantage or disadvantage for either trading partner. Testing and verification Prior to being installed in the field, fuel dispensers should undergo a pattern approval test, i.e. every type of fuel dispenser has to be tested if both the accuracy and durability of measurements are to be guaranteed. Only after having received such a pattern approval certificate by a competent authority should the manufacturer begin batch production.
@@ -185,7 +194,7 @@ Over time, the measuring qualities of fuel dispensers can change: for example a 
 
 Testing equipment This paper gives details of proven metrological equipment for the testing of fuel dispensers and tests are always performed, at least in Germany, by volume standards. The authors are not aware of any procedure which would allow on-site testing that could be performed by a gravimetric method or by using master meters or pipe provers. Since the measurement deviation of a fuel dispenser is not constant at least three tests at low, medium and high flow have to be carried out.
 
-Classical volume measuring provers are cylindrical with a tight neck and have a scale that indicates the volume. After all the measurement procedures have been carried out, the provers have to be transported and FUEL DISPENSERS Practical hints for the verification of fuel dispensers W. GÖGGE and E. SCHÄFER, Verification Authority of Rhineland-Palatinate, Bad Kreuznach, Germany
+Classical volume measuring provers are cylindrical with a tight neck and have a scale that indicates the volume. After all the measurement procedures have been carried out, the provers have to be transported and
 
 emptied into the storage tanks of the gas station which are most often located underground. Discharging them usually involves heavy physical work and perhaps even inhaling toxic gases. It is easy to understand that verification office inspectors have tried to improve their working conditions by transporting the provers on a cart, which is sometimes even equipped with a tipper to ease the discharge.
 
@@ -240,11 +249,3 @@ Finally the authors wish to point out once again that even though test facilitie
 - whether there are other economically justifiable procedures compared to measuring using a volume standard.
 
 In the event that any solutions or additional information to the above-mentioned points are known to readers, appropriate details would be appreciated. K Fig. 8 Testing facility with folded receptacle. When filling the prover, this receptacle collects the escaping gas and air. Fig. 9 Space-saving test facility.
-
-E. Schäfer W. Gögge Verification Authority of Rhineland-Palatinate, Bad Kreuznach, Germany
-
-![](../figures/fig-p004-01.png)
-
-![](../figures/fig-p004-02.png)
-
-![](../figures/fig-p004-03.png)

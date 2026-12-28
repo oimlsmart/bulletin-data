@@ -3,7 +3,11 @@ pubid: OIML Bulletin 2024-02-06
 issue: 2024/02
 seq: 6
 title: Sustainability - What does it mean to metrology
-authors: []
+authors:
+- Pamela Dagg
+- Director of Legal Metrology
+- Nsai Principal Scientific Officer
+- Nsai Legal Metrology Services
 lang: en
 section: evolutions
 kind: article
@@ -48,9 +52,9 @@ series_continuation: false
 
 e v o l u ti o n s control of natural resources;
 
-Sustainability is a term that is commonly used in our daily lives, but does anyone really know what it means or is it just another buzz word that everyone uses?
-
 ## 1 Introduction
+
+Sustainability is a term that is commonly used in our daily lives, but does anyone really know what it means or is it just another buzz word that everyone uses?
 
 Sustainability means simply living within our planet’s resources and re-using resources and materials so that our natural resources are not exhausted.
 
@@ -61,6 +65,8 @@ Legal metrology ensures legal and accurate measurements enabling consumer, busin
 supporting the local and global economy;
 
 supporting innovation and technical development;
+
+and assisting in protecting the environment.
 
 ## 2 Global economy role
 
@@ -86,7 +92,7 @@ Metrology plays a key role in global economies, as the value which is placed on 
 
 ## 3 Supporting innovation and technical
 
-development The metrology system is a key resource for effective innovation and, more widely, for economic performance. Metrology, standards and accreditation are all deeply embedded in the modes of innovation practice across industry and commerce and in the public sector. They are complementary to, and supportive of, the other SUSTAINABILITY AND METROLOGY Sustainability - What does it mean to metrology DR PAMELA DAGG Director of Legal Metrology NSAI Principal Scientific Officer NSAI Legal Metrology Services, Dublin, Ireland
+development The metrology system is a key resource for effective innovation and, more widely, for economic performance. Metrology, standards and accreditation are all deeply embedded in the modes of innovation practice across industry and commerce and in the public sector. They are complementary to, and supportive of, the other
 
 ![](../figures/fig-p035-01.png)
 
@@ -99,8 +105,6 @@ National Measurement Systems are part of, and directly support several types of 
 Measurement data underpin a wide range of public goods and services, including consumer protection (legal metrology), forensic science, environmental controls, safe medical treatment and food safety regulation.
 
 ## 4 Protecting the environment
-
-and assisting in protecting the environment.
 
 Monitoring the environment is a key factor for measuring our impact on the planet and assessing how sustainable a society we are. Metrology, through accurate reliable measurements, allows for the quantification of our planet resources and their depletion, which can then be used to assess our sustainability. Metrology provides the mechanism for performing accurate measurements which quantify the emissions of our activities on the planet, and which are critical for climate science and climate impacts. The importance of accurate measurement cannot be understated as it forms the basis of our climate baseline and sets the net zero targets for each country/ organisation and in turn for each individual so we can protect our planet, future generations and ultimately our ability to survive on this planet. These metrological data assist climate scientists and governments in the formulation of climate action policies. These decisions made by governments which affect both the environment and how we live require the support of accurate traceable measurements. These policies and decisions can impact how we live, such as:
 

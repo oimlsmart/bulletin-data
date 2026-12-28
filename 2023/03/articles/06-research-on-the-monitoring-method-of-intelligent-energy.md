@@ -2,10 +2,16 @@
 pubid: OIML Bulletin 2023-03-06
 issue: 2023/03
 seq: 6
-title: Research on the monitoring method of intelligent energy meter operation status
-  based on big data analysis technology Liu Jing, Yu Haibo, Chen Tianyang, Chen Hao,
-  Gao Bo
-authors: []
+title: ENERGY METERS Research on the monitoring method of intelligent energy meter
+  operation status based on big data analysis technology
+authors:
+- Liu Jing
+- Yu Haibo
+- Chen Tianyang
+- Chen Hao
+- Gao Bo
+- China Electric Power Research Institute
+- P.R. China
 lang: en
 section: technique
 kind: article
@@ -49,15 +55,15 @@ Through pilot and comprehensive promotion and application, the transformation of
 
 The measurement accuracy of electricity meters is directly related to the interests of both parties in trade settlement, and governments around the world attach great importance to the management of electricity meters. Most international supervision methods for electricity meters use spot checks and supervision methods, which judge the operation status of the entire batch of energy meters based on the results of the sampling inspection. The OIML’s “Subsequent verification of civilian instruments in use using sampling method” suggests that “if the sampling inspection is qualified, the validity period can be extended by 50 %”. Among them, the United States adopts three sampling schemes, namely periodic fixed ratio, variable ratio, and statistical sampling of electricity meters. Germany stipulates that electricity meters should be sampled by 5 % starting from the 16th year after installation, and then sampled by another 5 % every year thereafter. If qualified, they should continue to be used. According to UK regulations, electricity meters are sampled starting from the 8th year after installation, and sampled once every 5 years. According to data from the Electrical Innovation Research Institute, as of the end of 2022, the coverage rate of smart electricity meters for residents in the United States has reached 75 %, and the coverage rate of smart electricity meters in 27+3 countries in the European Union has exceeded 56 %; According to the statistics of Natural Resources Canada, the coverage of smart meters for Canadian residents exceeds 82 %. The regulatory method for electricity meters in China is “first time verification, expiration rotation”, and currently the coverage rate of smart electricity meters in China exceeds 99.99 %. According to the regulations of JJG596-2012 “Electronic AC Energy Meters” [1], the verification period is “generally not more than 8 years”. Energy meters that have been in use for 8 years must be replaced regardless of their actual measurement performance. This regulatory approach ensures the accuracy and reliability of metrological verification, and ensures the fairness and impartiality of both trading parties.
 
-With the advancement of manufacturing technology and quality level of electric energy meters, the practice of periodic inspection and replacement not only increases a series of heavy tasks such as dismantling and processing old meters, and purchasing and installing new meters, but also wastes financial resources. This ENERGY METERS Research on the monitoring method of intelligent energy meter operation status based on big data analysis technology LIU JING, YU HAIBO, CHEN TIANYANG, CHEN HAO, GAO BO China Electric Power Research Institute, P.R. China 34
-
-## 2 Basic principles
+With the advancement of manufacturing technology and quality level of electric energy meters, the practice of periodic inspection and replacement not only increases a series of heavy tasks such as dismantling and processing old meters, and purchasing and installing new meters, but also wastes financial resources. This 34
 
 Figure 1: Schematic diagram of the total and part relationship in the substation area
 
 In October 2020, the China State Administration for Market Regulation printed and distributed the “Announcement of the State Administration of Market Supervision on Adjusting the Catalogue of Measuring Instruments Subject to Compulsory Management”, which proposed to change the regulation on the verification cycle of electric energy meters from “all periodic verification” to “domestic electric energy meters, first time mandatory calibration, limited use, expiration rotation or extension based on meter status”. The research direction of this article complies with Chinese laws and regulations and with the requirements for electricity meter quality supervision, and is an important reference for the transformation of China’s intelligent electricity meter supervision mode.
 
 At present, China has built the world’s largest electricity consumption information collection system [2-3], making it possible to remotely evaluate and diagnose the status of smart electricity meters. This article proposes a method for evaluating and replacing the operating status of smart energy meters based on real-time collected user electricity consumption data, which is based on big data analysis technology. The method monitors the operating status of smart energy meters in real time, promotes “on-line monitoring, accurate analysis and judgment, status evaluation, and inaccurate replacement” of smart energy meters, establishes a mechanism of “enterprise self-control, user supervision, and government supervision”, and provides a new legal monitoring mode for measuring instruments. Not only has it saved energy meter replacement costs for China, but it has also effectively reduced electronic waste pollution [4-6].
+
+## 2 Basic principles
 
 ### 2.1 Basic model
 
@@ -127,8 +133,6 @@ Based on the topology and real high-frequency data of the 303 substation areas m
 
 According to the simulation experiment, a total of 12 415 meters from 303 substation areas were simulated, and the electrical load was not less than 0.1 Ib (according to the regulations of DL/T448-2016 “Technical Management Regulations for Electric Energy Measurement Devices” [18], Ib is the rated current value, and most residential users can reach a load of 0.1 Ib). Among them, the user meter in the low-voltage substation area is usually a level 2 meter (with an error of ± 2 %). Set small amplitude out of tolerance of ± 3 % and ± 5 % for blind testing to verify the effectiveness of the model. The statistical results are detailed in Table 1. The validation results indicate that for electricity meters with a power load greater than 0.1 Ib, the model can achieve full detection when the out of tolerance is ±5 %; For meters with a power load greater than 0.3 Ib, the model can achieve full detection when the out of tolerance is ± 3 %, indicating the effectiveness of the model.
 
-### 0.1 Ib, they can be included in the evaluation range of
-
 ### 3.2 Field measurement and verification
 
 The on-site verification adopts a combination of disassembly detection verification and blind sample inspection verification (i.e. installing a known out of tolerance meter in the actual substation area) to verify the applicability of the model in large-scale engineering applications in this article.
@@ -145,13 +149,13 @@ The on-site verification adopts a combination of disassembly detection verificat
 
 Missing detection rate = number of electricity meters mistakenly judged as qualified due to non-conformity/ number of evaluable electricity meters participating in validation * 100 %. Based on the current verification regulations, measuring points with a long-term average daily load less than 0.1 Ib will not be evaluated temporarily. Once there is a stable load greater than
 
+### 0.1 Ib, they can be included in the evaluation range of
+
 operating error after running for a certain period of time.
 
 (4) Disassembly verification results A total of 20 053 electricity meters were dismantled and verified, including electricity meters from all installation years from 2010 to 2019. Among them, a total of 5 126 (2.1) Copy the high-frequency active and reactive power data of all sub meter users in the substation area, and copy the high-frequency voltage data of the total meter in the substation area;
 
 By comparing the verification results of the dismantled energy meter with the model calculation output results, the model output is consistent with the Table 1: Summary of simulation model validation results Table 2: Comparison of output between electric energy meter calibration out-of-tolerance meter and model Table 3: Statistics of blind sample hanging detection results
-
-40 “expiration verification” mode of smart energy meters. It can quickly calculate the operation error of smart energy meters without power outage, achieve on-line monitoring and accurate judgment of smart energy meters, and change “periodic verification” to “state replacement”.
 
 verification results, and the model has a zero missing detection rate for evaluable energy meters.
 
@@ -174,6 +178,8 @@ With the advancement of energy meter component technology and manufacturing proc
 Since 2019, the State Grid Corporation of China Limited has established an intelligent energy meter status evaluation system. Based on the technology of intelligent energy meter status evaluation and replacement, a closed-loop management process and vertical maintenance system for abnormal alarm, analysis, dispatch, handling, and evaluation have been constructed, ensuring the timeliness of abnormal disposal.
 
 So far, this technology product has covered 28 provinces (autonomous regions, municipalities directly under the Central Government) in China, achieving daily monitoring of the status of 550 million smart energy meters, and greatly improving the original
+
+40 “expiration verification” mode of smart energy meters. It can quickly calculate the operation error of smart energy meters without power outage, achieve on-line monitoring and accurate judgment of smart energy meters, and change “periodic verification” to “state replacement”.
 
 By the end of 2022, 25 provincial-level market supervision and management departments in China have issued local regulations related to the evaluation of the status of smart energy meters. A total of 91.4938 million smart energy meters have been delayed in use.
 

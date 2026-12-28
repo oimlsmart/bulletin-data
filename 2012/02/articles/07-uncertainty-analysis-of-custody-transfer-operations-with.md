@@ -15,15 +15,11 @@ source_pdf: oiml_bulletin_apr_2012.pdf
 series_continuation: false
 ---
 
-The Guide to the Expression of Uncertainty in Measurement (GUM) [3], is the authoritative document on all aspects the evaluation of uncertainty and should be referred to in any situation where other international standards do not provide enough depth or detail. In particular, Annex F to the GUM gives guidance on evaluating uncertainty components.
+## UNCERTAINTY Uncertainty analysis of custody transfer operations with upright cylindrical tanks
 
-In this paper it is assumed that r(xi ,xj ) = 1 for all correlated input quantities.
-
-UNCERTAINTY Uncertainty analysis of custody transfer operations with upright cylindrical tanks LUIZ GUSTAVO DO VAL, Metering Engineer, Saudi Aramco, P&CSD/ PASD/CMU ABDULLAH SALEH AL-HIJJI, Mechanical Engineer, Saudi Aramco, CRDD/ ED/TSU 24
+LUIZ GUSTAVO DO VAL, Metering Engineer, Saudi Aramco, P&CSD/ PASD/CMU ABDULLAH SALEH AL-HIJJI, Mechanical Engineer, Saudi Aramco, CRDD/ ED/TSU 24
 
 ## 1 Abstract
-
-The process of determining the NSV is outlined:
 
 Tank gauging is one of the methods used to determine the quantity of a hydrocarbon contained in a storage tank. Many tank gauging operations are performed daily around the world, often involving large amounts of money in custody transfer operations. In each transaction there is a risk of money loss for the buyer or seller and this risk may be quantified by the uncertainty analysis of the transferred volume. The uncertainty analysis will show for the buyer and seller the necessity to accept the risk for each transaction. It can also show a possible need for change in the measurement process, e.g., in-line measurement. This paper discusses a number of issues associated with the uncertainty of volume measurement in upright cylindrical tanks with floating roofs. It includes the analysis and discussion of the process of determining tank volumes and the overall uncertainty of the transferred volume with upright cylindrical tanks. It also includes a discussion of the influence and relevance of each measurement variable on the overall uncertainty of the transferred volume, to provide the tank operators with insight in determining the most important variables in the process of transferring volume by a tank. Finally, the uncertainty analysis is validated by the Monte Carlo method since there are many correlated uncertainties in the process of transferring volume by a tank. The results show that, when the correlated uncertainties are considered in the modeling, the final uncertainty of the transferred volume is reduced drastically. A value of ±0.10 % (k = 2) can be achieved. Therefore, a tank can also be used as a standard to verify metering systems of OIML R 117 accuracy class 0.3 and 0.5.
 
@@ -38,6 +34,8 @@ The methodologies for measurement of the transferred volumes are based on comple
 ### 3.1 Calculation procedures to determine the net
 
 standard volume (NSV) The methodologies to determine the tank volume are typically based on the American Petroleum Institute (API) standards, more specifically here, the “API MPMS Chapter 12 – Calculation of petroleum quantities – Section 1: Calculation of static petroleum quantities – Part 1: Upright cylindrical tanks and marine vessels” [1]. In the field, the desired volumetric quantity to be determined is the net standard volume (NSV) of liquid in a tank. Its determination is based on data from online tank instrumentation or manual measurements, along with data from tank strapping tables. The base temperature to be utilized in the calculations may be 60 °F, 15 °C or 20 °C.
+
+The process of determining the NSV is outlined:
 
 1. Determination of gross observed volume (GOV):
 
@@ -77,7 +75,7 @@ b) FW (in liters) is the adjustment for the presence of free water and tank bott
 
 c) CTSh is the correction factor for the effect of temperature on the shell of the tank. The tank steel temperature is approximated by using both the temperature of the liquid inside the tank and the outside ambient air temperature. The resulting tank steel temperature is compared to the tank steel reference temperature (from the strapping table) and
 
-(3) where:
+25 a correction factor is determined to account for the volumetric effects of tank steel expansion or contraction due to temperature. CTSh can be calculated by eq. (3):
 
 a = linear coefficient of expansion per °C of tank shell material. = 0.000 011 2 for mild carbon steel (Table 4 in API MPMS Chapter 12.1.1) or may be obtained from the strapping table.
 
@@ -123,13 +121,11 @@ The GSV (in liters) can be calculated by eq. (9):
 
 (9)
 
-25 a correction factor is determined to account for the volumetric effects of tank steel expansion or contraction due to temperature. CTSh can be calculated by eq. (3):
+### 3.1.4 Correction for sediment and water (CSW)
 
 The CSW can be calculated by eq. (10):
 
 (10) where:
-
-### 3.1.4 Correction for sediment and water (CSW)
 
 S&W % = percentage of sediment and water in the liquid.
 
@@ -145,6 +141,8 @@ transferred volume (TV) The quantity to be determined is the transferred volume 
 
 (12) (13) where:
 
+(3) where:
+
 CL = closing reading.
 
 OP = opening reading.
@@ -154,6 +152,8 @@ The values of NSV and GSV may be calculated through equations eq. (9) or eq. (11
 ### 3.3 Uncertainty analysis techniques
 
 Whenever a measurement of volume (or displaced volume) is made, the value obtained is simply the best estimate that can be obtained of the volume or quantity. In practice, the volume or quantity could be slightly greater or less than this value and the uncertainty characterizes the range of values within which the volume or quantity is expected to lie with a specified confidence level.
+
+The Guide to the Expression of Uncertainty in Measurement (GUM) [3], is the authoritative document on all aspects the evaluation of uncertainty and should be referred to in any situation where other international standards do not provide enough depth or detail. In particular, Annex F to the GUM gives guidance on evaluating uncertainty components.
 
 The implementation of the GUM starts with the analysis of the mathematical model of measurement (the measurement equation itself) that includes all contributions relevant to the test or calibration. The overall uncertainty is then estimated by the law of uncertainty propagation, following the identification and quantification of individual uncertainty of influence factors.
 
@@ -186,6 +186,8 @@ uncertainty (for an input estimate obtained by other means), in accordance with 
 The value of r(xi ,xj ) may be determined by engineering judgment or based on simulations or experiments.
 
 The value is a number between –1 and +1,where r(xi ,xj ) = 0 represents uncorrelated quantities, and abs(r(xi ,xj )) = 1 represents fully correlated quantities.
+
+In this paper it is assumed that r(xi ,xj ) = 1 for all correlated input quantities.
 
 6. The result of the measurement is to be calculated in accordance with the GUM, i.e. the estimate y is to be calculated from the functional relationship, f, using for the input quantities the estimates xi obtained in step 3.
 
@@ -231,11 +233,7 @@ Case 1: Transferred volume from the maximum operation fill height (MOH) to the m
 
 Case 2: Transferred volume from the MOH to the lowest operation level (LOL) of the tank.
 
-29 a) Case 1: Transferred volume from the MOH to the MLT.
-
 Table 3 outlines the values of the variables to be used in the calculation of the transferred volumes and their associated uncertainties. All the uncertainties presented in this table are expanded uncertainties, U(xi ), evaluated as Type B, and are given with their coverage factor k. The level measurement uncertainty was estimated based on [5]. The strapping table volume measurement uncertainty was estimated based on [6]. The tank liquid temperature uncertainty was estimated to be U = ±1.0 °C (rectangular distribution) considering that there is a temperature gradient in the tank, which was not measured by the multiple point thermometers. This value is the double of the value presented [7], when verifying as a system (in the field) the multiple point thermometers against the portable thermometer (U = ±0.5 °C). This verification is realized when the tank is nearly full, with all temperature elements submerged. The ambient (air) temperature uncertainty was obtained [1], and the tank liquid average density uncertainty was obtained [8].The roof’s mass uncertainty was estimated to be U = ±1.0 % of its mass considering a rectangular distribution. The uncertainty of the correlation utilized effective degrees of freedom of uc(y) that has a significant size.
-
-Table 3 outlines the typical input quantities of the variables to be used in the calculation of the transferred volumes and their typical associated uncertainties. For the liquid temperature it has been assumed that there is gradient that was not measured by the multiple point thermometers. So, an uncertainty of U = ±1.0 °C was estimated for liquid temperature measurement. This uncertainty is two times larger than the accuracy specified in [7] to calibrate the multiple point
 
 Table 3: Input quantities *Just the uncertainty of the instrument is considered correlated.
 
@@ -244,6 +242,8 @@ Table 3: Input quantities *Just the uncertainty of the instrument is considered 
 The primary results of the transferred volumes and their uncertainties are presented in Table 4 characterizing the “base cases” for the two cases. The input data and uncertainty values of each variable are those shown in Tables 2 and 3.
 
 The two base cases considered here for analysis in this paper are:
+
+29 a) Case 1: Transferred volume from the MOH to the MLT.
 
 b) Case 2: Transferred volume from the MOH to the LOL of the tank.
 
@@ -263,9 +263,9 @@ Table 5 presents the comparison results of the uncertainties for the base cases 
 
 of the transferred volume Presented here are the results of a sensitivity analysis of the uncertainty of the transferred volumes for cases 1 and 2. For each case, the uncertainty of each quantity of Table 3 will be halved while keeping constant the other quantities, and therefore, analyzing the final result of the uncertainty of transferred volume.
 
-Table 6 presents the results of the sensitivity analysis for case 1. Each line of Table 6 presents the quantity at which the uncertainty was halved with the others kept constant. As can be seen, the only quantity that impacted the final uncertainty of transferred volume was the liquid temperature. The other quantities did not impact the final result of the uncertainty of transferred volume.
-
 This analysis will show the influence and relevance of each measurement variable on the overall uncertainty of the transferred volume, to provide to the tank operators some insight in determining the most important variables in the process of transferring volume by a tank.
+
+Table 6 presents the results of the sensitivity analysis for case 1. Each line of Table 6 presents the quantity at which the uncertainty was halved with the others kept constant. As can be seen, the only quantity that impacted the final uncertainty of transferred volume was the liquid temperature. The other quantities did not impact the final result of the uncertainty of transferred volume.
 
 Table 7 presents the results of the sensitivity analysis for case 2. Each line of Table 7 presents the quantity at which the uncertainty was halved with the others kept constant. As can be seen again, the only quantity that impacted the final uncertainty of transferred volume was the liquid temperature. The others did not impact the final result of the uncertainty of transferred volume. Table 7: Sensitivity analysis of case 2
 
@@ -274,6 +274,8 @@ Table 7 presents the results of the sensitivity analysis for case 2. Each line o
 ## 6 Conclusions and recommendations
 
 This paper has discussed a number of issues associated with the uncertainty of the transferred volume in upright cylindrical tanks with floating roofs. It included the analysis and discussion of the process of determining tank volumes and the overall uncertainty of the transferred volume of one particular tank used to measure diesel fuel. It also included a discussion of the influence and relevance of each measurement variable on the overall uncertainty of the transferred volume, to provide the tank operators with some insight in determining the most important variables in the process of transferring volume by a tank.
+
+Table 3 outlines the typical input quantities of the variables to be used in the calculation of the transferred volumes and their typical associated uncertainties. For the liquid temperature it has been assumed that there is gradient that was not measured by the multiple point thermometers. So, an uncertainty of U = ±1.0 °C was estimated for liquid temperature measurement. This uncertainty is two times larger than the accuracy specified in [7] to calibrate the multiple point
 
 ## 7 References
 

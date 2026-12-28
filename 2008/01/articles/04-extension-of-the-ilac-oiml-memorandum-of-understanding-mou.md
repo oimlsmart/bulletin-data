@@ -138,7 +138,9 @@ The OIML has drawn up systems to facilitate cooperation between its Members, not
 
 All these Systems implement requirements similar to those applicable to the accreditation of testing laboratories, to the accreditation of certification bodies and to certification.
 
-Existing cooperation with ILAC Existing cooperation has increased thanks to the implementation of the OIML MAA. The evaluation of the competence of the testing laboratories shall be demonstrated by one of the following means:
+## Existing cooperation with ILAC
+
+Existing cooperation has increased thanks to the implementation of the OIML MAA. The evaluation of the competence of the testing laboratories shall be demonstrated by one of the following means:
 
 - Accreditation by an ILAC full Member, which covers the scope of testing in the field of legal metrology and according to the relevant OIML Recommendation;
 
@@ -148,7 +150,9 @@ Existing cooperation with ILAC Existing cooperation has increased thanks to the 
 
 common technical issues (e.g. assessments according to ISO/IEC 17025) and shared use of technical and metrological experts (validated by the OIML) and lead assessors (validated by National Accreditation Bodies, ILAC full Members).
 
-Extension to the IAF The OIML Certificate System for Measuring Instruments does not currently define any requirements for the designation of OIML Issuing Authorities.
+## Extension to the IAF
+
+The OIML Certificate System for Measuring Instruments does not currently define any requirements for the designation of OIML Issuing Authorities.
 
 Under the OIML MAA, if the evaluation of the competence of testing laboratories is required, the evaluation of OIML Issuing Authorities is only required in terms of a self-declaration. The requirements to be applied are those of ISO/IEC Guide 65 General requirements for bodies operating product certification systems.
 

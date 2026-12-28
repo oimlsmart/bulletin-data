@@ -59,7 +59,7 @@ Prof. Manfred Kochsiek who is very well known both in Russia and also worldwide,
 
 The awards to Professors M. Kochsiek and V. Krutikov were made by the President of the Russian Metrological Academy, and the award to Prof.
 
-V. Okrepilov was made by Vice-President Prof. Isaev. During the Session of the Academy the President reported on activities of the Academy for the period 1992–2017, and co-reports were also given by the VicePresidents, Members of Presidency and the Directors of the NMIs. - 25th Anniversary of the Russian Metrological Academy Prof Dr. L. Isaev CIML Member of Honor Prof. M. Kochsiek (left) accepting his Award from Prof. V. Okrepilov (right) with Prof. L. Isaev (center) Prof. L. Isaev (left) presenting an Award to Prof. V. Okrepilov Prof. V. Krutikov (right) thanking Prof. V. Okrepilov (center) for the Award
+V. Okrepilov was made by Vice-President Prof. Isaev. During the Session of the Academy the President reported on activities of the Academy for the period 1992–2017, and co-reports were also given by the VicePresidents, Members of Presidency and the Directors of the NMIs. - Prof. M. Kochsiek (left) accepting his Award from Prof. V. Okrepilov (right) with Prof. L. Isaev (center) Prof. L. Isaev (left) presenting an Award to Prof. V. Okrepilov Prof. V. Krutikov (right) thanking Prof. V. Okrepilov (center) for the Award
 
 ![](../figures/fig-p046-01.png)
 
