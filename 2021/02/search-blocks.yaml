@@ -1721,7 +1721,7 @@ blocks:
 
     “per unit of mass”) of the heat medium in inlet hin and outlet hout.
 
-    = � ̇
+    = ∫ ̇
 
     1
 
@@ -2916,7 +2916,7 @@ blocks:
 
     calculated according to:
 
-    ,()= �̇,()
+    ,()= ∫̇,()
 
 
     0 (5)
