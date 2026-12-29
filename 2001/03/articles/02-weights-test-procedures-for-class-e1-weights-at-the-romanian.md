@@ -210,7 +210,7 @@ A calibration scheme for mass standards below 1 kg has been described. The whole
 
 The test procedure described leads to an efficient calibration of sets of class E1 weights, also used to calibrate laboratory standards with lower uncertainty. The subdivision weighing scheme and the electronic mass comparator used lead to an appreciable reduction in uncertainty in each mass value, compared with previous calibrations.
 
-One way to reduce the uncertainty and to obtain better results is to use balances of much greater accuracy and in near perfect environmental conditions. K Table 1 and References on page 16 0 0.0030 0.0011 0.0011 0.0006 0.0006 u mg b(βj) = 0.0440 0.0252 0.0128 0.0128 0.0102 0.0102 0.044 0.03 0.01 0.01 0.01 0.01 U = k u = mg (11) c(βj) = 0.0220 0.0126 0.0064 0.0064 0.0051 0.0051 u mg c(βj) = Ã! × 2 = 0.0041 mg d / 2 3 ud = AB AB
+One way to reduce the uncertainty and to obtain better results is to use balances of much greater accuracy and in near perfect environmental conditions. K Table 1 and References on page 16 0 0.0030 0.0011 0.0011 0.0006 0.0006 u mg b(βj) = 0.0440 0.0252 0.0128 0.0128 0.0102 0.0102 0.044 0.03 0.01 0.01 0.01 0.01 U = k u = mg (11) c(βj) = 0.0220 0.0126 0.0064 0.0064 0.0051 0.0051 u mg c(βj) = √2 × 2 = 0.0041 mg d / 2 3 ud = AB AB
 
 ## References
 
