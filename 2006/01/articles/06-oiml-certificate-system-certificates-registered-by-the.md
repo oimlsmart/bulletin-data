@@ -84,34 +84,6 @@ Les services nationaux de métrologie légale peuvent accepter les certificats s
 
 ## INSTRUMENT CATEGORY
 
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-## INSTRUMENT CATEGORY
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
-CATÉGORIE D'INSTRUMENT
-
 CATÉGORIE D'INSTRUMENT
 
 Automatic catchweighing instruments
@@ -121,18 +93,6 @@ Instruments de pesage trieurs-étiqueteurs
 à fonctionnement automatique
 
 R 51 (1996)
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
-
-Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
 
 Issuing Authority / Autorité de délivrance Netherlands Measurement Institute (NMi) Certin B.V., The Netherlands
 
@@ -160,12 +120,6 @@ Ritto-cho, 520-3026 Shiga, Japan
 
 Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
 
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
-
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
-
-Issuing Authority / Autorité de délivrance Physikalisch-Technische Bundesanstalt (PTB), Germany
-
 R051/1996-DE1-2005.04 Automatic Weigh Price Labelling Instrument. Type: CPS Kuchler Electronics GmbH. S.A.M. Headquarters, Klatteweg 4-6, A-9010 Klagenfurt, Austria
 
 Metrological regulation for load cells
@@ -177,8 +131,6 @@ Réglementation métrologique des cellules de pesée
 (applicable aux cellules de pesée à affichage
 
 analogique et/ou numérique)
-
-Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom
 
 Issuing Authority / Autorité de délivrance National Weights and Measures Laboratory (NWML), United Kingdom
 

@@ -74,41 +74,9 @@ Dibal S.A., Astintze Kalea 24, Pol. Ind. Neinver, ES-48160 Derio - Vizcaya, Spai
 
 ## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
 
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-## INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
 ### Taximeters / *Taximètres*
 
 **R 21 (2007)**
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
 
 ► Issuing Authority / *Autorité de délivrance*
 NMi Certin B.V., The Netherlands
@@ -122,9 +90,6 @@ Interfacom S.A., Carrer del Perú, 104, ES-08018 Barcelona, Spain
 ### Water meters intended for the metering of cold potable water and hot water / *Compteurs d'eau pour le mesurage de l'eau potable froide et de l'eau chaude*
 
 **R 49 (2006)**
-
-► Issuing Authority / *Autorité de délivrance*
-FORCE Certification A/S, Denmark
 
 ► Issuing Authority / *Autorité de délivrance*
 FORCE Certification A/S, Denmark
@@ -158,12 +123,6 @@ Euromag International S.r.l., Via della Tecnica 20, IT-35035 Mestrino (PD), Ital
 **R051/2006-B-NL1-2018.03**
 *Automatic catchweighing instrument - Type: Octopus Max*
 VWS Nederland B.V., Hoogschaihksestraat 25, NL-5374 EC Schaijk, Netherlands
-
-► Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
-
-► Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
 
 ► Issuing Authority / *Autorité de délivrance*
 NMRO Certification Services (NMRO), United Kingdom
