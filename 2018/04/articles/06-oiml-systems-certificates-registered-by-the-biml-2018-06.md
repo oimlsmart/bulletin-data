@@ -80,35 +80,7 @@ In addition to the Basic System, the OIML developed a Mutual Acceptance Arrangem
 
 ![](../figures/fig-p033-01.png)
 
-### INSTRUMENT CATEGORY
-
-### INSTRUMENT CATEGORY
-
-### INSTRUMENT CATEGORY
-
-### INSTRUMENT CATEGORY
-
 ### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-### INSTRUMENT CATEGORY / *CATÉGORIE D'INSTRUMENT*
-
-*CATÉGORIE D'INSTRUMENT*
-
-*CATÉGORIE D'INSTRUMENT*
-
-*CATÉGORIE D'INSTRUMENT*
-
-*CATÉGORIE D'INSTRUMENT*
 
 **Taximeters**
 *Taximètres*
@@ -155,27 +127,6 @@ Ningbo Aimei Meter Manufacture Co., Ltd., 68, West Town Road, Shangtian Town, CN
 ▶ Issuing Authority / *Autorité de délivrance*
 NMi Certin B.V., The Netherlands
 
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-▶ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V., The Netherlands
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
-▸ Issuing Authority / *Autorité de délivrance*
-NMi Certin B.V.,
-The Netherlands
-
 **R051/2006-B-NL1-2018.01**
 *Automatic catchweighing instrument - Type: SQ-2000 and SQ-3000*
 Teraoka Seiko Co., Ltd., 13-12 Kugahara, 5-Chome, Ohta-ku, JP-146-858 Tokyo, Japan
@@ -187,9 +138,6 @@ Bizerba GmbH & Co. KG, Wilhelm-Kraut-Strasse 65, DE-72336 Balingen, Germany
 **R051/2006-B-NL1-2018.04**
 *Automatic catchweighing instrument - Type: STATIC weighing system*
 Hyster-Yale Nederland B.V., Nijverheidsweg 29, NL-6541CL Nijmegen, Netherlands
-
-▶ Issuing Authority / *Autorité de délivrance*
-NMRO Certification Services (NMRO), United Kingdom
 
 ▶ Issuing Authority / *Autorité de délivrance*
 NMRO Certification Services (NMRO), United Kingdom
@@ -214,9 +162,6 @@ Marel Ltd., Wyncolls Road, Severalls Industrial Park, Colchester CO4 9HW, United
 *Réglementation métrologique des cellules de pesée (applicable aux cellules de pesée à affichage analogique et/ou numérique)*
 
 **R 60 (2000)**
-
-▶ Issuing Authority / *Autorité de délivrance*
-National Institute of Metrology, P.R. China
 
 ▶ Issuing Authority / *Autorité de délivrance*
 National Institute of Metrology, P.R. China
@@ -379,9 +324,6 @@ Mettler-Toledo (Changzhou) Measurement Technology Ltd., N° 111, West TaiHu Road
 *Distributeurs de carburant pour véhicules à moteur*
 
 **R 117 (1995) + R 118 (1995)**
-
-▶ Issuing Authority / *Autorité de délivrance*
-Russian Research Institute for Metrological Service (VNIIMS)
 
 ▶ Issuing Authority / *Autorité de délivrance*
 Russian Research Institute for Metrological Service (VNIIMS)
